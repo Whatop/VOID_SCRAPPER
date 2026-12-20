@@ -1,0 +1,452 @@
+{
+  "generatorId": "void-equipment-icons-v1",
+  "canvas": [
+    64,
+    64
+  ],
+  "construction_grid": 2,
+  "native_ui_icon": [
+    18,
+    18
+  ],
+  "palette": {
+    "outline": "070919",
+    "dark": "181E22",
+    "shadow": "2E3844",
+    "steel": "657481",
+    "light": "9BAAB1",
+    "shine": "C4CCCB",
+    "white": "F9FCFC",
+    "cyan": "4BA4BC",
+    "cyanLight": "B8FCFB",
+    "amber": "C06A2E",
+    "amberLight": "F9E36B",
+    "green": "4B827B",
+    "greenLight": "A0DABF",
+    "blue": "336E98",
+    "blueLight": "76F9FF",
+    "purple": "775FAC",
+    "purpleLight": "DD85FA"
+  },
+  "palette_provenance": [
+    {
+      "name": "outline",
+      "hex": "070919",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/MachineGun/28_mg_stable_feed.png"
+    },
+    {
+      "name": "dark",
+      "hex": "181E22",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "shadow",
+      "hex": "2E3844",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "steel",
+      "hex": "657481",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "light",
+      "hex": "9BAAB1",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "shine",
+      "hex": "C4CCCB",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "white",
+      "hex": "F9FCFC",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "cyan",
+      "hex": "4BA4BC",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/MachineGun/28_mg_stable_feed.png"
+    },
+    {
+      "name": "cyanLight",
+      "hex": "B8FCFB",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/MachineGun/28_mg_stable_feed.png"
+    },
+    {
+      "name": "amber",
+      "hex": "C06A2E",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Shotgun/31_sg_choke_barrel.png"
+    },
+    {
+      "name": "amberLight",
+      "hex": "F9E36B",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Shotgun/31_sg_choke_barrel.png"
+    },
+    {
+      "name": "green",
+      "hex": "4B827B",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Shotgun/31_sg_choke_barrel.png"
+    },
+    {
+      "name": "greenLight",
+      "hex": "A0DABF",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/15_shared_return_container.png"
+    },
+    {
+      "name": "blue",
+      "hex": "336E98",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/MachineGun/28_mg_stable_feed.png"
+    },
+    {
+      "name": "blueLight",
+      "hex": "76F9FF",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png"
+    },
+    {
+      "name": "purple",
+      "hex": "775FAC",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/MachineGun/28_mg_stable_feed.png"
+    },
+    {
+      "name": "purpleLight",
+      "hex": "DD85FA",
+      "sampled_from": "Assets/02_Scripts/Config/Icons/Trait/Sniper/39_sn_high_output_core.png"
+    }
+  ],
+  "icons": [
+    {
+      "id": "shared_periodic_reflector",
+      "stem": "48_shared_periodic_reflector",
+      "accent": "cyan",
+      "concept": "Reflector plate with one folded return path; intermittent eligible-bullet reflection, no full immunity.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/48_shared_periodic_reflector.asset",
+      "old_binding": "{fileID: 21300000, guid: f0d1a3f6293b2a540a5f1f3858b9f068, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/48_shared_periodic_reflector.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/48_shared_periodic_reflector.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/48_shared_periodic_reflector.png"
+    },
+    {
+      "id": "shared_lightweight_frame",
+      "stem": "67_shared_lightweight_frame",
+      "accent": "cyan",
+      "concept": "Open triangular structural spars with a small center joint; mobility tradeoff, no engine or additional effect.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/67_shared_lightweight_frame.asset",
+      "old_binding": "{fileID: 21300000, guid: a907b7badba57997ee1b326e921e20e9, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/67_shared_lightweight_frame.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/67_shared_lightweight_frame.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/67_shared_lightweight_frame.png"
+    },
+    {
+      "id": "shared_standard_frame",
+      "stem": "68_shared_standard_frame",
+      "accent": "amber",
+      "concept": "Balanced twin rails and center crossbeam; work-frame profile, not a cargo crate.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/68_shared_standard_frame.asset",
+      "old_binding": "{fileID: 21300000, guid: 3af841ac026668dbe7ef29b0cff283ed, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/68_shared_standard_frame.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/68_shared_standard_frame.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/68_shared_standard_frame.png"
+    },
+    {
+      "id": "shared_heavy_frame",
+      "stem": "69_shared_heavy_frame",
+      "accent": "cyan",
+      "concept": "Broad stepped armor braces and reinforced center; heavy structural profile.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/69_shared_heavy_frame.asset",
+      "old_binding": "{fileID: 21300000, guid: 4a0a01f292ff35c613e6cc6a7822a8e5, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/69_shared_heavy_frame.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/69_shared_heavy_frame.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/69_shared_heavy_frame.png"
+    },
+    {
+      "id": "special_sector_stabilization",
+      "stem": "70_special_sector_stabilization",
+      "accent": "amber",
+      "concept": "Armored recovery cell, repair inset and return conduit; HP, healing and emergency cargo retention.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/70_special_sector_stabilization.asset",
+      "old_binding": "{fileID: 21300000, guid: 4a0a01f292ff35c613e6cc6a7822a8e5, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/70_special_sector_stabilization.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/70_special_sector_stabilization.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/70_special_sector_stabilization.png"
+    },
+    {
+      "id": "special_matter_compression",
+      "stem": "71_special_matter_compression",
+      "accent": "green",
+      "concept": "Four compression jaws around a compact cargo cell; cargo, yield and pickup reach.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/71_special_matter_compression.asset",
+      "old_binding": "{fileID: 21300000, guid: 3af841ac026668dbe7ef29b0cff283ed, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/71_special_matter_compression.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/71_special_matter_compression.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/71_special_matter_compression.png"
+    },
+    {
+      "id": "special_phase_navigation",
+      "stem": "72_special_phase_navigation",
+      "accent": "blue",
+      "concept": "Navigation scope with directional lens; radar, range and spread reduction, no teleport.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Common/72_special_phase_navigation.asset",
+      "old_binding": "{fileID: 21300000, guid: 235d79c55702f13c18eb4f8a50812829, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/72_special_phase_navigation.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/72_special_phase_navigation.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/72_special_phase_navigation.png"
+    },
+    {
+      "id": "mg_terminal_guidance",
+      "stem": "47_mg_terminal_guidance",
+      "accent": "cyan",
+      "concept": "Missile tracking head enclosed by a hooked acquisition rail; evolved homing, distinct from base guidance.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/47_mg_terminal_guidance.asset",
+      "old_binding": "{fileID: 21300000, guid: f3e9a0631c8c4d2831663d8cdbd191a4, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/47_mg_terminal_guidance.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/47_mg_terminal_guidance.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/47_mg_terminal_guidance.png"
+    },
+    {
+      "id": "mg_dash_missile_salvo",
+      "stem": "49_mg_dash_missile_salvo",
+      "accent": "cyan",
+      "concept": "Three staggered missile tubes on one launcher rack; existing dash-triggered three-missile salvo.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/49_mg_dash_missile_salvo.asset",
+      "old_binding": "{fileID: 21300000, guid: 62174c90fbc8f0b4ae4b90971ce63b44, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/49_mg_dash_missile_salvo.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/49_mg_dash_missile_salvo.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/49_mg_dash_missile_salvo.png"
+    },
+    {
+      "id": "mg_traverse_servo",
+      "stem": "51_mg_traverse_servo",
+      "accent": "cyan",
+      "concept": "Lateral slide rail and motor spindle; movement and projectile delivery.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/51_mg_traverse_servo.asset",
+      "old_binding": "{fileID: 21300000, guid: 758c65f13a7207ddfff5f37b50ebb3df, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/51_mg_traverse_servo.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/51_mg_traverse_servo.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/51_mg_traverse_servo.png"
+    },
+    {
+      "id": "mg_heat_exchanger",
+      "stem": "52_mg_heat_exchanger",
+      "accent": "cyan",
+      "concept": "Fin radiator with coolant return pipe; cooling rate and cooling-start delay, not infinite fire.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/52_mg_heat_exchanger.asset",
+      "old_binding": "{fileID: 21300000, guid: 987808a29bdbaa6931cc80719ffdb4cf, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/52_mg_heat_exchanger.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/52_mg_heat_exchanger.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/52_mg_heat_exchanger.png"
+    },
+    {
+      "id": "mg_line_penetrator",
+      "stem": "53_mg_line_penetrator",
+      "accent": "cyan",
+      "concept": "One long round through two guide collars; shallow lane penetration and delivery.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/53_mg_line_penetrator.asset",
+      "old_binding": "{fileID: 21300000, guid: 8a10ce5784f4f039b76bd354738e76bd, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/53_mg_line_penetrator.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/53_mg_line_penetrator.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/53_mg_line_penetrator.png"
+    },
+    {
+      "id": "mg_target_distributor",
+      "stem": "54_mg_target_distributor",
+      "accent": "cyan",
+      "concept": "Three separated routing sockets around a selector hub; successive targeting, no simultaneous three-shot promise.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/54_mg_target_distributor.asset",
+      "old_binding": "{fileID: 21300000, guid: f70b0769b71645ac0e8fa787b1aae8c1, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/54_mg_target_distributor.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/54_mg_target_distributor.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/54_mg_target_distributor.png"
+    },
+    {
+      "id": "mg_twin_feed",
+      "stem": "55_mg_twin_feed",
+      "accent": "cyan",
+      "concept": "Staggered dual feed belts and shared timing bridge; periodic paired cadence, not constant projectile doubling.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/55_mg_twin_feed.asset",
+      "old_binding": "{fileID: 21300000, guid: 3e33b3719121341a2ba7658028f4d237, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/55_mg_twin_feed.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/55_mg_twin_feed.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/55_mg_twin_feed.png"
+    },
+    {
+      "id": "sg_close_quarters_overpressure",
+      "stem": "46_sg_close_quarters_overpressure",
+      "accent": "amber",
+      "concept": "Broad compression muzzle with short pressure bands; close-range damage without explosion or stun.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/46_sg_close_quarters_overpressure.asset",
+      "old_binding": "{fileID: 21300000, guid: 1e33cf010200c5ff363cf2327f184fcd, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/46_sg_close_quarters_overpressure.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/46_sg_close_quarters_overpressure.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/46_sg_close_quarters_overpressure.png"
+    },
+    {
+      "id": "sg_cycle_actuator",
+      "stem": "56_sg_cycle_actuator",
+      "accent": "amber",
+      "concept": "Offset crank wheel and return piston; ordinary faster recovery cadence.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/56_sg_cycle_actuator.asset",
+      "old_binding": "{fileID: 21300000, guid: 192e8c22323166f372cd01582414ccc7, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/56_sg_cycle_actuator.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/56_sg_cycle_actuator.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/56_sg_cycle_actuator.png"
+    },
+    {
+      "id": "sg_pellet_penetrator",
+      "stem": "57_sg_pellet_penetrator",
+      "accent": "amber",
+      "concept": "Three separated pellet paths through one slotted plate; shallow spread penetration.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/57_sg_pellet_penetrator.asset",
+      "old_binding": "{fileID: 21300000, guid: 8a10ce5784f4f039b76bd354738e76bd, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/57_sg_pellet_penetrator.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/57_sg_pellet_penetrator.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/57_sg_pellet_penetrator.png"
+    },
+    {
+      "id": "sg_impact_ejector",
+      "stem": "58_sg_impact_ejector",
+      "accent": "amber",
+      "concept": "Forward piston and narrow impact shoe; central-pellet displacement, no radial blast.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/58_sg_impact_ejector.asset",
+      "old_binding": "{fileID: 21300000, guid: 076e5fc1a289ad0b592f10b9d14218f8, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/58_sg_impact_ejector.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/58_sg_impact_ejector.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/58_sg_impact_ejector.png"
+    },
+    {
+      "id": "sg_breach_compensator",
+      "stem": "59_sg_breach_compensator",
+      "accent": "amber",
+      "concept": "Armored side buffer with exposed shock springs; brief post-dash damage reduction, no immunity.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/59_sg_breach_compensator.asset",
+      "old_binding": "{fileID: 21300000, guid: 758c65f13a7207ddfff5f37b50ebb3df, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/59_sg_breach_compensator.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/59_sg_breach_compensator.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/59_sg_breach_compensator.png"
+    },
+    {
+      "id": "sg_slug_coupler",
+      "stem": "60_sg_slug_coupler",
+      "accent": "amber",
+      "concept": "Two input rounds and a converging throat into one center slug; outer pellets remain a gameplay property.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/60_sg_slug_coupler.asset",
+      "old_binding": "{fileID: 21300000, guid: 73cf1bed83fcd8a7169cec657d81ab40, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/60_sg_slug_coupler.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/60_sg_slug_coupler.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/60_sg_slug_coupler.png"
+    },
+    {
+      "id": "sg_breach_sequencer",
+      "stem": "61_sg_breach_sequencer",
+      "accent": "amber",
+      "concept": "Two offset timing chambers connected in sequence; post-dash follow-up opportunity, no automatic duplicate shot.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/61_sg_breach_sequencer.asset",
+      "old_binding": "{fileID: 21300000, guid: 460968b6f52142cde75b5e9823e0959c, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/61_sg_breach_sequencer.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/61_sg_breach_sequencer.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/61_sg_breach_sequencer.png"
+    },
+    {
+      "id": "sn_semi_auto_laser",
+      "stem": "44_sn_semi_auto_laser",
+      "accent": "purple",
+      "concept": "Compact laser repeater with two separated pulse cells; alternate pooled-projectile click fire, not hitscan.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/44_sn_semi_auto_laser.asset",
+      "old_binding": "{fileID: 21300000, guid: bdb2abc639bb6a6e4e18eba3d5d1c830, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/44_sn_semi_auto_laser.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/44_sn_semi_auto_laser.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/44_sn_semi_auto_laser.png"
+    },
+    {
+      "id": "sn_dash_echo_shot",
+      "stem": "50_sn_dash_echo_shot",
+      "accent": "purple",
+      "concept": "Two spatially offset emitter heads with a residual link; one dash-origin snapshot echo.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/50_sn_dash_echo_shot.asset",
+      "old_binding": "{fileID: 21300000, guid: f4e5de073beffa042dc99fca26e4fd50, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/50_sn_dash_echo_shot.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/50_sn_dash_echo_shot.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/50_sn_dash_echo_shot.png"
+    },
+    {
+      "id": "sn_ballistic_alignment",
+      "stem": "62_sn_ballistic_alignment",
+      "accent": "purple",
+      "concept": "Long straight rail and spaced alignment collars; speed and reach, no damage increase.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/62_sn_ballistic_alignment.asset",
+      "old_binding": "{fileID: 21300000, guid: 00d1fe18a6adbb5b3988f7124c63d2a5, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/62_sn_ballistic_alignment.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/62_sn_ballistic_alignment.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/62_sn_ballistic_alignment.png"
+    },
+    {
+      "id": "sn_mobile_charge_coupler",
+      "stem": "63_sn_mobile_charge_coupler",
+      "accent": "purple",
+      "concept": "Diagonal charge coupling on a mobile bracket; reduced moving-charge loss.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/63_sn_mobile_charge_coupler.asset",
+      "old_binding": "{fileID: 21300000, guid: 08ba1ca3291803d66ff5d77ae5a9f691, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/63_sn_mobile_charge_coupler.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/63_sn_mobile_charge_coupler.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/63_sn_mobile_charge_coupler.png"
+    },
+    {
+      "id": "sn_charge_aperture",
+      "stem": "64_sn_charge_aperture",
+      "accent": "purple",
+      "concept": "Wide open aperture and large lens face; charged-projectile width only.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/64_sn_charge_aperture.asset",
+      "old_binding": "{fileID: 21300000, guid: 4f31d3c4135565cb6b44286d3a8b4aab, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/64_sn_charge_aperture.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/64_sn_charge_aperture.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/64_sn_charge_aperture.png"
+    },
+    {
+      "id": "sn_anchor_optics",
+      "stem": "65_sn_anchor_optics",
+      "accent": "purple",
+      "concept": "Anchored tripod scope with side optics; stationary charging view assist, not a stasis effect.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/65_sn_anchor_optics.asset",
+      "old_binding": "{fileID: 21300000, guid: 47189d9c288671a7805e07952cc71d5f, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/65_sn_anchor_optics.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/65_sn_anchor_optics.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/65_sn_anchor_optics.png"
+    },
+    {
+      "id": "sn_reserve_capacitor",
+      "stem": "66_sn_reserve_capacitor",
+      "accent": "purple",
+      "concept": "Tall capacitor with partial retained charge and unlit reserve cells; one limited follow-up head start.",
+      "definition": "Assets/02_Scripts/Config/TraitDefinition/Sniper/66_sn_reserve_capacitor.asset",
+      "old_binding": "{fileID: 21300000, guid: c8968f1d902877e098d8ddcbc13a86c1, type: 3}",
+      "source": "ArtTools/Aseprite/Output/41_EquipmentIcons/Sources/66_sn_reserve_capacitor.aseprite",
+      "export": "ArtTools/Aseprite/Output/41_EquipmentIcons/Exports/66_sn_reserve_capacitor.png",
+      "destination": "Assets/Art/ApprovedIntegration/EquipmentIcons/66_sn_reserve_capacitor.png"
+    }
+  ],
+  "import": {
+    "textureType": "Sprite (2D and UI)",
+    "spriteMode": "Single",
+    "PPU": 32,
+    "filter": "Point",
+    "mipmaps": false,
+    "compression": "None on every target platform",
+    "alphaIsTransparency": true,
+    "mesh": "Full Rect",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "wrap": "Clamp",
+    "sRGB": true,
+    "npotScale": "None",
+    "maxSize": 64
+  }
+}

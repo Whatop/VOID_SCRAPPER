@@ -1,0 +1,16 @@
+[
+  {
+    "preview": "Cursor_Combat",
+    "background": "Logs/BaseStationUI/BlockoutUISecurityAfter/Rendered/security-approach.png",
+    "background_sha256": "00be9eca53fb9cba5b4fb772ee57ab4368375f2c4f6fb61328b02c7ce5204eac",
+    "added": "cursor at 1 logical pixel per 4 export pixels; footer label",
+    "unchanged": "background framing, player, HUD, projectiles"
+  },
+  {
+    "preview": "Cursor_UI",
+    "background": "Logs/BaseStationUI/BlockoutUIShopAfterStable/Rendered/shop-long-en.png",
+    "background_sha256": "8abf168a8dcc4952689be146837bb41b7a8a142cb95595830d2cc2c41c32c06c",
+    "added": "cursor at 1 logical pixel per 4 export pixels; footer label",
+    "unchanged": "background framing, player, HUD, projectiles"
+  }
+]

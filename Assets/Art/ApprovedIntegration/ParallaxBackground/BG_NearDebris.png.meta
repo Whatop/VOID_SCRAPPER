@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 9c009c3e45039d144b025a089abf3274
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8226050606920778161
+    second: BG_NearDebris_0
+  - first:
+      213: -506492445291835994
+    second: BG_NearDebris_1
+  - first:
+      213: -3244156593371422424
+    second: BG_NearDebris_2
+  - first:
+      213: -1472348707316348243
+    second: BG_NearDebris_3
+  - first:
+      213: 8523162295135025053
+    second: BG_NearDebris_4
+  - first:
+      213: 8402024777168295802
+    second: BG_NearDebris_5
+  - first:
+      213: 7368152105509977717
+    second: BG_NearDebris_6
+  - first:
+      213: 4409428941621234109
+    second: BG_NearDebris_7
+  - first:
+      213: -1369118146819159068
+    second: BG_NearDebris_8
+  - first:
+      213: -4703983423796963135
+    second: BG_NearDebris_9
+  - first:
+      213: 6692669713964061527
+    second: BG_NearDebris_10
+  - first:
+      213: 5669132664335795711
+    second: BG_NearDebris_11
+  - first:
+      213: 7519872585682435222
+    second: BG_NearDebris_12
+  - first:
+      213: -8396989588823976939
+    second: BG_NearDebris_13
+  - first:
+      213: -8841712023358176553
+    second: BG_NearDebris_14
+  - first:
+      213: 2558747438667549924
+    second: BG_NearDebris_15
+  - first:
+      213: -166869140228740198
+    second: BG_NearDebris_16
+  - first:
+      213: 3327864806356423233
+    second: BG_NearDebris_17
+  - first:
+      213: 7498373506443672569
+    second: BG_NearDebris_18
+  - first:
+      213: 7440508541665457446
+    second: BG_NearDebris_19
+  - first:
+      213: 5617712313296967392
+    second: BG_NearDebris_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG_NearDebris_0
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1017
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b146e9817dc82270800000000000000
+      internalID: 8226050606920778161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_1
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 986
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad06f4fdc398f8f0800000000000000
+      internalID: -506492445291835994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 865
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821ea5044c07af2d0800000000000000
+      internalID: -3244156593371422424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_3
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 855
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa47eac6aa219be0800000000000000
+      internalID: -1472348707316348243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_4
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 802
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97b68423fa584670800000000000000
+      internalID: 8523162295135025053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_5
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 686
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77952dd40df99470800000000000000
+      internalID: 8402024777168295802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 668
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ef7f34d4fe04660800000000000000
+      internalID: 7368152105509977717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_7
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 676
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db909af9240713d30800000000000000
+      internalID: 4409428941621234109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 587
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb8d43ac4aeffce0800000000000000
+      internalID: -1369118146819159068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 537
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c89143bff718beb0800000000000000
+      internalID: -4703983423796963135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_10
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 549
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753d7d345a321ec50800000000000000
+      internalID: 6692669713964061527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_11
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 503
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff58c423f1eccae40800000000000000
+      internalID: 5669132664335795711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_12
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 361
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cbcc15644fb5860800000000000000
+      internalID: 7519872585682435222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 305
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5145e774576e77b80800000000000000
+      internalID: -8396989588823976939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_14
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 304
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d28f6992cdeb4580800000000000000
+      internalID: -8841712023358176553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_15
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 293
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec48b71d3f728320800000000000000
+      internalID: 2558747438667549924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_16
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 246
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9be0bca6692fadf0800000000000000
+      internalID: -166869140228740198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_17
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 216
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142166bd863fe2e20800000000000000
+      internalID: 3327864806356423233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_18
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 41
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb76ccd9f29f0860800000000000000
+      internalID: 7498373506443672569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_19
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 109
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625ba3ed81ff14760800000000000000
+      internalID: 7440508541665457446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_NearDebris_20
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 33
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e65764c59f16fd40800000000000000
+      internalID: 5617712313296967392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG_NearDebris_0: 8226050606920778161
+      BG_NearDebris_1: -506492445291835994
+      BG_NearDebris_10: 6692669713964061527
+      BG_NearDebris_11: 5669132664335795711
+      BG_NearDebris_12: 7519872585682435222
+      BG_NearDebris_13: -8396989588823976939
+      BG_NearDebris_14: -8841712023358176553
+      BG_NearDebris_15: 2558747438667549924
+      BG_NearDebris_16: -166869140228740198
+      BG_NearDebris_17: 3327864806356423233
+      BG_NearDebris_18: 7498373506443672569
+      BG_NearDebris_19: 7440508541665457446
+      BG_NearDebris_2: -3244156593371422424
+      BG_NearDebris_20: 5617712313296967392
+      BG_NearDebris_3: -1472348707316348243
+      BG_NearDebris_4: 8523162295135025053
+      BG_NearDebris_5: 8402024777168295802
+      BG_NearDebris_6: 7368152105509977717
+      BG_NearDebris_7: 4409428941621234109
+      BG_NearDebris_8: -1369118146819159068
+      BG_NearDebris_9: -4703983423796963135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

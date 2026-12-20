@@ -1,0 +1,50 @@
+{
+  "result": "PASS",
+  "failures": [],
+  "bodyPairs": 12,
+  "editableMasters": 12,
+  "transparentPNGExports": 12,
+  "nativeMockups": 10,
+  "approvedSourceComparisons": [
+    {
+      "role": "Resource_Credits",
+      "editableSourceFirstFrameMatchesProduction": true
+    },
+    {
+      "role": "Resource_Scrap",
+      "editableSourceFirstFrameMatchesProduction": true
+    },
+    {
+      "role": "Resource_Heal",
+      "editableSourceFirstFrameMatchesProduction": true
+    },
+    {
+      "role": "Core_Purple",
+      "editableSourceFirstFrameMatchesProduction": true
+    },
+    {
+      "role": "Item_ShieldCell",
+      "editableSourceFirstFrameMatchesProduction": true
+    }
+  ],
+  "allNormalizedBoundsExact": true,
+  "maxAlphaCentroidDeltaOriginalPixels": 0.1943,
+  "minimumSilhouetteIoUAtOriginalGrid": 0.8497,
+  "sourceExportRGBAComparison": "12/12 reopened with Aseprite, zero different pixels",
+  "preservation": {
+    "baselineFiles": 17184,
+    "unchanged": 17184,
+    "changedOrMissing": [],
+    "gitStatusOutsidePackAdded": [],
+    "gitStatusOutsidePackRemoved": [],
+    "writesAllowed": "ArtTools/Aseprite/Output/48_PreCurseObjects only",
+    "commitOrPushExecuted": false
+  },
+  "notExecuted": [
+    "Unity import/compile",
+    "Unity Test Runner",
+    "new Play Mode capture",
+    "full-speed movement/combat/interaction tests",
+    "human gameplay acceptance"
+  ]
+}

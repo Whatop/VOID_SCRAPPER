@@ -1,0 +1,35 @@
+rf_decoy_beacon Assets/03_Prefabs/Reinforcement/PF_PlayerAttractionBeacon.prefab
+Assets/02_Scripts/Player/PlayerAttractionBeacon.cs
+
+rf_gravity_mine Assets/03_Prefabs/Reinforcement/PF_PlayerAreaControlField.prefab
+Assets/02_Scripts/Player/PlayerAreaControlField.cs
+
+rf_auto_turret_pod Assets/03_Prefabs/Turret.prefab
+Assets/02_Scripts/Enemies/EnemyHealth.cs
+Assets/02_Scripts/Enemies/EnemyAttackController.cs
+Assets/02_Scripts/RunRuntime/BaseTurretController.cs
+Assets/02_Scripts/UI/RadarTarget.cs
+
+rf_repair_drone Assets/03_Prefabs/Reinforcement/PF_PlayerSupportDrone.prefab
+Assets/02_Scripts/Player/PlayerSupportDroneController.cs
+Assets/02_Scripts/Player/PlayerProjectileInterceptor2D.cs
+
+rf_guard_drone Assets/03_Prefabs/Reinforcement/PF_PlayerSupportDrone.prefab
+Assets/02_Scripts/Player/PlayerSupportDroneController.cs
+Assets/02_Scripts/Player/PlayerProjectileInterceptor2D.cs
+
+rf_mg_guidance_drone Assets/03_Prefabs/Reinforcement/PF_PlayerSupportDrone.prefab
+Assets/02_Scripts/Player/PlayerSupportDroneController.cs
+Assets/02_Scripts/Player/PlayerProjectileInterceptor2D.cs
+
+rf_mg_suppression_turret Assets/03_Prefabs/Turret.prefab
+Assets/02_Scripts/Enemies/EnemyHealth.cs
+Assets/02_Scripts/Enemies/EnemyAttackController.cs
+Assets/02_Scripts/RunRuntime/BaseTurretController.cs
+Assets/02_Scripts/UI/RadarTarget.cs
+
+rf_sg_taunt_beacon Assets/03_Prefabs/Reinforcement/PF_PlayerAttractionBeacon.prefab
+Assets/02_Scripts/Player/PlayerAttractionBeacon.cs
+
+rf_sn_stasis_anchor Assets/03_Prefabs/Reinforcement/PF_PlayerAreaControlField.prefab
+Assets/02_Scripts/Player/PlayerAreaControlField.cs

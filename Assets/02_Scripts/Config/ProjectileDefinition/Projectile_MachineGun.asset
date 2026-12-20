@@ -19,8 +19,8 @@ MonoBehaviour:
   speed: 14
   range: 9
   lifeTime: 1
-  impactEffectPrefab: {fileID: 4015065637175285272, guid: 04aa98aa2de26e6479f4cda4d8ea27ba, type: 3}
-  impactEffectLifeTime: 0.18
+  impactEffectPrefab: {fileID: 5875311663615923899, guid: 732330a3427d23542a34b464c4fba6e1, type: 3}
+  impactEffectLifeTime: 0.16
   rotateImpactEffectToProjectile: 1
   pierceCount: 0
   pierceDamageRetention: 1

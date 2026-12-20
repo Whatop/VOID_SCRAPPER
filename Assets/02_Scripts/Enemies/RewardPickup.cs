@@ -193,6 +193,7 @@ public class RewardPickup : MonoBehaviour, IInteractable
 
     private void OnEnable()
     {
+        CursePresentation.Changed += RefreshCurseAppearance;
         ActiveRegistry.Add(this);
         collected = false;
         lifeTimer = lifeTime;
@@ -217,6 +218,7 @@ public class RewardPickup : MonoBehaviour, IInteractable
 
     private void OnDisable()
     {
+        CursePresentation.Changed -= RefreshCurseAppearance;
         BecameUnavailable?.Invoke();
         ActiveRegistry.Remove(this);
 
@@ -852,21 +854,7 @@ public class RewardPickup : MonoBehaviour, IInteractable
             return;
         }
 
-        Sprite targetSprite = null;
-
-        if (pickupKind == RewardPickupKind.Heal)
-        {
-            targetSprite = healSprite;
-        }
-        else
-        {
-            targetSprite = GetCurrencySprite(currencyType);
-        }
-
-        if (targetSprite != null)
-        {
-            spriteRenderer.sprite = targetSprite;
-        }
+        RefreshCurseAppearance();
 
         spriteRenderer.color = pickupKind == RewardPickupKind.Currency &&
                                currencyType == CurrencyType.StabilizedAlloy
@@ -881,6 +869,12 @@ public class RewardPickup : MonoBehaviour, IInteractable
         }
 
         ApplyVisualScaleImmediately();
+    }
+
+    private void RefreshCurseAppearance()
+    {
+        Sprite pixel = pickupKind == RewardPickupKind.Heal ? healSprite : GetCurrencySprite(currencyType);
+        if (spriteRenderer != null && pixel != null) spriteRenderer.sprite = CursePresentation.Resolve(pixel);
     }
 
     private float ResolveVisualScaleMultiplier()

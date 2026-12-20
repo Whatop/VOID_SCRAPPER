@@ -1,0 +1,327 @@
+[
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/manifest.json",
+    "copy": "References/12_SalvageTradingStation/manifest.json",
+    "sha256": "9a4fb21675e5925b8928695e98b7fd4ff1d3277620f4e5c3cf250b89d850d2ec"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/reference_hashes.json",
+    "copy": "References/12_SalvageTradingStation/reference_hashes.json",
+    "sha256": "ad01904ae1b4dc9362331246f69e2f50b9ec517f7a24750fb7180bd3d9dba0e6"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_comparison.png",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_comparison.png",
+    "sha256": "b2772eab732eb5b4a3c5131d53c1b5c1caafb71ed74f5b0b2ddff5e417955c07"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.aseprite",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.aseprite",
+    "sha256": "357e6fcd3954b9049af683265e862c2259d7f63600a8322f8075dc00e26ae40f"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.png",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.png",
+    "sha256": "7c2fb28d72f4b06365afbbd9ec156575089a0a668903b5f7db47b4c747908189"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.aseprite",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_neutral.aseprite",
+    "sha256": "93d39a18ab342251f588ccc9e5d8e6d3dfed00de22aa6da03287a58e41648486"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.png",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_neutral.png",
+    "sha256": "1468ac0c96e608095d5e50d1a2f5e632fcbba7b9adcb05d663c86bbfe40bb339"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.aseprite",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_shield_active.aseprite",
+    "sha256": "6a77dbdd99ec331679a93168fda3621e818959d36f905dc8edf636bdf0c46fbe"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.png",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_shield_active.png",
+    "sha256": "4a87cbb11b1da0fa3a3251699048fcd3399866b9f96ab48325ea1e0fea50a186"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_states.aseprite",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_states.aseprite",
+    "sha256": "d409677ce7136746622dcd537c4a8d34902f355f4c03daeb394a3b8ccf88df45"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_states.png",
+    "copy": "References/12_SalvageTradingStation/salvage_trading_station_states.png",
+    "sha256": "c43fcb475516acc4a9f1f81cc4756634e0394f2421d8f29a1f517db31f34d6ca"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/12_SalvageTradingStation/validation.json",
+    "copy": "References/12_SalvageTradingStation/validation.json",
+    "sha256": "8e502a194edac426f54602bb5198fb9403af85736940f8102912f06bcf8ef6f8"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/manifest.json",
+    "copy": "References/13_RaiderBase/manifest.json",
+    "sha256": "79a496175eb7db73ac7924a098a7fad331ac980d64ce45a9002bc4b19e7c906e"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_base_comparison.png",
+    "copy": "References/13_RaiderBase/raider_base_comparison.png",
+    "sha256": "b2c6965e7ccdf0be75078885447b472d3959f59f364e8e749a21b96d029ee6ad"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost.aseprite",
+    "copy": "References/13_RaiderBase/raider_outpost.aseprite",
+    "sha256": "1df06722064cda2265bfe4cf058433215dec1d845079fc90eaf02f587d362db0"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_active.png",
+    "copy": "References/13_RaiderBase/raider_outpost_active.png",
+    "sha256": "3194c5470e0c4a8cd5e1ab7668e7f1bb9662f9a7df102e30ddcf0bb46c6d2a56"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_damaged.png",
+    "copy": "References/13_RaiderBase/raider_outpost_damaged.png",
+    "sha256": "24cd52b022e6b4f04ca4c823756a73da406d092bef98628d596d923517163dcc"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_normal.png",
+    "copy": "References/13_RaiderBase/raider_outpost_normal.png",
+    "sha256": "db0f054c0d84d93fbde8685d7e6d178cc525c91c03f8b80721b3b4dedbe58f29"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_states.png",
+    "copy": "References/13_RaiderBase/raider_outpost_states.png",
+    "sha256": "e04aed33adeb44d2144f7c82ebc4c85f2f74dd4e0e790bdc2fb2c5e5e0da2b87"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node.aseprite",
+    "copy": "References/13_RaiderBase/raider_power_node.aseprite",
+    "sha256": "393cab357ad3b0713b6f0d9e0893a19cdab9fcc2f6c50f072d761c305221b602"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_active.png",
+    "copy": "References/13_RaiderBase/raider_power_node_active.png",
+    "sha256": "7f56115f4c1c87cb7a9f83b713fc5aebccae5796e7d1a7604e7942197d349a59"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_damaged.png",
+    "copy": "References/13_RaiderBase/raider_power_node_damaged.png",
+    "sha256": "20f2c0e83c96d07a3fcd6ae92ad6dbbc7eef19906a2afb272e5b4209a3c0b1ee"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_normal.png",
+    "copy": "References/13_RaiderBase/raider_power_node_normal.png",
+    "sha256": "ba3064c07ced3a38eca22d161eeeab98cb074999248cfe38335a01d3100e10f5"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_states.png",
+    "copy": "References/13_RaiderBase/raider_power_node_states.png",
+    "sha256": "30698edf50007237d97a92d7bf82548a43d3573131330217182a150fefa357b2"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage.aseprite",
+    "copy": "References/13_RaiderBase/raider_storage.aseprite",
+    "sha256": "56d5b1328c3802e024a6a6c8cdd835299b52d9c1a3db24da9799cf39625151e8"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_active.png",
+    "copy": "References/13_RaiderBase/raider_storage_active.png",
+    "sha256": "ed4854f3fe08a4be71ed160b10fbdb8c51bb2dc0a622da56388e524d5955727c"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_damaged.png",
+    "copy": "References/13_RaiderBase/raider_storage_damaged.png",
+    "sha256": "db6ab703a144c46006c1097a8ca959f0c368a92923b37907bc365342cb52ec2a"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_normal.png",
+    "copy": "References/13_RaiderBase/raider_storage_normal.png",
+    "sha256": "d26e87c706c419918b27ddb07fe17d158f10d9f0702f6b00787519da1d732358"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_states.png",
+    "copy": "References/13_RaiderBase/raider_storage_states.png",
+    "sha256": "46082df0df765e2425f645206295bab49acf9ff48f6b9641306da2733556f591"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret.aseprite",
+    "copy": "References/13_RaiderBase/raider_turret.aseprite",
+    "sha256": "ed864f3c29ee66ef4e271b72f63f5b526207bd68218d542059cfc2ff2e9cb590"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+    "copy": "References/13_RaiderBase/raider_turret_active.png",
+    "sha256": "8a0bf19b73f1ff18b052c468f75602f95eb68b7ba0174e0b1d1fc1118179844d"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_damaged.png",
+    "copy": "References/13_RaiderBase/raider_turret_damaged.png",
+    "sha256": "97843a4961dd229e07eed2ff1fbdf5ade7f6be7ebecba8f781100107ee24ff3d"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_normal.png",
+    "copy": "References/13_RaiderBase/raider_turret_normal.png",
+    "sha256": "409f919012d12b1b95a55fb218f32ec822cb2703e6c879958c285f405b29a139"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_states.png",
+    "copy": "References/13_RaiderBase/raider_turret_states.png",
+    "sha256": "005412ad9cd7038694ef8b269dc61b3b6a0dc12bfa5df8dd1c89dc77beef68f6"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/reference_hashes.json",
+    "copy": "References/13_RaiderBase/reference_hashes.json",
+    "sha256": "b09ac6afa5e7842b7449b7356e2705e57f84aac30b81dddc98837fc4006d116d"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/13_RaiderBase/validation.json",
+    "copy": "References/13_RaiderBase/validation.json",
+    "sha256": "71301bbd4968e0a98d1318fa5d09a106b8446f847c318a2f863db5dead464b33"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/asset_hashes.json",
+    "copy": "References/42_BaseStationStates/asset_hashes.json",
+    "sha256": "6196086732102c0fd7d944471f09a0a86d66469f709be001441ea93a3897938e"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/asset_manifest.json",
+    "copy": "References/42_BaseStationStates/asset_manifest.json",
+    "sha256": "8b153c33ae2195d23aa4a7ecabab462c325f9a3ae926963ec28a7977f233d726"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/preservation_validation.json",
+    "copy": "References/42_BaseStationStates/preservation_validation.json",
+    "sha256": "a974d48cd73288436888a72c7be5146bf9bb71699fdce02f12e114eb6cda1cb6"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/preview_manifest.json",
+    "copy": "References/42_BaseStationStates/preview_manifest.json",
+    "sha256": "fc5204c2a60a326eddff428bba0cc79014272994b7744d1d175b57f3c7527c0a"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/preview_validation.json",
+    "copy": "References/42_BaseStationStates/preview_validation.json",
+    "sha256": "43b540eacc278d4235424017f21cdf1b5c50d98aa499c4fbe3873a59d453926c"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/reuse_inventory.json",
+    "copy": "References/42_BaseStationStates/reuse_inventory.json",
+    "sha256": "e72c210e1be79a2f812e9608a8e46a0be98b48806ced104894a53f192c2b40cf"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/runtime_state_map.json",
+    "copy": "References/42_BaseStationStates/runtime_state_map.json",
+    "sha256": "2771c38c42f0a79e5484d420675a08fe5e1054c09b9b94ab40e815ce0c6b93c0"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/service_preservation_validation.json",
+    "copy": "References/42_BaseStationStates/service_preservation_validation.json",
+    "sha256": "042578609c394475f5eb0201ba2fba72a744184e9117790558d04252f76adb97"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/service_preview_manifest.json",
+    "copy": "References/42_BaseStationStates/service_preview_manifest.json",
+    "sha256": "bf89ebffb6ae820112012144b261f121176ba3dbe29210417a8e7537ce9dc7e6"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/validation.json",
+    "copy": "References/42_BaseStationStates/validation.json",
+    "sha256": "e2594677a69e629e75a4aa34e61e31c4f139cce9592e1c805140429171daf111"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_energized_overlay.png",
+    "copy": "References/42_BaseStationStates/Exports/base_power_energized_overlay.png",
+    "sha256": "43d14dcf5bf70901261e82f4073a5605542afee6c41a4c8e08593eaa8f753029"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_offline_overlay.png",
+    "copy": "References/42_BaseStationStates/Exports/base_power_offline_overlay.png",
+    "sha256": "cfcd74bed88f78dde641370e50ff173e935e7cec5f8295b467af37781cd4b37f"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_protected_overlay.png",
+    "copy": "References/42_BaseStationStates/Exports/base_prison_protected_overlay.png",
+    "sha256": "c261b50514a068c015e7f0140511fed895741299bb35ebdedd7b570bb8a51f3c"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_vulnerable_overlay.png",
+    "copy": "References/42_BaseStationStates/Exports/base_prison_vulnerable_overlay.png",
+    "sha256": "9c490cd8768f08e0f12af755a0829dab4b94a3652f0a683cef2da9834b2b7d86"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_available.png",
+    "copy": "References/42_BaseStationStates/Exports/portal_route_available.png",
+    "sha256": "2efc350d580d6f5843c4dea71e1d052ca70ebdc90ed0de819cca7ad1f15257ef"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_unavailable.png",
+    "copy": "References/42_BaseStationStates/Exports/portal_route_unavailable.png",
+    "sha256": "fced7614a5285cde01186d07e9103e0cfaec23aa660fe7712dc5fd27fe08707e"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_front_service_floor.png",
+    "copy": "References/42_BaseStationStates/Exports/station_front_service_floor.png",
+    "sha256": "df4dd04fbf688a1e08dab464adcfb7791b142bfddebcd8b5cbb54e25b14cd1e0"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_hostile_shield_intact.png",
+    "copy": "References/42_BaseStationStates/Exports/station_hostile_shield_intact.png",
+    "sha256": "b55d3b9a6793417dc6fc8efc5698e227e327c9f981980d69c8ac8046098cef4b"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_power_energized_overlay.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/base_power_energized_overlay.aseprite",
+    "sha256": "8a8f49694852ea896f9181f1bff336ffc4500f1e354162c0932de84d12742f0e"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_power_offline_overlay.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/base_power_offline_overlay.aseprite",
+    "sha256": "2294ac10572ab9e677ae8c7d8a669d227e42d583291938d8d1b1c3a3a4406521"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_prison_protected_overlay.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/base_prison_protected_overlay.aseprite",
+    "sha256": "9e745540f2ddc41e2ec9ad6a4c08183bfc30b91d030e4e711953f2e8dcc73f81"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_prison_vulnerable_overlay.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/base_prison_vulnerable_overlay.aseprite",
+    "sha256": "80a62e05bff5785c74be062e5d3a59d2f66927474f4f76a86b080414f7b7317d"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/portal_route_available.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/portal_route_available.aseprite",
+    "sha256": "2c1a651a7815a558198e1925507a9ca6a4bc21a058a482fac3a5644568e5136f"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/portal_route_unavailable.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/portal_route_unavailable.aseprite",
+    "sha256": "eb5cf1689e72b4c35e0b37c9fd2b067c7edfab0d2caa11be2b44af0a88cafcae"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/station_front_service_floor.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/station_front_service_floor.aseprite",
+    "sha256": "410e91fac03340415b2f04144ebc6bbe4c2c993abed7877647c9f448a354e1f5"
+  },
+  {
+    "original": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/station_hostile_shield_intact.aseprite",
+    "copy": "References/42_BaseStationStates/Sources/station_hostile_shield_intact.aseprite",
+    "sha256": "428ec9e2579e68fbdb2285414b18f6f69fdf139f62009a09e952c969073146e0"
+  },
+  {
+    "original": "Assets/Space Kit/Walls/DIx2.png",
+    "copy": "References/DIx2.png",
+    "sha256": "cae730d1841f59db1a210045120ee185b3576d42106107a96581ea7fbadd5469"
+  },
+  {
+    "original": "Assets/Space Kit/Walls/Muchin.png",
+    "copy": "References/Muchin.png",
+    "sha256": "3456aee5104ca8c5da14cf887a3278793b5391db81cb22b3493b04805381b7bc"
+  },
+  {
+    "original": "Assets/Space Kit/UI/portal.png",
+    "copy": "References/portal.png",
+    "sha256": "c88a7d2f5adb48caaffcb73af3c1895b3e4a055a3e248c8142803e1b18f85106"
+  }
+]

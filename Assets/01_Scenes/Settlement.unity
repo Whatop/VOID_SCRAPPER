@@ -3493,7 +3493,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -22007,6 +22007,37 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -20, y: -20}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &303354724
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 303354725}
+  m_Layer: 0
+  m_Name: MuzzleVisual_Right
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &303354725
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 303354724}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.2896, y: 0.264, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 950300016}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &312391290
 GameObject:
   m_ObjectHideFlags: 0
@@ -43094,7 +43125,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -66060,7 +66091,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -2121484141, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: be17ad1a46310404ca5e4e8d18159bfc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -66187,7 +66218,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 1410795175, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5f7b068f242249f48b9a0ce8b5411a5a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -66326,7 +66357,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 1283368532, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6ab1f08e6397e874ea8c906aca2fb289, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -66394,7 +66425,10 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1007303412}
+  - {fileID: 1241986883}
+  - {fileID: 303354725}
   m_Father: {fileID: 950300010}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &950300017
@@ -66618,7 +66652,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 1121910924, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 67ddac2e454f1d7489dd2597347666e5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -67036,6 +67070,7 @@ MonoBehaviour:
   weaponDefinition: {fileID: 11400000, guid: 715f17ae583e03c4aa06b3f4a221631a, type: 2}
   projectileDefinitionOverride: {fileID: 11400000, guid: 1e27537e09a8403489044b5f7b02b91b, type: 2}
   fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: 50b69ab450da83f4793909f48072e7d0, type: 3}
+  muzzleVisualPoint: {fileID: 1007303412}
   muzzleEffectPrefab: {fileID: 5056708944456945571, guid: 610471c2e5bee0e419038d0fce0597c5, type: 3}
   muzzleEffectLifeTime: 0.18
   rotateMuzzleEffectToShotDirection: 1
@@ -67053,6 +67088,8 @@ MonoBehaviour:
   terminalGuidanceCloseSteeringDistance: 0.75
   leftFirePoint: {fileID: 950300071}
   rightFirePoint: {fileID: 950300022}
+  leftMuzzleVisualPoint: {fileID: 1241986883}
+  rightMuzzleVisualPoint: {fileID: 303354725}
   startFromLeft: 1
   useHeatSystem: 1
   maxHeat: 100
@@ -67076,6 +67113,7 @@ MonoBehaviour:
   weaponDefinition: {fileID: 11400000, guid: 29136609a73d37345be47df7df4fc676, type: 2}
   projectileDefinitionOverride: {fileID: 11400000, guid: 2d59536954b8197419a709c5b1951da5, type: 2}
   fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: ba4aef1757256894fae5f9a459c8efbc, type: 3}
+  muzzleVisualPoint: {fileID: 1007303412}
   muzzleEffectPrefab: {fileID: 3839158565887427187, guid: bd73a496c953f1c429680a09af68f606, type: 3}
   muzzleEffectLifeTime: 0.18
   rotateMuzzleEffectToShotDirection: 1
@@ -67191,6 +67229,7 @@ MonoBehaviour:
   weaponDefinition: {fileID: 11400000, guid: a3e5a1d20d5b8bc40916c7a38f2510c2, type: 2}
   projectileDefinitionOverride: {fileID: 11400000, guid: 91c660533ad229f46ad2663fc60e31be, type: 2}
   fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: 743aa03d59494304a925c4990c102479, type: 3}
+  muzzleVisualPoint: {fileID: 1007303412}
   muzzleEffectPrefab: {fileID: 7911371336939263355, guid: 8571005900bc1fa4489c599584547bc3, type: 3}
   muzzleEffectLifeTime: 0.18
   rotateMuzzleEffectToShotDirection: 1
@@ -67758,7 +67797,7 @@ Transform:
   m_GameObject: {fileID: 950300064}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.231, y: -0.605, z: 0}
+  m_LocalPosition: {x: 0.1848002, y: -0.3719998, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -67812,7 +67851,7 @@ Transform:
   m_GameObject: {fileID: 950300067}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.245, y: -0.59800005, z: 0}
+  m_LocalPosition: {x: -0.19599989, y: -0.36640027, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -67961,12 +68000,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f72c35ad8de46e08af46ef083311934, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  curseStatusVfx: {fileID: 0}
+  curseStatusParticles: {fileID: 0}
+  rectTraceRenderer: {fileID: 0}
+  rectTraceFrames: []
   shipVisualController: {fileID: 950300049}
   weaponController: {fileID: 950300037}
   playerHealth: {fileID: 950300036}
   baseSpriteRenderer: {fileID: 950300017}
   normalMachineGunSprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}
-  cursedBaseSprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}
   weaponAccentRenderer: {fileID: 950300078}
   curseVisualRoot: {fileID: 950300079}
   curseEdgeRenderer: {fileID: 950300083}
@@ -67983,7 +68025,7 @@ MonoBehaviour:
   shotgunRecoilDistance: 0.11
   sniperRecoilDistance: 0.1
   machineGunCameraAmplitude: 0.018
-  shotgunCameraAmplitude: 0.07
+  shotgunCameraAmplitude: 0
   sniperCameraAmplitude: 0.06
   machineGunCameraMinimumInterval: 0.18
   overpressurePresentationMultiplier: 1.12
@@ -68067,7 +68109,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Color: {r: 0.25, g: 1, b: 0.35, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -68187,7 +68229,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
-  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Color: {r: 0.65, g: 0.2, b: 1, a: 0.38}
   m_FlipX: 0
   m_FlipY: 0
@@ -68274,7 +68316,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Color: {r: 0.75, g: 0.25, b: 1, a: 0.55}
   m_FlipX: 0
   m_FlipY: 0
@@ -73997,6 +74039,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1004527988}
   m_CullTransparentMesh: 1
+--- !u!1 &1007303411
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1007303412}
+  m_Layer: 0
+  m_Name: MuzzleVisual_Center
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1007303412
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1007303411}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.4336, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 950300016}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1009671060
 GameObject:
   m_ObjectHideFlags: 0
@@ -92685,6 +92758,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1241370822}
   m_CullTransparentMesh: 1
+--- !u!1 &1241986882
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1241986883}
+  m_Layer: 0
+  m_Name: MuzzleVisual_Left
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1241986883
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241986882}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.2864, y: 0.2592, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 950300016}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1243024179
 GameObject:
   m_ObjectHideFlags: 0
@@ -104139,8 +104243,6 @@ MonoBehaviour:
   shipActionButtonLabelText: {fileID: 2092728743}
   selectedShipText: {fileID: 0}
   selectedWeaponText: {fileID: 0}
-  pixelCurseTrait: {fileID: 11400000, guid: 2acdf8b0594e4b7b9ebaae09a8860b6a, type: 2}
-  cursedPreviewSprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}
   machineGunAccentColor: {r: 0.25, g: 1, b: 0.42, a: 0.52}
   shotgunAccentColor: {r: 1, g: 0.48, b: 0.12, a: 0.52}
   sniperAccentColor: {r: 0.25, g: 0.68, b: 1, a: 0.52}
@@ -111452,7 +111554,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -138668,7 +138770,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -140166,46 +140268,31 @@ MonoBehaviour:
   allowAnimationWhenGameStateMissing: 1
   cursorPresets:
   - cursorType: 0
-    texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}
+    texture: {fileID: 2800000, guid: 4942b63772e8ba4499f390039afb1b7e, type: 3}
     hotspot: {x: 0, y: 0}
     cursorMode: 0
-    animationFrames:
-    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}
-    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}
-    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}
-    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}
-    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}
+    animationFrames: []
     animationFrameRate: 5
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 1
-    texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}
-    hotspot: {x: 3, y: 3}
+    texture: {fileID: 2800000, guid: 4d1c439bf45ad9540bb7816ba2380ede, type: 3}
+    hotspot: {x: 0, y: 0}
     cursorMode: 0
-    animationFrames:
-    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}
-    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}
-    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}
-    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}
-    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}
+    animationFrames: []
     animationFrameRate: 5
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 2
-    texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}
+    texture: {fileID: 2800000, guid: db2443b2c32a29347aa43a98c4c60541, type: 3}
     hotspot: {x: 0, y: 0}
     cursorMode: 0
-    animationFrames:
-    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}
-    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}
-    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}
-    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}
-    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}
+    animationFrames: []
     animationFrameRate: 5
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 3
-    texture: {fileID: 2800000, guid: 815f16fb15e1f73478a071a87abcc371, type: 3}
+    texture: {fileID: 2800000, guid: 78451002b41b7634f87fbb658631e74b, type: 3}
     hotspot: {x: 0, y: 0}
     cursorMode: 0
     animationFrames: []
@@ -140213,7 +140300,7 @@ MonoBehaviour:
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 4
-    texture: {fileID: 2800000, guid: 0d230380b0879544e85b6509b579d405, type: 3}
+    texture: {fileID: 2800000, guid: a2d3baa2da8669a45839eb86b298f64e, type: 3}
     hotspot: {x: 0, y: 0}
     cursorMode: 0
     animationFrames: []
@@ -140221,36 +140308,23 @@ MonoBehaviour:
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 5
-    texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}
+    texture: {fileID: 2800000, guid: a6f699e980c5a474389a5a96a6e0e46f, type: 3}
     hotspot: {x: 0, y: 0}
     cursorMode: 0
-    animationFrames:
-    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}
-    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}
-    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}
-    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}
-    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}
+    animationFrames: []
     animationFrameRate: 5
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 6
-    texture: {fileID: 2800000, guid: d335a34cc63847541a851e84140efa09, type: 3}
+    texture: {fileID: 2800000, guid: 558934a66eb262c4198005f48561e16b, type: 3}
     hotspot: {x: 0, y: 0}
     cursorMode: 0
-    animationFrames:
-    - {fileID: 2800000, guid: d335a34cc63847541a851e84140efa09, type: 3}
-    - {fileID: 2800000, guid: 186df1de54cdf8c498e47a4421273c12, type: 3}
-    - {fileID: 2800000, guid: f94afebdeb9819541aa6d9d9d028083c, type: 3}
-    - {fileID: 2800000, guid: f5f5b62706524f6489e25b4e6198333a, type: 3}
-    - {fileID: 2800000, guid: eb44469dc953fdc419ea4d09a98ebb4c, type: 3}
-    - {fileID: 2800000, guid: 672d789817192ee449cb2654591bbcaa, type: 3}
-    - {fileID: 2800000, guid: 3220a0d4fb5594246b0034ccbbecee24, type: 3}
-    - {fileID: 2800000, guid: 68350bfbb4b1ad2408380dc9ad2071c2, type: 3}
+    animationFrames: []
     animationFrameRate: 8
     loopAnimation: 1
     animateOnlyInSettlement: 1
   - cursorType: 7
-    texture: {fileID: 2800000, guid: eb8a9b6256d0a7944a9486b928f735c0, type: 3}
+    texture: {fileID: 2800000, guid: 82d2e01f24062354281e17e19a4b00ee, type: 3}
     hotspot: {x: 32, y: 32}
     cursorMode: 0
     animationFrames: []

@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1e4c10a1781cdf4cbb363f2079bedfd, type: 3}
+  m_Name: CursePresentationPalette
+  m_EditorClassIdentifier: 
+  pairs:
+  - id: MET_menu_mid32
+    pixel: {fileID: 21300000, guid: 4d19d038afdafd741ae1705f155b8c3a, type: 3}
+    smooth: {fileID: 21300000, guid: 45c86362516edeb43ae254dbed564584, type: 3}
+  - id: MET_menu_small12
+    pixel: {fileID: 21300000, guid: 458f0bcd30a877744a06942e9c20dc6c, type: 3}
+    smooth: {fileID: 21300000, guid: 07924f0bea4717d4e814160009f52f21, type: 3}
+  - id: MET_menu_mid1
+    pixel: {fileID: 21300000, guid: 4f417af06ad83164a902e08c9218de65, type: 3}
+    smooth: {fileID: 21300000, guid: 61c3e1c1631ef6040b19fc5fd017075f, type: 3}
+  - id: MET_menu_mid17
+    pixel: {fileID: 21300000, guid: 1c47953dec518824d8314e185c5f92e0, type: 3}
+    smooth: {fileID: 21300000, guid: d7a0bd784f182e44d93265d375c28552, type: 3}
+  - id: MET_tutorial_large1
+    pixel: {fileID: 21300000, guid: 81892c231af26974aa5ab8d741df689e, type: 3}
+    smooth: {fileID: 21300000, guid: 81efaea299c0f2540acbb0cb3dba55b5, type: 3}
+  - id: MET_tutorial_large2
+    pixel: {fileID: 21300000, guid: a0f91be596804f944b1f4dcb30252739, type: 3}
+    smooth: {fileID: 21300000, guid: a22ec9b330ad4bd4c86c19aac9a696db, type: 3}
+  - id: MET_tutorial_small1
+    pixel: {fileID: 21300000, guid: 6920a6485377d5946a6f2d163625caa0, type: 3}
+    smooth: {fileID: 21300000, guid: 22fc8feda10f4a74998937c694c0df29, type: 3}
+  - id: MET_tutorial_small2
+    pixel: {fileID: 21300000, guid: 1bafdb4be926bda4e891a509bad5478f, type: 3}
+    smooth: {fileID: 21300000, guid: 1373a0002678d9c428cf403be1aa67fb, type: 3}
+  - id: MET_tutorial_small3b
+    pixel: {fileID: 21300000, guid: 80c49be8ebfc4b04faa2b95fda4c6e49, type: 3}
+    smooth: {fileID: 21300000, guid: e6397851efb1c8f41bed97a5a2f4df9c, type: 3}
+  - id: MET_tutorial_small3
+    pixel: {fileID: 21300000, guid: 9725843823649bf4fa54e1b886b9e2ba, type: 3}
+    smooth: {fileID: 21300000, guid: 1e67a7640e85a17469a97dbb9551db3f, type: 3}
+  - id: BG_FarSpace
+    pixel: {fileID: 21300000, guid: 143ccb8d783090f4c8f59da746f78427, type: 3}
+    smooth: {fileID: 21300000, guid: 2148232144b253341bdfebe7f102a632, type: 3}
+  - id: BG_MidDistanceSpace
+    pixel: {fileID: 21300000, guid: fbc6c1c64473b2d4ebe8f0a41b536133, type: 3}
+    smooth: {fileID: 21300000, guid: d6aad1b5bbfddf14c9efa5d019e29a19, type: 3}
+  - id: BG_NearDebris
+    pixel: {fileID: 21300000, guid: 9c009c3e45039d144b025a089abf3274, type: 3}
+    smooth: {fileID: 21300000, guid: e3437d669648b6b49b0806606d79428d, type: 3}
+  - id: UI_MenuStar
+    pixel: {fileID: 0}
+    smooth: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
+  - id: PCO_Device_SignalRelay
+    pixel: {fileID: 21300000, guid: de80d297f7302b246914771b57e898dc, type: 3}
+    smooth: {fileID: 21300000, guid: e4d82dbdb95524e4c9fcbc7c36a02fa0, type: 3}
+  - id: PCO_Core_Purple
+    pixel: {fileID: 1123531262, guid: b10d04a974e1cc5488c07c8d9a6647fe, type: 3}
+    smooth: {fileID: 21300000, guid: af6f5e94b2e45624c802caf413b206d6, type: 3}
+  - id: PCO_Craft_MachineGun
+    pixel: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}
+    smooth: {fileID: 21300000, guid: 544eb82b6c77c4043bcf182d3614496d, type: 3}
+  - id: PCO_Harvest_Supply01
+    pixel: {fileID: 21300000, guid: 1990fc04cb42b94459f4e79d33922f67, type: 3}
+    smooth: {fileID: 21300000, guid: 1d0b5cebc5ef1b44698fe0018ce492e6, type: 3}
+  - id: PCO_Harvest_Wreck03
+    pixel: {fileID: 21300000, guid: 687aa196c28c63e4d856e4092678eb9e, type: 3}
+    smooth: {fileID: 21300000, guid: f89dc5a9720927f4883ff7a4546b07e0, type: 3}
+  - id: PCO_Craft_Shotgun
+    pixel: {fileID: 559467322, guid: d6e89a8e98ada984186b925f7de7f222, type: 3}
+    smooth: {fileID: 21300000, guid: 64538314c20c1e844ad8844be7954da9, type: 3}
+  - id: PCO_Craft_Sniper
+    pixel: {fileID: 1093536261, guid: 0a01a15354de8284084df96f5005102f, type: 3}
+    smooth: {fileID: 21300000, guid: 24b7fe1e2f4f27047abacc085a63ad16, type: 3}
+  - id: PCO_Resource_Credits
+    pixel: {fileID: 21300000, guid: fb26cae911f4c1a4c94dac394543a3ee, type: 3}
+    smooth: {fileID: 21300000, guid: 4fc988e3affe190468a5429c44936a8d, type: 3}
+  - id: PCO_Resource_Scrap
+    pixel: {fileID: 21300000, guid: 79f84cd4983d7dd4c8056428acc8076d, type: 3}
+    smooth: {fileID: 21300000, guid: 55f72b826b629a541a67726f438f2c20, type: 3}
+  - id: PCO_Resource_Alloy
+    pixel: {fileID: 21300000, guid: e4ce981bf76070e4dabc0ac514a3ce5c, type: 3}
+    smooth: {fileID: 21300000, guid: 862fcf52cbf36ff41b1fa75d35a75f1f, type: 3}
+  - id: PCO_Resource_Heal
+    pixel: {fileID: 21300000, guid: 070670ca234cb884bb70a03c1f5f2b4a, type: 3}
+    smooth: {fileID: 21300000, guid: 29c793198276598439206adf52b1b9c9, type: 3}
+  - id: PCO_Item_ShieldCell
+    pixel: {fileID: 21300000, guid: 17fdbaa743495a744b571b809fb32ffc, type: 3}
+    smooth: {fileID: 21300000, guid: 1fec68645487820478254b41dd3f9bdc, type: 3}
+  craftPairs:
+  - id: MachineGun
+    canonical: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}
+    smooth: {fileID: 21300000, guid: dbd14d76ff9525949b78ae57208f55d6, type: 3}
+    pixel: {fileID: 21300000, guid: 366bbe55669a64a43ad541e743d3ae63, type: 3}
+    smoothFragments:
+    - {fileID: 21300000, guid: d033c08950b97dd42974cb6e7f83f8c3, type: 3}
+    - {fileID: 21300000, guid: f6ebac4da0f47724d9c696d23be17c80, type: 3}
+    - {fileID: 21300000, guid: 215a01e0d42f60849bc00bf93f301fd8, type: 3}
+    - {fileID: 21300000, guid: 803c795206f39aa4abe8381b7ce0f12b, type: 3}
+    pixelFragments:
+    - {fileID: 21300000, guid: be17ad1a46310404ca5e4e8d18159bfc, type: 3}
+    - {fileID: 21300000, guid: 6ab1f08e6397e874ea8c906aca2fb289, type: 3}
+    - {fileID: 21300000, guid: 67ddac2e454f1d7489dd2597347666e5, type: 3}
+    - {fileID: 21300000, guid: 5f7b068f242249f48b9a0ce8b5411a5a, type: 3}
+  - id: Shotgun
+    canonical: {fileID: 559467322, guid: d6e89a8e98ada984186b925f7de7f222, type: 3}
+    smooth: {fileID: 21300000, guid: 6425fa6213ae4e747928d92d71c6bd8d, type: 3}
+    pixel: {fileID: 21300000, guid: d7d5bce3ff4b4b54ab9e27291fee1aed, type: 3}
+    smoothFragments:
+    - {fileID: 21300000, guid: c8abbe4246529f746b10114db03ddd2a, type: 3}
+    - {fileID: 21300000, guid: 6e9452a9e43724e449c649ffd305246f, type: 3}
+    - {fileID: 21300000, guid: 734b85c562091e14f9ea786858fc12cf, type: 3}
+    - {fileID: 21300000, guid: 50097900714810b4084d9568eef7f35c, type: 3}
+    pixelFragments:
+    - {fileID: 21300000, guid: c62afc3ce3b6f724587746e6b4293c27, type: 3}
+    - {fileID: 21300000, guid: d8ad6385033dc6b4d83f9b15ad46411c, type: 3}
+    - {fileID: 21300000, guid: 1e09e387dfb75fc4c947391d9ad51d99, type: 3}
+    - {fileID: 21300000, guid: a5604f44e8af9504191597f466c6c559, type: 3}
+  - id: Sniper
+    canonical: {fileID: 1093536261, guid: 0a01a15354de8284084df96f5005102f, type: 3}
+    smooth: {fileID: 21300000, guid: 6ede98cb0493c6e4c88e9c96af66c33d, type: 3}
+    pixel: {fileID: 21300000, guid: 8caae3a6e22de5d4c9cb047453de6d59, type: 3}
+    smoothFragments:
+    - {fileID: 21300000, guid: f20f86802b0bdbc41a8fb95603caf270, type: 3}
+    - {fileID: 21300000, guid: cd55d582f586ea94b8da1e7a0dbebb04, type: 3}
+    - {fileID: 21300000, guid: 8b787023023c4ce4d9d197cef9e7ae64, type: 3}
+    - {fileID: 21300000, guid: 0350a3aea2e14c04fbafd9ec9e918a79, type: 3}
+    pixelFragments:
+    - {fileID: 21300000, guid: ccab5dcf3e531bd48befc9c9bd608cf2, type: 3}
+    - {fileID: 21300000, guid: 2a9e5218d487730428c625c61dc60a5d, type: 3}
+    - {fileID: 21300000, guid: 8a6a8c83991c06b409efc3c69c3001a9, type: 3}
+    - {fileID: 21300000, guid: f904816f63a443e43a37fa38d2cc0947, type: 3}
+  - id: EnemyBasic
+    canonical: {fileID: 21300000, guid: b547449570c4fc047b26e72fbe0a305a, type: 3}
+    smooth: {fileID: 21300000, guid: 146804f7f31e7924ebfaf26c7abb4ebf, type: 3}
+    pixel: {fileID: 21300000, guid: 8511cdfe21be4c1479e780a56fffc690, type: 3}
+    smoothFragments: []
+    pixelFragments: []
+  ordinaryFont: {fileID: 11400000, guid: 62b13855a598f1942a4de472746735ba, type: 2}
+  pixelFont: {fileID: 11400000, guid: a515e1cce8497f2428a48929b1d41724, type: 2}

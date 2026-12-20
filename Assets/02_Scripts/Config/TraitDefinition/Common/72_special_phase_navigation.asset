@@ -13,13 +13,15 @@ MonoBehaviour:
   m_Name: 72_special_phase_navigation
   m_EditorClassIdentifier: 
   traitId: special_phase_navigation
-  displayName: "위상 항법 모듈"
-  description: "위상 항법 렌즈 분석으로 개발한 특수 장비. 레이더 탐지 범위와 사거리를 늘리고 탄 퍼짐을 줄입니다."
+  displayName: "\uC704\uC0C1 \uD56D\uBC95 \uBAA8\uB4C8"
+  description: "\uC704\uC0C1 \uD56D\uBC95 \uB80C\uC988 \uBD84\uC11D\uC73C\uB85C \uAC1C\uBC1C\uD55C
+    \uD2B9\uC218 \uC7A5\uBE44. \uB808\uC774\uB354 \uD0D0\uC9C0 \uBC94\uC704\uC640
+    \uC0AC\uAC70\uB9AC\uB97C \uB298\uB9AC\uACE0 \uD0C4 \uD37C\uC9D0\uC744 \uC904\uC785\uB2C8\uB2E4."
   localizationCatalog: {fileID: 11400000, guid: 72f3724e1a6c4694831c6dc6fdb2fcf8, type: 2}
   displayNameKey: equipment.special_phase_navigation.name
   descriptionKey: equipment.special_phase_navigation.description
   requiredStoryPartAnalysis: 3
-  icon: {fileID: 21300000, guid: 235d79c55702f13c18eb4f8a50812829, type: 3}
+  icon: {fileID: 21300000, guid: cd1584d085d7d7e4397667b118a4eebf, type: 3}
   rarity: 2
   category: 0
   weaponTreeType: 2

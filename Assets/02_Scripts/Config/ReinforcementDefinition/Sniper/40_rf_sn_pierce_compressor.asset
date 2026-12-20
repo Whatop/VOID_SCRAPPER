@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 40_rf_sn_pierce_compressor
   m_EditorClassIdentifier: 
-  equipmentId: "rf_sn_pierce_compressor"
-  displayName: "\uad00\ud1b5 \uc555\ucd95\uae30"
-  description: "\uc2a4\ub098\uc774\ud37c \uae30\uccb4 \uc804\uc6a9. 8\ucd08 \ub3d9\uc548 \uad00\ud1b5 \ud69f\uc218 +2\ub97c \uc801\uc6a9\ud55c\ub2e4."
-  icon: {fileID: 21300000, guid: b7133bdb9f72871b991dcd8b3a48e2e8, type: 3}
+  equipmentId: rf_sn_pierce_compressor
+  displayName: "\uAD00\uD1B5 \uC555\uCD95\uAE30"
+  description: "\uC2A4\uB098\uC774\uD37C \uAE30\uCCB4 \uC804\uC6A9. 8\uCD08 \uB3D9\uC548
+    \uAD00\uD1B5 \uD69F\uC218 +2\uB97C \uC801\uC6A9\uD55C\uB2E4."
+  icon: {fileID: 21300000, guid: 0845874bf5f0c3f4ba84d30404b4cf83, type: 3}
   rarity: 3
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -39,3 +40,8 @@ MonoBehaviour:
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

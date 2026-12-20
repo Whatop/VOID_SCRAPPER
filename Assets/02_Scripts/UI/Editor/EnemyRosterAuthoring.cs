@@ -86,6 +86,8 @@ public static class EnemyRosterAuthoring
     }
     private static void AuthorBase()
     {
+        // The promoted compound owns its anchors and A/B composition. Do not replay the historical seed layout.
+        if (AssetDatabase.LoadAssetAtPath<GameObject>(BaseA).transform.Find("BlockoutGeometry") != null) return;
         var root = PrefabUtility.LoadPrefabContents(BaseA);
         try
         {

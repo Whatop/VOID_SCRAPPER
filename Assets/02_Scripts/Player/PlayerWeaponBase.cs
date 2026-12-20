@@ -63,6 +63,7 @@ public abstract class PlayerWeaponBase : MonoBehaviour
     [SerializeField] protected GameObject fallbackProjectilePrefab;
 
     [Header("Muzzle VFX")]
+    [SerializeField] protected Transform muzzleVisualPoint;
     [SerializeField] protected GameObject muzzleEffectPrefab;
     [SerializeField] protected float muzzleEffectLifeTime = 0.18f;
     [SerializeField] protected bool rotateMuzzleEffectToShotDirection = true;
@@ -480,6 +481,12 @@ public abstract class PlayerWeaponBase : MonoBehaviour
 
     public bool HasAuthoredMuzzleEffect => muzzleEffectPrefab != null;
 
+    // Presentation follows the hull; projectile origins remain owned by the firing code.
+    protected virtual Transform GetMuzzleVisualPoint(Transform shotPoint)
+    {
+        return muzzleVisualPoint != null ? muzzleVisualPoint : shotPoint;
+    }
+
     protected void SpawnMuzzleEffectFrom(Transform spawnPoint, Vector2 shotDirection)
     {
         if (muzzleEffectPrefab == null)
@@ -493,6 +500,7 @@ public abstract class PlayerWeaponBase : MonoBehaviour
         }
 
         Quaternion rotation = GetMuzzleEffectRotation(spawnPoint, shotDirection);
+        Transform visualPoint = GetMuzzleVisualPoint(spawnPoint);
 
         // Production flashes require a pool; do not manufacture disposable effects
         // in fixture scenes that intentionally omit the normal PoolManager.
@@ -502,11 +510,11 @@ public abstract class PlayerWeaponBase : MonoBehaviour
 
         if (PoolManager.Instance != null)
         {
-            instance = PoolManager.Instance.Get(muzzleEffectPrefab, spawnPoint.position, rotation);
+            instance = PoolManager.Instance.Get(muzzleEffectPrefab, visualPoint.position, rotation);
         }
         else
         {
-            instance = Instantiate(muzzleEffectPrefab, spawnPoint.position, rotation);
+            instance = Instantiate(muzzleEffectPrefab, visualPoint.position, rotation);
         }
 
         if (instance == null)
@@ -516,7 +524,7 @@ public abstract class PlayerWeaponBase : MonoBehaviour
 
         if (instance.TryGetComponent<PooledMuzzleFlash>(out var flash))
         {
-            flash.Play(spawnPoint, weaponController != null ? weaponController.gameObject : gameObject);
+            flash.Play(visualPoint, weaponController != null ? weaponController.gameObject : gameObject);
             return;
         }
 
@@ -586,7 +594,7 @@ public abstract class PlayerWeaponBase : MonoBehaviour
 
         visualStateController.PlayWeaponFireFeedback(
             weaponTreeType,
-            source.position,
+            GetMuzzleVisualPoint(source).position,
             shotDirection,
             powerRatio,
             aimChokeStrength,

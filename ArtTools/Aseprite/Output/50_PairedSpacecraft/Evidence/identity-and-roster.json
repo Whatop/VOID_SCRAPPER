@@ -1,0 +1,33 @@
+{
+  "shipDefinitions": [
+    {
+      "path": "Assets/02_Scripts/Settlement/01_basic_ship.asset",
+      "shipId": "muchingun_ship",
+      "previewSprite": "{fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}",
+      "machineGunSprite": "{fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}",
+      "shotgunSprite": "{fileID: 0}",
+      "sniperSprite": "{fileID: 0}"
+    },
+    {
+      "path": "Assets/02_Scripts/Settlement/02_shotgun_ship.asset",
+      "shipId": "shotgun_ship",
+      "previewSprite": "{fileID: 559467322, guid: d6e89a8e98ada984186b925f7de7f222, type: 3}",
+      "machineGunSprite": "{fileID: 0}",
+      "shotgunSprite": "{fileID: 559467322, guid: d6e89a8e98ada984186b925f7de7f222, type: 3}",
+      "sniperSprite": "{fileID: 0}"
+    },
+    {
+      "path": "Assets/02_Scripts/Settlement/03_sniper_ship.asset",
+      "shipId": "sniper_ship",
+      "previewSprite": "{fileID: 1093536261, guid: 0a01a15354de8284084df96f5005102f, type: 3}",
+      "machineGunSprite": "{fileID: 0}",
+      "shotgunSprite": "{fileID: 0}",
+      "sniperSprite": "{fileID: 1093536261, guid: 0a01a15354de8284084df96f5005102f, type: 3}"
+    }
+  ],
+  "tutorialRoster": [
+    "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab"
+  ],
+  "uniqueEnemyDesigns": 1
+}

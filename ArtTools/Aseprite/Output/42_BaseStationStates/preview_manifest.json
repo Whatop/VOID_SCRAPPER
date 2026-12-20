@@ -1,0 +1,277 @@
+[
+  {
+    "file": "Station_Available_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_ShopStructure.prefab",
+      "cameraRootRelative": [
+        0,
+        -1.0
+      ],
+      "shield": "Approved source pose reused",
+      "serviceArea": "Not drawn; dimensions unapproved",
+      "arrivalWorldOffset": [
+        0.032,
+        -2.682005
+      ],
+      "actorWorldOffset": [
+        0.032,
+        -1.95
+      ],
+      "actorPlacement": "Art sample 0.732 world units north of arrival, nearer the interaction box. Localized prompt is an illustrative UI placeholder, not a reachability result."
+    }
+  },
+  {
+    "file": "Station_Hostile_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_ShopStructure.prefab",
+      "cameraRootRelative": [
+        0,
+        -1.0
+      ],
+      "shield": "Approved source pose reused",
+      "serviceArea": "Not drawn; dimensions unapproved",
+      "arrivalWorldOffset": [
+        0.032,
+        -2.682005
+      ],
+      "actorWorldOffset": [
+        0.032,
+        -1.95
+      ],
+      "actorPlacement": "Art sample 0.732 world units north of arrival, nearer the interaction box. Localized prompt is an illustrative UI placeholder, not a reachability result."
+    }
+  },
+  {
+    "file": "Prison_Protected_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        -0.758001,
+        6.774002
+      ],
+      "prisonCanvas": 98.304,
+      "overlayTransform": "Exact bound prison renderer",
+      "routeBadge": "Proposed presentation-only sidecar +1.875,+0.875 world; 16px canvas; independent of protection",
+      "floor": "Only saved SpriteRenderers reconstructed; generated floor/particles are omitted"
+    }
+  },
+  {
+    "file": "Prison_Protected_Bright_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "background": "Logs/EnemyRoster/Rendered/12-base-powered-prison.png",
+      "editedAreas": "Prison overlay, route badge and captions",
+      "limitation": "Historical reference capture; existing background power links are not a new offline-state capture"
+    }
+  },
+  {
+    "file": "Prison_Vulnerable_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        -0.758001,
+        6.774002
+      ],
+      "prisonCanvas": 98.304,
+      "overlayTransform": "Exact bound prison renderer",
+      "routeBadge": "Proposed presentation-only sidecar +1.875,+0.875 world; 16px canvas; independent of protection",
+      "floor": "Only saved SpriteRenderers reconstructed; generated floor/particles are omitted"
+    }
+  },
+  {
+    "file": "Prison_Vulnerable_Bright_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "background": "Logs/EnemyRoster/Rendered/12-base-powered-prison.png",
+      "editedAreas": "Prison overlay, route badge and captions",
+      "limitation": "Historical reference capture; existing background power links are not a new offline-state capture"
+    }
+  },
+  {
+    "file": "Power_Energized_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        5.327,
+        -7.158
+      ],
+      "powerOwnerCanvas": 61.44,
+      "energizedChildCanvas": 81.92,
+      "rotationDegrees": 90,
+      "offlineVisibility": "Developer must bind existing energized child to power state; no Unity changes made",
+      "guardSemantics": "No mobile guard is removed or marked safe"
+    }
+  },
+  {
+    "file": "Power_Offline_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        5.327,
+        -7.158
+      ],
+      "powerOwnerCanvas": 61.44,
+      "energizedChildCanvas": 81.92,
+      "rotationDegrees": 90,
+      "offlineVisibility": "Developer must bind existing energized child to power state; no Unity changes made",
+      "guardSemantics": "No mobile guard is removed or marked safe"
+    }
+  },
+  {
+    "file": "Prison_Protected_RouteUnavailable_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        -0.758001,
+        6.774002
+      ],
+      "protection": true,
+      "destinationViable": false,
+      "purpose": "Cross-state independence before rescue; not a promise of immediate portal use"
+    }
+  },
+  {
+    "file": "Prison_Vulnerable_RouteAvailable_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        -0.758001,
+        6.774002
+      ],
+      "protection": false,
+      "destinationViable": true,
+      "purpose": "Cross-state independence before rescue; not a promise of immediate portal use"
+    }
+  },
+  {
+    "file": "Portal_Available_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        -0.768,
+        -0.122
+      ],
+      "existingPortalCanvas": 32,
+      "routeBadgeCanvas": 16,
+      "badgeWorldOffset": [
+        0.875,
+        0.5625
+      ],
+      "unavailablePortal": "Ready-travel art omitted in mockup; developer must bind eligibility and interaction together",
+      "runtimeState": "Conditional illustration of approved behavior, not current implementation proof"
+    }
+  },
+  {
+    "file": "Portal_Unavailable_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "layout": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "cameraRootRelative": [
+        -0.768,
+        -0.122
+      ],
+      "existingPortalCanvas": 32,
+      "routeBadgeCanvas": 16,
+      "badgeWorldOffset": [
+        0.875,
+        0.5625
+      ],
+      "unavailablePortal": "Ready-travel art omitted in mockup; developer must bind eligibility and interaction together",
+      "runtimeState": "Conditional illustration of approved behavior, not current implementation proof"
+    }
+  },
+  {
+    "file": "State_Shapes_Grayscale_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "displaySizes": [
+        71,
+        61,
+        98,
+        16
+      ],
+      "purpose": "Shape reading, no runtime claim"
+    }
+  },
+  {
+    "file": "Actor_Overlap_480x270.png",
+    "label": "MOCKUP",
+    "dimensions": [
+      480,
+      270
+    ],
+    "notes": {
+      "background": "Logs/EnemyRoster/Rendered/12-base-powered-prison.png",
+      "playerSource": "Assets/Space Kit/Player/MuchineGun.png#-1300307241",
+      "playerNetScale": 0.45,
+      "playerSpritePixels": [
+        14,
+        14
+      ],
+      "projectileSource": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_MachineGun_Flying.png#-1461676572",
+      "cargo": "Existing storage art scaled to a conservative 16px test silhouette, not a production pickup",
+      "sorting": "Deliberately composed below actors; developer must validate actual render order"
+    }
+  }
+]

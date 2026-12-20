@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &4939712952834317954
+--- !u!1 &315274084205095425
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,40 +8,39 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 4365855804678051678}
-  - component: {fileID: 3881396596618056788}
-  - component: {fileID: 6115508124978452639}
-  - component: {fileID: 6680330364725810212}
-  - component: {fileID: 212338926142561793}
-  m_Layer: 9
-  m_Name: PF_Bullet_Player_MachineGun
+  - component: {fileID: 7019121461111739089}
+  - component: {fileID: 2893223673590186749}
+  - component: {fileID: 1024803028340243360}
+  - component: {fileID: 6612746088128037904}
+  m_Layer: 0
+  m_Name: ApprovedProjectileVisual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &4365855804678051678
+--- !u!4 &7019121461111739089
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4939712952834317954}
+  m_GameObject: {fileID: 315274084205095425}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.012, y: 0.983, z: 0}
-  m_LocalScale: {x: 0.2, y: 0.2, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 4365855804678051678}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &3881396596618056788
+--- !u!212 &2893223673590186749
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4939712952834317954}
+  m_GameObject: {fileID: 315274084205095425}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -78,18 +77,94 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 4c3cbcb7bfe8fbe4ca330cd92ffb72c1, type: 3}
-  m_Color: {r: 0.25, g: 1, b: 0.35, a: 1}
+  m_SortingOrder: 15
+  m_Sprite: {fileID: -1461676572, guid: 2973abf20faf0934384f03b8e5fbbcf6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.5, y: 0.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!95 &1024803028340243360
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 315274084205095425}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 203713aaff0b90e45b6e5e40c7be262d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6612746088128037904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 315274084205095425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d015cd625b26f1d46919685a16df5fef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  frames:
+  - id: PC49_Projectile_MachineGun:0
+    pixel: {fileID: -1461676572, guid: 2973abf20faf0934384f03b8e5fbbcf6, type: 3}
+    smooth: {fileID: 21300000, guid: f9936c5f86e44d44ca543f3636996269, type: 3}
+  - id: PC49_Projectile_MachineGun:1
+    pixel: {fileID: -2030459222, guid: 2973abf20faf0934384f03b8e5fbbcf6, type: 3}
+    smooth: {fileID: 21300000, guid: 7a6bde7c59e0cd740b7d18161990a521, type: 3}
+--- !u!1 &4939712952834317954
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4365855804678051678}
+  - component: {fileID: 6115508124978452639}
+  - component: {fileID: 6680330364725810212}
+  - component: {fileID: 212338926142561793}
+  m_Layer: 9
+  m_Name: PF_Bullet_Player_MachineGun
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4365855804678051678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4939712952834317954}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.012, y: 0.983, z: 0}
+  m_LocalScale: {x: 0.2, y: 0.2, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7019121461111739089}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &6115508124978452639
 Rigidbody2D:
   serializedVersion: 5
@@ -176,6 +251,13 @@ MonoBehaviour:
   playerTargetLayer:
     serializedVersion: 2
     m_Bits: 8
+  homingTargetRefreshInterval: 0.08
+  terminalGuidanceProjectileColor: {r: 0.55, g: 1, b: 0.4, a: 1}
+  projectileVisualRoot: {fileID: 7019121461111739089}
+  overpressureProjectileColor: {r: 1, g: 0.82, b: 0.28, a: 1}
+  overpressureMaximumVisualScale: 1.4
+  overpressureImpactScale: 1.4
+  pointBlankImpactScale: 1.7
   rotationOffset: -90
   blockOnUnhandledSolidCollider: 1
   assignProjectileLayerByOwner: 1
@@ -183,6 +265,6 @@ MonoBehaviour:
   enemyProjectileLayerName: EnemyProjectile
   shopDefenseProjectileLayerName: PlayerProjectile
   applyOwnerLayerToColliderChildren: 1
-  impactEffectPrefab: {fileID: 8200224275209536821, guid: 98d4ed32667c3d3439c62046698227ff, type: 3}
-  impactEffectLifeTime: 0.18
+  impactEffectPrefab: {fileID: 5875311663615923899, guid: 732330a3427d23542a34b464c4fba6e1, type: 3}
+  impactEffectLifeTime: 0.16
   rotateImpactEffectToBullet: 1

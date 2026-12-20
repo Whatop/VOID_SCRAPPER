@@ -1,0 +1,35 @@
+{
+  "artStaticChecksPassed": true,
+  "asepriteMastersReopened": 14,
+  "sourceExportMismatches": 0,
+  "staticFramesPerSource": 1,
+  "animationTags": 0,
+  "exactNormalizedMeteorBounds": 10,
+  "minimumSilhouetteIoU": 0.99125,
+  "maximumAlphaCentroidAxisDriftInOriginalPixels": 0.1857622920450268,
+  "worldFootprintEqual": 10,
+  "pivotEqual": 10,
+  "tileSeamsAndIndependentLayersPassed": 3,
+  "transparentWrappedComponents": [
+    {
+      "id": "BG_MidDistanceSpace",
+      "pixel": 72,
+      "smooth": 72
+    },
+    {
+      "id": "BG_NearDebris",
+      "pixel": 20,
+      "smooth": 20
+    }
+  ],
+  "nativeMockups": 10,
+  "baselineFilesHashed": 17039,
+  "baselineFilesChanged": [],
+  "baselineFilesMissing": [],
+  "gitStatusAddedOutsidePack": [],
+  "gitStatusRemovedOutsidePack": [],
+  "allBaselinePreserved": true,
+  "unityImportCompileTestsExecuted": false,
+  "unityNativePlayModeExecuted": false,
+  "humanAcceptance": false
+}

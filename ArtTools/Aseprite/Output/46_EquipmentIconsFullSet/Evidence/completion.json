@@ -1,0 +1,107 @@
+{
+  "artCoverage": {
+    "traits": 72,
+    "reinforcements": 41,
+    "total": 113,
+    "sources": 113,
+    "exports": 113,
+    "unresolvedEntries": 0
+  },
+  "categories": {
+    "Board": 45,
+    "Legacy": 17,
+    "Hidden Boss": 3,
+    "Story Curse": 1,
+    "Structural": 3,
+    "Research Special": 3,
+    "Active Reinforcement": 23,
+    "Rechargeable Consumable": 18
+  },
+  "excludedTemplates": [
+    {
+      "path": "Assets/02_Scripts/Config/New Trait Definition.asset",
+      "GUID": "1176312f085664142a42ba404437dc80",
+      "id": "",
+      "reason": "Uncataloged blank authoring template; no identity/effects.",
+      "serializedConsumers": []
+    }
+  ],
+  "sourceValidation": true,
+  "sourceCompositePixels": 462848,
+  "editableLayerPixels": 2314240,
+  "nativeMockups": 24,
+  "magnifiedMockups": 24,
+  "rgbaDuplicatesAtReviewedSizes": {
+    "64": [],
+    "24": [],
+    "18": [],
+    "10": []
+  },
+  "expectedPPUCounts": {
+    "100.0": 84,
+    "32.0": 29
+  },
+  "preservation": {
+    "baselineFiles": 15511,
+    "unchangedFiles": 15496,
+    "changedOutsidePack": [
+      "Assets/01_Scenes/Boot.unity",
+      "Assets/01_Scenes/Expedition.unity",
+      "Assets/02_Scripts/EmergencyReturnGaugeUI.cs",
+      "Assets/02_Scripts/Progression/PermanentProgress.cs",
+      "Assets/02_Scripts/Save/SaveData.cs",
+      "Assets/02_Scripts/Save/SaveManager.cs",
+      "Assets/02_Scripts/UI/ExpeditionHUD.cs",
+      "Assets/02_Scripts/UI/WarningMessageUI.cs",
+      "Assets/02_Scripts/Config/Localization/LocalizationCatalog.asset",
+      "Assets/02_Scripts/Config/Localization/Source/Localization.csv",
+      "Assets/02_Scripts/Core/Bootstrap/RunResultPanelUI.cs",
+      "Assets/02_Scripts/Core/Flow/RunContext.cs",
+      "Assets/02_Scripts/Core/Flow/RunManager.cs",
+      "Docs/Design/DESIGN_CHANGELOG.md",
+      "Docs/Design/IMPLEMENTATION_STATUS.md"
+    ],
+    "missingOutsidePack": [],
+    "protectedReferenceFiles": 457,
+    "protectedFilesUnchanged": true,
+    "gitStatusNewOutsidePack": [
+      " M Assets/02_Scripts/Core/Bootstrap/RunResultPanelUI.cs",
+      " M Assets/02_Scripts/Core/Flow/RunManager.cs",
+      " M Assets/02_Scripts/EmergencyReturnGaugeUI.cs",
+      " M Assets/02_Scripts/Progression/PermanentProgress.cs",
+      " M Assets/02_Scripts/Save/SaveData.cs",
+      " M Assets/02_Scripts/Save/SaveManager.cs",
+      " M Assets/02_Scripts/UI/ExpeditionHUD.cs",
+      " M Assets/02_Scripts/UI/WarningMessageUI.cs",
+      "?? Assets/02_Scripts/Config/RecoveryMission_Phase1.asset",
+      "?? Assets/02_Scripts/Config/RecoveryMission_Phase1.asset.meta",
+      "?? Assets/02_Scripts/Core/Flow/RunContext.RecoveryMission.cs",
+      "?? Assets/02_Scripts/Core/Flow/RunContext.RecoveryMission.cs.meta",
+      "?? Assets/02_Scripts/Core/Flow/RunManager.RecoveryMission.cs",
+      "?? Assets/02_Scripts/Core/Flow/RunManager.RecoveryMission.cs.meta",
+      "?? Assets/02_Scripts/Data/RecoveryMissionDefinition.cs",
+      "?? Assets/02_Scripts/Data/RecoveryMissionDefinition.cs.meta",
+      "?? Assets/02_Scripts/Progression/PermanentProgress.RecoveryMission.cs",
+      "?? Assets/02_Scripts/Progression/PermanentProgress.RecoveryMission.cs.meta",
+      "?? Assets/02_Scripts/UI/Editor/RecoveryMissionAuthoring.cs",
+      "?? Assets/02_Scripts/UI/Editor/RecoveryMissionAuthoring.cs.meta",
+      "?? Assets/02_Scripts/UI/Editor/RecoveryMissionQaProbe.cs",
+      "?? Assets/02_Scripts/UI/Editor/RecoveryMissionQaProbe.cs.meta",
+      "?? Assets/02_Scripts/UI/Editor/Tests/RecoveryMissionTests.cs",
+      "?? Assets/02_Scripts/UI/Editor/Tests/RecoveryMissionTests.cs.meta",
+      "?? Assets/02_Scripts/UI/EmergencyReturnGaugeUI.RecoveryMission.cs",
+      "?? Assets/02_Scripts/UI/EmergencyReturnGaugeUI.RecoveryMission.cs.meta",
+      "?? Assets/02_Scripts/UI/ExpeditionHUD.RecoveryMission.cs",
+      "?? Assets/02_Scripts/UI/ExpeditionHUD.RecoveryMission.cs.meta",
+      "?? Assets/02_Scripts/UI/RecoveryMissionText.cs",
+      "?? Assets/02_Scripts/UI/RecoveryMissionText.cs.meta",
+      "?? Docs/Design/RECOVERY_MISSION_PHASE1.md"
+    ],
+    "authorizedWriteScope": "ArtTools/Aseprite/Output/46_EquipmentIconsFullSet",
+    "commitOrPushPerformed": false
+  },
+  "unityImportCompile": false,
+  "unityTestRunner": false,
+  "newPlayMode": false,
+  "humanGameplayAcceptance": false
+}

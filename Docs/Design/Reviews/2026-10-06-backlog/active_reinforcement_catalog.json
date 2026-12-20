@@ -1,0 +1,674 @@
+[
+  {
+    "equipmentId": "rf_emergency_return_anchor",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "0",
+    "maxCharges": "1",
+    "rechargeSeconds": "0",
+    "canAppearInShop": "0",
+    "canAppearAsRandomDrop": "0",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/00_rf_emergency_return_anchor.asset",
+    "guid": "b3f8b9d2e6c24edca53e508e2f119b70",
+    "effects": [
+      "EmergencyReturn 0 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_emergency_repair_kit",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "35",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/01_rf_emergency_repair_kit.asset",
+    "guid": "c5ae1ae89a6b403190fc43d15c2342fa",
+    "effects": [
+      "HealFlat 8 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_large_repair_pack",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "55",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/02_rf_large_repair_pack.asset",
+    "guid": "0aad14a845f146c28092232dbf1e76c9",
+    "effects": [
+      "HealFlat 14 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_shield_cell",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "45",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/03_rf_shield_cell.asset",
+    "guid": "f9973a52af3645ef8e3d01666f6d722f",
+    "effects": [
+      "AddArmor 8 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_burst_barrier",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "60",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/04_rf_burst_barrier.asset",
+    "guid": "c7301d038ac44b578b13a67170070178",
+    "effects": [
+      "AddInvincibleTime 4 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_emp_bomb",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "65",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/05_rf_emp_bomb.asset",
+    "guid": "e102bbb6c45a4ef7a59c908874c66be5",
+    "effects": [
+      "ClearEnemyProjectiles 1 (radius 5, duration 0s)",
+      "DamageNearbyEnemies 8 (radius 5, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_projectile_cleaner",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "70",
+    "maxCharges": "2",
+    "rechargeSeconds": "16",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/06_rf_projectile_cleaner.asset",
+    "guid": "90def019ecac429a8a1e4416d386a54c",
+    "effects": [
+      "ClearEnemyProjectiles 1 (radius 4, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_magnetic_burst",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "55",
+    "maxCharges": "2",
+    "rechargeSeconds": "12",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/07_rf_magnetic_burst.asset",
+    "guid": "c50e77a8a8fe4b108f642b5d77ffbe37",
+    "effects": [
+      "TemporaryMoveSpeedPercent 30 (radius 0, duration 3s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_overdrive_injector",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "75",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/08_rf_overdrive_injector.asset",
+    "guid": "57d94a923c6d42689a7c56e3c1ab3f6c",
+    "effects": [
+      "TemporaryDamagePercent 25 (radius 0, duration 6s)",
+      "TemporaryMoveSpeedPercent 20 (radius 0, duration 6s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_coolant_canister",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "60",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/09_rf_coolant_canister.asset",
+    "guid": "669ed4956a1a41579d3b9205804c15e5",
+    "effects": [
+      "TemporaryFireRatePercent 30 (radius 0, duration 8s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_thruster_ampoule",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "55",
+    "maxCharges": "2",
+    "rechargeSeconds": "14",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/10_rf_thruster_ampoule.asset",
+    "guid": "8b4c68b343a4405ba9518830633eeadd",
+    "effects": [
+      "TemporaryMoveSpeedPercent 40 (radius 0, duration 4s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_dash_coolant",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "65",
+    "maxCharges": "2",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/11_rf_dash_coolant.asset",
+    "guid": "a330db4f30f34325ae08300da0a529c4",
+    "effects": [
+      "TemporaryDashCooldownReductionPercent 45 (radius 0, duration 5s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_decoy_beacon",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "45",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/12_rf_decoy_beacon.asset",
+    "guid": "55edfd7dfeee48d59b285520ec5d035c",
+    "effects": [
+      "SpawnPrefabAtPlayer 0 (radius 5, duration 6s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_gravity_mine",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "50",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/13_rf_gravity_mine.asset",
+    "guid": "018416d475244e1ba446312fc54300ed",
+    "effects": [
+      "SpawnPrefabAtPlayer 0.65 (radius 4, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_auto_turret_pod",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "2",
+    "cost": "70",
+    "maxCharges": "1",
+    "rechargeSeconds": "25",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/14_rf_auto_turret_pod.asset",
+    "guid": "b6f747c4257345d9b660ee8c86635ffd",
+    "effects": [
+      "SpawnPrefabAtPlayer 0 (radius 0, duration 15s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_repair_drone",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "80",
+    "maxCharges": "1",
+    "rechargeSeconds": "25",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/15_rf_repair_drone.asset",
+    "guid": "ce685e10a36d4b15893e20f51b37d219",
+    "effects": [
+      "HealFlat 6 (radius 0, duration 0s)",
+      "SpawnPrefabAtPlayer 0 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_guard_drone",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "2",
+    "cost": "85",
+    "maxCharges": "1",
+    "rechargeSeconds": "25",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/16_rf_guard_drone.asset",
+    "guid": "de37490244f243bcb58442416d10d6b7",
+    "effects": [
+      "ClearEnemyProjectiles 1 (radius 4, duration 0s)",
+      "SpawnPrefabAtPlayer 0 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_phase_cloak",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "75",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/17_rf_phase_cloak.asset",
+    "guid": "7cedbb03d40e4263898c7b1beb9f8734",
+    "effects": [
+      "AddInvincibleTime 5 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_armor_foam",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "0",
+    "cost": "65",
+    "maxCharges": "2",
+    "rechargeSeconds": "20",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/18_rf_armor_foam.asset",
+    "guid": "79cd04024a684965ab8550140ab28509",
+    "effects": [
+      "AddArmor 5 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_core_stabilizer",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "2",
+    "cost": "80",
+    "maxCharges": "1",
+    "rechargeSeconds": "30",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/19_rf_core_stabilizer.asset",
+    "guid": "f12dbeb6a81f481f85d31870d2dd54ef",
+    "effects": [
+      "AddInvincibleTime 3 (radius 0, duration 0s)",
+      "AddArmor 5 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_scanner_pulse",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "45",
+    "maxCharges": "2",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/20_rf_scanner_pulse.asset",
+    "guid": "6e7c1223a8ec42958fbbc64c399f1872",
+    "effects": [
+      "RevealRadarTargets 1 (radius 15, duration 5s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_hunter_jammer",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "65",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/21_rf_hunter_jammer.asset",
+    "guid": "11b847a381054cf89a46104c3080e69f",
+    "effects": [
+      "KnockbackNearbyEnemies 2.4 (radius 5, duration 0s)",
+      "ClearEnemyProjectiles 1 (radius 4, duration 0s)",
+      "DisruptEnemyTracking 1 (radius 5, duration 4s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_warp_flare",
+    "useType": "1",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "70",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/22_rf_warp_flare.asset",
+    "guid": "ef25535ca0fd4a8dafed0256e548c7a9",
+    "effects": [
+      "TemporaryMoveSpeedPercent 45 (radius 0, duration 3s)",
+      "AddInvincibleTime 2 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_scrap_compressor",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "70",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/23_rf_scrap_compressor.asset",
+    "guid": "b566b96df2d14b2c82ebce90c1077f73",
+    "effects": [
+      "TemporaryScrapGainPercent 20 (radius 0, duration 8s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_credit_converter",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "1",
+    "cost": "65",
+    "maxCharges": "1",
+    "rechargeSeconds": "30",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/24_rf_credit_converter.asset",
+    "guid": "d6b480a57d79478ea7d6b7dd8d5b1caa",
+    "effects": [
+      "ConvertCreditsToHealing 7 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_return_marker",
+    "useType": "2",
+    "availability": "0",
+    "rarity": "3",
+    "cost": "75",
+    "maxCharges": "1",
+    "rechargeSeconds": "38",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/25_rf_return_marker.asset",
+    "guid": "85b169d4d74f433d845975f0ed3ab4dc",
+    "effects": [
+      "PlaceOrReturnToMarker 0 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_mg_cooling_core",
+    "useType": "2",
+    "availability": "1",
+    "rarity": "2",
+    "cost": "75",
+    "maxCharges": "1",
+    "rechargeSeconds": "20",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/MachineGun/26_rf_mg_cooling_core.asset",
+    "guid": "46455fdc23784d8db2b5997c9f6f4527",
+    "effects": [
+      "TemporaryFireRatePercent 35 (radius 0, duration 8s)",
+      "TemporaryDamagePercent 10 (radius 0, duration 8s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_mg_guidance_drone",
+    "useType": "2",
+    "availability": "1",
+    "rarity": "2",
+    "cost": "70",
+    "maxCharges": "1",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/MachineGun/27_rf_mg_guidance_drone.asset",
+    "guid": "58069285ff13465e97a5108f613f06d4",
+    "effects": [
+      "TemporaryDamagePercent 20 (radius 0, duration 10s)",
+      "SpawnPrefabAtPlayer 0 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_mg_suppression_turret",
+    "useType": "2",
+    "availability": "1",
+    "rarity": "2",
+    "cost": "75",
+    "maxCharges": "1",
+    "rechargeSeconds": "30",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/MachineGun/28_rf_mg_suppression_turret.asset",
+    "guid": "2a51ea6341db4273b980c0239a318731",
+    "effects": [
+      "SpawnPrefabAtPlayer 0 (radius 0, duration 12s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_mg_ammo_capacitor",
+    "useType": "1",
+    "availability": "1",
+    "rarity": "1",
+    "cost": "65",
+    "maxCharges": "2",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/MachineGun/29_rf_mg_ammo_capacitor.asset",
+    "guid": "6cae60b5caff4810a2dcc69a0c5c3e70",
+    "effects": [
+      "TemporaryDamagePercent 15 (radius 0, duration 6s)",
+      "TemporaryFireRatePercent 20 (radius 0, duration 6s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_mg_lockon_array",
+    "useType": "2",
+    "availability": "1",
+    "rarity": "2",
+    "cost": "80",
+    "maxCharges": "1",
+    "rechargeSeconds": "28",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/MachineGun/30_rf_mg_lockon_array.asset",
+    "guid": "c0a3cd4d394946f1a5fd1e01553e5069",
+    "effects": [
+      "TemporaryHomingAngleBonus 30 (radius 0, duration 8s)",
+      "TemporaryHomingRangeBonus 4 (radius 0, duration 8s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sg_breach_shield",
+    "useType": "1",
+    "availability": "2",
+    "rarity": "1",
+    "cost": "70",
+    "maxCharges": "2",
+    "rechargeSeconds": "20",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Shotgun/31_rf_sg_breach_shield.asset",
+    "guid": "96932c133ce2436d9fe4dd332d2ed0e2",
+    "effects": [
+      "AddInvincibleTime 2 (radius 0, duration 0s)",
+      "AddArmor 4 (radius 0, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sg_cone_emp",
+    "useType": "1",
+    "availability": "2",
+    "rarity": "2",
+    "cost": "65",
+    "maxCharges": "1",
+    "rechargeSeconds": "30",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Shotgun/32_rf_sg_cone_emp.asset",
+    "guid": "e3e52dd58da5476281d12fccb5c1a5c7",
+    "effects": [
+      "ClearEnemyProjectilesInCone 1 (radius 5, duration 0s)",
+      "DamageEnemiesInCone 8 (radius 4, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sg_taunt_beacon",
+    "useType": "2",
+    "availability": "2",
+    "rarity": "2",
+    "cost": "55",
+    "maxCharges": "1",
+    "rechargeSeconds": "30",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Shotgun/33_rf_sg_taunt_beacon.asset",
+    "guid": "e2a1d0845c5b458d9263671f19bc0533",
+    "effects": [
+      "SpawnPrefabAtPlayer 0 (radius 4, duration 4s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sg_impact_booster",
+    "useType": "1",
+    "availability": "2",
+    "rarity": "1",
+    "cost": "65",
+    "maxCharges": "2",
+    "rechargeSeconds": "16",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Shotgun/34_rf_sg_impact_booster.asset",
+    "guid": "d90d235877514c9e859a2401c726c18e",
+    "effects": [
+      "TemporaryDamagePercent 60 (radius 0, duration 4s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sg_escape_thruster",
+    "useType": "2",
+    "availability": "2",
+    "rarity": "1",
+    "cost": "70",
+    "maxCharges": "1",
+    "rechargeSeconds": "18",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Shotgun/35_rf_sg_escape_thruster.asset",
+    "guid": "40e3f119377346a092c69015f0824130",
+    "effects": [
+      "AddInvincibleTime 2 (radius 0, duration 0s)",
+      "TemporaryMoveSpeedPercent 45 (radius 0, duration 3s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sn_focus_lens",
+    "useType": "2",
+    "availability": "3",
+    "rarity": "1",
+    "cost": "70",
+    "maxCharges": "1",
+    "rechargeSeconds": "22",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Sniper/36_rf_sn_focus_lens.asset",
+    "guid": "503c26137f1844e9a2b61a74a1cf6af7",
+    "effects": [
+      "TemporaryDamagePercent 35 (radius 0, duration 8s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sn_rail_overcharge",
+    "useType": "1",
+    "availability": "3",
+    "rarity": "3",
+    "cost": "80",
+    "maxCharges": "1",
+    "rechargeSeconds": "38",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Sniper/37_rf_sn_rail_overcharge.asset",
+    "guid": "72fe5b4084f1442cb5af1d7a3ddb99e9",
+    "effects": [
+      "TemporaryDamagePercent 100 (radius 0, duration 4s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sn_scan_marker",
+    "useType": "2",
+    "availability": "3",
+    "rarity": "2",
+    "cost": "70",
+    "maxCharges": "2",
+    "rechargeSeconds": "24",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Sniper/38_rf_sn_scan_marker.asset",
+    "guid": "afd6aef3a5ef4069946bfa046ebb2916",
+    "effects": [
+      "TemporaryEnemyRadarJamming 1 (radius 0, duration 10s)",
+      "RevealEnemyVisionAndState 1 (radius 0, duration 10s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sn_stasis_anchor",
+    "useType": "2",
+    "availability": "3",
+    "rarity": "2",
+    "cost": "60",
+    "maxCharges": "1",
+    "rechargeSeconds": "30",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Sniper/39_rf_sn_stasis_anchor.asset",
+    "guid": "cbcbd3682e9c4a8b99ccdc45fa74d20e",
+    "effects": [
+      "SpawnPrefabAtPlayer 0.2 (radius 3, duration 0s)"
+    ]
+  },
+  {
+    "equipmentId": "rf_sn_pierce_compressor",
+    "useType": "2",
+    "availability": "3",
+    "rarity": "3",
+    "cost": "75",
+    "maxCharges": "1",
+    "rechargeSeconds": "26",
+    "canAppearInShop": "1",
+    "canAppearAsRandomDrop": "1",
+    "path": "Assets/02_Scripts/Config/ReinforcementDefinition/Sniper/40_rf_sn_pierce_compressor.asset",
+    "guid": "367be1a5f71542029aad0140fad2ddef",
+    "effects": [
+      "TemporaryPierceCountBonus 2 (radius 0, duration 8s)"
+    ]
+  }
+]

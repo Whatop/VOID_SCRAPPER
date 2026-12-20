@@ -269,6 +269,7 @@ public class GameBootstrap : MonoBehaviour
         SceneManager.sceneLoaded -= HandleOwningSceneLoaded;
         if (Instance == this)
         {
+            CursePresentation.Shutdown();
             Instance = null;
         }
     }
@@ -453,6 +454,7 @@ public class GameBootstrap : MonoBehaviour
         SaveData saveData = saveManager.LoadOrCreate();
         permanentProgress.LoadFromSave(saveData);
         IsProgressLoaded = true;
+        CursePresentation.Initialize(this, permanentProgress);
         ProgressLoaded?.Invoke();
     }
 
@@ -471,6 +473,7 @@ public class GameBootstrap : MonoBehaviour
 
         permanentProgress.LoadFromSave(freshSave);
         IsProgressLoaded = true;
+        CursePresentation.Initialize(this, permanentProgress);
         ProgressLoaded?.Invoke();
         return true;
     }

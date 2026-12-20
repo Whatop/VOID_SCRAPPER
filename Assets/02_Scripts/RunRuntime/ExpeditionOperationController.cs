@@ -22,7 +22,7 @@ public enum ExpeditionOperationState
 }
 
 [DisallowMultipleComponent]
-public sealed class ExpeditionOperationController : MonoBehaviour
+public sealed partial class ExpeditionOperationController : MonoBehaviour
 {
     private readonly struct OperationCandidate
     {
@@ -142,6 +142,7 @@ public sealed class ExpeditionOperationController : MonoBehaviour
     {
         ExpeditionMapGenerator.AnyMapGenerated -= HandleMapGenerated;
         RadarTarget.RegistryChanged -= HandleRadarRegistryChanged;
+        StopRunBriefing();
         StopResolvedHudRoutine();
         UnbindTarget();
         ReleaseRegion3BossTracking();
@@ -163,6 +164,7 @@ public sealed class ExpeditionOperationController : MonoBehaviour
         ResolveReferences();
         TryBindRadarScanner();
         InitializeOperation(generatedMap);
+        EstablishRunBriefing();
     }
 
     private void InitializeOperation(ExpeditionMapGenerator generatedMap)
@@ -185,6 +187,8 @@ public sealed class ExpeditionOperationController : MonoBehaviour
         {
             CollectEligibleCandidates(generatedMap, fallbackDistance);
         }
+
+        if (candidateBuffer.Count <= 0) CollectEligibleCandidates(generatedMap, 0f);
 
         if (candidateBuffer.Count <= 0)
         {
@@ -484,6 +488,15 @@ public sealed class ExpeditionOperationController : MonoBehaviour
 
     private void CompleteRegion3BossInvestigation()
     {
+        if (enableRunBriefing)
+        {
+            var manager = RunManager.Instance;
+            if (manager == null || !manager.HasActiveRun || manager.IsCompletingRun) return;
+            if (manager.CurrentRun.CompleteRecoveryOperation())
+                expeditionHUD?.ShowCommunication(ShipCommunicationChannel.System,
+                    OperationText("operation.recovery.complete"), ShipCommunicationSeverity.Confirmation);
+            RefreshRunOperationLabel();
+        }
         state = ExpeditionOperationState.Completed;
         UnbindTarget();
         HideOperationHud();
@@ -560,8 +573,11 @@ public sealed class ExpeditionOperationController : MonoBehaviour
             return;
         }
 
+        RunManager runManager = RunManager.Instance;
+        if (enableRunBriefing && (runManager == null || !runManager.HasActiveRun || runManager.IsCompletingRun)) return;
         state = ExpeditionOperationState.Completed;
-        AwardSectorOneOperationBonus();
+        if (!enableRunBriefing || runManager.CurrentRun.CompleteRecoveryOperation())
+            AwardSectorOneOperationBonus();
         UnbindTarget();
         RefreshPresentation();
         if (operationType != ExpeditionOperationType.DefenseNetworkSabotage)
@@ -574,6 +590,8 @@ public sealed class ExpeditionOperationController : MonoBehaviour
         }
         OperationCompleted?.Invoke(operationType);
         BeginResolvedHudHide();
+        if (enableRunBriefing)
+            expeditionHUD?.ShowCommunication(ShipCommunicationChannel.System, OperationText("operation.recovery.complete"), ShipCommunicationSeverity.Confirmation);
     }
 
     private void AwardSectorOneOperationBonus()
@@ -642,12 +660,14 @@ public sealed class ExpeditionOperationController : MonoBehaviour
         state = ExpeditionOperationState.Cancelled;
         UnbindTarget();
         HideOperationHud();
+        RefreshRunOperationLabel();
         OperationChanged?.Invoke();
     }
 
     private void RefreshPresentation()
     {
         OperationChanged?.Invoke();
+        RefreshRunOperationLabel();
 
         if (expeditionHUD == null)
         {
@@ -858,7 +878,9 @@ public sealed class ExpeditionOperationController : MonoBehaviour
 
     private void HandleRunEnded(RunResultData result)
     {
+        StopRunBriefing();
         ClearOperation();
+        RefreshRunOperationLabel();
     }
 
     private void BeginResolvedHudHide()

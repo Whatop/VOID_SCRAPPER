@@ -1,0 +1,107 @@
+{
+  "label": "All composed images are offline mockups, not new Play Mode captures. Seam proofs and material boards are inspection views.",
+  "menuUIReference": "Logs/PlayAcceptance/ResultCheck/Rendered/boot-native.png",
+  "tutorialUIPlayerWarningReference": "Logs/FeedbackPolish3/Tutorial/Rendered/01-dash-instruction-anticipation.png",
+  "captureHashes": [
+    "65b8a491653fc225d5fd8335a35e5cdd9083b4b424b3c8fd34534d9795891326",
+    "71ad4e0988dbdb9760488fa0701dd02dc438cd2193b270791d188c4042cc9cf3"
+  ],
+  "menuCrop": [
+    8,
+    31,
+    210,
+    240
+  ],
+  "tutorialCrops": [
+    [
+      6,
+      0,
+      106,
+      24
+    ],
+    [
+      134,
+      11,
+      347,
+      56
+    ]
+  ],
+  "playerWarningCrop": [
+    197,
+    125,
+    242,
+    171
+  ],
+  "uiCaveat": "Reused saved capture pixels. Current Boot menu strings and Tutorial dash-instruction role inspected; values/active objective are illustrative and not current session evidence. No essential UI text regenerated or baked into runtime exports.",
+  "pairs": [
+    {
+      "name": "Menu_DriftInspection",
+      "menuPositions": "explicit illustrative in-bounds motion snapshot; not a simulated runtime timestamp",
+      "positions": [
+        [
+          105,
+          8
+        ],
+        [
+          224,
+          217
+        ],
+        [
+          351,
+          43
+        ],
+        [
+          426,
+          118
+        ],
+        [
+          298,
+          197
+        ],
+        [
+          443,
+          245
+        ],
+        [
+          350,
+          141
+        ]
+      ],
+      "sharedState": "Same Rect sizes, positions, rotations, instance tints, UI and canvas across treatment pair."
+    },
+    {
+      "name": "Menu_SavedStartup",
+      "menuPositions": "saved offscreen initial positions",
+      "positions": null,
+      "sharedState": "Same Rect sizes, positions, rotations, instance tints, UI and canvas across treatment pair."
+    },
+    {
+      "name": "Tutorial_Large1",
+      "cameraWorld": [
+        -3.5,
+        -14
+      ],
+      "orthoSize": 4.21875,
+      "state": "Same camera, decorations at authored spawn pose, rotation and scale; first moving meteor frozen at spawn for comparison; HUD/player/warning pixels held constant. Not a Tutorial checkpoint capture."
+    },
+    {
+      "name": "Tutorial_Large2",
+      "cameraWorld": [
+        13.5,
+        -5
+      ],
+      "orthoSize": 4.21875,
+      "state": "Same camera, decorations at authored spawn pose, rotation and scale; first moving meteor frozen at spawn for comparison; HUD/player/warning pixels held constant. Not a Tutorial checkpoint capture."
+    },
+    {
+      "name": "Tutorial_MovingSmall",
+      "cameraWorld": [
+        -13,
+        4
+      ],
+      "orthoSize": 4.21875,
+      "state": "Same camera, decorations at authored spawn pose, rotation and scale; first moving meteor frozen at spawn for comparison; HUD/player/warning pixels held constant. Not a Tutorial checkpoint capture."
+    }
+  ],
+  "largeOutput": "1920x1080 is the saved project/display label baseline, not an observed live window. Direct-output mockups are sampling comparisons, not a proposed render-path change."
+}

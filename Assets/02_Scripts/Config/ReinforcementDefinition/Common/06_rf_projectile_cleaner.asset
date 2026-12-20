@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 06_rf_projectile_cleaner
   m_EditorClassIdentifier: 
-  equipmentId: "rf_projectile_cleaner"
-  displayName: "\ud0c4\ub9c9 \uccad\uc18c\uae30"
-  description: "\ucda9\uc804\uc2dd \ud0c4\ub9c9 \uc81c\uac70 \uc7a5\ube44\ub2e4. \uc704\uae30 \ub54c \uc8fc\ubcc0 \uc801 \ud0c4\ud658\uc744 \uc9c0\uc6b4\ub2e4."
-  icon: {fileID: 21300000, guid: 968576b987d5546f16163b416c88c130, type: 3}
+  equipmentId: rf_projectile_cleaner
+  displayName: "\uD0C4\uB9C9 \uCCAD\uC18C\uAE30"
+  description: "\uCDA9\uC804\uC2DD \uD0C4\uB9C9 \uC81C\uAC70 \uC7A5\uBE44\uB2E4.
+    \uC704\uAE30 \uB54C \uC8FC\uBCC0 \uC801 \uD0C4\uD658\uC744 \uC9C0\uC6B4\uB2E4."
+  icon: {fileID: 21300000, guid: 327be064287385f40ac4de34a664ba6d, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,8 +34,14 @@ MonoBehaviour:
     value: 1
     radius: 4
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

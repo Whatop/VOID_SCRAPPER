@@ -1015,7 +1015,15 @@ public partial class PlayerBuildStatusPanelUI : MonoBehaviour
             }
 
             int capturedIndex = i;
-            BuildStatusSlotButtonUI slot = Instantiate(passiveSlotPrefab, passiveContentRoot);
+            BuildStatusSlotButtonUI slot;
+            if (i < passiveSlotInstances.Count && passiveSlotInstances[i] != null) slot = passiveSlotInstances[i];
+            else
+            {
+                slot = Instantiate(passiveSlotPrefab, passiveContentRoot);
+                if (i < passiveSlotInstances.Count) passiveSlotInstances[i] = slot;
+                else passiveSlotInstances.Add(slot);
+            }
+            slot.gameObject.SetActive(true);
             string amountLabel = entry.IsOwned
                 ? entry.DisplayLevel >= entry.trait.MaxLevel ? $"Lv.{entry.DisplayLevel} MAX" : string.Format(ownedSlotLabelFormat, Mathf.Max(1, entry.DisplayLevel))
                 : unownedSlotLabel;
@@ -1028,7 +1036,7 @@ public partial class PlayerBuildStatusPanelUI : MonoBehaviour
                 () => SelectPassive(capturedIndex)
             );
 
-            passiveSlotInstances.Add(slot);
+            slot.SetEquipped(entry.runtimeLevel > 0);
             slot.SetKindLabel(StructuralFrameProfile.ModuleFor(entry.trait.TraitId) != StructuralFrameModules.None
                 ? InventoryText("프레임", "Frame") : InventoryRarityText(entry.trait));
         }
@@ -1749,11 +1757,10 @@ public partial class PlayerBuildStatusPanelUI : MonoBehaviour
         {
             if (passiveSlotInstances[i] != null)
             {
-                Destroy(passiveSlotInstances[i].gameObject);
+                passiveSlotInstances[i].gameObject.SetActive(false);
             }
         }
 
-        passiveSlotInstances.Clear();
     }
 
     private int FindPassiveIndex(string traitId)

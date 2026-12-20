@@ -1,0 +1,322 @@
+[
+  {
+    "enum": 0,
+    "state": "Default",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/00_Default.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/00_Default.png",
+    "old_texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+    "old_hotspot": [
+      0.0,
+      0.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "plain pointer",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 1,
+    "state": "Hover",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/01_Hover.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/01_Hover.png",
+    "old_texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+    "old_hotspot": [
+      3.0,
+      3.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "open bracket",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 2,
+    "state": "Pressed",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/02_Pressed.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/02_Pressed.png",
+    "old_texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+    "old_hotspot": [
+      0.0,
+      0.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "compressed bars",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 3,
+    "state": "Disabled",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/03_Disabled.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/03_Disabled.png",
+    "old_texture": "Assets/Space Kit/Mouse/Disabled_Mouse.png",
+    "old_hotspot": [
+      0.0,
+      0.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "barred circle",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 4,
+    "state": "Upgrade",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/04_Upgrade.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/04_Upgrade.png",
+    "old_texture": "Assets/Space Kit/Mouse/Upgrade_Mouse.png",
+    "old_hotspot": [
+      0.0,
+      0.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "up arrow",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 5,
+    "state": "Select",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/05_Select.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/05_Select.png",
+    "old_texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+    "old_hotspot": [
+      0.0,
+      0.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "diamond",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 6,
+    "state": "Launch",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/06_Launch.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/06_Launch.png",
+    "old_texture": "Assets/Space Kit/Mouse/mouse_animation_2/mouse_0.png",
+    "old_hotspot": [
+      0.0,
+      0.0
+    ],
+    "hotspot_texture_top_left": [
+      0,
+      0
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "double chevron",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  },
+  {
+    "enum": 7,
+    "state": "Crosshair",
+    "source": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Sources/07_Crosshair.aseprite",
+    "export": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/07_Crosshair.png",
+    "old_texture": "Assets/Space Kit/Mouse/Crosshair.png",
+    "old_hotspot": [
+      32.0,
+      32.0
+    ],
+    "hotspot_texture_top_left": [
+      32,
+      32
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "logical_reference": [
+      16,
+      16
+    ],
+    "construction_grid": 4,
+    "frames": 1,
+    "animation_tags": [],
+    "symbol": "open centre crosshair",
+    "import": {
+      "textureType": "Cursor (7)",
+      "readWrite": true,
+      "filter": "Point",
+      "wrap": "Clamp",
+      "mipmaps": false,
+      "compression": "None",
+      "NPOT": "None",
+      "maxSize": 64,
+      "alpha": "RGBA, alpha is transparency",
+      "cursorMode": "retain Auto (0)",
+      "PPU": "not used by Cursor.SetCursor"
+    }
+  }
+]

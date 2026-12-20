@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1614200067975212505}
   - component: {fileID: 6709596080397131351}
   - component: {fileID: 3348743499460803659}
+  - component: {fileID: 8968194740963742358}
   m_Layer: 0
   m_Name: EnemyLightMuzzle
   m_TagString: Untagged
@@ -125,3 +126,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lifetime: 0.07
+--- !u!114 &8968194740963742358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3464607110985009130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d015cd625b26f1d46919685a16df5fef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  frames:
+  - id: PC49_Muzzle_EnemyLight:0
+    pixel: {fileID: 1821361018, guid: 7f6f73d057e736c458cd28ee19d28376, type: 3}
+    smooth: {fileID: 21300000, guid: d2ac80b39dc47c449b435ef1e9cc7456, type: 3}
+  - id: PC49_Muzzle_EnemyLight:1
+    pixel: {fileID: 1807989993, guid: 7f6f73d057e736c458cd28ee19d28376, type: 3}
+    smooth: {fileID: 21300000, guid: f7bea18eb424ecc47a0c666dc84e86bb, type: 3}
+  - id: PC49_Muzzle_EnemyLight:2
+    pixel: {fileID: -177355711, guid: 7f6f73d057e736c458cd28ee19d28376, type: 3}
+    smooth: {fileID: 21300000, guid: 252a70524b49ede47b0263519dd9c084, type: 3}
+  - id: PC49_Muzzle_EnemyLight:3
+    pixel: {fileID: -262235145, guid: 7f6f73d057e736c458cd28ee19d28376, type: 3}
+    smooth: {fileID: 21300000, guid: cf8cb85caf1b0e044a63fb4b017a853c, type: 3}

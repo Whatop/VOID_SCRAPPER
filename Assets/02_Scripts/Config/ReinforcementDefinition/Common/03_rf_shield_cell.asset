@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 03_rf_shield_cell
   m_EditorClassIdentifier: 
-  equipmentId: "rf_shield_cell"
-  displayName: "\ubcf4\ud638\ub9c9 \uc140"
-  description: "Armor\ub97c \uc989\uc2dc \ucda9\uc804\ud55c\ub2e4. \uccb4\ub825 \uc190\uc2e4 \uc804\uc5d0 \ud55c \ubc88 \ubc84\ud2f8 \uc2dc\uac04\uc744 \ub9cc\ub4e0\ub2e4."
-  icon: {fileID: 21300000, guid: 635da5bb8e7fe004c540f6ebe798646b, type: 3}
+  equipmentId: rf_shield_cell
+  displayName: "\uBCF4\uD638\uB9C9 \uC140"
+  description: "Armor\uB97C \uC989\uC2DC \uCDA9\uC804\uD55C\uB2E4. \uCCB4\uB825 \uC190\uC2E4
+    \uC804\uC5D0 \uD55C \uBC88 \uBC84\uD2F8 \uC2DC\uAC04\uC744 \uB9CC\uB4E0\uB2E4."
+  icon: {fileID: 21300000, guid: 17fdbaa743495a744b571b809fb32ffc, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,8 +34,14 @@ MonoBehaviour:
     value: 8
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

@@ -267,6 +267,7 @@ public partial class ExpeditionHUD : MonoBehaviour
         GameSettingsRuntime.Changed += HandleGameSettingsChanged;
         RefreshAll();
         ApplyCinematicVisibility();
+        BindRecoveryMission();
     }
 
     private void Start()
@@ -282,6 +283,7 @@ public partial class ExpeditionHUD : MonoBehaviour
 
     private void OnDisable()
     {
+        UnbindRecoveryMission();
         ClearCorePipAccent();
         presentedSignalCount = -1;
         ClearArmorBreakAccent();
@@ -305,6 +307,7 @@ public partial class ExpeditionHUD : MonoBehaviour
         }
 
         UpdateDashDisplay();
+        UpdateRecoveryNotice();
         UpdateReinforcementSlot();
     }
 
@@ -1971,13 +1974,13 @@ public partial class ExpeditionHUD : MonoBehaviour
 
         if (mapHintText != null)
         {
-            mapHintText.fontSize = 6.5f;
+            mapHintText.fontSize = 8f;
             mapHintText.text = string.Format(mapHintFormat, mapKey);
         }
 
         if (inventoryHintText != null)
         {
-            inventoryHintText.fontSize = 6.5f;
+            inventoryHintText.fontSize = 8f;
             inventoryHintText.text = string.Format(inventoryHintFormat, inventoryKey);
         }
 

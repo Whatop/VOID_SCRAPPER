@@ -5,6 +5,8 @@ using System.Collections.Generic;
 public class SaveData
 {
     public int version = 8;
+    // Optional additive field; old saves have no expedition mission receipts.
+    public List<string> recoveryMissionReceipts = new List<string>();
     // Migration-only tombstone for v7 JSON (0 Standard, 1 Lightweight, 2 Heavy).
     // -1 means absent/retired. No runtime or preference authority reads this field.
     public int selectedOperatingFrame = -1;

@@ -148,9 +148,9 @@ public class SectorFollowupTests
             Call(hud, "Unsubscribe");
             var weapon = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<MachineGunWeapon>(true)).First();
             var so = new SerializedObject(weapon);
-            Assert.That(AssetDatabase.GetAssetPath(so.FindProperty("muzzleEffectPrefab").objectReferenceValue), Is.EqualTo(SectorFollowupAuthoring.Muzzle));
-            Assert.That(so.FindProperty("muzzleEffectRotationOffset").floatValue, Is.Zero);
-            Assert.That(so.FindProperty("muzzleEffectLifeTime").floatValue, Is.EqualTo(.18f));
+            Assert.That(AssetDatabase.GetAssetPath(so.FindProperty("muzzleEffectPrefab").objectReferenceValue), Is.EqualTo(PlayerReadabilityAuthoring.Vfx + "MachineGunMuzzle.prefab"));
+            Assert.That(so.FindProperty("muzzleEffectRotationOffset").floatValue, Is.EqualTo(-90f));
+            Assert.That(so.FindProperty("muzzleEffectLifeTime").floatValue, Is.EqualTo(.10f).Within(.00001f));
             var scaler = hud.GetComponentInParent<Canvas>().GetComponent<CanvasScaler>();
             Assert.That(scaler.referenceResolution, Is.EqualTo(new Vector2(480,270)));
         }

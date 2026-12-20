@@ -96,6 +96,9 @@ public class ReinforcementSlotUI : MonoBehaviour
     [Tooltip("true면 장비가 사용 가능해도 max charge가 아니면 다음 충전 진행도를 계속 보여줍니다.")]
     [SerializeField] private bool showPartialRechargeWhileUsable = true;
 
+    [Header("Authored Equipment Frame")]
+    [SerializeField] private Image stateFrameImage;
+    [SerializeField] private Sprite idleFrame, equippedFrame;
     private ReinforcementDefinition currentDefinition;
     private Tween acquisitionAccent;
     private Vector3 settledScale;
@@ -193,6 +196,7 @@ public class ReinforcementSlotUI : MonoBehaviour
     {
         ClearAcquisitionAccent();
         currentDefinition = null;
+        if (stateFrameImage != null) stateFrameImage.sprite = idleFrame;
 
         SetActive(equippedRoot, false);
         SetActive(emptyRoot, true);
@@ -227,6 +231,7 @@ public class ReinforcementSlotUI : MonoBehaviour
         }
 
         currentDefinition = definition;
+        if (stateFrameImage != null) stateFrameImage.sprite = equippedFrame;
 
         currentCharges = Mathf.Max(0, currentCharges);
         maxCharges = Mathf.Max(0, maxCharges);

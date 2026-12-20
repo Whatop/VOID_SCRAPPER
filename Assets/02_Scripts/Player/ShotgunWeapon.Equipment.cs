@@ -21,6 +21,7 @@ public partial class ShotgunWeapon
 
     public override void ForceCancel()
     {
+        HideAimPreview();
         breachArmedUntil = float.NegativeInfinity;
         observedDashSerial = equipmentDash != null ? equipmentDash.CompletedDashSerial : 0;
         equipmentDash?.ClearEquipmentDashWindow();

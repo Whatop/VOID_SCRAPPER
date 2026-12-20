@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 09_rf_coolant_canister
   m_EditorClassIdentifier: 
-  equipmentId: "rf_coolant_canister"
-  displayName: "\ub0c9\uac01 \uce90\ub2c8\uc2a4\ud130"
-  description: "\uc77c\uc815 \uc2dc\uac04 \uc5f0\uc0ac\ub825\uc744 \ud06c\uac8c \uc62c\ub9b0\ub2e4. \uc7a1\ubab9 \uc815\ub9ac\uc640 \ubcf4\uc2a4 \ub51c\ud0c0\uc784\uc5d0 \uac15\ud558\ub2e4."
-  icon: {fileID: 21300000, guid: 9daee67fb7c4d5c6254ecf39f076e819, type: 3}
+  equipmentId: rf_coolant_canister
+  displayName: "\uB0C9\uAC01 \uCE90\uB2C8\uC2A4\uD130"
+  description: "\uC77C\uC815 \uC2DC\uAC04 \uC5F0\uC0AC\uB825\uC744 \uD06C\uAC8C \uC62C\uB9B0\uB2E4.
+    \uC7A1\uBAB9 \uC815\uB9AC\uC640 \uBCF4\uC2A4 \uB51C\uD0C0\uC784\uC5D0 \uAC15\uD558\uB2E4."
+  icon: {fileID: 21300000, guid: b06ed676cdb16f6449d0df5120a0abc5, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,8 +34,14 @@ MonoBehaviour:
     value: 30
     radius: 0
     duration: 8
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

@@ -296,7 +296,7 @@ public class EnemyBaseAI : MonoBehaviour
             attackController.ProjectileFired -= HandleProjectileFired;
         }
 
-        meleeChargeController?.CancelAttack();
+        CancelCurrentAttack();
         temporaryAttractionSource = null;
         ClearAllExternalMoveSpeedMultipliers();
         ClearAllTrackingDisruptions();
@@ -1039,7 +1039,17 @@ public class EnemyBaseAI : MonoBehaviour
 
         if (player == null)
         {
+            CancelCurrentAttack();
             SetState(EnemyState.Search);
+            return;
+        }
+
+        // The common melee's final warning, dash and recovery are committed.
+        // A successful dodge must not cancel recovery and immediately restart charging.
+        if (enemyDefinition != null && enemyDefinition.EnemyType == EnemyType.MeleeCharger &&
+            meleeChargeController != null && meleeChargeController.IsCommitted)
+        {
+            meleeChargeController.TryHandleCombat(this, player, Time.deltaTime);
             return;
         }
 
@@ -2079,7 +2089,7 @@ public class EnemyBaseAI : MonoBehaviour
 
     private void HandleDied(EnemyHealth enemyHealth)
     {
-        meleeChargeController?.CancelAttack();
+        CancelCurrentAttack();
         ClearAllTrackingDisruptions();
         activeShopNeutralZone = null;
         SetState(EnemyState.Dead);

@@ -152,6 +152,7 @@ GameObject:
   - component: {fileID: 4412942735317678970}
   - component: {fileID: -6040960296592684178}
   - component: {fileID: 3353652879400759374}
+  - component: {fileID: 4628349292368349230}
   m_Layer: 6
   m_Name: Enemy_Basic
   m_TagString: Untagged
@@ -222,7 +223,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: b547449570c4fc047b26e72fbe0a305a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8511cdfe21be4c1479e780a56fffc690, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -686,6 +687,7 @@ MonoBehaviour:
   scavengerMarkerColor: {r: 0.95, g: 0.2, b: 0.85, a: 1}
   roleMarkerScale: 1.15
   harvestBeam: {fileID: 0}
+  pickupCollectionPresentation: {fileID: 0}
   roleNotificationDistance: 22
   roleNotificationCooldown: 2
   logRoleFlow: 0
@@ -722,6 +724,22 @@ MonoBehaviour:
   rotationOffset: -90
   positionJitter: 0.015
   drawExhaustPointGizmos: 1
+--- !u!114 &4628349292368349230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6983035740697639387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 743191785346090253}
+  image: {fileID: 0}
+  pixelSprite: {fileID: 21300000, guid: 8511cdfe21be4c1479e780a56fffc690, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 146804f7f31e7924ebfaf26c7abb4ebf, type: 3}
 --- !u!1 &8898435797988744819
 GameObject:
   m_ObjectHideFlags: 0

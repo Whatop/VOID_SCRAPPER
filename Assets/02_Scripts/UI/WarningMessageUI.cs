@@ -92,6 +92,8 @@ public class WarningMessageUI : MonoBehaviour
     private float lastMessageTime = float.NegativeInfinity;
     private int currentPriority = -1;
     private float currentMessageUntil;
+    public bool CanShowInformation => isActiveAndEnabled && !regionBossPriority &&
+        (routine == null || Time.unscaledTime >= currentMessageUntil || currentPriority <= (int)ShipCommunicationSeverity.Information);
     private bool missingPresentationReported;
     private object currentCommunicationOwner;
     private bool acquisitionPlacement;

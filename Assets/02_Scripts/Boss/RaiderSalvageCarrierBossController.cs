@@ -27,6 +27,7 @@ public sealed class RaiderSalvageCarrierBossController : MonoBehaviour
     private PlayerController2D player;
     private Rigidbody2D playerBody;
     private ExpeditionHUD hud;
+    private ExpeditionOperationController operationPresentation;
     private GungeonStyleCamera2D cameraOwner;
     private RunManager runManager;
     private MeteorObstacle[] meteors;
@@ -82,8 +83,11 @@ public sealed class RaiderSalvageCarrierBossController : MonoBehaviour
     public void PrepareBattleCameraProfile()
     {
         Resolve();
-        if (!cameraHeld && cameraOwner != null) cameraHeld = cameraOwner.AcquireGameplayFramingProfile(this, new Vector2(0,1.2f), .35f, 1f, true);
+        if (!cameraHeld && cameraOwner != null) cameraHeld = cameraOwner.AcquireGameplayFramingProfile(this, ResolveBattleCameraOffset(), .35f, 1f, true);
     }
+    private Vector2 ResolveBattleCameraOffset() => playerHealth != null
+        ? Vector2.ClampMagnitude(((Vector2)transform.position - (Vector2)playerHealth.transform.position) * .5f, 1.2f)
+        : Vector2.up * 1.2f;
     public void ReleaseBattleCameraProfile(bool immediate)
     { if (cameraHeld && cameraOwner != null) cameraOwner.ReleaseGameplayFramingProfile(this, immediate); cameraHeld = false; }
     public void BeginCombat()
@@ -93,6 +97,8 @@ public sealed class RaiderSalvageCarrierBossController : MonoBehaviour
         IsCombatActive = true; IsPhase2 = false; pendingEscalation = health.HpRatio <= escalationRatio;
         Cargo = Cycle = ShotsFired = Discharges = DestroyedSalvage = EscalationCount = 0;
         ActiveEncounter = this; PrepareBattleCameraProfile(); hud?.SetRegionBossPresentation(this, true);
+        operationPresentation = FindFirstObjectByType<ExpeditionOperationController>(FindObjectsInactive.Include);
+        operationPresentation?.RefreshRunOperationLabel();
         if (playerHealth != null) playerHealth.Died += PlayerDied;
         meteors = FindObjectsByType<MeteorObstacle>(FindObjectsSortMode.None);
         Bounds reserved = ArenaBounds; reserved.Expand(2);
@@ -106,6 +112,8 @@ public sealed class RaiderSalvageCarrierBossController : MonoBehaviour
         ClearPull(); ReleaseSalvage(); Bullet.ReleaseAllActiveFromSource(transform); ReleaseViews();
         if (body != null) { body.linearVelocity = Vector2.zero; body.angularVelocity = 0; }
         if (ActiveEncounter == this) ActiveEncounter = null;
+        if (operationPresentation != null) operationPresentation.RefreshRunOperationLabel();
+        operationPresentation = null;
         if (meteors != null) for (int i = 0; i < meteors.Length; i++) if (meteors[i] != null) meteors[i].ResumeAfterSectorEncounter();
         meteors = null; hud?.SetRegionBossPresentation(this, false); ReleaseBattleCameraProfile(true);
     }
@@ -114,6 +122,8 @@ public sealed class RaiderSalvageCarrierBossController : MonoBehaviour
         if (!IsCombatActive || GameplayPauseManager.IsPaused) return;
         if (health.IsDead || (playerHealth != null && playerHealth.IsDead) || (runManager != null && runManager.IsCompletingRun)) { StopCombat(); return; }
         AdvanceScheduler(Time.deltaTime); UpdateViews();
+        if (cameraHeld && cameraOwner != null)
+            cameraOwner.AcquireGameplayFramingProfile(this, ResolveBattleCameraOffset(), .35f, 1f, false);
     }
     private void AdvanceScheduler(float dt)
     {

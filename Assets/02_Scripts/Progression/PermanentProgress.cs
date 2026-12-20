@@ -173,6 +173,8 @@ public partial class PermanentProgress : MonoBehaviour, IMainDamagedAccessKeyQue
         }
 
         scrapParts = Mathf.Max(0, saveData.scrapParts);
+        recoveryMissionReceipts = saveData.recoveryMissionReceipts != null
+            ? new List<string>(saveData.recoveryMissionReceipts) : new List<string>();
         coreShards = Mathf.Max(0, saveData.coreShards);
         stabilizedAlloy = Mathf.Max(0, saveData.stabilizedAlloy);
         totalRunCount = Mathf.Max(0, saveData.totalRunCount);
@@ -286,6 +288,7 @@ public partial class PermanentProgress : MonoBehaviour, IMainDamagedAccessKeyQue
     {
         SaveData saveData = new SaveData
         {
+            recoveryMissionReceipts = new List<string>(recoveryMissionReceipts),
             scrapParts = scrapParts,
             coreShards = coreShards,
             stabilizedAlloy = stabilizedAlloy,
@@ -356,6 +359,7 @@ public partial class PermanentProgress : MonoBehaviour, IMainDamagedAccessKeyQue
         int previousPixelCurseLevel = PixelCurseLevel;
 
         scrapParts = 0;
+        recoveryMissionReceipts.Clear();
         coreShards = 0;
         stabilizedAlloy = 0;
         totalRunCount = 0;
@@ -930,6 +934,7 @@ public partial class PermanentProgress : MonoBehaviour, IMainDamagedAccessKeyQue
             return;
         }
 
+        if (ApplyRecoveryMissionSettlement(resultData)) return;
         RecordRunStats(resultData);
 
         AddPermanentCurrency(CurrencyType.ScrapParts, resultData.committedScrapParts);

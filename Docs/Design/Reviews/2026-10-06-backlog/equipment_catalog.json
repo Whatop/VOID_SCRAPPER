@@ -1,0 +1,2724 @@
+[
+  {
+    "id": "boss_sector_barrier",
+    "guid": "80a0b306777f4d5dbdf22410ee776ae9",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Boss/41_boss_sector_barrier.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 0,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SectorBarrierProtocol",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "SectorBarrierProtocol",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "SectorBarrierProtocol",
+        "value": 3.0
+      }
+    ],
+    "group": "Hidden boss protocol",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "boss_matter_reconstructor",
+    "guid": "40cb441cdce840269674f4c1e05bd059",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Boss/42_boss_matter_reconstructor.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 0,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "CargoCapacityBonus",
+        "value": 20.0
+      },
+      {
+        "level": 1,
+        "effect": "MatterReconstructorProtocol",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "CargoCapacityBonus",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "MatterReconstructorProtocol",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "CargoCapacityBonus",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "MatterReconstructorProtocol",
+        "value": 3.0
+      }
+    ],
+    "group": "Hidden boss protocol",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "boss_phase_afterimage",
+    "guid": "f89b358378054ceea4df47e352eec0b4",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Boss/43_boss_phase_afterimage.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 0,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "PhaseAfterimageProtocol",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "PhaseAfterimageProtocol",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "PhaseAfterimageProtocol",
+        "value": 3.0
+      }
+    ],
+    "group": "Hidden boss protocol",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_cargo_bay",
+    "guid": "a0d43d13e2d84f0d88229c5bd1dcf079",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/01_shared_cargo_bay.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 12,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "CargoCapacityBonus",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "CargoCapacityBonus",
+        "value": 14.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_salvage_protocol",
+    "guid": "622291e4cf024c999d708d5585ab2c12",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/02_shared_salvage_protocol.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 2,
+    "order": 0,
+    "scrap": 20,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "HarvestYieldPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "HarvestYieldPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "HarvestYieldPercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_salvage_magnet",
+    "guid": "7734f5b371bd4e4595a644480701b561",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/03_shared_salvage_magnet.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 1,
+    "scrap": 10,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "PickupRangeBonus",
+        "value": 1.2
+      },
+      {
+        "level": 2,
+        "effect": "PickupRangeBonus",
+        "value": 1.2
+      },
+      {
+        "level": 3,
+        "effect": "PickupRangeBonus",
+        "value": 1.2
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_reinforced_plating",
+    "guid": "1bce0cfc0e294b02a21ff1199fd36bbf",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/04_shared_reinforced_plating.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 2,
+    "order": 1,
+    "scrap": 18,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MaxHpBonus",
+        "value": 2.0
+      },
+      {
+        "level": 2,
+        "effect": "MaxHpBonus",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "MaxHpBonus",
+        "value": 4.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_engine_tuning",
+    "guid": "0a379b42451f432097e0e3ee973d5ba9",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/05_shared_engine_tuning.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 2,
+    "scrap": 12,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MoveSpeedPercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "MoveSpeedPercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "MoveSpeedPercent",
+        "value": 5.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_dash_capacitor",
+    "guid": "94e60d1afe9d4f4d97951c8aedd70218",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/06_shared_dash_capacitor.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 3,
+    "order": 1,
+    "scrap": 30,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "DashCooldownReduction",
+        "value": 0.08
+      },
+      {
+        "level": 2,
+        "effect": "DashCooldownReduction",
+        "value": 0.08
+      },
+      {
+        "level": 3,
+        "effect": "DashCooldownReduction",
+        "value": 0.08
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_vector_thruster",
+    "guid": "95ae567ab5e241709d6d729ce1d6b10d",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/07_shared_vector_thruster.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "DashDistanceBonus",
+        "value": 0.5
+      },
+      {
+        "level": 2,
+        "effect": "DashDistanceBonus",
+        "value": 0.5
+      },
+      {
+        "level": 3,
+        "effect": "DashDistanceBonus",
+        "value": 0.5
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_repair_foam",
+    "guid": "762325f8ec3a4a90b6118122af335e60",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/08_shared_repair_foam.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 2,
+    "order": 2,
+    "scrap": 18,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "HealEfficiencyPercent",
+        "value": 15.0
+      },
+      {
+        "level": 2,
+        "effect": "HealEfficiencyPercent",
+        "value": 15.0
+      },
+      {
+        "level": 3,
+        "effect": "HealEfficiencyPercent",
+        "value": 15.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_targeting_bus",
+    "guid": "a9f69e1013ea422881e696de5cbf8199",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/09_shared_targeting_bus.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 30,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "DamagePercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "DamagePercent",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "DamagePercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_accelerator_coil",
+    "guid": "058b955b2891420fac9f4167edb5e674",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/10_shared_accelerator_coil.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_range_focusing",
+    "guid": "2652031d3f504a288b660d55162c3726",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/11_shared_range_focusing.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RangePercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "RangePercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "RangePercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_rapid_feed",
+    "guid": "73f5f886c8914ad3a5259de1497f3f10",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/12_shared_rapid_feed.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 20,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "FireRatePercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "FireRatePercent",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "FireRatePercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_combat_gyro",
+    "guid": "7f3d404ecbe141df81e4eba19a667fb8",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/13_shared_combat_gyro.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 30,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SpreadReductionPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "SpreadReductionPercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "SpreadReductionPercent",
+        "value": 14.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_scrap_sorter",
+    "guid": "194404d6050d490184e7c45fa4e9a625",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/14_shared_scrap_sorter.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "HarvestYieldPercent",
+        "value": 5.0
+      },
+      {
+        "level": 1,
+        "effect": "PickupRangeBonus",
+        "value": 0.6
+      },
+      {
+        "level": 2,
+        "effect": "HarvestYieldPercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "PickupRangeBonus",
+        "value": 0.6
+      },
+      {
+        "level": 3,
+        "effect": "HarvestYieldPercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "PickupRangeBonus",
+        "value": 0.6
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_return_container",
+    "guid": "9daa50c6f22146b6bc7eebe264e593d5",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/15_shared_return_container.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 4,
+    "order": 0,
+    "scrap": 44,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 4.0
+      },
+      {
+        "level": 2,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 7.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_radar_amplifier",
+    "guid": "0b68d5fad21b4147b687c061d7518f10",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/16_shared_radar_amplifier.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 3,
+    "order": 0,
+    "scrap": 28,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RadarScanRadiusBonus",
+        "value": 2.0
+      },
+      {
+        "level": 2,
+        "effect": "RadarScanRadiusBonus",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "RadarScanRadiusBonus",
+        "value": 2.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_active_cooler",
+    "guid": "ef9ca5c1989941e49886ea4a1f1e16d6",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/17_shared_active_cooler.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 4,
+    "order": 1,
+    "scrap": 46,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ActiveCooldownReductionPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "ActiveCooldownReductionPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "ActiveCooldownReductionPercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_bulkhead_cargo_frame",
+    "guid": "e69594f0a8e34e1fa10fc43f21e39095",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/18_shared_bulkhead_cargo_frame.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 1,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_collection_route",
+    "guid": "a8231bb5d39841d7bca6c9e3f1354694",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/19_shared_collection_route.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 1,
+        "effect": "PickupRangeBonus",
+        "value": 0.8
+      },
+      {
+        "level": 2,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "PickupRangeBonus",
+        "value": 0.8
+      },
+      {
+        "level": 3,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 3,
+        "effect": "PickupRangeBonus",
+        "value": 0.8
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_cutting_ammo",
+    "guid": "d10c1d50fdd9450eb0312ca389e52402",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/20_shared_cutting_ammo.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 3,
+    "order": 2,
+    "scrap": 32,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 10.0
+      },
+      {
+        "level": 1,
+        "effect": "DamagePercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "DamagePercent",
+        "value": 3.0
+      },
+      {
+        "level": 3,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "DamagePercent",
+        "value": 3.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_longshot_stabilizer",
+    "guid": "86352fa1e01e46fd90370d54c0241edd",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/21_shared_longshot_stabilizer.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RangePercent",
+        "value": 6.0
+      },
+      {
+        "level": 1,
+        "effect": "ProjectileSpeedPercent",
+        "value": 6.0
+      },
+      {
+        "level": 2,
+        "effect": "RangePercent",
+        "value": 6.0
+      },
+      {
+        "level": 2,
+        "effect": "ProjectileSpeedPercent",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "RangePercent",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 6.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_survival_protocol",
+    "guid": "89268daac9e34f37aa5eb2dd0a576cc4",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/22_shared_survival_protocol.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MaxHpBonus",
+        "value": 2.0
+      },
+      {
+        "level": 1,
+        "effect": "HealEfficiencyPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "MaxHpBonus",
+        "value": 2.0
+      },
+      {
+        "level": 2,
+        "effect": "HealEfficiencyPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "MaxHpBonus",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "HealEfficiencyPercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_lightweight_cargo",
+    "guid": "0474efbc35914e779a41f009418ca01a",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/23_shared_lightweight_cargo.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      },
+      {
+        "level": 1,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 3,
+        "effect": "CargoCapacityBonus",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_return_protocol",
+    "guid": "bda9eb0d4603427dbe40dfcebfb19d6a",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/24_shared_return_protocol.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 4.0
+      },
+      {
+        "level": 1,
+        "effect": "DashCooldownReduction",
+        "value": 0.04
+      },
+      {
+        "level": 2,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 4.0
+      },
+      {
+        "level": 2,
+        "effect": "DashCooldownReduction",
+        "value": 0.04
+      },
+      {
+        "level": 3,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 4.0
+      },
+      {
+        "level": 3,
+        "effect": "DashCooldownReduction",
+        "value": 0.04
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_standard_upgrade",
+    "guid": "5c9f4c683e4e4149be0378ab60a36ce7",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/25_shared_standard_upgrade.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 1,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "DamagePercent",
+        "value": 4.0
+      },
+      {
+        "level": 1,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "DamagePercent",
+        "value": 4.0
+      },
+      {
+        "level": 2,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "DamagePercent",
+        "value": 4.0
+      },
+      {
+        "level": 3,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      }
+    ],
+    "group": "Legacy Shared",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_periodic_reflector",
+    "guid": "c71e967e039c45a8a57e45a05bc76288",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/48_shared_periodic_reflector.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 4,
+    "order": 2,
+    "scrap": 52,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "PeriodicReflectiveShield",
+        "value": 20.0
+      },
+      {
+        "level": 2,
+        "effect": "PeriodicReflectiveShield",
+        "value": 17.0
+      },
+      {
+        "level": 3,
+        "effect": "PeriodicReflectiveShield",
+        "value": 14.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_lightweight_frame",
+    "guid": "786d98261cc4c017f200a001f7fb9826",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/67_shared_lightweight_frame.asset",
+    "max": 1,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 2,
+    "order": 0,
+    "scrap": 20,
+    "core": 0,
+    "analysis": 0,
+    "effects": [],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_standard_frame",
+    "guid": "b7642b5e7fd2b98d411eda800d7140b5",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/68_shared_standard_frame.asset",
+    "max": 1,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 2,
+    "order": 1,
+    "scrap": 18,
+    "core": 0,
+    "analysis": 0,
+    "effects": [],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "shared_heavy_frame",
+    "guid": "ed495b8838f36f702d2b3f30458bf4eb",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/69_shared_heavy_frame.asset",
+    "max": 1,
+    "rarity": "Common",
+    "branch": "Shared",
+    "row": 2,
+    "order": 2,
+    "scrap": 18,
+    "core": 1,
+    "analysis": 0,
+    "effects": [],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "special_sector_stabilization",
+    "guid": "690a61d59ae4451f9d707d0502b85a61",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/70_special_sector_stabilization.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 2,
+    "order": 0,
+    "scrap": 24,
+    "core": 1,
+    "analysis": 1,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 1,
+        "effect": "HealEfficiencyPercent",
+        "value": 5.0
+      },
+      {
+        "level": 1,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "HealEfficiencyPercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "HealEfficiencyPercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "EmergencyReturnCapacityRatioBonus",
+        "value": 5.0
+      }
+    ],
+    "group": "Research Special",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "special_matter_compression",
+    "guid": "6a7b4c5d3e25461798209c100b6a1e4f",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/71_special_matter_compression.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 3,
+    "order": 0,
+    "scrap": 32,
+    "core": 2,
+    "analysis": 2,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "CargoCapacityBonus",
+        "value": 6.0
+      },
+      {
+        "level": 1,
+        "effect": "HarvestYieldPercent",
+        "value": 3.0
+      },
+      {
+        "level": 1,
+        "effect": "PickupRangeBonus",
+        "value": 0.2
+      },
+      {
+        "level": 2,
+        "effect": "CargoCapacityBonus",
+        "value": 6.0
+      },
+      {
+        "level": 2,
+        "effect": "HarvestYieldPercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "PickupRangeBonus",
+        "value": 0.2
+      },
+      {
+        "level": 3,
+        "effect": "CargoCapacityBonus",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "HarvestYieldPercent",
+        "value": 3.0
+      },
+      {
+        "level": 3,
+        "effect": "PickupRangeBonus",
+        "value": 0.2
+      }
+    ],
+    "group": "Research Special",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "special_phase_navigation",
+    "guid": "7358e43272b84c30a463276f1ba4e982",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Common/72_special_phase_navigation.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Shared",
+    "row": 4,
+    "order": 0,
+    "scrap": 40,
+    "core": 3,
+    "analysis": 3,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RadarScanRadiusBonus",
+        "value": 1.0
+      },
+      {
+        "level": 1,
+        "effect": "RangePercent",
+        "value": 5.0
+      },
+      {
+        "level": 1,
+        "effect": "SpreadReductionPercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "RadarScanRadiusBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "RangePercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "SpreadReductionPercent",
+        "value": 3.0
+      },
+      {
+        "level": 3,
+        "effect": "RadarScanRadiusBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "RangePercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "SpreadReductionPercent",
+        "value": 3.0
+      }
+    ],
+    "group": "Research Special",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_sustained_harvest_fire",
+    "guid": "27b07209e9ed4be2945c2d031ad1b8da",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/26_mg_sustained_harvest_fire.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Sweeper",
+    "row": 2,
+    "order": 0,
+    "scrap": 20,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "FireRatePercent",
+        "value": 8.0
+      },
+      {
+        "level": 1,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "FireRatePercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "FireRatePercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_guidance_control",
+    "guid": "e889f59f8abf4ec3ba2a18b034ffa30e",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/27_mg_guidance_control.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Sweeper",
+    "row": 1,
+    "order": 1,
+    "scrap": 14,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "HomingAngleBonus",
+        "value": 6.0
+      },
+      {
+        "level": 1,
+        "effect": "HomingRangeBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "HomingAngleBonus",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "HomingRangeBonus",
+        "value": 1.5
+      },
+      {
+        "level": 3,
+        "effect": "HomingAngleBonus",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "HomingRangeBonus",
+        "value": 2.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_stable_feed",
+    "guid": "a914878b472747ab9feb7208a07dade8",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/28_mg_stable_feed.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Sweeper",
+    "row": 1,
+    "order": 2,
+    "scrap": 14,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SpreadReductionPercent",
+        "value": 6.0
+      },
+      {
+        "level": 1,
+        "effect": "FireRatePercent",
+        "value": 4.0
+      },
+      {
+        "level": 2,
+        "effect": "SpreadReductionPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "FireRatePercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "SpreadReductionPercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "FireRatePercent",
+        "value": 6.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_salvage_sweep",
+    "guid": "b14137d9fd514deaa05026267895ca1f",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/29_mg_salvage_sweep.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Sweeper",
+    "row": 2,
+    "order": 1,
+    "scrap": 18,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 1,
+        "effect": "PickupRangeBonus",
+        "value": 0.6
+      },
+      {
+        "level": 2,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "PickupRangeBonus",
+        "value": 0.6
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "PickupRangeBonus",
+        "value": 0.6
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_midrange_pressure",
+    "guid": "674593faa5314e6e91229435cab94287",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/30_mg_midrange_pressure.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Sweeper",
+    "row": 2,
+    "order": 2,
+    "scrap": 22,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RangePercent",
+        "value": 6.0
+      },
+      {
+        "level": 1,
+        "effect": "DamagePercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "RangePercent",
+        "value": 6.0
+      },
+      {
+        "level": 2,
+        "effect": "DamagePercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "RangePercent",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "DamagePercent",
+        "value": 5.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_terminal_guidance",
+    "guid": "7a31c9e24b7d4f50a6e18d3c92f0b846",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/47_mg_terminal_guidance.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Sweeper",
+    "row": 4,
+    "order": 0,
+    "scrap": 52,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MachineGunTerminalGuidance",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "HomingAngleBonus",
+        "value": 6.0
+      },
+      {
+        "level": 2,
+        "effect": "HomingRangeBonus",
+        "value": 0.5
+      },
+      {
+        "level": 3,
+        "effect": "HomingAngleBonus",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "HomingRangeBonus",
+        "value": 0.75
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [
+      {
+        "id": "mg_guidance_control",
+        "level": 3
+      }
+    ],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_dash_missile_salvo",
+    "guid": "ad0bc609aa514cce9576a52a4a3d1c86",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/49_mg_dash_missile_salvo.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Sweeper",
+    "row": 4,
+    "order": 1,
+    "scrap": 50,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MachineGunDashMissileSalvo",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "DamagePercent",
+        "value": 4.0
+      },
+      {
+        "level": 3,
+        "effect": "DamagePercent",
+        "value": 6.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_traverse_servo",
+    "guid": "22f11948afd545d4ea18175b08a50744",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/51_mg_traverse_servo.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Sweeper",
+    "row": 1,
+    "order": 0,
+    "scrap": 12,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "MoveSpeedPercent",
+        "value": 4.0
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 10.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_heat_exchanger",
+    "guid": "a2a12b4f0a359db44ab2c2a04046ec65",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/52_mg_heat_exchanger.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Sweeper",
+    "row": 3,
+    "order": 0,
+    "scrap": 28,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MachineGunCoolingRatePercent",
+        "value": 20.0
+      },
+      {
+        "level": 2,
+        "effect": "MachineGunCoolingDelayReduction",
+        "value": 0.05
+      },
+      {
+        "level": 3,
+        "effect": "MachineGunCoolingRatePercent",
+        "value": 30.0
+      },
+      {
+        "level": 3,
+        "effect": "MachineGunCoolingDelayReduction",
+        "value": 0.05
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_line_penetrator",
+    "guid": "9e63cdd3784998242b15fb0957528f2f",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/53_mg_line_penetrator.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Sweeper",
+    "row": 3,
+    "order": 1,
+    "scrap": 30,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "PierceCountBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "ProjectileSpeedPercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 12.0
+      },
+      {
+        "level": 3,
+        "effect": "RangePercent",
+        "value": 5.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_target_distributor",
+    "guid": "842b5d51dfff7cd47beac5f36b16aec8",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/54_mg_target_distributor.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Sweeper",
+    "row": 3,
+    "order": 2,
+    "scrap": 36,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MachineGunTargetDistribution",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "MachineGunTargetDistribution",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "MachineGunTargetDistribution",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "mg_twin_feed",
+    "guid": "d8dd027581a63124cb0b2d16054081dd",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/MachineGun/55_mg_twin_feed.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Sweeper",
+    "row": 4,
+    "order": 2,
+    "scrap": 54,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "MachineGunTwinFeed",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "MachineGunTwinFeed",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "MachineGunTwinFeed",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_choke_barrel",
+    "guid": "2e7a28330ea94d8ba585e603ab10cf92",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/31_sg_choke_barrel.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Breacher",
+    "row": 1,
+    "order": 0,
+    "scrap": 12,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SpreadReductionPercent",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "SpreadReductionPercent",
+        "value": 12.0
+      },
+      {
+        "level": 3,
+        "effect": "SpreadReductionPercent",
+        "value": 16.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_extra_pellet",
+    "guid": "4bd3708269bc4bd981dd89bfe0be5cfc",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/32_sg_extra_pellet.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Breacher",
+    "row": 1,
+    "order": 1,
+    "scrap": 14,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ProjectileCountBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "SpreadReductionPercent",
+        "value": 4.0
+      },
+      {
+        "level": 3,
+        "effect": "SpreadReductionPercent",
+        "value": 6.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_breaching_drive",
+    "guid": "f8f1f00578a54cf68dd5e9c21e09d7ca",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/33_sg_breaching_drive.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Breacher",
+    "row": 1,
+    "order": 2,
+    "scrap": 12,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "DashDistanceBonus",
+        "value": 0.6
+      },
+      {
+        "level": 1,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "DashDistanceBonus",
+        "value": 0.6
+      },
+      {
+        "level": 2,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "DashDistanceBonus",
+        "value": 0.6
+      },
+      {
+        "level": 3,
+        "effect": "MaxHpBonus",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_close_harvest_burst",
+    "guid": "8a90bbc85a004cd9848966bc9e11ba4f",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/34_sg_close_harvest_burst.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Breacher",
+    "row": 2,
+    "order": 0,
+    "scrap": 18,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 12.0
+      },
+      {
+        "level": 1,
+        "effect": "DamagePercent",
+        "value": 4.0
+      },
+      {
+        "level": 2,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 12.0
+      },
+      {
+        "level": 2,
+        "effect": "DamagePercent",
+        "value": 4.0
+      },
+      {
+        "level": 3,
+        "effect": "HarvestObjectDamagePercent",
+        "value": 12.0
+      },
+      {
+        "level": 3,
+        "effect": "DamagePercent",
+        "value": 4.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_taunt_resonator",
+    "guid": "342e755d04144548842b8695a374cc91",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/35_sg_taunt_resonator.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Breacher",
+    "row": 2,
+    "order": 1,
+    "scrap": 22,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RadarTauntDurationBonus",
+        "value": 1.0
+      },
+      {
+        "level": 1,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 2,
+        "effect": "RadarTauntDurationBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      },
+      {
+        "level": 3,
+        "effect": "RadarTauntDurationBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "MoveSpeedPercent",
+        "value": 3.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_close_quarters_overpressure",
+    "guid": "7c42e6f1a9b84d35a1120e5c9f3b6d8a",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/46_sg_close_quarters_overpressure.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Breacher",
+    "row": 4,
+    "order": 0,
+    "scrap": 50,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ShotgunCloseRangeDamagePercent",
+        "value": 18.0
+      },
+      {
+        "level": 2,
+        "effect": "ShotgunCloseRangeDamagePercent",
+        "value": 18.0
+      },
+      {
+        "level": 3,
+        "effect": "ShotgunCloseRangeDamagePercent",
+        "value": 24.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_cycle_actuator",
+    "guid": "0d1fc1523316e634d857c52e452a7dd8",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/56_sg_cycle_actuator.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Breacher",
+    "row": 2,
+    "order": 2,
+    "scrap": 18,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "FireRatePercent",
+        "value": 5.0
+      },
+      {
+        "level": 2,
+        "effect": "FireRatePercent",
+        "value": 7.0
+      },
+      {
+        "level": 3,
+        "effect": "FireRatePercent",
+        "value": 10.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_pellet_penetrator",
+    "guid": "738d3739ea2ba3b418faa927b5399787",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/57_sg_pellet_penetrator.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Breacher",
+    "row": 3,
+    "order": 0,
+    "scrap": 30,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "PierceCountBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 12.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_impact_ejector",
+    "guid": "bf4e4914635a33848b6aef8ddd5381c9",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/58_sg_impact_ejector.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Breacher",
+    "row": 3,
+    "order": 1,
+    "scrap": 32,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ShotgunImpactDisplacement",
+        "value": 0.35
+      },
+      {
+        "level": 2,
+        "effect": "ShotgunImpactDisplacement",
+        "value": 0.2
+      },
+      {
+        "level": 3,
+        "effect": "ShotgunImpactDisplacement",
+        "value": 0.25
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_breach_compensator",
+    "guid": "e021db1331c7eb447a7bfff591ea9790",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/59_sg_breach_compensator.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Breacher",
+    "row": 3,
+    "order": 2,
+    "scrap": 30,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "DashDamageReductionPercent",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "DashDamageReductionPercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "DashDamageReductionPercent",
+        "value": 5.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_slug_coupler",
+    "guid": "8014670683d43a44188a2a4c4449cd52",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/60_sg_slug_coupler.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Breacher",
+    "row": 4,
+    "order": 1,
+    "scrap": 54,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ShotgunSlugCoupler",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "ShotgunSlugCoupler",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "ShotgunSlugCoupler",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sg_breach_sequencer",
+    "guid": "1c2d8ca5d5485c44db75edc1fdcc8be8",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Shotgun/61_sg_breach_sequencer.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Breacher",
+    "row": 4,
+    "order": 2,
+    "scrap": 52,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ShotgunBreachSequence",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "ShotgunBreachSequence",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "ShotgunBreachSequence",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_charge_accelerator",
+    "guid": "090e22ea38de469294be624a328350a9",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/36_sn_charge_accelerator.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 1,
+    "order": 0,
+    "scrap": 12,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ChargeTimeReductionPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "ChargeTimeReductionPercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "ChargeTimeReductionPercent",
+        "value": 14.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_piercing_amplifier",
+    "guid": "9fd43e061fb44b2aa8a28846ab505196",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/37_sn_piercing_amplifier.asset",
+    "max": 2,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 1,
+    "order": 1,
+    "scrap": 14,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "PierceCountBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "PierceCountBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "RemovePierceDamageFalloff",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_focus_lens",
+    "guid": "1bac2d3b0ea044259044aa21b4ae3425",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/38_sn_focus_lens.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 2,
+    "order": 0,
+    "scrap": 20,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RadarScanRadiusBonus",
+        "value": 2.0
+      },
+      {
+        "level": 1,
+        "effect": "ChargeDamagePercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "RadarScanRadiusBonus",
+        "value": 2.0
+      },
+      {
+        "level": 2,
+        "effect": "ChargeDamagePercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "RadarScanRadiusBonus",
+        "value": 2.0
+      },
+      {
+        "level": 3,
+        "effect": "ChargeDamagePercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_high_output_core",
+    "guid": "5ef1246184464e2598a0d0ddaa509498",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/39_sn_high_output_core.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 2,
+    "order": 1,
+    "scrap": 24,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ChargeDamagePercent",
+        "value": 12.0
+      },
+      {
+        "level": 2,
+        "effect": "ChargeDamagePercent",
+        "value": 15.0
+      },
+      {
+        "level": 3,
+        "effect": "ChargeDamagePercent",
+        "value": 18.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_stealth_scan",
+    "guid": "637b378591b04f13bcea402b19f646f1",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/40_sn_stealth_scan.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Lancer",
+    "row": 3,
+    "order": 0,
+    "scrap": 28,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "RadarStealthDurationBonus",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "RadarStealthDurationBonus",
+        "value": 1.0
+      },
+      {
+        "level": 3,
+        "effect": "RadarStealthDurationBonus",
+        "value": 1.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_semi_auto_laser",
+    "guid": "15ce193d060a4b7f9716883d046b9fad",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/44_sn_semi_auto_laser.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Lancer",
+    "row": 4,
+    "order": 0,
+    "scrap": 50,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SniperSemiAutoMode",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "FireRatePercent",
+        "value": 6.0
+      },
+      {
+        "level": 3,
+        "effect": "FireRatePercent",
+        "value": 9.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_dash_echo_shot",
+    "guid": "3e7675688b934daea049bb2866af6c88",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/50_sn_dash_echo_shot.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Lancer",
+    "row": 4,
+    "order": 1,
+    "scrap": 52,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SniperDashEchoShot",
+        "value": 1.0
+      },
+      {
+        "level": 2,
+        "effect": "ChargeDamagePercent",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "ChargeDamagePercent",
+        "value": 8.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_ballistic_alignment",
+    "guid": "98dde1036a0b4c34b96b1c044878c395",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/62_sn_ballistic_alignment.asset",
+    "max": 3,
+    "rarity": "Common",
+    "branch": "Lancer",
+    "row": 1,
+    "order": 2,
+    "scrap": 10,
+    "core": 0,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ProjectileSpeedPercent",
+        "value": 8.0
+      },
+      {
+        "level": 2,
+        "effect": "RangePercent",
+        "value": 8.0
+      },
+      {
+        "level": 3,
+        "effect": "ProjectileSpeedPercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "RangePercent",
+        "value": 10.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_mobile_charge_coupler",
+    "guid": "09f15d52fbd87b04a8b8142259eac29e",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/63_sn_mobile_charge_coupler.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 2,
+    "order": 2,
+    "scrap": 22,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SniperMovingChargeBonus",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "SniperMovingChargeBonus",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "SniperMovingChargeBonus",
+        "value": 20.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_charge_aperture",
+    "guid": "441f177bd50463d44b4d2f5673047ced",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/64_sn_charge_aperture.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 3,
+    "order": 1,
+    "scrap": 30,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ChargedProjectileSizePercent",
+        "value": 15.0
+      },
+      {
+        "level": 2,
+        "effect": "ChargedProjectileSizePercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "ChargedProjectileSizePercent",
+        "value": 15.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_anchor_optics",
+    "guid": "658baacbd60159c4081782805626c699",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/65_sn_anchor_optics.asset",
+    "max": 3,
+    "rarity": "Rare",
+    "branch": "Lancer",
+    "row": 3,
+    "order": 2,
+    "scrap": 32,
+    "core": 1,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "ChargeSightBonusPercent",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "ChargeSightBonusPercent",
+        "value": 10.0
+      },
+      {
+        "level": 3,
+        "effect": "ChargeSightBonusPercent",
+        "value": 15.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "sn_reserve_capacitor",
+    "guid": "d34ffa8c0e03ea24f84902846799efb9",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Sniper/66_sn_reserve_capacitor.asset",
+    "max": 3,
+    "rarity": "Special",
+    "branch": "Lancer",
+    "row": 4,
+    "order": 2,
+    "scrap": 54,
+    "core": 2,
+    "analysis": 0,
+    "effects": [
+      {
+        "level": 1,
+        "effect": "SniperReserveCapacitor",
+        "value": 10.0
+      },
+      {
+        "level": 2,
+        "effect": "SniperReserveCapacitor",
+        "value": 5.0
+      },
+      {
+        "level": 3,
+        "effect": "SniperReserveCapacitor",
+        "value": 10.0
+      }
+    ],
+    "group": "Active board",
+    "prerequisites": [],
+    "catalog_bound": true
+  },
+  {
+    "id": "pixel_curse",
+    "guid": "2acdf8b0594e4b7b9ebaae09a8860b6a",
+    "path": "Assets/02_Scripts/Config/TraitDefinition/Story/45_pixel_curse.asset",
+    "max": 1,
+    "rarity": "Curse",
+    "branch": "Shared",
+    "row": 0,
+    "order": 0,
+    "scrap": 0,
+    "core": 0,
+    "analysis": 0,
+    "effects": [],
+    "group": "Story status",
+    "prerequisites": [],
+    "catalog_bound": true
+  }
+]

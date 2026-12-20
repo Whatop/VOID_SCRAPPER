@@ -26,7 +26,26 @@ public class BuildStatusSlotButtonUI : MonoBehaviour, ISelectHandler
     [SerializeField] private Color unownedIconColor = new Color(0.35f, 0.35f, 0.35f, 0.7f);
     [SerializeField] private Color unownedOverlayColor = new Color(0f, 0f, 0f, 0.5f);
 
+    [Header("Authored Equipment Frames")]
+    [SerializeField] private Image stateFrameImage;
+    [SerializeField] private Image equippedMarkerImage;
+    [SerializeField] private Image lockedMarkerImage;
+    [SerializeField] private Sprite idleFrame, selectedFrame, equippedFrame, lockedFrame;
+    private bool frameSelected, frameEquipped, frameLocked;
     private Action clicked;
+    public void SetEquipped(bool equipped) { frameEquipped = equipped; RefreshFrame(); }
+    public void SetLocked(bool locked) { frameLocked = locked; RefreshFrame(); }
+    private void RefreshFrame()
+    {
+        if (stateFrameImage == null || idleFrame == null) return;
+        stateFrameImage.sprite = lockedMarkerImage != null
+            ? (frameSelected ? selectedFrame : idleFrame)
+            : frameLocked ? lockedFrame : frameSelected ? selectedFrame : frameEquipped ? equippedFrame : idleFrame;
+        stateFrameImage.color = Color.white;
+        if (lockedMarkerImage != null) lockedMarkerImage.enabled = frameLocked;
+        if (equippedMarkerImage != null) equippedMarkerImage.enabled = frameEquipped && !frameLocked && (lockedMarkerImage != null || frameSelected);
+    }
+
     public Button Button => button;
 
     public void SetKindLabel(string label)
@@ -111,14 +130,16 @@ public class BuildStatusSlotButtonUI : MonoBehaviour, ISelectHandler
 
     public void SetSelected(bool selected)
     {
+        frameSelected = selected; RefreshFrame();
         if (selectedRoot != null)
         {
-            selectedRoot.SetActive(selected);
+            selectedRoot.SetActive(selected && stateFrameImage == null);
         }
     }
 
     public void SetOwned(bool owned)
     {
+        frameEquipped = false; frameLocked = !owned; RefreshFrame();
         if (ownedRoot != null)
         {
             ownedRoot.SetActive(owned);

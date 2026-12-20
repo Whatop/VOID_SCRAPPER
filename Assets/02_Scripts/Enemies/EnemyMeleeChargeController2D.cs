@@ -95,6 +95,7 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
     private float dashSpeed;
     private bool directionLocked;
     private bool damagedTargetThisDash;
+    private Vector2 previousDashTargetOffset;
 
     private Vector3 pulseBaseLocalPosition;
     private Quaternion pulseBaseLocalRotation = Quaternion.identity;
@@ -103,6 +104,8 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
     public bool IsBusy => state != ChargeState.Ready;
     public bool IsCharging => state == ChargeState.Charging;
     public bool IsDashing => state == ChargeState.Dashing;
+    public bool IsCommitted => (state == ChargeState.Charging && directionLocked) ||
+                               state == ChargeState.Dashing || state == ChargeState.Recovering;
     public bool LocksFacing => state == ChargeState.Charging || state == ChargeState.Dashing;
 
     private void Reset()
@@ -142,7 +145,9 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
 
         target = playerTarget;
 
-        if (target == null)
+        PlayerHealth targetHealth = target != null ? target.GetComponentInParent<PlayerHealth>() : null;
+        if (target == null || !target.gameObject.activeInHierarchy ||
+            (targetHealth != null && targetHealth.IsDead))
         {
             CancelAttack();
             return true;
@@ -201,6 +206,7 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
         directionLocked = false;
         damagedTargetThisDash = false;
         target = null;
+        previousDashTargetOffset = Vector2.zero;
 
         HideWarningVisuals();
         enemyAI?.CommandStopMoving();
@@ -268,6 +274,7 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
         stateTimer = Mathf.Max(0.05f, dashDuration);
         dashSpeed = Mathf.Max(0.1f, dashDistance) / Mathf.Max(0.05f, dashDuration);
         damagedTargetThisDash = false;
+        previousDashTargetOffset = (Vector2)target.position - (Vector2)transform.position;
 
         SetPathVisible(false);
         SetPulseVisible(false);
@@ -279,6 +286,8 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
 
     private void UpdateDashing(float deltaTime)
     {
+        // Check the movement already travelled, including a target crossing between samples.
+        TryDamageTarget();
         float stepDistance = dashSpeed * Mathf.Max(0f, deltaTime);
 
         if (WillHitObstacle(stepDistance))
@@ -289,8 +298,6 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
 
         enemyAI?.CommandSetVelocity(lockedDirection * dashSpeed, false);
         enemyAI?.CommandSetFacingDirection(lockedDirection);
-
-        TryDamageTarget();
 
         stateTimer -= Mathf.Max(0f, deltaTime);
 
@@ -389,9 +396,15 @@ public class EnemyMeleeChargeController2D : MonoBehaviour
         }
 
         float hitDistance = Mathf.Max(0.05f, dashHitRadius);
-
-        if (((Vector2)target.position - (Vector2)transform.position).sqrMagnitude >
-            hitDistance * hitDistance)
+        Vector2 offset = (Vector2)target.position - (Vector2)transform.position;
+        Vector2 relativeStep = offset - previousDashTargetOffset;
+        float closestTime = relativeStep.sqrMagnitude > 0.000001f
+            ? Mathf.Clamp01(-Vector2.Dot(previousDashTargetOffset, relativeStep) / relativeStep.sqrMagnitude)
+            : 0f;
+        Vector2 closestOffset = previousDashTargetOffset + relativeStep * closestTime;
+        previousDashTargetOffset = offset;
+        // Retain the authored center-distance radius; do not enlarge it by collider extents.
+        if (closestOffset.sqrMagnitude > hitDistance * hitDistance)
         {
             return;
         }

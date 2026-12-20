@@ -197,6 +197,11 @@ public class FieldNpcObjective : MonoBehaviour, IInteractable,
 
             if (state == FieldNpcState.WaitingForRescue)
             {
+                if (useBaseRescueFlow)
+                {
+                    var owner = GetComponentInParent<FieldBaseController>();
+                    if (owner != null) return owner.PrisonStatusText;
+                }
                 return useBaseRescueFlow ? baseRescueBlockedText : rescueText;
             }
 
@@ -288,7 +293,7 @@ public class FieldNpcObjective : MonoBehaviour, IInteractable,
         {
             if (useBaseRescueFlow)
             {
-                ShowWarning(baseRescueBlockedText);
+                ShowWarning(InteractionText);
                 AudioManager.Play(SoundEventIds.ActionDenied);
                 return;
             }

@@ -171,6 +171,7 @@ public class ReinforcementPickup : MonoBehaviour, IInteractable
 
     private void OnEnable()
     {
+        CursePresentation.Changed += RefreshCurseAppearance;
         ResolveInputActions();
         BindDismantleInput();
         ForceHoldDismantleSetting();
@@ -184,6 +185,7 @@ public class ReinforcementPickup : MonoBehaviour, IInteractable
 
     private void OnDisable()
     {
+        CursePresentation.Changed -= RefreshCurseAppearance;
         dismantleAction = null;
         RaiseDismantleProgress(0f, false);
         PresentationChanged?.Invoke(this);
@@ -499,11 +501,16 @@ public class ReinforcementPickup : MonoBehaviour, IInteractable
         return interactor.GetComponentInChildren<PlayerReinforcementController>(true);
     }
 
+    private void RefreshCurseAppearance() => ApplyVisual();
+
     private void ApplyVisual()
     {
         Sprite sprite = reinforcementDefinition != null && reinforcementDefinition.Icon != null
             ? reinforcementDefinition.Icon
             : fallbackSprite;
+
+        if (reinforcementDefinition != null && reinforcementDefinition.EquipmentId == "rf_shield_cell")
+            sprite = CursePresentation.Resolve(sprite);
 
         if (iconRenderer != null)
         {

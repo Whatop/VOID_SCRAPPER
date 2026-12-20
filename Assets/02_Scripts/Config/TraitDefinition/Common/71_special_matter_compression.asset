@@ -13,13 +13,15 @@ MonoBehaviour:
   m_Name: 71_special_matter_compression
   m_EditorClassIdentifier: 
   traitId: special_matter_compression
-  displayName: "물질 압축 모듈"
-  description: "물질 압축로 분석으로 개발한 특수 장비. 적재량과 수확량을 높이고 더 멀리 있는 자원을 회수합니다."
+  displayName: "\uBB3C\uC9C8 \uC555\uCD95 \uBAA8\uB4C8"
+  description: "\uBB3C\uC9C8 \uC555\uCD95\uB85C \uBD84\uC11D\uC73C\uB85C \uAC1C\uBC1C\uD55C
+    \uD2B9\uC218 \uC7A5\uBE44. \uC801\uC7AC\uB7C9\uACFC \uC218\uD655\uB7C9\uC744
+    \uB192\uC774\uACE0 \uB354 \uBA40\uB9AC \uC788\uB294 \uC790\uC6D0\uC744 \uD68C\uC218\uD569\uB2C8\uB2E4."
   localizationCatalog: {fileID: 11400000, guid: 72f3724e1a6c4694831c6dc6fdb2fcf8, type: 2}
   displayNameKey: equipment.special_matter_compression.name
   descriptionKey: equipment.special_matter_compression.description
   requiredStoryPartAnalysis: 2
-  icon: {fileID: 21300000, guid: 3af841ac026668dbe7ef29b0cff283ed, type: 3}
+  icon: {fileID: 21300000, guid: dc3a008508e9cff45a62499d980e7b65, type: 3}
   rarity: 2
   category: 0
   weaponTreeType: 2

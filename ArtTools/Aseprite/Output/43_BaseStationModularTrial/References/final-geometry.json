@@ -1,0 +1,1261 @@
+{
+  "status": "Saved developer preview geometry; consult REPORT.txt for validation limits. Not production authoring approval.",
+  "units": "World offsets from unchanged prefab root; +Y north",
+  "layouts": [
+    {
+      "id": "station",
+      "title": "CIVILIAN SERVICE HUB",
+      "rootScale": 0.7,
+      "envelope": [
+        -6.5,
+        -4.5,
+        6.5,
+        5.5
+      ],
+      "modules": [
+        {
+          "id": "S",
+          "kind": "hull",
+          "center": [
+            0,
+            0.5
+          ],
+          "canvasWorld": [
+            3,
+            3
+          ],
+          "source": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.png",
+          "anchor": "center"
+        },
+        {
+          "id": "F",
+          "kind": "service",
+          "center": [
+            0,
+            -2
+          ],
+          "canvasWorld": [
+            3,
+            2
+          ],
+          "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_front_service_floor.png",
+          "anchor": "center"
+        },
+        {
+          "id": "PA",
+          "kind": "power",
+          "center": [
+            -5.75,
+            3.75
+          ],
+          "canvasWorld": [
+            1.344,
+            1.344
+          ],
+          "source": "Assets/Space Kit/Walls/Muchin.png",
+          "anchor": "center"
+        },
+        {
+          "id": "PB",
+          "kind": "power",
+          "center": [
+            5.75,
+            3.75
+          ],
+          "canvasWorld": [
+            1.344,
+            1.344
+          ],
+          "source": "Assets/Space Kit/Walls/Muchin.png",
+          "anchor": "center"
+        },
+        {
+          "id": "A0",
+          "kind": "turret",
+          "center": [
+            -5.25,
+            0
+          ],
+          "canvasWorld": [
+            0.68,
+            0.68
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "existing regional count/order",
+          "group": "A"
+        },
+        {
+          "id": "A1",
+          "kind": "turret",
+          "center": [
+            -5.25,
+            2
+          ],
+          "canvasWorld": [
+            0.68,
+            0.68
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "existing regional count/order",
+          "group": "A"
+        },
+        {
+          "id": "A2",
+          "kind": "turret",
+          "center": [
+            -3.75,
+            4
+          ],
+          "canvasWorld": [
+            0.68,
+            0.68
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "existing regional count/order",
+          "group": "A"
+        },
+        {
+          "id": "B0",
+          "kind": "turret",
+          "center": [
+            5.25,
+            0
+          ],
+          "canvasWorld": [
+            0.68,
+            0.68
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "existing regional count/order",
+          "group": "B"
+        },
+        {
+          "id": "B1",
+          "kind": "turret",
+          "center": [
+            5.25,
+            2
+          ],
+          "canvasWorld": [
+            0.68,
+            0.68
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "existing regional count/order",
+          "group": "B"
+        },
+        {
+          "id": "B2",
+          "kind": "turret",
+          "center": [
+            3.75,
+            4
+          ],
+          "canvasWorld": [
+            0.68,
+            0.68
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "existing regional count/order",
+          "group": "B"
+        }
+      ],
+      "decks": [
+        {
+          "id": "central",
+          "polygon": [
+            [
+              -2,
+              -3.25
+            ],
+            [
+              2,
+              -3.25
+            ],
+            [
+              2.75,
+              -2.5
+            ],
+            [
+              2.75,
+              1.5
+            ],
+            [
+              1.75,
+              2.5
+            ],
+            [
+              -1.75,
+              2.5
+            ],
+            [
+              -2.75,
+              1.5
+            ],
+            [
+              -2.75,
+              -2.5
+            ]
+          ]
+        },
+        {
+          "id": "west",
+          "polygon": [
+            [
+              -6.5,
+              -0.75
+            ],
+            [
+              -4.5,
+              -0.75
+            ],
+            [
+              -4.5,
+              2.75
+            ],
+            [
+              -3,
+              3.5
+            ],
+            [
+              -3,
+              4.75
+            ],
+            [
+              -6.5,
+              4.75
+            ]
+          ]
+        },
+        {
+          "id": "east",
+          "polygon": [
+            [
+              6.5,
+              -0.75
+            ],
+            [
+              4.5,
+              -0.75
+            ],
+            [
+              4.5,
+              2.75
+            ],
+            [
+              3,
+              3.5
+            ],
+            [
+              3,
+              4.75
+            ],
+            [
+              6.5,
+              4.75
+            ]
+          ]
+        }
+      ],
+      "walls": [
+        [
+          -6.5,
+          4.875,
+          -4.75,
+          5.25
+        ],
+        [
+          4.75,
+          4.875,
+          6.5,
+          5.25
+        ],
+        [
+          -6.5,
+          1,
+          -6.125,
+          2.25
+        ],
+        [
+          6.125,
+          1,
+          6.5,
+          2.25
+        ]
+      ],
+      "gates": [
+        {
+          "id": "SG1",
+          "a": [
+            -6.5,
+            2.5
+          ],
+          "b": [
+            -6.5,
+            3.5
+          ],
+          "group": "existing shop barrier; ownership review"
+        },
+        {
+          "id": "SG2",
+          "a": [
+            6.5,
+            2.5
+          ],
+          "b": [
+            6.5,
+            3.5
+          ],
+          "group": "existing shop barrier; ownership review"
+        },
+        {
+          "id": "SG3",
+          "a": [
+            -4.5,
+            4.75
+          ],
+          "b": [
+            -3,
+            4.75
+          ],
+          "group": "existing shop barrier; ownership review"
+        },
+        {
+          "id": "SG4",
+          "a": [
+            3,
+            4.75
+          ],
+          "b": [
+            4.5,
+            4.75
+          ],
+          "group": "existing shop barrier; ownership review"
+        }
+      ],
+      "paths": [
+        {
+          "id": "APPROACH / DEPART",
+          "color": "#64CDD9",
+          "points": [
+            [
+              -3.5,
+              -4.25
+            ],
+            [
+              -2,
+              -3.5
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        },
+        {
+          "id": "DEPART",
+          "color": "#64CDD9",
+          "points": [
+            [
+              0,
+              -2
+            ],
+            [
+              2,
+              -3.5
+            ],
+            [
+              3.5,
+              -4.25
+            ]
+          ]
+        }
+      ],
+      "openings": [
+        {
+          "id": "Front",
+          "rect": [
+            -2,
+            -4.5,
+            2,
+            -3.25
+          ],
+          "width": 4
+        },
+        {
+          "id": "West bypass",
+          "rect": [
+            -4.5,
+            -3.5,
+            -2.75,
+            1.5
+          ],
+          "width": 1.75
+        },
+        {
+          "id": "East bypass",
+          "rect": [
+            2.75,
+            -3.5,
+            4.5,
+            1.5
+          ],
+          "width": 1.75
+        }
+      ],
+      "portalArrival": [
+        0,
+        -2
+      ],
+      "serviceSize": [
+        3,
+        2
+      ],
+      "mapReservation": [
+        28,
+        28
+      ],
+      "notes": [
+        "Two power groups, six candidate turret slots. Runtime still selects 4/5/6/6; this is one shared composition.",
+        "Service remains a 3x2 player-center rectangle. No direction, parking angle or new collision threshold.",
+        "Four existing station barriers shown outboard as proposals; state ownership and collision migration need review."
+      ]
+    },
+    {
+      "id": "base",
+      "title": "SALVAGE REDOUBT",
+      "rootScale": 2,
+      "envelope": [
+        -8,
+        -6.5,
+        8,
+        6.5
+      ],
+      "modules": [
+        {
+          "id": "SEC",
+          "kind": "security",
+          "center": [
+            0,
+            -3
+          ],
+          "canvasWorld": [
+            2,
+            2
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_active.png",
+          "anchor": "center"
+        },
+        {
+          "id": "CMD",
+          "kind": "command",
+          "center": [
+            -0.5,
+            4.25
+          ],
+          "canvasWorld": [
+            2.56,
+            2.56
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_normal.png",
+          "anchor": "center"
+        },
+        {
+          "id": "STO",
+          "kind": "storage",
+          "center": [
+            -3.5,
+            2.5
+          ],
+          "canvasWorld": [
+            2.5,
+            2.5
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_normal.png",
+          "anchor": "center"
+        },
+        {
+          "id": "PRI",
+          "kind": "prison",
+          "center": [
+            3.5,
+            3
+          ],
+          "canvasWorld": [
+            3.072,
+            3.072
+          ],
+          "source": "Assets/Space Kit/Walls/DIx2.png",
+          "anchor": "center"
+        },
+        {
+          "id": "POR",
+          "kind": "portal",
+          "center": [
+            3.5,
+            0
+          ],
+          "canvasWorld": [
+            1,
+            1
+          ],
+          "source": "Assets/Space Kit/UI/portal.png",
+          "anchor": "center"
+        },
+        {
+          "id": "DEP",
+          "kind": "deposit",
+          "center": [
+            -3.5,
+            -0.5
+          ],
+          "canvasWorld": [
+            3,
+            1.5
+          ],
+          "source": null,
+          "anchor": "center"
+        },
+        {
+          "id": "NPC",
+          "kind": "npc",
+          "center": [
+            3.5,
+            1.5
+          ],
+          "canvasWorld": [
+            0.5,
+            0.5
+          ],
+          "source": null,
+          "anchor": "center"
+        },
+        {
+          "id": "TW",
+          "kind": "turret",
+          "center": [
+            -6.5,
+            3.75
+          ],
+          "canvasWorld": [
+            1.36,
+            1.36
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "A+B"
+        },
+        {
+          "id": "TE",
+          "kind": "turret",
+          "center": [
+            6.5,
+            3.75
+          ],
+          "canvasWorld": [
+            1.36,
+            1.36
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "A+B"
+        },
+        {
+          "id": "TSW",
+          "kind": "turret",
+          "center": [
+            -5.75,
+            -4.5
+          ],
+          "canvasWorld": [
+            1.36,
+            1.36
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "A+B"
+        },
+        {
+          "id": "TSE",
+          "kind": "turret",
+          "center": [
+            5.75,
+            -4.5
+          ],
+          "canvasWorld": [
+            1.36,
+            1.36
+          ],
+          "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_active.png",
+          "anchor": "center",
+          "presence": "B only"
+        }
+      ],
+      "decks": [
+        {
+          "id": "security",
+          "polygon": [
+            [
+              -1.75,
+              -4.75
+            ],
+            [
+              1.75,
+              -4.75
+            ],
+            [
+              1.75,
+              -2
+            ],
+            [
+              1,
+              -1.5
+            ],
+            [
+              -1,
+              -1.5
+            ],
+            [
+              -1.75,
+              -2
+            ]
+          ]
+        },
+        {
+          "id": "storage",
+          "polygon": [
+            [
+              -5.5,
+              -1.5
+            ],
+            [
+              -1.75,
+              -1.5
+            ],
+            [
+              -1.75,
+              3.75
+            ],
+            [
+              -2.5,
+              4.25
+            ],
+            [
+              -5.5,
+              4.25
+            ]
+          ]
+        },
+        {
+          "id": "command",
+          "polygon": [
+            [
+              -2,
+              3
+            ],
+            [
+              -1.5,
+              5.75
+            ],
+            [
+              0.5,
+              5.75
+            ],
+            [
+              1.25,
+              4.75
+            ],
+            [
+              1.25,
+              3
+            ]
+          ]
+        },
+        {
+          "id": "rescue",
+          "polygon": [
+            [
+              1.75,
+              -1
+            ],
+            [
+              5.5,
+              -1
+            ],
+            [
+              5.5,
+              4.5
+            ],
+            [
+              4.75,
+              5.25
+            ],
+            [
+              2,
+              5.25
+            ],
+            [
+              1.75,
+              4.5
+            ]
+          ]
+        },
+        {
+          "id": "west_bastion",
+          "polygon": [
+            [
+              -7.75,
+              2.5
+            ],
+            [
+              -5.5,
+              2.5
+            ],
+            [
+              -5.5,
+              5.25
+            ],
+            [
+              -7.25,
+              5.25
+            ],
+            [
+              -7.75,
+              4.75
+            ]
+          ]
+        },
+        {
+          "id": "east_bastion",
+          "polygon": [
+            [
+              5.5,
+              2.5
+            ],
+            [
+              7.75,
+              2.5
+            ],
+            [
+              7.75,
+              5.25
+            ],
+            [
+              5.5,
+              5.25
+            ]
+          ]
+        },
+        {
+          "id": "sw_bastion",
+          "polygon": [
+            [
+              -7,
+              -5.75
+            ],
+            [
+              -4.75,
+              -5.75
+            ],
+            [
+              -4.75,
+              -3.5
+            ],
+            [
+              -7,
+              -3.5
+            ]
+          ]
+        },
+        {
+          "id": "se_bastion",
+          "polygon": [
+            [
+              4.75,
+              -5.75
+            ],
+            [
+              7,
+              -5.75
+            ],
+            [
+              7,
+              -3.5
+            ],
+            [
+              4.75,
+              -3.5
+            ]
+          ]
+        }
+      ],
+      "walls": [
+        [
+          -8,
+          -6.25,
+          -6.75,
+          -5.75
+        ],
+        [
+          -5,
+          -6.25,
+          -1.75,
+          -5.75
+        ],
+        [
+          1.75,
+          -6.25,
+          5,
+          -5.75
+        ],
+        [
+          6.75,
+          -6.25,
+          8,
+          -5.75
+        ],
+        [
+          -8,
+          -5.75,
+          -7.5,
+          -3.75
+        ],
+        [
+          -8,
+          -1.25,
+          -7.5,
+          1
+        ],
+        [
+          -8,
+          2.5,
+          -7.5,
+          5.25
+        ],
+        [
+          7.5,
+          -5.75,
+          8,
+          -3.75
+        ],
+        [
+          7.5,
+          -1.25,
+          8,
+          1
+        ],
+        [
+          7.5,
+          2.5,
+          8,
+          6.25
+        ],
+        [
+          -8,
+          5.25,
+          -5.5,
+          5.75
+        ],
+        [
+          -5.5,
+          5.25,
+          -5,
+          6.25
+        ],
+        [
+          -5.5,
+          5.75,
+          -4.5,
+          6.25
+        ],
+        [
+          -3,
+          5.75,
+          1.5,
+          6.25
+        ],
+        [
+          3,
+          5.75,
+          8,
+          6.25
+        ]
+      ],
+      "gates": [
+        {
+          "id": "ST0",
+          "a": [
+            -5,
+            1
+          ],
+          "b": [
+            -2,
+            1
+          ],
+          "group": "storage (4)"
+        },
+        {
+          "id": "ST1",
+          "a": [
+            -2,
+            1
+          ],
+          "b": [
+            -2,
+            4
+          ],
+          "group": "storage (4)"
+        },
+        {
+          "id": "ST2",
+          "a": [
+            -2,
+            4
+          ],
+          "b": [
+            -5,
+            4
+          ],
+          "group": "storage (4)"
+        },
+        {
+          "id": "ST3",
+          "a": [
+            -5,
+            4
+          ],
+          "b": [
+            -5,
+            1
+          ],
+          "group": "storage (4)"
+        },
+        {
+          "id": "PT0",
+          "a": [
+            2.75,
+            -0.75
+          ],
+          "b": [
+            4.25,
+            -0.75
+          ],
+          "group": "portal corner (4)"
+        },
+        {
+          "id": "PT1",
+          "a": [
+            4.25,
+            -0.75
+          ],
+          "b": [
+            4.25,
+            0.75
+          ],
+          "group": "portal corner (4)"
+        },
+        {
+          "id": "PT2",
+          "a": [
+            4.25,
+            0.75
+          ],
+          "b": [
+            2.75,
+            0.75
+          ],
+          "group": "portal corner (4)"
+        },
+        {
+          "id": "PT3",
+          "a": [
+            2.75,
+            0.75
+          ],
+          "b": [
+            2.75,
+            -0.75
+          ],
+          "group": "portal corner (4)"
+        },
+        {
+          "id": "PER0",
+          "a": [
+            -8,
+            1
+          ],
+          "b": [
+            -8,
+            2.5
+          ],
+          "group": "perimeter (6)"
+        },
+        {
+          "id": "PER1",
+          "a": [
+            8,
+            1
+          ],
+          "b": [
+            8,
+            2.5
+          ],
+          "group": "perimeter (6)"
+        },
+        {
+          "id": "PER2",
+          "a": [
+            -4.5,
+            6
+          ],
+          "b": [
+            -3,
+            6
+          ],
+          "group": "perimeter (6)"
+        },
+        {
+          "id": "PER3",
+          "a": [
+            1.5,
+            6
+          ],
+          "b": [
+            3,
+            6
+          ],
+          "group": "perimeter (6)"
+        },
+        {
+          "id": "PER4",
+          "a": [
+            -6.75,
+            -6
+          ],
+          "b": [
+            -5,
+            -6
+          ],
+          "group": "perimeter (6)"
+        },
+        {
+          "id": "PER5",
+          "a": [
+            5,
+            -6
+          ],
+          "b": [
+            6.75,
+            -6
+          ],
+          "group": "perimeter (6)"
+        }
+      ],
+      "paths": [
+        {
+          "id": "CargoRoute_Left",
+          "color": "#E3B260",
+          "points": [
+            [
+              -9,
+              -2.5
+            ],
+            [
+              -7.5,
+              -2.5
+            ],
+            [
+              -5.5,
+              -2.5
+            ],
+            [
+              -3.5,
+              -0.5
+            ]
+          ]
+        },
+        {
+          "id": "CargoRouteRight",
+          "color": "#9FCBC8",
+          "points": [
+            [
+              9,
+              -2.5
+            ],
+            [
+              7.5,
+              -2.5
+            ],
+            [
+              4.75,
+              -1.375
+            ],
+            [
+              -3.5,
+              -0.5
+            ]
+          ]
+        },
+        {
+          "id": "ENTRY / DEPART",
+          "color": "#64CDD9",
+          "points": [
+            [
+              0,
+              -7
+            ],
+            [
+              0,
+              -5.25
+            ],
+            [
+              0,
+              -4.25
+            ]
+          ]
+        },
+        {
+          "id": "OPTIONAL STORAGE",
+          "color": "#E3B260",
+          "points": [
+            [
+              -1.25,
+              -2
+            ],
+            [
+              -2.25,
+              0
+            ],
+            [
+              -3.5,
+              1.5
+            ]
+          ]
+        },
+        {
+          "id": "OPTIONAL RESCUE",
+          "color": "#64CDD9",
+          "points": [
+            [
+              1.25,
+              -2
+            ],
+            [
+              1.5,
+              1.5
+            ],
+            [
+              3.5,
+              1.5
+            ]
+          ]
+        }
+      ],
+      "openings": [
+        {
+          "id": "South always open",
+          "rect": [
+            -1.75,
+            -6.5,
+            1.75,
+            -5.5
+          ],
+          "width": 3.5
+        },
+        {
+          "id": "Cargo west always open",
+          "rect": [
+            -8.25,
+            -3.75,
+            -7.25,
+            -1.25
+          ],
+          "width": 2.5
+        },
+        {
+          "id": "Cargo east always open",
+          "rect": [
+            7.25,
+            -3.75,
+            8.25,
+            -1.25
+          ],
+          "width": 2.5
+        }
+      ],
+      "guards": [
+        {
+          "id": "G0",
+          "role": "Basic",
+          "center": [
+            -2.25,
+            -2.25
+          ],
+          "presence": "A+B"
+        },
+        {
+          "id": "G1",
+          "role": "Shotgun",
+          "center": [
+            -4.75,
+            1
+          ],
+          "presence": "A+B"
+        },
+        {
+          "id": "G2",
+          "role": "Basic",
+          "center": [
+            1.25,
+            2
+          ],
+          "presence": "A+B"
+        },
+        {
+          "id": "G3",
+          "role": "Shotgun",
+          "center": [
+            5,
+            1.75
+          ],
+          "presence": "A only"
+        }
+      ],
+      "mapReservation": [
+        28,
+        28
+      ],
+      "baseBoundsCurrentSize": [
+        21.46333,
+        21.465023
+      ],
+      "baseBoundsInset": 0.75,
+      "notes": [
+        "A: 2 Basic + 2 Shotgun guards, 3 turrets. B: 2 Basic + 1 Shotgun guards, 4 turrets.",
+        "Guard dots are anchors, not invented territory or range boundaries. Preserve existing controller radii/behavior.",
+        "Security, storage and portal gates remain separate state owners. No prison gate.",
+        "Two existing four-waypoint cargo routes return in reverse; shared apron needs congestion validation."
+      ]
+    }
+  ],
+  "deviations": [
+    {
+      "object": "NPC portal interaction target",
+      "worldOffset": [
+        3.5,
+        0.75
+      ],
+      "reason": "Concept did not specify this existing preparation target."
+    },
+    {
+      "object": "Gate legacy corner geometry",
+      "change": "Disable old corner sprite and extra collider in copies; retain segment owner with its own box."
+    }
+  ]
+}

@@ -27,6 +27,7 @@ public sealed partial class FrigateTriadBossController
     private readonly Quaternion[] defenseFlashRotations = new Quaternion[6];
     private DefenseBarrageZone defenseZone;
     private MeteorObstacle[] defenseMeteors;
+    private ExpeditionOperationController defenseOperationPresentation;
     private bool defenseArmorBroken;
     private int defenseArmorBreakCount, defenseCycle, defenseShots;
     private DefenseStage defenseStage;
@@ -260,6 +261,8 @@ public sealed partial class FrigateTriadBossController
     {
         if (!useDefenseOverseerSequence || corridorController == null) return;
         ActiveDefenseEncounter = this;
+        defenseOperationPresentation = FindFirstObjectByType<ExpeditionOperationController>(FindObjectsInactive.Include);
+        defenseOperationPresentation?.RefreshRunOperationLabel();
         if (defenseMeteors != null) return;
         // Once at intro handoff, including the whole scrolling corridor footprint.
         defenseMeteors = FindObjectsByType<MeteorObstacle>(FindObjectsSortMode.None);
@@ -270,6 +273,8 @@ public sealed partial class FrigateTriadBossController
     private void EndDefenseArenaIsolation()
     {
         if (ActiveDefenseEncounter == this) ActiveDefenseEncounter = null;
+        if (defenseOperationPresentation != null) defenseOperationPresentation.RefreshRunOperationLabel();
+        defenseOperationPresentation = null;
         if (defenseMeteors == null) return;
         for (int i = 0; i < defenseMeteors.Length; i++) if (defenseMeteors[i] != null) defenseMeteors[i].ResumeAfterSectorEncounter();
         defenseMeteors = null;

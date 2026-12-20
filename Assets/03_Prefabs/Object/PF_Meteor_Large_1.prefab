@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5315246725813711978}
   - component: {fileID: 3525678277131728043}
   - component: {fileID: 1477889315928163149}
+  - component: {fileID: 7566759699502835651}
   m_Layer: 16
   m_Name: VisualRoot
   m_TagString: Untagged
@@ -117,6 +118,22 @@ MonoBehaviour:
   scalePulseDuration: 2
   useUnscaledTime: 0
   restoreBaseTransformOnDisable: 1
+--- !u!114 &7566759699502835651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2692781704961302198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 3525678277131728043}
+  image: {fileID: 0}
+  pixelSprite: {fileID: 21300000, guid: 81892c231af26974aa5ab8d741df689e, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 81efaea299c0f2540acbb0cb3dba55b5, type: 3}
 --- !u!1 &4718127354909370205
 GameObject:
   m_ObjectHideFlags: 0
@@ -169,6 +186,9 @@ MonoBehaviour:
   markerSprite: {fileID: 21300000, guid: 1b5de39e59c50464caca39d74a2ea02e, type: 3}
   markerColor: {r: 1, g: 1, b: 1, a: 1}
   markerScale: 1
+  showOnMap: 1
+  mapMarkerLifetime: 6
+  mapDiscovered: 0
   enemyAI: {fileID: 0}
   allowShotgunTaunt: 1
   alertOnMachineGunScan: 0

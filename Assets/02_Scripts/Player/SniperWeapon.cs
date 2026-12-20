@@ -693,7 +693,7 @@ public partial class SniperWeapon : PlayerWeaponBase
         float width = Mathf.Lerp(chargeLineMinWidth, chargeLineMaxWidth, normalized) * readyPulse;
 
         chargeAimLine.positionCount = 2;
-        chargeAimLine.SetPosition(0, origin.position);
+        chargeAimLine.SetPosition(0, GetMuzzleVisualPoint(origin).position);
         chargeAimLine.SetPosition(1, origin.position + (Vector3)(direction * Mathf.Max(0.1f, range)));
         chargeAimLine.startWidth = width;
         chargeAimLine.endWidth = width * 0.45f;

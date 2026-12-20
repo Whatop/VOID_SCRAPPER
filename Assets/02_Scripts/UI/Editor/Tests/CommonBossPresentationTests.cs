@@ -108,6 +108,16 @@ public sealed class CommonBossPresentationTests
         var routine=(IEnumerator)Call(bar,"RegionRevealRoutine");Assert.That(routine.MoveNext(),Is.True);
         Assert.That(text.text,Is.EqualTo("180 / 180"));Assert.That(rect.localScale,Is.EqualTo(Vector3.one));
     }
+    [Test] public void PhaseHeaderClearsCeilingAndDoesNotLeakIntoOtherRegionLayouts()
+    {
+        var bar=Bar(out var rect,out _);bar.SetRegionPresentation(true,true);
+        Assert.That(rect.anchoredPosition,Is.EqualTo(new Vector2(0,-16)));
+        bar.SetRegionPresentation(false);
+        Assert.That(rect.anchoredPosition,Is.EqualTo(new Vector2(0,17)));
+        Assert.That(bar.IsVisible,Is.False);
+        bar.SetRegionPresentation(true);
+        Assert.That(rect.anchoredPosition,Is.EqualTo(new Vector2(0,-26)),"other encounters retain their existing header");
+    }
     [TestCase(1f,8f)] [TestCase(1.2f,6.6667f)]
     public void NativePlayerSquareMeetsSixPixelThresholdAtValidatedCombatProfiles(float multiplier,float pixels)
     {

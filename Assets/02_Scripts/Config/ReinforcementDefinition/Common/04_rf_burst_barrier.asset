@@ -12,10 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 04_rf_burst_barrier
   m_EditorClassIdentifier: 
-  equipmentId: "rf_burst_barrier"
-  displayName: "\uc21c\uac04 \ubc29\ubcbd"
-  description: "\uc9e7\uc740 \uc2dc\uac04 \ubb34\uc801 \uc0c1\ud0dc\uac00 \ub41c\ub2e4. \ud0c4\ub9c9\uc744 \ud1b5\uacfc\ud558\uac70\ub098 \ubcf4\uc2a4 \ud328\ud134\uc744 \ub118\uae38 \ub54c \uc0ac\uc6a9\ud55c\ub2e4."
-  icon: {fileID: 21300000, guid: f0d1a3f6293b2a540a5f1f3858b9f068, type: 3}
+  equipmentId: rf_burst_barrier
+  displayName: "\uC21C\uAC04 \uBC29\uBCBD"
+  description: "\uC9E7\uC740 \uC2DC\uAC04 \uBB34\uC801 \uC0C1\uD0DC\uAC00 \uB41C\uB2E4.
+    \uD0C4\uB9C9\uC744 \uD1B5\uACFC\uD558\uAC70\uB098 \uBCF4\uC2A4 \uD328\uD134\uC744
+    \uB118\uAE38 \uB54C \uC0AC\uC6A9\uD55C\uB2E4."
+  icon: {fileID: 21300000, guid: e974426601692aa42bea560731174603, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,8 +35,14 @@ MonoBehaviour:
     value: 4
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

@@ -1,0 +1,274 @@
+VOID SCRAPPER - RAIDER BASE / TRADING STATION ART HANDOFF
+2026-10-07 | Current local working tree | Art only
+
+SUBSEQUENT SERVICE ADDENDUM: SERVICE_FLOOR_HANDOFF.txt supersedes this initial
+report's service-area blocked status and seven-asset count. The developer supplied
+the missing dimensions; one 96x64 source/export and three new native mockups were
+added. Current total: eight assets, seventeen contextual mockups, 65536 matching
+source/export pixels. Initial evidence below is retained as the historical pass.
+
+DELIVERY STATUS
+
+Seven missing state assets are produced and reviewed as editable Aseprite sources
+plus clean transparent PNGs. The front service-area marking is not produced:
+the developer's read-only coordination reply confirmed missing final dimensions.
+The overall service/state backlog is therefore not complete or integrated.
+
+No gameplay code, scene, prefab, importer, .meta, production binding, approved
+source or existing export was modified. No commit or push was made.
+
+NEW FILES (all paths below are relative to this pack)
+
+Each name has Sources/<name>.aseprite and Exports/<name>.png:
+
+1. station_hostile_shield_intact                 128x128, center (64,64)
+   Revised copy of the approved shield-active source. All 11 original layers are
+   retained pixel-identically, including hull, emitters and Shield Field. Two
+   additive layers replace the service sign with a no-entry bar and add red lamps.
+   No shattered machinery, missing projector, closed gate or shield break is added.
+
+2. base_power_energized_overlay                   64x64, center (32,32)
+   Bolt symbol on a quiet metal plate. Reuse the original energized machinery.
+3. base_power_offline_overlay                     64x64, center (32,32)
+   Open-circuit symbol on the same plate. Reuse the original normal/intact body.
+   No destroyed-generator sprite or all-clear/victory symbol is introduced.
+
+4. base_prison_protected_overlay                 128x128, center (64,64)
+   Closed shield badge and connected side brackets.
+5. base_prison_vulnerable_overlay                128x128, center (64,64)
+   Split shield badge and withdrawn side ticks. Machine remains intact; vulnerable
+   does not mean rescued. The cyan machine core is retained as original structural
+   art. Only the added protection symbol and brackets communicate protection.
+   There is no prison-gate artwork: the actual prisonGates array is empty.
+
+6. portal_route_available                         32x32, center (16,16)
+   Connected-link symbol for a validated living, non-hostile destination.
+7. portal_route_unavailable                       32x32, center (16,16)
+   Broken-link/slash symbol; localized UI explains why the route is unavailable.
+   The same compact badges can be shown before rescue and beside a spawned portal.
+   A pre-rescue available badge means route viability, never immediate travel.
+
+All seven sources have named editable layers, full untrimmed canvases, binary
+alpha and an exact 2px construction grid. No text, key labels or localization is
+newly baked into them. The copied station source retains its original SHOP pixels
+in the preserved underlying layer; the hostile sign layer covers those pixels.
+
+No animation was produced. Sources contain one static frame and zero animation
+tags. The Aseprite single-frame container duration is not a gameplay timing
+specification. Original 200ms inspection frames are unchanged and are not loops.
+
+REUSE AUDIT
+
+Read both approved pack READMEs/manifests; opened all eight editable masters/stills
+through Aseprite and rendered every pose without saving the inputs. The runtime
+NeutralShop, RaiderPowerNode, RaiderPowerNodeActive, RaiderOutpost and RaiderStorage
+PNG pixels match their corresponding source-pack exports.
+
+- Pack 12 neutral and shield-active hulls are reusable. The hostile/shield-broken
+  pose is preserved for genuinely appropriate physical damage; it is unsuitable
+  for remote hostility with an intact shield.
+- Pack 13 normal power node supplies the intact unlit/closed pose. Active power
+  node means ENERGIZED. Damaged art is not a generic shutdown state.
+- Pack 13 storage normal/active already cover sealed/unsealed. Storage ACTIVE
+  means UNSEALED, not energized. No duplicate storage art was made.
+- Original outpost and turret poses remain unchanged; no compound redesign.
+- The bound prison is Assets/Space Kit/Walls/DIx2.png, 128x128. No matching editable
+  prison master was identified; its PNG remains the original source of record.
+  The new protection overlays are layered editable sources, not replacements.
+- Existing Assets/Space Kit/UI/portal.png is reused for the 32-screen-pixel travel
+  visual. No boss portal pack, new portal animation or regional shop content was made.
+
+SAVED SIZES / PLACEMENT CONTRACT
+
+Camera reference: native 480x270, 32 screen pixels per world unit. Existing fitted
+sprite import PPUs differ from camera PPU. Do not reset those importers to 32.
+runtime_state_map.json contains the precise per-asset import/transform data.
+
+Station: PF_ShopStructure/Visual is centered at the station root. Root scale is
+0.7; source canvas128 / imported PPU40.25157 -> 2.226 world units -> 71.232px.
+For a direct sprite swap, import the new hostile-intact PNG at the same fitted
+40.25157 PPU and retain renderer scale1. If the developer instead uses a separate
+PPU32 renderer, local scale0.795 under the root reproduces the same footprint.
+Preserve the existing float/sway behavior of the hull. Do not attach a future
+service-floor marking to that moving visual child.
+
+Power: bound security owner is Visual/Object/FIXED_MUCHINE, world offset
+(+4.590,-7.158) from base root, effective scale3, rotation+90 degrees. Its current
+64px normal sprite uses PPU100 and displays at61.44px. New PPU32 overlays placed
+as centered children at local scale0.32 match that canvas and inherit rotation.
+Its energized VisualRoot child is NOT coincident: (+6.064001,-7.139999), effective
+scale2, PPU50, 81.92px canvas, +90 degrees. Mockups preserve both positions.
+Offline mockups hide this child; the developer must wire that visibility to the
+existing state owner. Do not move or merge these anchors as part of art integration.
+
+Prison: Visual/Walls_Trigger/NPC Prison Machine, world offset(-0.758001,+6.774002),
+effective scale2.4, original128px / PPU100 -> 3.072 world units -> 98.304px.
+Each new PPU32 overlay matches with local child position0 and scale0.32.
+Keep body and overlay centered; do not add a doorway or gate collider.
+
+Portal: bound spawn is(-0.768,-0.122) relative to base root. PF_FieldBasePortal is
+instantiated unparented with scale1. Its64px / PPU64 canvas is32px on screen.
+PortalSpawnPoint (1) is a fallback destination reference, NOT the bound spawn.
+The NpcPortalInteraction anchor is(-0.76,+1.8), also distinct.
+
+Route badges: expected PPU32, net world scale0.5 ->16px canvas (2px source cells
+become1px on screen). Suggested pre-rescue sidecar is +1.875,+0.875 world units
+from the prison center. Suggested spawned-portal sidecar is +0.875,+0.5625 from
+portal center. These are presentation-only placement recommendations; no renderer
+or pre-rescue status anchor is currently bound. Developer checks prompt/actor
+overlap before binding them. Do not stretch the badge across a trigger radius.
+
+COMMON IMPORT / DRAWING REQUIREMENTS
+
+Additive runtime assets only; preserve existing PNGs, .meta/GUIDs and references.
+Use Sprite/Single, Point, no compression, no mipmaps, Clamp, alpha transparency,
+Full Rect, centered pivot, no trimming/resampling, no automatic physics shape.
+Max texture size128 or greater. Check all platform overrides. Do not create an
+Animator or infer any looping timing from single frames.
+
+State overlays belong above their own body art and below actors, player shots,
+carried cargo/pickups and localized prompts. Preserve existing sorting ownership;
+the developer must verify actual layers/order/depth/material in Unity. The mockups
+draw actors above overlays explicitly; that is not evidence of runtime sorting.
+
+STATE OWNERS / INTEGRATION
+
+ShopStructure owns hostility/service and shield health separately. Select the new
+station pose only while alive, hostile and CurrentShield>0. Warning still permits
+service. Remote/global hostility must not select visibly broken machinery. Hide
+service indicators on death; keep shield transitions under existing state owners.
+
+FieldBaseSecurityNode owns IsDisabled and activeVisuals/disabledVisuals. The base
+power owner's current arrays are empty. Energized/offline badges and the existing
+energized child need developer wiring. Shutdown disables linked defenses but does
+not kill or neutralize surviving mobile guards. No safe-zone/victory presentation
+is supplied for power shutdown.
+
+FieldBaseController.ApplyPowerDependentDamageState owns prison protection and the
+existing npcProtectionOnlineVisuals/npcProtectionOfflineVisuals arrays, currently
+empty. Show protected only when the intact machine is protected; show vulnerable
+while intact and damage-enabled. Hide these protection markers after destruction
+or rescue. Do not reuse the storage active pose to mean generator power.
+
+PORTAL LOGIC IS AN UNRESOLVED IMPLEMENTATION DEPENDENCY. The saved controller can
+accept a cached destination or fall back from a neutral shop to any living shop.
+The generator's explicit nearest-shop binding excludes dead shops but not hostile
+ones, and FieldBaseTransferPortal.CanInteract only requires a non-null destination.
+These are not sufficient for the user's approved living/non-hostile condition.
+
+The implementation owner must supply/recheck destination viability before rescue,
+when preparing a portal, and at use. Artwork must consume that projection; it must
+not decide eligibility. Do not optimistically map destination!=null to AVAILABLE.
+After rescue, show ready travel only when existing rescue/charge requirements and
+valid destination are both satisfied. Explain failure reasons in localized UI.
+The four prison/route preview combinations demonstrate independent state axes.
+
+FRONT SERVICE MARKING: BLOCKED AFTER DEVELOPER COORDINATION
+
+Read-only reply from implementation chat 01a11004-2a89-79d0-b86d-a8d81a8d41ac:
+the current saved project does not define a dedicated service rectangle, center,
+width/depth, parent/scale or sorting contract. No final service marking has been
+generated, and no speculative dimensions were sent back as approved layout.
+
+Verified reference values, NOT a service-pad specification:
+- Front is south/world-Y. Current generation disables right-angle zone rotation.
+- Portal arrival root-local(0.045714423,-3.8314352) -> world(+0.032,-2.682005).
+- Source approach pixel(64,112) -> world(0,-0.83475) at the fitted hull scale;
+  it is an art hint, not a bound service anchor.
+- Enabled body trigger: world size(1.785,1.645), center(0,-0.056).
+- Player interaction uses a1.5-world-unit collider-overlap query. It is not a
+  service rectangle or simple distance from the station origin.
+- Arrival lies about1.804 units below the body trigger's front edge. The complete
+  reserved arrival area must not be advertised as immediately usable service.
+- Generation reserves2 world units of arrival clearance against other content;
+  this is not approval for a4x4 pad.
+- NeutralSafeZone is approximately18.6521x17.6822 world units, and the generation
+  reservation is28x28. Neither describes the requested small front service area.
+
+Before final floor exports, developer must define presentation center/width/depth
+in station-root coordinates, parent/scale/sorting and confirm reachable arrival/
+departure. Retain the current open lower approach and keep defensive targets
+visually separate. No input labels, closed docking box, parking reticle or new
+precision-docking implication should be introduced. No B/C shop layout is in scope.
+
+CONTEXTUAL PREVIEWS / VISUAL OBSERVATIONS
+
+REVIEW.html presents fourteen PNGs in Previews/ at native480x270. Every preview is
+labeled MOCKUP. preview_manifest.json records exact input art, transforms and
+assumptions. These are not new Play Mode captures.
+
+- Station available/hostile use the same71.23px hull and shield footprint. The
+  no-entry bar changes the sign silhouette without closing the physical approach.
+  The small sign is legible close up; localized unavailable-service feedback is
+  still necessary. No final service-area readability acceptance is claimed.
+- Power61.44px owner and81.92px offset child remain distinct. The open-circuit
+  symbol differs from the bolt in shape and grayscale. The duplicate active-body
+  visibility needs developer validation before the offline state can be trusted.
+- Prison98.3px canvas keeps machinery unchanged. The closed/split badge reads on
+  dark space and the bright existing floor capture. Quiet plates mask only the
+  small local detail beneath the indicator; no hull detail cleanup was exported.
+- Route badge16px canvas has connected vs broken/slashed geometry. It needs a
+  nearby UI label/reason; the badge alone does not explain destination failure.
+- Grayscale comparisons preserve the symbol differences without relying on color.
+- The actor overlap probe uses current player art with the preserved +25% body
+  scale (net0.45 ->14px canvas) and current16px MG projectile. The16px cargo probe
+  reuses storage art as a conservative silhouette, not a real cargo prefab test.
+  Actors remain visible because they are composited after indicators. Prompts
+  are separate UI placeholders, never exported into sprites.
+- Station actor samples are0.732 world units north of the saved arrival, nearer
+  the interaction box. They are not a live reachability or prompt-trigger result.
+
+The renderer-only mockups omit generated floor, live UI, line renderers, particles,
+guard movement and material effects. Bright-floor examples use an older local
+native capture; visible background power links are not proof of an offline runtime
+state. Noninteger fitted scales can affect pixel sampling during motion; native
+static review cannot prove camera-motion stability.
+
+CHECKS ACTUALLY EXECUTED
+
+- Read AGENTS.md, current dirty tree, pack READMEs/manifests, source generation
+  conventions, saved prefabs, sprite metadata and relevant current state owners.
+- Coordinated dimensions with the existing developer chat, read-only. No Unity run.
+- Hashed14144 pre-existing files before production, including all40 files in
+  approved packs12/13. Final SHA-256 comparison: all14144 unchanged.
+- Inspected eight original Aseprite sources. All15 approved individual poses match
+  source renders. Five principal source-pack/runtime PNG comparisons also match.
+- Reopened all seven delivered layered Aseprite files and compared59392 rendered
+  pixels against PNG exports. All match exactly.
+- Verified dimensions, named layer counts, center/full-frame bounds, nonempty
+  transparent margins, binary alpha, zero RGB in transparent pixels, approved
+  palette membership, exact2px construction blocks, one frame and no animation tags.
+- Verified all11 copied station layers pixel-for-pixel, including intact shield.
+- Inspected all14 native480x270 mockups, grayscale state shapes, bright/dark
+  backgrounds, independent prison/route combinations and actor layering samples.
+- Aseprite CLI exited successfully. Its installed PixelLab extension emitted an
+  existing nil-dlg startup warning; output existence and pixel validation passed.
+  This was not a Unity Console check.
+
+APPROVED WORK PRESERVED
+
+All original packs, approved hulls, source/export manifests, existing runtime PNGs
+and .meta/GUIDs are unchanged. Player projectile integration and +25% presentation,
+approved boss art/VFX, three-layer backgrounds, equipment pack41 and unrelated
+tracked/untracked work are preserved. No audio, boss art, B/C shop content, cursor,
+gameplay/layout change or production wiring was produced.
+
+REMAINING DEVELOPER VALIDATION AFTER INTEGRATION
+
+1. Finalize the front service footprint before requesting its artwork/export.
+2. Import the seven new assets additively, verify GUID/reference stability,
+   importer settings, source/export dimensions, pivot/scale and platform overrides.
+3. Bind existing state owners; verify alive/hostile/shield combinations, warning
+   service availability, power shutdown with surviving guards, prison protection/
+   vulnerability/rescue and storage sealed/unsealed semantics. Hide stale markers.
+4. Enforce and project portal destination eligibility at pre-rescue and actual use;
+   validate absent, destroyed, hostile, changing and valid destinations. Preserve
+   localized reasons and existing charge/readiness responsibilities.
+5. Run relevant Unity import/reference validation and available regression tests.
+6. Run actual native480x270 full-speed Play Mode. Check approach/departure, target
+   recognition, hull float/sway, camera movement, shield hits, prompt/actor/projectile/
+   cargo overlap and transitions. Inspect rendered overlap independently of UI
+   overflow flags. Check Console through teardown.
+
+Unity import/compile, reference validation, Test Runner, actual Play Mode/full-speed
+capture and human gameplay acceptance were NOT executed by this art pass.

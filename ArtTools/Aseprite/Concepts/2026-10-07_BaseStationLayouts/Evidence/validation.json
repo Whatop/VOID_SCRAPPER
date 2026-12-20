@@ -1,0 +1,747 @@
+{
+  "status": "PASS: offline concept checks; Unity acceptance not executed",
+  "native": [
+    {
+      "file": "Previews/Station_Arrival_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.0,
+      "sha256": "6c9a873442261bbced93db4c9cae86c1e56fd1e5d9583f40cee87e5eabe04b69"
+    },
+    {
+      "file": "Previews/Station_Service_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "e446f547c783f9ba436b7971b615305818eaa11abab47377bb389ffda8a9babc"
+    },
+    {
+      "file": "Previews/Station_Hostile_Intact_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "2e2ce16169778ee052c17b50f2fa8e54613a8f53c8724b10c2990ee5296f8dfb"
+    },
+    {
+      "file": "Previews/Base_Arrival_A_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "1923d5050e9ba9f0dd60270fc3ef93104c14514fd6e835983e5594e2dfdb0952"
+    },
+    {
+      "file": "Previews/Base_Security_A_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "cc1e9bc1998ab1f9b5a5a534ab7ea8707f9322f75eac883677dc7a22af1cce64"
+    },
+    {
+      "file": "Previews/Base_Shutdown_B_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "e4044179520cb9af75611e55baf36773c62cf8783718483958354391576beaed"
+    },
+    {
+      "file": "Previews/Base_Cargo_Storage_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "7fe5377d45a9c2faa13914a1958d052a8f661500d60e5efb7a4f699b63a3dcbb"
+    },
+    {
+      "file": "Previews/Base_PreRescue_Unavailable_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "dfff6e4c5732e0175edaf5a56ca36c4039e65dd22cbd1eebe48008f76889d6f5"
+    },
+    {
+      "file": "Previews/Base_Portal_Available_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "aimLeadWorld": 0.75,
+      "sha256": "4a4231255f1b04c7d5fb74f137b7717686122c52710f99351ca0ecc9f3363ba4"
+    }
+  ],
+  "overviews": [
+    {
+      "file": "Overviews/station_composition_960x720.png",
+      "diagram": false,
+      "layout": "station",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    },
+    {
+      "file": "Overviews/station_functional_960x720.png",
+      "diagram": true,
+      "layout": "station",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    },
+    {
+      "file": "Overviews/base_composition_960x720.png",
+      "diagram": false,
+      "layout": "base",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    },
+    {
+      "file": "Overviews/base_functional_960x720.png",
+      "diagram": true,
+      "layout": "base",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    }
+  ],
+  "approvedSourceRoundtrips": [
+    {
+      "source": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.aseprite",
+      "reference": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": [
+        "Main Hull",
+        "Exposed Services",
+        "Docking and Trade Module",
+        "Left Repair Utility",
+        "Right Cargo Module",
+        "Station Cladding",
+        "Shield Emitters",
+        "Antenna and Comms",
+        "Utility and Warning Lights",
+        "Shield Field",
+        "Damage and Debris"
+      ],
+      "storedFrameDurationsMs": [
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "93d39a18ab342251f588ccc9e5d8e6d3dfed00de22aa6da03287a58e41648486"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.aseprite",
+      "reference": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": [
+        "Main Hull",
+        "Exposed Services",
+        "Docking and Trade Module",
+        "Left Repair Utility",
+        "Right Cargo Module",
+        "Station Cladding",
+        "Shield Emitters",
+        "Antenna and Comms",
+        "Utility and Warning Lights",
+        "Shield Field",
+        "Damage and Debris"
+      ],
+      "storedFrameDurationsMs": [
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "6a77dbdd99ec331679a93168fda3621e818959d36f905dc8edf636bdf0c46fbe"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.aseprite",
+      "reference": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": [
+        "Main Hull",
+        "Exposed Services",
+        "Docking and Trade Module",
+        "Left Repair Utility",
+        "Right Cargo Module",
+        "Station Cladding",
+        "Shield Emitters",
+        "Antenna and Comms",
+        "Utility and Warning Lights",
+        "Shield Field",
+        "Damage and Debris"
+      ],
+      "storedFrameDurationsMs": [
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "357e6fcd3954b9049af683265e862c2259d7f63600a8322f8075dc00e26ae40f"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost.aseprite",
+      "reference": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_normal.png",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 3,
+      "layers": [
+        "Main Hull",
+        "Cables",
+        "Exposed Machinery",
+        "Command and Antenna",
+        "Salvaged Armor",
+        "Faction Markings",
+        "Lights",
+        "Damage",
+        "VFX"
+      ],
+      "storedFrameDurationsMs": [
+        200,
+        200,
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "1df06722064cda2265bfe4cf058433215dec1d845079fc90eaf02f587d362db0"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret.aseprite",
+      "reference": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_normal.png",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 3,
+      "layers": [
+        "Main Hull",
+        "Cables",
+        "Exposed Machinery",
+        "Weapon Assembly",
+        "Salvaged Armor",
+        "Faction Markings",
+        "Lights",
+        "Damage",
+        "VFX"
+      ],
+      "storedFrameDurationsMs": [
+        200,
+        200,
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "ed864f3c29ee66ef4e271b72f63f5b526207bd68218d542059cfc2ff2e9cb590"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node.aseprite",
+      "reference": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_normal.png",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 3,
+      "layers": [
+        "Main Hull",
+        "Cables",
+        "Exposed Machinery",
+        "Generator and Output Modules",
+        "Salvaged Armor",
+        "Faction Markings",
+        "Lights",
+        "Damage",
+        "VFX"
+      ],
+      "storedFrameDurationsMs": [
+        200,
+        200,
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "393cab357ad3b0713b6f0d9e0893a19cdab9fcc2f6c50f072d761c305221b602"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage.aseprite",
+      "reference": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_normal.png",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 3,
+      "layers": [
+        "Main Hull",
+        "Cables",
+        "Exposed Machinery",
+        "Freight and Clamps",
+        "Salvaged Armor",
+        "Faction Markings",
+        "Lights",
+        "Damage",
+        "VFX"
+      ],
+      "storedFrameDurationsMs": [
+        200,
+        200,
+        200
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "56d5b1328c3802e024a6a6c8cdd835299b52d9c1a3db24da9799cf39625151e8"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_power_energized_overlay.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_energized_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": [
+        "Quiet indicator backplate",
+        "Energized bolt"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "8a8f49694852ea896f9181f1bff336ffc4500f1e354162c0932de84d12742f0e"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_power_offline_overlay.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_offline_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": [
+        "Quiet indicator backplate",
+        "Offline open circuit"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "2294ac10572ab9e677ae8c7d8a669d227e42d583291938d8d1b1c3a3a4406521"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_prison_protected_overlay.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_protected_overlay.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": [
+        "Protection indicator backplate",
+        "Closed shield symbol",
+        "Connected protection brackets"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "9e745540f2ddc41e2ec9ad6a4c08183bfc30b91d030e4e711953f2e8dcc73f81"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/base_prison_vulnerable_overlay.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_vulnerable_overlay.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": [
+        "Protection indicator backplate",
+        "Split shield symbol",
+        "Withdrawn protection ticks"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "80a62e05bff5785c74be062e5d3a59d2f66927474f4f76a86b080414f7b7317d"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/portal_route_available.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_available.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": [
+        "Route status backplate",
+        "Connected route"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "2c1a651a7815a558198e1925507a9ca6a4bc21a058a482fac3a5644568e5136f"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/portal_route_unavailable.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_unavailable.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": [
+        "Route status backplate",
+        "Disconnected route"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "eb5cf1689e72b4c35e0b37c9fd2b067c7edfab0d2caa11be2b44af0a88cafcae"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/station_front_service_floor.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_front_service_floor.png",
+      "size": [
+        96,
+        64
+      ],
+      "frames": 1,
+      "layers": [
+        "Boundary underpaint - outer extent is usable boundary",
+        "Open service-edge paint",
+        "North service wrench underpaint",
+        "North service wrench paint - no text"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "410e91fac03340415b2f04144ebc6bbe4c2c993abed7877647c9f448a354e1f5"
+    },
+    {
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Sources/station_hostile_shield_intact.aseprite",
+      "reference": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_hostile_shield_intact.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": [
+        "Main Hull",
+        "Exposed Services",
+        "Docking and Trade Module",
+        "Left Repair Utility",
+        "Right Cargo Module",
+        "Station Cladding",
+        "Shield Emitters",
+        "Antenna and Comms",
+        "Utility and Warning Lights",
+        "Shield Field",
+        "Damage and Debris",
+        "Hostile service sign - no physical barrier",
+        "Hostile warning lamps"
+      ],
+      "storedFrameDurationsMs": [
+        100
+      ],
+      "durationsMeaning": "Inspection metadata only; no animation produced or timing approved",
+      "firstFramePixelEqual": true,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "approvedSourceSha256": "428ec9e2579e68fbdb2285414b18f6f69fdf139f62009a09e952c969073146e0"
+    }
+  ],
+  "integratedExports": [
+    {
+      "asset": "base_power_energized_overlay",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_energized_overlay.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_power_energized_overlay.png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pixelEqual": true,
+      "guid": "553186b542a392a4990345c0cb13f361",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "base_power_offline_overlay",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_offline_overlay.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_power_offline_overlay.png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pixelEqual": true,
+      "guid": "121df908bfd40584abbb6459a3bf6c0d",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "base_prison_protected_overlay",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_protected_overlay.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_prison_protected_overlay.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pixelEqual": true,
+      "guid": "3dea537d05d0cee43b363559efee4a6a",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "base_prison_vulnerable_overlay",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_vulnerable_overlay.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_prison_vulnerable_overlay.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pixelEqual": true,
+      "guid": "7fd8837b5b20388479c37780c073c232",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "portal_route_available",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_available.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/portal_route_available.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "pixelEqual": true,
+      "guid": "128bcafc4dd798a47af1b6bdaecf276a",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "portal_route_unavailable",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_unavailable.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/portal_route_unavailable.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "pixelEqual": true,
+      "guid": "ff136f1338a6eb64eaf895596b10533f",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "station_front_service_floor",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_front_service_floor.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/station_front_service_floor.png",
+      "dimensions": [
+        96,
+        64
+      ],
+      "pixelEqual": true,
+      "guid": "bdce49314f025124d9b2c1bd2c42f0a5",
+      "ppu": "32",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    },
+    {
+      "asset": "station_hostile_shield_intact",
+      "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_hostile_shield_intact.png",
+      "runtime": "Assets/Art/ApprovedIntegration/BaseStation/station_hostile_shield_intact.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pixelEqual": true,
+      "guid": "b51162ba1568ba34780d208a27d053bd",
+      "ppu": "40.25157",
+      "filter": "0",
+      "mipmaps": "0",
+      "pivot": "{x: 0.5, y: 0.5}"
+    }
+  ],
+  "routeCenterlines": [
+    {
+      "route": "CargoRoute_Left",
+      "waypoints": 4,
+      "sampleCount": 814,
+      "wallCenterlineIntersections": [],
+      "endpoint": [
+        -3.5,
+        -0.5
+      ],
+      "limitation": "Point samples only. No swept collider, gate volume, guard, navigation or cargo steering simulation."
+    },
+    {
+      "route": "CargoRouteRight",
+      "waypoints": 4,
+      "sampleCount": 1638,
+      "wallCenterlineIntersections": [],
+      "endpoint": [
+        -3.5,
+        -0.5
+      ],
+      "limitation": "Point samples only. No swept collider, gate volume, guard, navigation or cargo steering simulation."
+    }
+  ],
+  "gateSlots": {
+    "station": 4,
+    "baseStorage": 4,
+    "basePortalCorner": 4,
+    "basePerimeter": 6,
+    "prison": 0
+  },
+  "references": [
+    {
+      "copy": "References/Station_current.png",
+      "original": "Logs/BaseStationPass/CorrectedApproach/Rendered/01-station-approach.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA",
+      "byteIdentical": true
+    },
+    {
+      "copy": "References/Base_security_current.png",
+      "original": "Logs/BaseStationPass/CorrectedApproach/Rendered/FieldBase_00-power-online.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA",
+      "byteIdentical": true
+    },
+    {
+      "copy": "References/Base_rescue_current.png",
+      "original": "Logs/BaseStationPass/CorrectedApproach/Rendered/FieldBase_01-pre-rescue-available.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA",
+      "byteIdentical": true
+    },
+    {
+      "copy": "References/Base_cargo_current.png",
+      "original": "Logs/BaseStationPass/EdgesFinal/Rendered/cargo-FieldBase_01-CargoRouteRight-deposit.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA",
+      "byteIdentical": true
+    }
+  ],
+  "preservation": {
+    "baselineFiles": 14262,
+    "changedPreexistingPaths": [],
+    "meaning": "Compared against current task starting state; do not attribute concurrent edits without inspection"
+  },
+  "notExecuted": [
+    "Unity asset import or bindings",
+    "EditMode/PlayMode Test Runner",
+    "Movement and swept collision",
+    "Targeting and defender territories",
+    "Cargo delivery and return",
+    "Service / portal / rescue behavior",
+    "Native full-speed Play Mode readability",
+    "Human visual acceptance"
+  ]
+}

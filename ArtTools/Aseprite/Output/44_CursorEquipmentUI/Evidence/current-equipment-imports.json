@@ -1,0 +1,394 @@
+[
+  {
+    "id": "shared_periodic_reflector",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/48_shared_periodic_reflector.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "shared_lightweight_frame",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/67_shared_lightweight_frame.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "shared_standard_frame",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/68_shared_standard_frame.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "shared_heavy_frame",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/69_shared_heavy_frame.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "special_sector_stabilization",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/70_special_sector_stabilization.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "special_matter_compression",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/71_special_matter_compression.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "special_phase_navigation",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/72_special_phase_navigation.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_terminal_guidance",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/47_mg_terminal_guidance.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_dash_missile_salvo",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/49_mg_dash_missile_salvo.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_traverse_servo",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/51_mg_traverse_servo.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_heat_exchanger",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/52_mg_heat_exchanger.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_line_penetrator",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/53_mg_line_penetrator.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_target_distributor",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/54_mg_target_distributor.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "mg_twin_feed",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/55_mg_twin_feed.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_close_quarters_overpressure",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/46_sg_close_quarters_overpressure.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_cycle_actuator",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/56_sg_cycle_actuator.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_pellet_penetrator",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/57_sg_pellet_penetrator.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_impact_ejector",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/58_sg_impact_ejector.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_breach_compensator",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/59_sg_breach_compensator.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_slug_coupler",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/60_sg_slug_coupler.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sg_breach_sequencer",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/61_sg_breach_sequencer.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_semi_auto_laser",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/44_sn_semi_auto_laser.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_dash_echo_shot",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/50_sn_dash_echo_shot.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_ballistic_alignment",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/62_sn_ballistic_alignment.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_mobile_charge_coupler",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/63_sn_mobile_charge_coupler.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_charge_aperture",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/64_sn_charge_aperture.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_anchor_optics",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/65_sn_anchor_optics.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  },
+  {
+    "id": "sn_reserve_capacitor",
+    "binding": "Assets/Art/ApprovedIntegration/EquipmentIcons/66_sn_reserve_capacitor.png",
+    "matches_pack_export_bytes": true,
+    "settings": {
+      "spritePixelsToUnits": "32",
+      "filterMode": "0",
+      "enableMipMap": "0",
+      "textureCompression": "0",
+      "nPOTScale": "0",
+      "spriteMode": "1",
+      "alphaIsTransparency": "1"
+    }
+  }
+]

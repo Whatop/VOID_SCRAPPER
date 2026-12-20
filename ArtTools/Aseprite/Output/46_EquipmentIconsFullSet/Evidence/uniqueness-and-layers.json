@@ -1,0 +1,1146 @@
+{
+  "rgbaDuplicates": {
+    "64": [],
+    "24": [],
+    "18": [],
+    "10": []
+  },
+  "alphaSilhouetteDuplicates": {
+    "64": [],
+    "18": [],
+    "10": []
+  },
+  "layerContributions": [
+    {
+      "id": "shared_cargo_bay",
+      "visibleChangedPixelsWhenLayerHidden": [
+        276,
+        668,
+        836,
+        4,
+        120
+      ]
+    },
+    {
+      "id": "shared_salvage_protocol",
+      "visibleChangedPixelsWhenLayerHidden": [
+        432,
+        812,
+        84,
+        144,
+        112
+      ]
+    },
+    {
+      "id": "shared_salvage_magnet",
+      "visibleChangedPixelsWhenLayerHidden": [
+        896,
+        572,
+        80,
+        168,
+        24
+      ]
+    },
+    {
+      "id": "shared_reinforced_plating",
+      "visibleChangedPixelsWhenLayerHidden": [
+        288,
+        1100,
+        184,
+        40,
+        112
+      ]
+    },
+    {
+      "id": "shared_engine_tuning",
+      "visibleChangedPixelsWhenLayerHidden": [
+        516,
+        768,
+        316,
+        52,
+        156
+      ]
+    },
+    {
+      "id": "shared_dash_capacitor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        440,
+        748,
+        192,
+        244,
+        144
+      ]
+    },
+    {
+      "id": "shared_vector_thruster",
+      "visibleChangedPixelsWhenLayerHidden": [
+        472,
+        1320,
+        144,
+        36,
+        140
+      ]
+    },
+    {
+      "id": "shared_repair_foam",
+      "visibleChangedPixelsWhenLayerHidden": [
+        372,
+        512,
+        160,
+        140,
+        140
+      ]
+    },
+    {
+      "id": "shared_targeting_bus",
+      "visibleChangedPixelsWhenLayerHidden": [
+        240,
+        576,
+        720,
+        84,
+        64
+      ]
+    },
+    {
+      "id": "shared_accelerator_coil",
+      "visibleChangedPixelsWhenLayerHidden": [
+        248,
+        504,
+        140,
+        60,
+        156
+      ]
+    },
+    {
+      "id": "shared_range_focusing",
+      "visibleChangedPixelsWhenLayerHidden": [
+        304,
+        720,
+        40,
+        84,
+        136
+      ]
+    },
+    {
+      "id": "shared_rapid_feed",
+      "visibleChangedPixelsWhenLayerHidden": [
+        456,
+        816,
+        116,
+        136,
+        72
+      ]
+    },
+    {
+      "id": "shared_combat_gyro",
+      "visibleChangedPixelsWhenLayerHidden": [
+        464,
+        780,
+        80,
+        84,
+        236
+      ]
+    },
+    {
+      "id": "shared_scrap_sorter",
+      "visibleChangedPixelsWhenLayerHidden": [
+        412,
+        552,
+        36,
+        64,
+        168
+      ]
+    },
+    {
+      "id": "shared_return_container",
+      "visibleChangedPixelsWhenLayerHidden": [
+        348,
+        764,
+        632,
+        52,
+        92
+      ]
+    },
+    {
+      "id": "shared_radar_amplifier",
+      "visibleChangedPixelsWhenLayerHidden": [
+        356,
+        404,
+        316,
+        48,
+        116
+      ]
+    },
+    {
+      "id": "shared_active_cooler",
+      "visibleChangedPixelsWhenLayerHidden": [
+        320,
+        868,
+        460,
+        52,
+        120
+      ]
+    },
+    {
+      "id": "shared_bulkhead_cargo_frame",
+      "visibleChangedPixelsWhenLayerHidden": [
+        340,
+        840,
+        764,
+        144,
+        128
+      ]
+    },
+    {
+      "id": "shared_collection_route",
+      "visibleChangedPixelsWhenLayerHidden": [
+        452,
+        1072,
+        20,
+        60,
+        176
+      ]
+    },
+    {
+      "id": "shared_cutting_ammo",
+      "visibleChangedPixelsWhenLayerHidden": [
+        256,
+        204,
+        64,
+        324,
+        180
+      ]
+    },
+    {
+      "id": "shared_longshot_stabilizer",
+      "visibleChangedPixelsWhenLayerHidden": [
+        336,
+        696,
+        12,
+        160,
+        120
+      ]
+    },
+    {
+      "id": "shared_survival_protocol",
+      "visibleChangedPixelsWhenLayerHidden": [
+        460,
+        448,
+        784,
+        236,
+        140
+      ]
+    },
+    {
+      "id": "shared_lightweight_cargo",
+      "visibleChangedPixelsWhenLayerHidden": [
+        444,
+        840,
+        544,
+        24,
+        128
+      ]
+    },
+    {
+      "id": "shared_return_protocol",
+      "visibleChangedPixelsWhenLayerHidden": [
+        276,
+        936,
+        244,
+        84,
+        124
+      ]
+    },
+    {
+      "id": "shared_standard_upgrade",
+      "visibleChangedPixelsWhenLayerHidden": [
+        448,
+        344,
+        616,
+        212,
+        176
+      ]
+    },
+    {
+      "id": "mg_sustained_harvest_fire",
+      "visibleChangedPixelsWhenLayerHidden": [
+        324,
+        660,
+        520,
+        88,
+        120
+      ]
+    },
+    {
+      "id": "mg_guidance_control",
+      "visibleChangedPixelsWhenLayerHidden": [
+        280,
+        708,
+        32,
+        104,
+        120
+      ]
+    },
+    {
+      "id": "mg_stable_feed",
+      "visibleChangedPixelsWhenLayerHidden": [
+        440,
+        516,
+        588,
+        72,
+        128
+      ]
+    },
+    {
+      "id": "mg_salvage_sweep",
+      "visibleChangedPixelsWhenLayerHidden": [
+        648,
+        928,
+        144,
+        148,
+        44
+      ]
+    },
+    {
+      "id": "mg_midrange_pressure",
+      "visibleChangedPixelsWhenLayerHidden": [
+        340,
+        1048,
+        60,
+        68,
+        140
+      ]
+    },
+    {
+      "id": "sg_choke_barrel",
+      "visibleChangedPixelsWhenLayerHidden": [
+        496,
+        556,
+        456,
+        116,
+        136
+      ]
+    },
+    {
+      "id": "sg_extra_pellet",
+      "visibleChangedPixelsWhenLayerHidden": [
+        288,
+        1084,
+        60,
+        216,
+        184
+      ]
+    },
+    {
+      "id": "sg_breaching_drive",
+      "visibleChangedPixelsWhenLayerHidden": [
+        600,
+        568,
+        712,
+        240,
+        192
+      ]
+    },
+    {
+      "id": "sg_close_harvest_burst",
+      "visibleChangedPixelsWhenLayerHidden": [
+        552,
+        760,
+        304,
+        196,
+        188
+      ]
+    },
+    {
+      "id": "sg_taunt_resonator",
+      "visibleChangedPixelsWhenLayerHidden": [
+        380,
+        732,
+        120,
+        308,
+        112
+      ]
+    },
+    {
+      "id": "sn_charge_accelerator",
+      "visibleChangedPixelsWhenLayerHidden": [
+        376,
+        552,
+        132,
+        212,
+        212
+      ]
+    },
+    {
+      "id": "sn_piercing_amplifier",
+      "visibleChangedPixelsWhenLayerHidden": [
+        288,
+        492,
+        124,
+        164,
+        148
+      ]
+    },
+    {
+      "id": "sn_focus_lens",
+      "visibleChangedPixelsWhenLayerHidden": [
+        276,
+        744,
+        604,
+        236,
+        156
+      ]
+    },
+    {
+      "id": "sn_high_output_core",
+      "visibleChangedPixelsWhenLayerHidden": [
+        472,
+        568,
+        140,
+        168,
+        192
+      ]
+    },
+    {
+      "id": "sn_stealth_scan",
+      "visibleChangedPixelsWhenLayerHidden": [
+        516,
+        540,
+        608,
+        112,
+        112
+      ]
+    },
+    {
+      "id": "boss_sector_barrier",
+      "visibleChangedPixelsWhenLayerHidden": [
+        332,
+        1096,
+        80,
+        84,
+        148
+      ]
+    },
+    {
+      "id": "boss_matter_reconstructor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        492,
+        872,
+        116,
+        188,
+        168
+      ]
+    },
+    {
+      "id": "boss_phase_afterimage",
+      "visibleChangedPixelsWhenLayerHidden": [
+        240,
+        568,
+        448,
+        168,
+        52
+      ]
+    },
+    {
+      "id": "sn_semi_auto_laser",
+      "visibleChangedPixelsWhenLayerHidden": [
+        336,
+        824,
+        96,
+        120,
+        180
+      ]
+    },
+    {
+      "id": "pixel_curse",
+      "visibleChangedPixelsWhenLayerHidden": [
+        536,
+        504,
+        300,
+        228,
+        100
+      ]
+    },
+    {
+      "id": "sg_close_quarters_overpressure",
+      "visibleChangedPixelsWhenLayerHidden": [
+        448,
+        940,
+        200,
+        160,
+        208
+      ]
+    },
+    {
+      "id": "mg_terminal_guidance",
+      "visibleChangedPixelsWhenLayerHidden": [
+        312,
+        964,
+        56,
+        300,
+        168
+      ]
+    },
+    {
+      "id": "shared_periodic_reflector",
+      "visibleChangedPixelsWhenLayerHidden": [
+        396,
+        444,
+        284,
+        72,
+        188
+      ]
+    },
+    {
+      "id": "mg_dash_missile_salvo",
+      "visibleChangedPixelsWhenLayerHidden": [
+        580,
+        740,
+        192,
+        84,
+        116
+      ]
+    },
+    {
+      "id": "sn_dash_echo_shot",
+      "visibleChangedPixelsWhenLayerHidden": [
+        268,
+        476,
+        368,
+        216,
+        80
+      ]
+    },
+    {
+      "id": "mg_traverse_servo",
+      "visibleChangedPixelsWhenLayerHidden": [
+        364,
+        660,
+        176,
+        84,
+        140
+      ]
+    },
+    {
+      "id": "mg_heat_exchanger",
+      "visibleChangedPixelsWhenLayerHidden": [
+        296,
+        540,
+        736,
+        200,
+        288
+      ]
+    },
+    {
+      "id": "mg_line_penetrator",
+      "visibleChangedPixelsWhenLayerHidden": [
+        572,
+        280,
+        84,
+        148,
+        244
+      ]
+    },
+    {
+      "id": "mg_target_distributor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        320,
+        716,
+        80,
+        84,
+        156
+      ]
+    },
+    {
+      "id": "mg_twin_feed",
+      "visibleChangedPixelsWhenLayerHidden": [
+        448,
+        580,
+        256,
+        128,
+        148
+      ]
+    },
+    {
+      "id": "sg_cycle_actuator",
+      "visibleChangedPixelsWhenLayerHidden": [
+        336,
+        904,
+        204,
+        84,
+        124
+      ]
+    },
+    {
+      "id": "sg_pellet_penetrator",
+      "visibleChangedPixelsWhenLayerHidden": [
+        408,
+        396,
+        320,
+        292,
+        136
+      ]
+    },
+    {
+      "id": "sg_impact_ejector",
+      "visibleChangedPixelsWhenLayerHidden": [
+        484,
+        600,
+        80,
+        24,
+        204
+      ]
+    },
+    {
+      "id": "sg_breach_compensator",
+      "visibleChangedPixelsWhenLayerHidden": [
+        536,
+        180,
+        800,
+        152,
+        188
+      ]
+    },
+    {
+      "id": "sg_slug_coupler",
+      "visibleChangedPixelsWhenLayerHidden": [
+        424,
+        848,
+        120,
+        128,
+        92
+      ]
+    },
+    {
+      "id": "sg_breach_sequencer",
+      "visibleChangedPixelsWhenLayerHidden": [
+        556,
+        988,
+        232,
+        52,
+        68
+      ]
+    },
+    {
+      "id": "sn_ballistic_alignment",
+      "visibleChangedPixelsWhenLayerHidden": [
+        536,
+        672,
+        56,
+        280,
+        144
+      ]
+    },
+    {
+      "id": "sn_mobile_charge_coupler",
+      "visibleChangedPixelsWhenLayerHidden": [
+        368,
+        656,
+        320,
+        128,
+        148
+      ]
+    },
+    {
+      "id": "sn_charge_aperture",
+      "visibleChangedPixelsWhenLayerHidden": [
+        288,
+        812,
+        912,
+        84,
+        68
+      ]
+    },
+    {
+      "id": "sn_anchor_optics",
+      "visibleChangedPixelsWhenLayerHidden": [
+        464,
+        648,
+        64,
+        236,
+        260
+      ]
+    },
+    {
+      "id": "sn_reserve_capacitor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        296,
+        512,
+        280,
+        332,
+        120
+      ]
+    },
+    {
+      "id": "shared_lightweight_frame",
+      "visibleChangedPixelsWhenLayerHidden": [
+        724,
+        540,
+        8,
+        36,
+        312
+      ]
+    },
+    {
+      "id": "shared_standard_frame",
+      "visibleChangedPixelsWhenLayerHidden": [
+        732,
+        656,
+        80,
+        36,
+        408
+      ]
+    },
+    {
+      "id": "shared_heavy_frame",
+      "visibleChangedPixelsWhenLayerHidden": [
+        464,
+        1212,
+        200,
+        52,
+        100
+      ]
+    },
+    {
+      "id": "special_sector_stabilization",
+      "visibleChangedPixelsWhenLayerHidden": [
+        556,
+        444,
+        644,
+        192,
+        188
+      ]
+    },
+    {
+      "id": "special_matter_compression",
+      "visibleChangedPixelsWhenLayerHidden": [
+        244,
+        644,
+        212,
+        84,
+        196
+      ]
+    },
+    {
+      "id": "special_phase_navigation",
+      "visibleChangedPixelsWhenLayerHidden": [
+        364,
+        532,
+        48,
+        284,
+        244
+      ]
+    },
+    {
+      "id": "rf_emergency_return_anchor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        400,
+        856,
+        72,
+        68,
+        144
+      ]
+    },
+    {
+      "id": "rf_emergency_repair_kit",
+      "visibleChangedPixelsWhenLayerHidden": [
+        348,
+        616,
+        424,
+        64,
+        132
+      ]
+    },
+    {
+      "id": "rf_large_repair_pack",
+      "visibleChangedPixelsWhenLayerHidden": [
+        340,
+        1356,
+        64,
+        192,
+        160
+      ]
+    },
+    {
+      "id": "rf_shield_cell",
+      "visibleChangedPixelsWhenLayerHidden": [
+        404,
+        324,
+        500,
+        248,
+        120
+      ]
+    },
+    {
+      "id": "rf_burst_barrier",
+      "visibleChangedPixelsWhenLayerHidden": [
+        296,
+        932,
+        80,
+        84,
+        136
+      ]
+    },
+    {
+      "id": "rf_emp_bomb",
+      "visibleChangedPixelsWhenLayerHidden": [
+        276,
+        660,
+        444,
+        208,
+        128
+      ]
+    },
+    {
+      "id": "rf_projectile_cleaner",
+      "visibleChangedPixelsWhenLayerHidden": [
+        328,
+        496,
+        804,
+        88,
+        108
+      ]
+    },
+    {
+      "id": "rf_magnetic_burst",
+      "visibleChangedPixelsWhenLayerHidden": [
+        320,
+        1196,
+        288,
+        112,
+        228
+      ]
+    },
+    {
+      "id": "rf_overdrive_injector",
+      "visibleChangedPixelsWhenLayerHidden": [
+        264,
+        368,
+        68,
+        144,
+        276
+      ]
+    },
+    {
+      "id": "rf_coolant_canister",
+      "visibleChangedPixelsWhenLayerHidden": [
+        372,
+        732,
+        252,
+        284,
+        172
+      ]
+    },
+    {
+      "id": "rf_thruster_ampoule",
+      "visibleChangedPixelsWhenLayerHidden": [
+        300,
+        480,
+        96,
+        136,
+        108
+      ]
+    },
+    {
+      "id": "rf_dash_coolant",
+      "visibleChangedPixelsWhenLayerHidden": [
+        376,
+        820,
+        288,
+        112,
+        136
+      ]
+    },
+    {
+      "id": "rf_decoy_beacon",
+      "visibleChangedPixelsWhenLayerHidden": [
+        356,
+        736,
+        68,
+        64,
+        224
+      ]
+    },
+    {
+      "id": "rf_gravity_mine",
+      "visibleChangedPixelsWhenLayerHidden": [
+        252,
+        712,
+        348,
+        12,
+        192
+      ]
+    },
+    {
+      "id": "rf_auto_turret_pod",
+      "visibleChangedPixelsWhenLayerHidden": [
+        312,
+        736,
+        252,
+        40,
+        132
+      ]
+    },
+    {
+      "id": "rf_repair_drone",
+      "visibleChangedPixelsWhenLayerHidden": [
+        392,
+        720,
+        40,
+        104,
+        192
+      ]
+    },
+    {
+      "id": "rf_guard_drone",
+      "visibleChangedPixelsWhenLayerHidden": [
+        476,
+        784,
+        112,
+        436,
+        116
+      ]
+    },
+    {
+      "id": "rf_phase_cloak",
+      "visibleChangedPixelsWhenLayerHidden": [
+        548,
+        760,
+        580,
+        196,
+        52
+      ]
+    },
+    {
+      "id": "rf_armor_foam",
+      "visibleChangedPixelsWhenLayerHidden": [
+        376,
+        600,
+        192,
+        112,
+        196
+      ]
+    },
+    {
+      "id": "rf_core_stabilizer",
+      "visibleChangedPixelsWhenLayerHidden": [
+        372,
+        732,
+        80,
+        172,
+        172
+      ]
+    },
+    {
+      "id": "rf_scanner_pulse",
+      "visibleChangedPixelsWhenLayerHidden": [
+        408,
+        484,
+        224,
+        184,
+        184
+      ]
+    },
+    {
+      "id": "rf_hunter_jammer",
+      "visibleChangedPixelsWhenLayerHidden": [
+        484,
+        700,
+        12,
+        60,
+        208
+      ]
+    },
+    {
+      "id": "rf_warp_flare",
+      "visibleChangedPixelsWhenLayerHidden": [
+        480,
+        800,
+        408,
+        208,
+        216
+      ]
+    },
+    {
+      "id": "rf_scrap_compressor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        768,
+        984,
+        104,
+        68,
+        224
+      ]
+    },
+    {
+      "id": "rf_credit_converter",
+      "visibleChangedPixelsWhenLayerHidden": [
+        364,
+        808,
+        192,
+        120,
+        120
+      ]
+    },
+    {
+      "id": "rf_return_marker",
+      "visibleChangedPixelsWhenLayerHidden": [
+        324,
+        580,
+        344,
+        124,
+        132
+      ]
+    },
+    {
+      "id": "rf_mg_cooling_core",
+      "visibleChangedPixelsWhenLayerHidden": [
+        516,
+        592,
+        128,
+        224,
+        168
+      ]
+    },
+    {
+      "id": "rf_mg_guidance_drone",
+      "visibleChangedPixelsWhenLayerHidden": [
+        452,
+        868,
+        40,
+        136,
+        144
+      ]
+    },
+    {
+      "id": "rf_mg_suppression_turret",
+      "visibleChangedPixelsWhenLayerHidden": [
+        472,
+        608,
+        192,
+        52,
+        160
+      ]
+    },
+    {
+      "id": "rf_mg_ammo_capacitor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        336,
+        588,
+        416,
+        152,
+        220
+      ]
+    },
+    {
+      "id": "rf_mg_lockon_array",
+      "visibleChangedPixelsWhenLayerHidden": [
+        484,
+        704,
+        40,
+        60,
+        208
+      ]
+    },
+    {
+      "id": "rf_sg_breach_shield",
+      "visibleChangedPixelsWhenLayerHidden": [
+        556,
+        408,
+        700,
+        352,
+        140
+      ]
+    },
+    {
+      "id": "rf_sg_cone_emp",
+      "visibleChangedPixelsWhenLayerHidden": [
+        436,
+        712,
+        264,
+        204,
+        116
+      ]
+    },
+    {
+      "id": "rf_sg_taunt_beacon",
+      "visibleChangedPixelsWhenLayerHidden": [
+        276,
+        940,
+        32,
+        144,
+        280
+      ]
+    },
+    {
+      "id": "rf_sg_impact_booster",
+      "visibleChangedPixelsWhenLayerHidden": [
+        456,
+        628,
+        192,
+        164,
+        168
+      ]
+    },
+    {
+      "id": "rf_sg_escape_thruster",
+      "visibleChangedPixelsWhenLayerHidden": [
+        496,
+        904,
+        224,
+        124,
+        236
+      ]
+    },
+    {
+      "id": "rf_sn_focus_lens",
+      "visibleChangedPixelsWhenLayerHidden": [
+        364,
+        740,
+        100,
+        748,
+        180
+      ]
+    },
+    {
+      "id": "rf_sn_rail_overcharge",
+      "visibleChangedPixelsWhenLayerHidden": [
+        480,
+        452,
+        24,
+        232,
+        196
+      ]
+    },
+    {
+      "id": "rf_sn_scan_marker",
+      "visibleChangedPixelsWhenLayerHidden": [
+        636,
+        764,
+        604,
+        72,
+        112
+      ]
+    },
+    {
+      "id": "rf_sn_stasis_anchor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        232,
+        804,
+        96,
+        164,
+        180
+      ]
+    },
+    {
+      "id": "rf_sn_pierce_compressor",
+      "visibleChangedPixelsWhenLayerHidden": [
+        288,
+        708,
+        60,
+        260,
+        100
+      ]
+    }
+  ],
+  "meaning": "Exact uniqueness and visible layer contribution are not human recognition tests."
+}

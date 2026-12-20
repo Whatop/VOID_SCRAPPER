@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-10-06T08:15:35.464082+00:00",
+  "compared_files": 2673,
+  "changed_or_removed": [
+    "Assets/02_Scripts/Boss/FrigateTriadBossController.DefenseOverseer.cs",
+    "Assets/02_Scripts/RunRuntime/ExpeditionOperationController.Briefing.cs"
+  ],
+  "added_outside_audit": [
+    "Assets/02_Scripts/UI/Editor/DefenseOverseerQaProbe.cs",
+    "Assets/02_Scripts/UI/Editor/DefenseOverseerQaProbe.cs.meta",
+    "Assets/02_Scripts/UI/Editor/Tests/DefenseOverseerQaTests.cs",
+    "Assets/02_Scripts/UI/Editor/Tests/DefenseOverseerQaTests.cs.meta"
+  ]
+}

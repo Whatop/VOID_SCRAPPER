@@ -12,10 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 32_rf_sg_cone_emp
   m_EditorClassIdentifier: 
-  equipmentId: "rf_sg_cone_emp"
-  displayName: "\uc6d0\ubfd4 EMP"
-  description: "\uc0f7\uac74 \uae30\uccb4 \uc804\uc6a9. \uc870\uc900 \ubc29\ud5a5 90\ub3c4 \uc6d0\ubfd4 \uc548\uc758 \uc801 \ud0c4\ud658\uc744 \uc81c\uac70\ud558\uace0 \uc801\uc5d0\uac8c 8 \ud53c\ud574\ub97c \uc900\ub2e4."
-  icon: {fileID: 21300000, guid: 460968b6f52142cde75b5e9823e0959c, type: 3}
+  equipmentId: rf_sg_cone_emp
+  displayName: "\uC6D0\uBFD4 EMP"
+  description: "\uC0F7\uAC74 \uAE30\uCCB4 \uC804\uC6A9. \uC870\uC900 \uBC29\uD5A5
+    90\uB3C4 \uC6D0\uBFD4 \uC548\uC758 \uC801 \uD0C4\uD658\uC744 \uC81C\uAC70\uD558\uACE0
+    \uC801\uC5D0\uAC8C 8 \uD53C\uD574\uB97C \uC900\uB2E4."
+  icon: {fileID: 21300000, guid: ba0344e6fb8e3d24eb4d520212fafcd0, type: 3}
   rarity: 2
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -39,6 +41,11 @@ MonoBehaviour:
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0
   - effectType: 21
     value: 8
     radius: 4
@@ -49,3 +56,8 @@ MonoBehaviour:
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

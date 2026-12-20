@@ -1,0 +1,2590 @@
+[
+  {
+    "asset": "Assets/01_Scenes/Settlement.unity",
+    "owner": "ShipTraitTreePanel",
+    "path": "Canvas/SettlementHUD/ShipTraitTreePanel",
+    "fileID": "2004608231",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 480, y: 270}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentDevelopmentRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 32, y: 0}",
+          "m_SizeDelta": "{x: 400, y: 224}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentHeading": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Heading",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -82, y: 102}",
+          "m_SizeDelta": "{x: 230, y: 13}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "12",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "장비 개발"
+        }
+      },
+      "equipmentHint": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Hint",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -82, y: -107}",
+          "m_SizeDelta": "{x: 230, y: 9}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "\"\\uACF5\\uC6A9 \\uC7A5\\uCC29 0\\uC885 \\xB7 \\uC2A4\\uC704\\uD37C 0\\uC885 \\xB7 \\uCD1D 0\\uC885\""
+        }
+      },
+      "equipmentDetails": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Growth/Content/Description",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "장비 수에 구애받지 않고 전투와 회수 성능을 안정적으로 보조한다."
+        }
+      },
+      "clearEquipmentButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/ClearSlot",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -139, y: -94}",
+          "m_SizeDelta": "{x: 106, y: 13}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentName": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Name",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 130, y: 99}",
+          "m_SizeDelta": "{x: 126, y: 17}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "10",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "표준형"
+        }
+      },
+      "equipmentIcon": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Icon",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 50, y: 98}",
+          "m_SizeDelta": "{x: 18, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentCompatibility": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/CompatibilityTag",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 130, y: 87}",
+          "m_SizeDelta": "{x: 126, y: 10}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "운용 프레임"
+        }
+      },
+      "equipmentMaxLevel": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/MaxLevel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 118, y: 76}",
+          "m_SizeDelta": "{x: 156, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7.5",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "\"\\uCD9C\\uACA9 \\uC2DC \\uACE0\\uC815 \\xB7 \\uD0D0\\uC0AC \\uC911 \\uBCC0\\uACBD \\uBD88\\uAC00\""
+        }
+      },
+      "equipmentGrowthHeading": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Growth/Content/GrowthHeading",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "예상 효과"
+        }
+      },
+      "equipmentCandidateState": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/CandidateState",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 118, y: -60}",
+          "m_SizeDelta": "{x: 156, y: 20}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7.5",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "\"\\uBB34\\uB8CC \\uC120\\uD0DD \\xB7 \\uC7A5\\uBE44 \\uC81C\\uC791\\uACFC \\uBCC4\\uAC1C\""
+        }
+      },
+      "equipmentRequirements": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Growth/Content/Requirements",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7.5",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "현재 장착: 0종"
+        }
+      },
+      "equipmentActivationButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Activation",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 118, y: -81}",
+          "m_SizeDelta": "{x: 150, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentGrowthScroll": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Growth",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 118, y: 9}",
+          "m_SizeDelta": "{x: 156, y: 118}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentLegacyScroll": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Catalog",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -82, y: -25}",
+          "m_SizeDelta": "{x: 220, y: 118}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "researchSpecialEquipmentButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/ResearchSpecial",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -25, y: -94}",
+          "m_SizeDelta": "{x: 106, y: 13}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentCostHeading": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/Inspection/Growth/Content/ManufacturingCost",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 200, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "제작 비용"
+        }
+      },
+      "settlementController": {
+        "path": "SettlementController",
+        "rect": {
+          "m_AnchorMin": "",
+          "m_AnchorMax": "",
+          "m_AnchoredPosition": "",
+          "m_SizeDelta": "",
+          "m_Pivot": ""
+        },
+        "text": {}
+      },
+      "sharedPanelObject": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/Share_Panel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 208, y: 150}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "machineGunPanelObject": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/Mucin_Panel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 208, y: 150}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "sniperPanelObject": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/'Sniper_Panel '",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 208, y: 150}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "shotgunPanelObject": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/'Shotgun_Panel '",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 208, y: 150}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "sharedTabButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/ShareButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -137, y: 78}",
+          "m_SizeDelta": "{x: 106, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "machineGunTabButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/MucinButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -27, y: 78}",
+          "m_SizeDelta": "{x: 106, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "sniperTabButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/SniperButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -27, y: 78}",
+          "m_SizeDelta": "{x: 106, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "shotgunTabButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/EquipmentDevelopment/ShotgunButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -27, y: 78}",
+          "m_SizeDelta": "{x: 106, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "sharedNodeContentRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/Share_Panel/SharedScrollView/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "machineGunNodeContentRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/Mucin_Panel/SharedScrollView/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "sniperNodeContentRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/'Sniper_Panel '/SharedScrollView/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "shotgunNodeContentRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel/'Shotgun_Panel '/SharedScrollView/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "selectedIconImage": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/'Image '",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -61, y: 60}",
+          "m_SizeDelta": "{x: 30, y: 30}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "titleText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/TitleText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 17, y: 60}",
+          "m_SizeDelta": "{x: 120, y: 20}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "16",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "추가 특성"
+        }
+      },
+      "costText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Cost/ScrapCostText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 7, y: 0}",
+          "m_SizeDelta": "{x: 128, y: 24}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "14",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "'300"
+        }
+      },
+      "statusText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/temp1",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -88, y: 96}",
+          "m_SizeDelta": "{x: 148, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "16",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "ScrollView로 밑에 스나이퍼"
+        }
+      },
+      "messageText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/MessageText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -76, y: -66}",
+          "m_SizeDelta": "{x: 150, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6",
+          "m_fontSizeMin": "5",
+          "m_fontSizeMax": "6.5",
+          "m_enableAutoSizing": "1",
+          "m_overflowMode": "0"
+        }
+      },
+      "descriptionText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/DescriptionText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -5}",
+          "m_SizeDelta": "{x: 150, y: 48}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "특성 설명 및 해금 재화 "
+        }
+      },
+      "branchText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/DescriptionText (1)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 27}",
+          "m_SizeDelta": "{x: 150, y: 14}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "13",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공유 특성 "
+        }
+      },
+      "levelText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/LevelText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 17, y: 43}",
+          "m_SizeDelta": "{x: 120, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "11",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "LV 0 / 0"
+        }
+      },
+      "scrapCostIconRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Cost/Scrab",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -66, y: 0}",
+          "m_SizeDelta": "{x: 8, y: 8}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "coreShardCostIconRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Cost/Core",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -66, y: 0}",
+          "m_SizeDelta": "{x: 8, y: 8}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "scrapCostIconImage": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Cost/Scrab",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -66, y: 0}",
+          "m_SizeDelta": "{x: 8, y: 8}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "coreShardCostIconImage": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Cost/Core",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -66, y: 0}",
+          "m_SizeDelta": "{x: 8, y: 8}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "detailLockImage": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Image  (1)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 61, y: 68.6}",
+          "m_SizeDelta": "{x: 24, y: 24}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "unlockButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/UnlockButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 85, y: -116}",
+          "m_SizeDelta": "{x: 82, y: 22}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "unlockButtonLabelText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/UnlockButton/Text (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "해금"
+        }
+      },
+      "navigationPresentationOwner": {
+        "path": "SettlementUIController",
+        "rect": {
+          "m_AnchorMin": "",
+          "m_AnchorMax": "",
+          "m_AnchoredPosition": "",
+          "m_SizeDelta": "",
+          "m_Pivot": ""
+        },
+        "text": {}
+      },
+      "traitActivationToggleButton": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/UnButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -36, y: -89}",
+          "m_SizeDelta": "{x: 82, y: 20}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "traitActivationToggleButtonLabelText": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/UnButton/Text (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "비활성화"
+        }
+      },
+      "authoredDetailRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -76, y: -14}",
+          "m_SizeDelta": "{x: 176, y: 174}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "authoredCostRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel/Cost",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -48}",
+          "m_SizeDelta": "{x: 150, y: 26}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "authoredCatalogRoot": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 124, y: -10}",
+          "m_SizeDelta": "{x: 218, y: 164}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "authoredDetailBackground": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/LeftPanel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -76, y: -14}",
+          "m_SizeDelta": "{x: 176, y: 174}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "authoredCatalogBackground": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/Panel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 124, y: -10}",
+          "m_SizeDelta": "{x: 218, y: 164}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "authoredNodeTemplate": {
+        "path": "Canvas/SettlementHUD/ShipTraitTreePanel/TraitEntryTemplate",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 46, y: 44}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "sidebarButton": {
+        "path": "Canvas/SettlementHUD/AddButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -208, y: 4}",
+          "m_SizeDelta": "{x: 62, y: 24}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2004608227}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 9ba41980e3808f74ebd5eec4c7eb884c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  equipmentDevelopmentMode: 1\n  equipmentDevelopmentRoot: {fileID: 1010543230}\n  equipmentSlots:\n  - button: {fileID: 1762083486}\n    label: {fileID: 1715545271}\n    icon: {fileID: 1127577283}\n    fittedIndicator: {fileID: 584456465}\n    definition: {fileID: 0}\n  - button: {fileID: 2063559766}\n    label: {fileID: 382935892}\n    icon: {fileID: 1338852251}\n    fittedIndicator: {fileID: 882287967}\n    definition: {fileID: 0}\n  - button: {fileID: 231118526}\n    label: {fileID: 1021969747}\n    icon: {fileID: 1194581646}\n    fittedIndicator: {fileID: 947897565}\n    definition: {fileID: 0}\n  - button: {fileID: 663933419}\n    label: {fileID: 506241484}\n    icon: {fileID: 880225567}\n    fittedIndicator: {fileID: 111049156}\n    definition: {fileID: 0}\n  - button: {fileID: 1051360927}\n    label: {fileID: 103281668}\n    icon: {fileID: 1236040628}\n    fittedIndicator: {fileID: 171154622}\n    definition: {fileID: 0}\n  - button: {fileID: 1204397000}\n    label: {fileID: 1825218534}\n    icon: {fileID: 1544714953}\n    fittedIndicator: {fileID: 1727873820}\n    definition: {fileID: 0}\n  - button: {fileID: 593566004}\n    label: {fileID: 1570614969}\n    icon: {fileID: 1604565049}\n    fittedIndicator: {fileID: 1263444522}\n    definition: {fileID: 0}\n  - button: {fileID: 1311664130}\n    label: {fileID: 1777528346}\n    icon: {fileID: 317852119}\n    fittedIndicator: {fileID: 1506454911}\n    definition: {fileID: 0}\n  - button: {fileID: 510787001}\n    label: {fileID: 1241370824}\n    icon: {fileID: 5207695}\n    fittedIndicator: {fileID: 489562522}\n    definition: {fileID: 0}\n  - button: {fileID: 1088616243}\n    label: {fileID: 1960293777}\n    icon: {fileID: 1962070596}\n    fittedIndicator: {fileID: 1374654015}\n    definition: {fileID: 0}\n  - button: {fileID: 2132521669}\n    label: {fileID: 1085179371}\n    icon: {fileID: 226600081}\n    fittedIndicator: {fileID: 1023795840}\n    definition: {fileID: 0}\n  - button: {fileID: 1624073729}\n    label: {fileID: 203847068}\n    icon: {fileID: 2130080390}\n    fittedIndicator: {fileID: 1042237441}\n    definition: {fileID: 0}\n  equipmentCandidates:\n  - button: {fileID: 1568008957}\n    label: {fileID: 1712319543}\n    icon: {fileID: 1798843618}\n    fittedIndicator: {fileID: 759965746}\n    definition: {fileID: 11400000, guid: a0d43d13e2d84f0d88229c5bd1dcf079, type: 2}\n  - button: {fileID: 564541184}\n    label: {fileID: 1616601927}\n    icon: {fileID: 734318551}\n    fittedIndicator: {fileID: 946507168}\n    definition: {fileID: 11400000, guid: 622291e4cf024c999d708d5585ab2c12, type: 2}\n  - button: {fileID: 1354973942}\n    label: {fileID: 2006369608}\n    icon: {fileID: 167265671}\n    fittedIndicator: {fileID: 335737723}\n    definition: {fileID: 11400000, guid: 7734f5b371bd4e4595a644480701b561, type: 2}\n  - button: {fileID: 1231442760}\n    label: {fileID: 2141915950}\n    icon: {fileID: 626747775}\n    fittedIndicator: {fileID: 555113182}\n    definition: {fileID: 11400000, guid: 1bce0cfc0e294b02a21ff1199fd36bbf, type: 2}\n  - button: {fileID: 2031565120}\n    label: {fileID: 1662696482}\n    icon: {fileID: 97250344}\n    fittedIndicator: {fileID: 1102745892}\n    definition: {fileID: 11400000, guid: 0a379b42451f432097e0e3ee973d5ba9, type: 2}\n  - button: {fileID: 296335168}\n    label: {fileID: 442502898}\n    icon: {fileID: 722053082}\n    fittedIndicator: {fileID: 516313169}\n    definition: {fileID: 11400000, guid: 94e60d1afe9d4f4d97951c8aedd70218, type: 2}\n  - button: {fileID: 1699620612}\n    label: {fileID: 642101499}\n    icon: {fileID: 2042170415}\n    fittedIndicator: {fileID: 520443021}\n    definition: {fileID: 11400000, guid: 95ae567ab5e241709d6d729ce1d6b10d, type: 2}\n  - button: {fileID: 1541582200}\n    label: {fileID: 2136441837}\n    icon: {fileID: 2078574837}\n    fittedIndicator: {fileID: 1362505560}\n    definition: {fileID: 11400000, guid: 762325f8ec3a4a90b6118122af335e60, type: 2}\n  - button: {fileID: 824343402}\n    label: {fileID: 479658198}\n    icon: {fileID: 1752009561}\n    fittedIndicator: {fileID: 833470934}\n    definition: {fileID: 11400000, guid: a9f69e1013ea422881e696de5cbf8199, type: 2}\n  - button: {fileID: 2063999324}\n    label: {fileID: 1583249619}\n    icon: {fileID: 566929560}\n    fittedIndicator: {fileID: 1336532339}\n    definition: {fileID: 11400000, guid: 058b955b2891420fac9f4167edb5e674, type: 2}\n  - button: {fileID: 1037424038}\n    label: {fileID: 327606142}\n    icon: {fileID: 1389737923}\n    fittedIndicator: {fileID: 1063138425}\n    definition: {fileID: 11400000, guid: 2652031d3f504a288b660d55162c3726, type: 2}\n  - button: {fileID: 1514723689}\n    label: {fileID: 399975772}\n    icon: {fileID: 2002176153}\n    fittedIndicator: {fileID: 1902256950}\n    definition: {fileID: 11400000, guid: 73f5f886c8914ad3a5259de1497f3f10, type: 2}\n  - button: {fileID: 9506961}\n    label: {fileID: 1118960748}\n    icon: {fileID: 1102330551}\n    fittedIndicator: {fileID: 1715668785}\n    definition: {fileID: 11400000, guid: 7f3d404ecbe141df81e4eba19a667fb8, type: 2}\n  - button: {fileID: 1220014310}\n    label: {fileID: 1532175926}\n    icon: {fileID: 1023918115}\n    fittedIndicator: {fileID: 240109830}\n    definition: {fileID: 11400000, guid: 194404d6050d490184e7c45fa4e9a625, type: 2}\n  - button: {fileID: 1023836556}\n    label: {fileID: 795312649}\n    icon: {fileID: 229467112}\n    fittedIndicator: {fileID: 1009671062}\n    definition: {fileID: 11400000, guid: 9daa50c6f22146b6bc7eebe264e593d5, type: 2}\n  - button: {fileID: 1509637970}\n    label: {fileID: 1814027657}\n    icon: {fileID: 1898608718}\n    fittedIndicator: {fileID: 805631567}\n    definition: {fileID: 11400000, guid: 0b68d5fad21b4147b687c061d7518f10, type: 2}\n  - button: {fileID: 854384086}\n    label: {fileID: 98965239}\n    icon: {fileID: 41151343}\n    fittedIndicator: {fileID: 1065022427}\n    definition: {fileID: 11400000, guid: ef9ca5c1989941e49886ea4a1f1e16d6, type: 2}\n  - button: {fileID: 1404176103}\n    label: {fileID: 1670022910}\n    icon: {fileID: 2117023659}\n    fittedIndicator: {fileID: 472239813}\n    definition: {fileID: 11400000, guid: e69594f0a8e34e1fa10fc43f21e39095, type: 2}\n  - button: {fileID: 883730331}\n    label: {fileID: 1273986303}\n    icon: {fileID: 1552430616}\n    fittedIndicator: {fileID: 1775025478}\n    definition: {fileID: 11400000, guid: a8231bb5d39841d7bca6c9e3f1354694, type: 2}\n  - button: {fileID: 2130085886}\n    label: {fileID: 634085112}\n    icon: {fileID: 1681816029}\n    fittedIndicator: {fileID: 1651356554}\n    definition: {fileID: 11400000, guid: d10c1d50fdd9450eb0312ca389e52402, type: 2}\n  - button: {fileID: 1972042436}\n    label: {fileID: 167396241}\n    icon: {fileID: 671954743}\n    fittedIndicator: {fileID: 1986699998}\n    definition: {fileID: 11400000, guid: 86352fa1e01e46fd90370d54c0241edd, type: 2}\n  - button: {fileID: 404828294}\n    label: {fileID: 686464199}\n    icon: {fileID: 1408124702}\n    fittedIndicator: {fileID: 93192798}\n    definition: {fileID: 11400000, guid: 89268daac9e34f37aa5eb2dd0a576cc4, type: 2}\n  - button: {fileID: 2052671661}\n    label: {fileID: 1747655179}\n    icon: {fileID: 76545548}\n    fittedIndicator: {fileID: 1957687483}\n    definition: {fileID: 11400000, guid: 0474efbc35914e779a41f009418ca01a, type: 2}\n  - button: {fileID: 1705613046}\n    label: {fileID: 1364752155}\n    icon: {fileID: 36560064}\n    fittedIndicator: {fileID: 229843991}\n    definition: {fileID: 11400000, guid: bda9eb0d4603427dbe40dfcebfb19d6a, type: 2}\n  - button: {fileID: 597183490}\n    label: {fileID: 49731185}\n    icon: {fileID: 1015936369}\n    fittedIndicator: {fileID: 196019976}\n    definition: {fileID: 11400000, guid: 5c9f4c683e4e4149be0378ab60a36ce7, type: 2}\n  - button: {fileID: 1290645304}\n    label: {fileID: 1491022366}\n    icon: {fileID: 1766515186}\n    fittedIndicator: {fileID: 1664244814}\n    definition: {fileID: 11400000, guid: 27b07209e9ed4be2945c2d031ad1b8da, type: 2}\n  - button: {fileID: 319579015}\n    label: {fileID: 556183572}\n    icon: {fileID: 422904385}\n    fittedIndicator: {fileID: 1524916268}\n    definition: {fileID: 11400000, guid: e889f59f8abf4ec3ba2a18b034ffa30e, type: 2}\n  - button: {fileID: 899282092}\n    label: {fileID: 187119599}\n    icon: {fileID: 1681625619}\n    fittedIndicator: {fileID: 1079560288}\n    definition: {fileID: 11400000, guid: a914878b472747ab9feb7208a07dade8, type: 2}\n  - button: {fileID: 440846536}\n    label: {fileID: 546554484}\n    icon: {fileID: 2103595555}\n    fittedIndicator: {fileID: 1717686928}\n    definition: {fileID: 11400000, guid: b14137d9fd514deaa05026267895ca1f, type: 2}\n  - button: {fileID: 1968274009}\n    label: {fileID: 275075414}\n    icon: {fileID: 1270006750}\n    fittedIndicator: {fileID: 1605163124}\n    definition: {fileID: 11400000, guid: 674593faa5314e6e91229435cab94287, type: 2}\n  - button: {fileID: 72457539}\n    label: {fileID: 1930610808}\n    icon: {fileID: 1635209083}\n    fittedIndicator: {fileID: 810901099}\n    definition: {fileID: 11400000, guid: 2e7a28330ea94d8ba585e603ab10cf92, type: 2}\n  - button: {fileID: 901730919}\n    label: {fileID: 982099885}\n    icon: {fileID: 1045795935}\n    fittedIndicator: {fileID: 1066606999}\n    definition: {fileID: 11400000, guid: 4bd3708269bc4bd981dd89bfe0be5cfc, type: 2}\n  - button: {fileID: 2078666544}\n    label: {fileID: 875000775}\n    icon: {fileID: 1396370514}\n    fittedIndicator: {fileID: 1096746350}\n    definition: {fileID: 11400000, guid: f8f1f00578a54cf68dd5e9c21e09d7ca, type: 2}\n  - button: {fileID: 179956112}\n    label: {fileID: 1509089261}\n    icon: {fileID: 1405519775}\n    fittedIndicator: {fileID: 1516682777}\n    definition: {fileID: 11400000, guid: 8a90bbc85a004cd9848966bc9e11ba4f, type: 2}\n  - button: {fileID: 975990471}\n    label: {fileID: 1777815039}\n    icon: {fileID: 1104768244}\n    fittedIndicator: {fileID: 151046465}\n    definition: {fileID: 11400000, guid: 342e755d04144548842b8695a374cc91, type: 2}\n  - button: {fileID: 707294564}\n    label: {fileID: 444149283}\n    icon: {fileID: 1606350621}\n    fittedIndicator: {fileID: 2034302542}\n    definition: {fileID: 11400000, guid: 7c42e6f1a9b84d35a1120e5c9f3b6d8a, type: 2}\n  - button: {fileID: 732431955}\n    label: {fileID: 1948813624}\n    icon: {fileID: 1346545679}\n    fittedIndicator: {fileID: 653769383}\n    definition: {fileID: 11400000, guid: 090e22ea38de469294be624a328350a9, type: 2}\n  - button: {fileID: 1850955307}\n    label: {fileID: 174765759}\n    icon: {fileID: 585156040}\n    fittedIndicator: {fileID: 199953373}\n    definition: {fileID: 11400000, guid: 9fd43e061fb44b2aa8a28846ab505196, type: 2}\n  - button: {fileID: 1753924790}\n    label: {fileID: 280927334}\n    icon: {fileID: 1653167460}\n    fittedIndicator: {fileID: 1077285077}\n    definition: {fileID: 11400000, guid: 1bac2d3b0ea044259044aa21b4ae3425, type: 2}\n  - button: {fileID: 1573059675}\n    label: {fileID: 704263880}\n    icon: {fileID: 1862510793}\n    fittedIndicator: {fileID: 493371409}\n    definition: {fileID: 11400000, guid: 5ef1246184464e2598a0d0ddaa509498, type: 2}\n  - button: {fileID: 675477207}\n    label: {fileID: 2026996660}\n    icon: {fileID: 673039439}\n    fittedIndicator: {fileID: 1161626004}\n    definition: {fileID: 11400000, guid: 637b378591b04f13bcea402b19f646f1, type: 2}\n  - button: {fileID: 73956825}\n    label: {fileID: 415830343}\n    icon: {fileID: 1055772196}\n    fittedIndicator: {fileID: 972971277}\n    definition: {fileID: 11400000, guid: 15ce193d060a4b7f9716883d046b9fad, type: 2}\n  - button: {fileID: 2128232553}\n    label: {fileID: 1622114890}\n    icon: {fileID: 206920418}\n    fittedIndicator: {fileID: 1875265715}\n    definition: {fileID: 11400000, guid: 7a31c9e24b7d4f50a6e18d3c92f0b846, type: 2}\n  - button: {fileID: 1703198316}\n    label: {fileID: 617043360}\n    icon: {fileID: 95233903}\n    fittedIndicator: {fileID: 690889840}\n    definition: {fileID: 11400000, guid: c71e967e039c45a8a57e45a05bc76288, type: 2}\n  - button: {fileID: 830150764}\n    label: {fileID: 921632132}\n    icon: {fileID: 658555265}\n    fittedIndicator: {fileID: 932803780}\n    definition: {fileID: 11400000, guid: ad0bc609aa514cce9576a52a4a3d1c86, type: 2}\n  - button: {fileID: 2117684067}\n    label: {fileID: 1633470921}\n    icon: {fileID: 151197588}\n    fittedIndicator: {fileID: 148620966}\n    definition: {fileID: 11400000, guid: 3e7675688b934daea049bb2866af6c88, type: 2}\n  equipmentHeading: {fileID: 1870337713}\n  equipmentHint: {fileID: 15789706}\n  equipmentDetails: {fileID: 2113867302}\n  equipmentResearchLabels:\n  - {fileID: 1754996262}\n  - {fileID: 1243680018}\n  - {fileID: 506596152}\n  - {fileID: 1649264710}\n  clearEquipmentButton: {fileID: 1882390687}\n  equipmentLocalization: {fileID: 11400000, guid: 72f3724e1a6c4694831c6dc6fdb2fcf8, type: 2}\n  equipmentName: {fileID: 1945614547}\n  equipmentIcon: {fileID: 1414776949}\n  equipmentCompatibility: {fileID: 411781960}\n  equipmentMaxLevel: {fileID: 494987518}\n  equipmentGrowthHeading: {fileID: 1348973582}\n  equipmentCandidateState: {fileID: 2020896511}\n  equipmentRequirements: {fileID: 1532211135}\n  equipmentActivationButton: {fileID: 1322960008}\n  equipmentGrowthRows:\n  - root: {fileID: 1603297756}\n    heading: {fileID: 1342187732}\n    effects: {fileID: 1306266915}\n  - root: {fileID: 1338508804}\n    heading: {fileID: 1711103044}\n    effects: {fileID: 2137806263}\n  - root: {fileID: 607441992}\n    heading: {fileID: 1012058546}\n    effects: {fileID: 589772185}\n  equipmentGrowthScroll: {fileID: 1881863459}\n  equipmentLegacyScroll: {fileID: 1736524807}\n  researchSpecialEquipmentButton: {fileID: 970400005}\n  equipmentCostHeading: {fileID: 1770623110}\n  equipmentScrapCost:\n    root: {fileID: 1647151969}\n    icon: {fileID: 954233409}\n    amount: {fileID: 788066985}\n  equipmentCoreCost:\n    root: {fileID: 1886353432}\n    icon: {fileID: 723398957}\n    amount: {fileID: 827652958}\n  settlementController: {fileID: 1346887944}\n  sharedPanelObject: {fileID: 1900900786}\n  machineGunPanelObject: {fileID: 34419350}\n  sniperPanelObject: {fileID: 542597140}\n  shotgunPanelObject: {fileID: 815025751}\n  deactivateBranchPanelWhenLocked: 1\n  useBranchTabMode: 1\n  defaultSelectedBranch: 0\n  hideLockedBranchTabs: 0\n  allowLockedBranchTabClick: 1\n  sharedTabButton: {fileID: 946629563}\n  machineGunTabButton: {fileID: 1474178182}\n  sniperTabButton: {fileID: 2125362399}\n  shotgunTabButton: {fileID: 1833434699}\n  sharedBranchGate:\n    branchKind: 0\n    unlockedByDefault: 1\n    requiredUnlockedShipCount: 0\n    requiredShipId: \n    requiredUnlockFlag: \n    lockedOverlayObject: {fileID: 0}\n    panelCanvasGroup: {fileID: 0}\n    lockedAlpha: 0.35\n    disableInteractionWhenLocked: 1\n  machineGunBranchGate:\n    branchKind: 1\n    unlockedByDefault: 1\n    requiredUnlockedShipCount: 0\n    requiredShipId: \n    requiredUnlockFlag: \n    lockedOverlayObject: {fileID: 0}\n    panelCanvasGroup: {fileID: 0}\n    lockedAlpha: 0.35\n    disableInteractionWhenLocked: 1\n  sniperBranchGate:\n    branchKind: 2\n    unlockedByDefault: 0\n    requiredUnlockedShipCount: 0\n    requiredShipId: sniper_ship\n    requiredUnlockFlag: \n    lockedOverlayObject: {fileID: 0}\n    panelCanvasGroup: {fileID: 0}\n    lockedAlpha: 0.35\n    disableInteractionWhenLocked: 1\n  shotgunBranchGate:\n    branchKind: 3\n    unlockedByDefault: 0\n    requiredUnlockedShipCount: 0\n    requiredShipId: shotgun_ship\n    requiredUnlockFlag: \n    lockedOverlayObject: {fileID: 0}\n    panelCanvasGroup: {fileID: 0}\n    lockedAlpha: 0.35\n    disableInteractionWhenLocked: 1\n  branchNodes:\n  - branchKind: 0\n    nodeId: shared_cargo_bay\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: a0d43d13e2d84f0d88229c5bd1dcf079, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uD655\\uC7A5 \\uC801\\uC7AC\\uC2E4\"\n    icon: {fileID: 21300000, guid: 3af841ac026668dbe7ef29b0cff283ed, type: 3}\n    description: \"\\uAE30\\uCCB4 \\uC801\\uC7AC \\uD55C\\uB3C4\\uB97C \\uB298\\uB9B0\\uB2E4.\n      \\uB354 \\uC624\\uB798 \\uC218\\uD655\\uD558\\uACE0 \\uB354 \\uB9CE\\uC740 \\uC790\\uC6D0\\uC744\n      \\uC2E3\\uACE0 \\uB3CC\\uC544\\uC62C \\uC218 \\uC788\\uB2E4.\"\n    scrapCost: 1\n    coreShardCost: 1\n    maxLevel: 3\n    requiredUnlockedShipCount: 1\n    requiredShipId: \n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 0\n    nodeId: shared_salvage_protocol\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 622291e4cf024c999d708d5585ab2c12, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uC218\\uD655 \\uD504\\uB85C\\uD1A0\\uCF5C\"\n    icon: {fileID: 21300000, guid: 7c5c2ffb426069a7967deee473b76be3, type: 3}\n    description: \"\\uC2A4\\uD06C\\uB7A9\\uACFC \\uCF54\\uC5B4 \\uD68C\\uC218 \\uD6A8\\uC728\\uC744\n      \\uB192\\uC778\\uB2E4.\"\n    scrapCost: 1\n    coreShardCost: 3\n    maxLevel: 3\n    requiredUnlockedShipCount: 1\n    requiredShipId: \n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 0\n    nodeId: shared_salvage_magnet\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 7734f5b371bd4e4595a644480701b561, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uD68C\\uC218 \\uC790\\uC11D\"\n    icon: {fileID: 21300000, guid: 418521fe25047bb2e0e90e34bda87cd1, type: 3}\n    description: \"\\uB4DC\\uB78D\\uB41C \\uC790\\uC6D0 \\uD761\\uC218 \\uBC94\\uC704\\uB97C\n      \\uB113\\uD78C\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 1\n    requiredShipId: \n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 1\n    nodeId: mg_sustained_harvest_fire\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 27b07209e9ed4be2945c2d031ad1b8da, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uC9C0\\uC18D \\uC218\\uD655 \\uC0AC\\uACA9\"\n    icon: {fileID: 21300000, guid: 0f1a2f8128e8f9776cf2973b4a274b04, type: 3}\n    description: \"\\uAE30\\uAD00\\uCD1D\\uC758 \\uC5F0\\uC0AC\\uB825\\uACFC \\uC218\\uD655\n      \\uC624\\uBE0C\\uC81D\\uD2B8 \\uCC98\\uB9AC \\uB2A5\\uB825\\uC744 \\uAC15\\uD654\\uD55C\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 0\n    requiredShipId: \n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 1\n    nodeId: mg_guidance_control\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: e889f59f8abf4ec3ba2a18b034ffa30e, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uC720\\uB3C4 \\uC81C\\uC5B4\"\n    icon: {fileID: 21300000, guid: f3e9a0631c8c4d2831663d8cdbd191a4, type: 3}\n    description: \"\\uAE30\\uAD00\\uCD1D \\uD0C4\\uD658\\uC758 \\uC720\\uB3C4 \\uAC01\\uB3C4\\uC640\n      \\uC720\\uB3C4 \\uAC70\\uB9AC\\uB97C \\uB298\\uB9B0\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 0\n    requiredShipId: \n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 1\n    nodeId: mg_stable_feed\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: a914878b472747ab9feb7208a07dade8, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uC548\\uC815 \\uAE09\\uD0C4\"\n    icon: {fileID: 21300000, guid: 3e33b3719121341a2ba7658028f4d237, type: 3}\n    description: \"\\uAE30\\uAD00\\uCD1D\\uC758 \\uD0C4 \\uD37C\\uC9D0\\uC744 \\uC904\\uC774\\uACE0\n      \\uC5F0\\uC0AC\\uB825\\uC744 \\uC62C\\uB9B0\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 0\n    requiredShipId: \n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 3\n    nodeId: sg_choke_barrel\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 2e7a28330ea94d8ba585e603ab10cf92, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uC0B0\\uD0C4 \\uC555\\uCD95\"\n    icon: {fileID: 21300000, guid: 73cf1bed83fcd8a7169cec657d81ab40, type: 3}\n    description: \"\\uC0F7\\uAC74 \\uD0C4 \\uD37C\\uC9D0\\uC744 \\uC904\\uC5EC \\uC911\\uAC70\\uB9AC\n      \\uB300\\uC751\\uB825\\uC744 \\uB192\\uC778\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 0\n    requiredShipId: shotgun_ship\n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 3\n    nodeId: sg_extra_pellet\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 4bd3708269bc4bd981dd89bfe0be5cfc, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uCD94\\uAC00 \\uD3A0\\uB9BF\"\n    icon: {fileID: 21300000, guid: 6f77279e5b9417bec4eb2b264232ab54, type: 3}\n    description: \"\\uC0F7\\uAC74 \\uBC1C\\uC0AC\\uCCB4 \\uC218\\uB97C \\uB298\\uB9B0\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 1\n    requiredUnlockedShipCount: 2\n    requiredShipId: shotgun_ship\n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 3\n    nodeId: sg_breaching_drive\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: f8f1f00578a54cf68dd5e9c21e09d7ca, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uB3CC\\uC785 \\uAD6C\\uB3D9\\uACC4\"\n    icon: {fileID: 21300000, guid: 076e5fc1a289ad0b592f10b9d14218f8, type: 3}\n    description: \"\\uB300\\uC26C \\uC9C4\\uC785\\uACFC \\uADFC\\uC811 \\uAD50\\uC804\\uC5D0\n      \\uD544\\uC694\\uD55C \\uB300\\uC26C \\uAC70\\uB9AC\\uC640 \\uCCB4\\uB825\\uC744 \\uBCF4\\uAC15\\uD55C\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 2\n    requiredShipId: shotgun_ship\n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 2\n    nodeId: sn_charge_accelerator\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 090e22ea38de469294be624a328350a9, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uCC28\\uC9D5 \\uAC00\\uC18D\"\n    icon: {fileID: 21300000, guid: 4f31d3c4135565cb6b44286d3a8b4aab, type: 3}\n    description: \"\\uC2A4\\uB098\\uC774\\uD37C \\uC644\\uCDA9 \\uC0AC\\uACA9 \\uC900\\uBE44\n      \\uC2DC\\uAC04\\uC744 \\uC904\\uC778\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 2\n    requiredShipId: sniper_ship\n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 2\n    nodeId: sn_piercing_amplifier\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 9fd43e061fb44b2aa8a28846ab505196, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uAD00\\uD1B5 \\uC99D\\uD3ED\"\n    icon: {fileID: 21300000, guid: 8a10ce5784f4f039b76bd354738e76bd, type: 3}\n    description: \"\\uC2A4\\uB098\\uC774\\uD37C \\uD0C4\\uD658\\uC758 \\uAD00\\uD1B5 \\uD69F\\uC218\\uB97C\n      \\uB298\\uB9B0\\uB2E4.\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 2\n    requiredUnlockedShipCount: 2\n    requiredShipId: sniper_ship\n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  - branchKind: 2\n    nodeId: sn_stealth_scan\n    nodeButton: {fileID: 0}\n    traitDefinition: {fileID: 11400000, guid: 637b378591b04f13bcea402b19f646f1, type: 2}\n    reinforcementDefinition: {fileID: 0}\n    manualOverrideDefinitionFields: 0\n    useReinforcementCostAsScrapCost: 0\n    displayName: \"\\uCE68\\uD22C \\uD504\\uB85C\\uD1A0\\uCF5C\"\n    icon: {fileID: 21300000, guid: acb8911b0f289aad39da499bbc3f64dc, type: 3}\n    description: \"Lv1: \\uC801 \\uADFC\\uC811 \\uB808\\uC774\\uB354 \\uD0D0\\uC9C0 \\uCC28\\uB2E8\n      \\uBC0F \\uB808\\uC774\\uB354 \\uD328\\uB110 \\uD65C\\uC131\\uD654 \\uC911 \\uBAA8\\uB4E0\n      \\uC801\\uC758 ?/! \\uC0C1\\uD0DC \\uD45C\\uC2DC\\nLv2: \\uB808\\uC774\\uB354 \\uD328\\uB110\n      \\uD65C\\uC131\\uD654 \\uC911 \\uBAA8\\uB4E0 \\uC801\\uC758 \\uBD80\\uCC44\\uAF34 \\uC2DC\\uC57C\n      \\uD45C\\uC2DC\\nLv3: \\uC801\\uC758 \\uC2DC\\uAC01 \\uD0D0\\uC9C0 \\uC644\\uB8CC \\uC2DC\\uAC04\n      35% \\uC99D\\uAC00\"\n    scrapCost: 0\n    coreShardCost: 0\n    maxLevel: 3\n    requiredUnlockedShipCount: 2\n    requiredShipId: sniper_ship\n    requiredUnlockFlag: \n    unlockConditions: []\n    prerequisiteNodeIds: []\n    hideWhenLocked: 0\n  allowLockedNodeSelection: 1\n  nodeButtonPrefab: {fileID: 6766948099135047806, guid: ecf9cc043545ec24b9c22220c12d0ac1, type: 3}\n  defaultNodeContentRoot: {fileID: 0}\n  sharedNodeContentRoot: {fileID: 853673526}\n  machineGunNodeContentRoot: {fileID: 1868353249}\n  sniperNodeContentRoot: {fileID: 454186945}\n  shotgunNodeContentRoot: {fileID: 1264112471}\n  shipDefinitions:\n  - {fileID: 11400000, guid: 5df70dd6b7c2a5d44973d79446078c7d, type: 2}\n  - {fileID: 11400000, guid: 2a1f06267e1cdfd478e87c11dd32122c, type: 2}\n  - {fileID: 11400000, guid: c9acaf39f5af8e64982d4f15f441ca5b, type: 2}\n  targetShipIdOverride: \n  selectedIconImage: {fileID: 105444198}\n  titleText: {fileID: 440366225}\n  costText: {fileID: 1431043370}\n  statusText: {fileID: 1755535420}\n  messageText: {fileID: 918969149}\n  descriptionText: {fileID: 1905167140}\n  branchText: {fileID: 976738520}\n  levelText: {fileID: 476744437}\n  scrapCostIconRoot: {fileID: 649363617}\n  coreShardCostIconRoot: {fileID: 1213269563}\n  scrapCostIconImage: {fileID: 649363620}\n  coreShardCostIconImage: {fileID: 1213269566}\n  scrapCostIconSprite: {fileID: 21300000, guid: fdefb2eb32842214bb7f25640447fb69, type: 3}\n  coreShardCostIconSprite: {fileID: 21300000, guid: e34557c46ffdf5f46afc9c6a664b232b, type: 3}\n  hideCostIconsWhenFree: 1\n  detailLockImage: {fileID: 325652082}\n  lockedDetailSprite: {fileID: 21300000, guid: 2195e314e582f924e919ee41f06894bb, type: 3}\n  unlockedDetailSprite: {fileID: 21300004, guid: 56d84991286850f428b4e7df0cca7380, type: 3}\n  hideLockImageWhenAvailable: 1\n  unlockButton: {fileID: 336757941}\n  unlockButtonLabelText: {fileID: 762685564}\n  navigationPresentationOwner: {fileID: 1980294058}\n  traitActivationToggleButton: {fileID: 1149244708}\n  traitActivationToggleButtonLabelText: {fileID: 1587705223}\n  hideActivationToggleButtonUntilUnlocked: 0\n  authoredDetailRoot: {fileID: 1706898178}\n  authoredCostRoot: {fileID: 229035094}\n  authoredCatalogRoot: {fileID: 1619805118}\n  authoredDetailBackground: {fileID: 1706898179}\n  authoredCatalogBackground: {fileID: 1619805120}\n  authoredNodeTemplate: {fileID: 49444504}\n  sidebarButton: {fileID: 1175611324}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "owner": "PlayerBuildStatusPanelUI",
+    "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab",
+    "fileID": "116849717",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 8.1, y: -0.7}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentTabButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/EquipmentTabButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -151, y: 94}",
+          "m_SizeDelta": "{x: 112, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoTabButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/CargoTabButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -25, y: 94}",
+          "m_SizeDelta": "{x: 132, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equipmentContentRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 418, y: 196}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoContentRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 418, y: 196}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "runResourcesText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Header/Text (TMP) (2)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 93, y: 0}",
+          "m_SizeDelta": "{x: 226, y: 17}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "총 적재량 0/100"
+        }
+      },
+      "cargoReturnProjectionText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/EmergencyReturnProjection",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 110, y: 70}",
+          "m_SizeDelta": "{x: 196, y: 20}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0"
+        }
+      },
+      "equipmentDetailScrollRect": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EquipmentDetailViewport",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -15}",
+          "m_SizeDelta": "{x: 184, y: 106}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeEffectsScrollRect": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/ActiveEffectViewport",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -16}",
+          "m_SizeDelta": "{x: 186, y: 28}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeHeadingText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/Text (TMP) (2)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -30, y: 39}",
+          "m_SizeDelta": "{x: 126, y: 11}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "6.5",
+          "m_fontSizeMax": "6.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "현재 액티브"
+        }
+      },
+      "storageHeadingText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/EquipmentStoragePanel/Text (TMP) (2)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -30, y: 33}",
+          "m_SizeDelta": "{x: 132, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8.5",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "장비 보관함"
+        }
+      },
+      "cargoHeadingText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoSectionTitle",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -122, y: 88}",
+          "m_SizeDelta": "{x: 168, y: 13}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "8",
+          "m_fontSizeMax": "8",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "적재 / 자원"
+        }
+      },
+      "storyProgressInspectButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StoryProgressInspectButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 130, y: 94}",
+          "m_SizeDelta": "{x: 154, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "storyProgressInspectionRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StoryProgressInspectionRoot",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 430, y: 256}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "storyProgressSummaryText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StoryProgressInspectionRoot/StoryRecoverySection/StoryProgressSummary",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -58}",
+          "m_SizeDelta": "{x: 288, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "8",
+          "m_fontSizeMax": "8",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "분석 완료 0/3"
+        }
+      },
+      "storyProgressCloseButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StoryProgressInspectionRoot/StoryRecoverySection/CloseStoryProgress",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -88}",
+          "m_SizeDelta": "{x: 108, y: 20}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "structuralFrameInspectButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Header/ShipNameText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -118, y: 0}",
+          "m_SizeDelta": "{x: 178, y: 17}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "structuralFrameInspectionRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StructuralFrameInspection",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 418, y: 240}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "structuralFrameInspectionText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StructuralFrameInspection/Panel/Details",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 12}",
+          "m_SizeDelta": "{x: 246, y: 166}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8.5",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0"
+        }
+      },
+      "structuralFrameCloseButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StructuralFrameInspection/Panel/Close",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -91}",
+          "m_SizeDelta": "{x: 108, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "storyRecoveryTitle": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/StoryProgressInspectionRoot/StoryRecoverySection/StoryRecoveryTitle",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 92}",
+          "m_SizeDelta": "{x: 288, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "10",
+          "m_fontSizeMin": "10",
+          "m_fontSizeMax": "10",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "회수 기록"
+        }
+      },
+      "root": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -8.1, y: -0.7}",
+          "m_SizeDelta": "{x: 430, y: 256}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "canvasGroup": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 8.1, y: -0.7}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "shipPreviewImage": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/ShipPreviewImage",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -128.68767, y: 44.9}",
+          "m_SizeDelta": "{x: 64.5705, y: 70}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "shipNameText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Header/ShipNameText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -118, y: 0}",
+          "m_SizeDelta": "{x: 178, y: 17}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7.5",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "탐사 인벤토리"
+        }
+      },
+      "activeEquippedRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/CurItem/Line/Icon",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -1}",
+          "m_SizeDelta": "{x: 18, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeEmptyRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/CurItem/Line/StorageSlotIcons",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 10, y: 10}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeIconImage": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/CurItem/Line/Icon",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -1}",
+          "m_SizeDelta": "{x: 18, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeNameText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/Text (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 19, y: 17}",
+          "m_SizeDelta": "{x: 144, y: 26}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "9",
+          "m_fontSizeMin": "7.5",
+          "m_fontSizeMax": "7.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "긴급 복귀 앵커"
+        }
+      },
+      "activeDescriptionText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/ActiveEffectViewport/ActiveEffectViewportContent/Text (TMP) (1)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7.5",
+          "m_fontSizeMin": "5",
+          "m_fontSizeMax": "5.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "적절한 설명"
+        }
+      },
+      "activeEffectText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/ActiveEffectViewport/ActiveEffectViewportContent/ActiveEffects",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "7.5",
+          "m_fontSizeMax": "7.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0"
+        }
+      },
+      "activeCooldownText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/Tier/Text (TMP) (4)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 54, y: 10}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6.5",
+          "m_fontSizeMin": "6",
+          "m_fontSizeMax": "6",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "재사용 대기시간 : 50초"
+        }
+      },
+      "activeChargeText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/ActiveCharges",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -59, y: -40}",
+          "m_SizeDelta": "{x: 70, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6.5",
+          "m_fontSizeMin": "6.5",
+          "m_fontSizeMax": "6.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0"
+        }
+      },
+      "activeStateText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/ActiveState",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 11, y: -40}",
+          "m_SizeDelta": "{x: 62, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6.5",
+          "m_fontSizeMin": "6.5",
+          "m_fontSizeMax": "6.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0"
+        }
+      },
+      "activeSlotSelectButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/CurItem",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -78, y: 15}",
+          "m_SizeDelta": "{x: 32, y: 32}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeFieldDropButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/CurrentActivePanel/ActiveDropButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 72, y: -40}",
+          "m_SizeDelta": "{x: 42, y: 14}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "passiveFieldDropButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EquipmentDropButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 21, y: -85}",
+          "m_SizeDelta": "{x: 138, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "fieldDropHintText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/FieldDropHint",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -122}",
+          "m_SizeDelta": "{x: 406, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "6",
+          "m_fontSizeMax": "6",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0"
+        }
+      },
+      "cargoManagementRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 418, y: 196}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoLoadText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoLoadText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -100, y: 69}",
+          "m_SizeDelta": "{x: 210, y: 13}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "8",
+          "m_fontSizeMax": "8",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "적재량 0 / 100"
+        }
+      },
+      "cargoLoadSlider": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoLoadGauge",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 55}",
+          "m_SizeDelta": "{x: 410, y: 7}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoShowAllButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoShowAllButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 151, y: 88}",
+          "m_SizeDelta": "{x: 112, y: 14}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoShowAllText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoShowAllButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 151, y: 88}",
+          "m_SizeDelta": "{x: 112, y: 14}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "[보유만 보기]"
+        }
+      },
+      "cargoDetailActionsRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 108, y: -24}",
+          "m_SizeDelta": "{x: 198, y: 142}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedCargoIconImage": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/Image",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -81, y: 53}",
+          "m_SizeDelta": "{x: 22, y: 22}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedCargoNameText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/TipText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 14, y: 53}",
+          "m_SizeDelta": "{x: 158, y: 20}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "9",
+          "m_fontSizeMin": "8",
+          "m_fontSizeMax": "8",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "스크랩"
+        }
+      },
+      "selectedCargoStatsText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/CargoStatsText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 25}",
+          "m_SizeDelta": "{x: 184, y: 28}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "\"\\uC218\\uB7C9 0 \\xB7 \\uAC1C\\uB2F9 0 \\xB7 \\uC801\\uC7AC 0\""
+        }
+      },
+      "selectedCargoQuantityText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/CargoQuantityText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 77, y: 0}",
+          "m_SizeDelta": "{x: 32, y: 13}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "1개"
+        }
+      },
+      "selectedCargoEmptyText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoManifestList/CargoEmptyText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 200, y: 32}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "보유 중인 화물이 없습니다."
+        }
+      },
+      "selectedCargoAutoPickupText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/CargoAutoPickupButton/CargoAutoPickupButton_Label",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 94, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "자동 회수 켬"
+        }
+      },
+      "cargoQuantitySlider": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/CargoQuantitySlider",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -15, y: 0}",
+          "m_SizeDelta": "{x: 144, y: 10}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoQuantityOneButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/QuantityOneButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -66, y: -17}",
+          "m_SizeDelta": "{x: 60, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoQuantityHalfButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/QuantityHalfButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -17}",
+          "m_SizeDelta": "{x: 60, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoQuantityMaxButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/QuantityMaxButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 66, y: -17}",
+          "m_SizeDelta": "{x: 60, y: 16}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoJettisonButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/CargoJettisonButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 55, y: -43}",
+          "m_SizeDelta": "{x: 88, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "cargoAutoPickupButton": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/CargoContentRoot/CargoDetailActions/CargoAutoPickupButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -46, y: -43}",
+          "m_SizeDelta": "{x: 98, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "passiveScrollRect": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/EquipmentStoragePanel/Scroll View",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -3, y: -8}",
+          "m_SizeDelta": "{x: 188, y: 60}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "passiveContentRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/EquipmentStoragePanel/Scroll View/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "passiveGridLayoutGroup": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/EquipmentStoragePanel/Scroll View/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "passiveContentSizeFitter": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/EquipmentStoragePanel/Scroll View/Viewport/Content",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 1}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 1}"
+        },
+        "text": {}
+      },
+      "passiveCountText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/EquipmentStoragePanel/StorageCapacityText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 71, y: 33}",
+          "m_SizeDelta": "{x: 49, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "6",
+          "m_fontSizeMax": "6",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "\"\\uBCF4\\uC720 0 \\xB7 \\uC81C\\uD55C \\uC5C6\\uC74C\""
+        }
+      },
+      "selectedPassiveRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/CurItem",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 78, y: 76}",
+          "m_SizeDelta": "{x: 32, y: 32}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedPassiveEmptyRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EmItem",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 83, y: 84}",
+          "m_SizeDelta": "{x: 24, y: 24}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedPassiveIconImage": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/CurItem/Line/Icon",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 18, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedPassiveNameText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/Line/NameText",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -27, y: 76}",
+          "m_SizeDelta": "{x: 136, y: 28}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "10",
+          "m_fontSizeMin": "8",
+          "m_fontSizeMax": "8",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "긴급 복귀 앵커"
+        }
+      },
+      "selectedPassiveRarityText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/Line/Tier/Text (TMP) (4)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 60, y: 10}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "6.5",
+          "m_fontSizeMax": "6.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "일반"
+        }
+      },
+      "selectedPassiveRarityBadgeImage": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/Line/Tier/Line (3)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedPassiveLevelText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/Line/Level Text",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 29, y: 51}",
+          "m_SizeDelta": "{x: 120, y: 12}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7.5",
+          "m_fontSizeMin": "7",
+          "m_fontSizeMax": "7",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "보유 수량 : n 개"
+        }
+      },
+      "selectedPassiveDescriptionText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EquipmentDetailViewport/EquipmentDetailViewportContent/Text (TMP) (1)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8.5",
+          "m_fontSizeMin": "7.5",
+          "m_fontSizeMax": "7.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "간단한 설명"
+        }
+      },
+      "selectedPassiveEffectText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EquipmentDetailViewport/EquipmentDetailViewportContent/Text (TMP) (5)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "9",
+          "m_fontSizeMin": "7.5",
+          "m_fontSizeMax": "7.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "간략한 효과"
+        }
+      },
+      "selectedPassiveFlavorRoot": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EquipmentDetailViewport/EquipmentDetailViewportContent/Text (TMP) (3)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "selectedPassiveFlavorText": {
+        "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab/InventoryRoot/Content/EquipmentContentRoot/SelectedEquipmentDetailPanel/EquipmentDetailViewport/EquipmentDetailViewportContent/Text (TMP) (3)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "7.5",
+          "m_fontSizeMax": "7.5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "미세한 재생 에너지가 기체를 서서히 회복시킨다."
+        }
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 116849712}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: efbfb357f5a84624482d5dd244c724b5, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  equipmentTabButton: {fileID: 960200005}\n  cargoTabButton: {fileID: 960200014}\n  equipmentContentRoot: {fileID: 920000030}\n  cargoContentRoot: {fileID: 1334581682}\n  runResourcesText: {fileID: 1411407775}\n  cargoReturnProjectionText: {fileID: 960200077}\n  equipmentDetailScrollRect: {fileID: 960200060}\n  activeEffectsScrollRect: {fileID: 960200032}\n  activeHeadingText: {fileID: 166423718}\n  storageHeadingText: {fileID: 918658331}\n  cargoHeadingText: {fileID: 910100013}\n  storyProgressInspectButton: {fileID: 970300005}\n  storyProgressInspectionRoot: {fileID: 970300010}\n  storyProgressSummaryText: {fileID: 970300017}\n  storyProgressCloseButton: {fileID: 970300022}\n  structuralFrameLocalization: {fileID: 11400000, guid: 72f3724e1a6c4694831c6dc6fdb2fcf8, type: 2}\n  structuralFrameInspectButton: {fileID: 177075068}\n  structuralFrameInspectionRoot: {fileID: 728298923}\n  structuralFrameInspectionText: {fileID: 156758953}\n  structuralFrameCloseButton: {fileID: 1116184874}\n  storyRecoveryTitle: {fileID: 950100006}\n  storyRecoverySlots:\n  - part: 1\n    definition: {fileID: 11400000, guid: 81a700d18502403b9cb3725cb1b3cafc, type: 2}\n    root: {fileID: 950100008}\n    canvasGroup: {fileID: 950100011}\n    iconImage: {fileID: 950100019}\n    nameText: {fileID: 950100023}\n    statusText: {fileID: 950100027}\n    acquiredHighlight: {fileID: 950100015}\n    fallbackIcon: {fileID: 21300000, guid: cd5250470cdda1942aa31380318af9c5, type: 3}\n  - part: 2\n    definition: {fileID: 11400000, guid: 87c12dffd07c4bfdae9951ef7fe70517, type: 2}\n    root: {fileID: 950100029}\n    canvasGroup: {fileID: 950100032}\n    iconImage: {fileID: 950100040}\n    nameText: {fileID: 950100044}\n    statusText: {fileID: 950100048}\n    acquiredHighlight: {fileID: 950100036}\n    fallbackIcon: {fileID: 21300000, guid: cd5250470cdda1942aa31380318af9c5, type: 3}\n  - part: 3\n    definition: {fileID: 11400000, guid: e5f815d590894ec8a91112c0adfd1daa, type: 2}\n    root: {fileID: 950100050}\n    canvasGroup: {fileID: 950100053}\n    iconImage: {fileID: 950100061}\n    nameText: {fileID: 950100065}\n    statusText: {fileID: 950100069}\n    acquiredHighlight: {fileID: 950100057}\n    fallbackIcon: {fileID: 21300000, guid: cd5250470cdda1942aa31380318af9c5, type: 3}\n  root: {fileID: 1160451698}\n  canvasGroup: {fileID: 116849716}\n  deactivateVisualRootWhenClosed: 1\n  closeButton: {fileID: 0}\n  uiFont: {fileID: 11400000, guid: a515e1cce8497f2428a48929b1d41724, type: 2}\n  externalMenuControlsLifecycle: 1\n  holdTabToOpen: 1\n  fallbackKey: 3\n  pauseWhileOpen: 0\n  blockOpenWhileAnotherPauseActive: 1\n  showCursorWhileOpen: 1\n  unlockCursorWhileOpen: 1\n  shipPreviewImage: {fileID: 1802912941}\n  shipNameText: {fileID: 177075066}\n  shipWeaponText: {fileID: 0}\n  hpValueText: {fileID: 0}\n  coreSignalValueText: {fileID: 0}\n  cargoValueText: {fileID: 0}\n  tuningChipValueText: {fileID: 0}\n  emergencyReturnValueText: {fileID: 0}\n  tuningChipValueFormat: \"{0}\\uAC1C\"\n  shipDescriptionText: {fileID: 0}\n  shipPassiveText: {fileID: 0}\n  shipTipText: {fileID: 0}\n  normalStatColor: {r: 1, g: 1, b: 1, a: 1}\n  coreReadyColor: {r: 0.35, g: 1, b: 0.45, a: 1}\n  coreTrackingTip: \"\\uCF54\\uC5B4 \\uCD94\\uC801 \\uC2E0\\uD638\\uB97C \\uC218\\uC9D1\\uD574\n    \\uCF54\\uC5B4 \\uC704\\uCE58\\uB97C \\uCD94\\uC801\\uD558\\uC2ED\\uC2DC\\uC624.\\n\\uAE34\\uAE09\\uBCF5\\uADC0\n    \\uC2DC \\uBCF4\\uC874 \\uD55C\\uB3C4\\uB97C \\uCD08\\uACFC\\uD55C \\uC801\\uC7AC\\uBB3C\\uC740\n    \\uC190\\uC2E4\\uB429\\uB2C8\\uB2E4.\"\n  coreReadyTip: \"\\uCF54\\uC5B4 \\uC704\\uCE58\\uAC00 \\uACF5\\uAC1C\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4.\\n\\uBCF4\\uC2A4\\uC804\\uC5D0\n    \\uC9C4\\uC785\\uD558\\uAE30 \\uC804\\uC5D0 \\uCCB4\\uB825\\uACFC \\uC801\\uC7AC\\uB7C9\\uC744\n    \\uD655\\uC778\\uD558\\uC2ED\\uC2DC\\uC624.\"\n  region3InvestigationTip: \"\\uD655\\uC778\\uB418\\uC9C0 \\uC54A\\uC740 \\uC704\\uC0C1 \\uC2E0\\uD638\n    \\uC704\\uCE58\\uB97C \\uC870\\uC0AC\\uD558\\uC2ED\\uC2DC\\uC624.\\n\\uC9C0\\uB3C4\\uC640\n    \\uB808\\uC774\\uB354\\uC758 \\uBBF8\\uD655\\uC778 \\uD45C\\uC2DD\\uC744 \\uCD94\\uC801\\uD558\\uC2ED\\uC2DC\\uC624.\"\n  activeEquippedRoot: {fileID: 1344584798}\n  activeEmptyRoot: {fileID: 1088696052}\n  activeIconImage: {fileID: 1344584800}\n  activeNameText: {fileID: 276661664}\n  activeDescriptionText: {fileID: 863506903}\n  activeEffectText: {fileID: 960200022}\n  activeCooldownText: {fileID: 263229388}\n  activeChargeText: {fileID: 960200036}\n  activeStateText: {fileID: 960200040}\n  activeChargeSlider: {fileID: 0}\n  activeChargeFillImage: {fileID: 0}\n  activeReadyColor: {r: 0.35, g: 1, b: 0.45, a: 1}\n  activeChargingColor: {r: 0.35, g: 0.85, b: 1, a: 1}\n  activeUnavailableColor: {r: 0.65, g: 0.65, b: 0.65, a: 1}\n  showDefaultActiveOutsideRun: 1\n  fallbackDefaultReinforcementId: rf_emergency_return_anchor\n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  playerActionMapName: Player\n  fieldDropActionName: Dismantle\n  fieldDropKey: 21\n  activeSlotSelectButton: {fileID: 960200050}\n  activeFieldDropButton: {fileID: 960200045}\n  passiveFieldDropButton: {fileID: 960200065}\n  fieldDropHintText: {fileID: 960200073}\n  activeDropSelectedIndicator: {fileID: 0}\n  traitDropPickupPrefab: {fileID: 8404357525554655194, guid: 3ea6e25599d305746ac5ac564f71b728, type: 3}\n  cargoDropPickupPrefab: {fileID: 1684876249657189372, guid: 31dd73d4f0b2b9748b2d6213437b8fe9, type: 3}\n  fieldDropOrigin: {fileID: 0}\n  fieldDropDistance: 1.25\n  fieldDropBlockSeconds: 0.5\n  fallbackFieldDropDirection: {x: 0, y: -1}\n  cargoJettisonHoldDuration: 0.65\n  scrapJettisonAmount: 5\n  rareCargoJettisonAmount: 1\n  cargoJettisonDistance: 2\n  cargoRepickupBlockSeconds: 0.85\n  cargoManagementRoot: {fileID: 1334581683}\n  cargoLoadText: {fileID: 932000043}\n  cargoLoadSlider: {fileID: 932000014}\n  cargoManifestRows:\n  - currencyType: 2\n    root: {fileID: 223347013}\n    button: {fileID: 910000001}\n    backgroundImage: {fileID: 223347015}\n    iconImage: {fileID: 1254350148}\n    primaryText: {fileID: 944648126}\n    secondaryText: {fileID: 1051651446}\n    selectionOutline: {fileID: 910000004}\n  - currencyType: 3\n    root: {fileID: 123976797}\n    button: {fileID: 910000002}\n    backgroundImage: {fileID: 123976799}\n    iconImage: {fileID: 1045329025}\n    primaryText: {fileID: 264497455}\n    secondaryText: {fileID: 169857232}\n    selectionOutline: {fileID: 910000005}\n  - currencyType: 5\n    root: {fileID: 1917799652}\n    button: {fileID: 910000003}\n    backgroundImage: {fileID: 1917799654}\n    iconImage: {fileID: 1842619195}\n    primaryText: {fileID: 1041721795}\n    secondaryText: {fileID: 902837952}\n    selectionOutline: {fileID: 1917799656}\n  cargoShowAllButton: {fileID: 934000014}\n  cargoShowAllText: {fileID: 910000013}\n  cargoDetailActionsRoot: {fileID: 2103852625}\n  selectedCargoIconImage: {fileID: 12258555}\n  selectedCargoNameText: {fileID: 459408834}\n  selectedCargoStatsText: {fileID: 910000023}\n  selectedCargoQuantityText: {fileID: 910000033}\n  selectedCargoEmptyText: {fileID: 910000043}\n  selectedCargoAutoPickupText: {fileID: 910000108}\n  cargoQuantitySlider: {fileID: 910000054}\n  cargoQuantityOneButton: {fileID: 910000074}\n  cargoQuantityHalfButton: {fileID: 910000084}\n  cargoQuantityMaxButton: {fileID: 910000094}\n  cargoJettisonButton: {fileID: 910000114}\n  cargoAutoPickupButton: {fileID: 910000104}\n  passiveListMode: 0\n  passiveSortMode: 0\n  includePermanentActiveTraits: 1\n  includeRuntimeTraits: 1\n  includeHiddenTraits: 0\n  passiveColumnCount: 4\n  ownedSlotLabelFormat: Lv.{0}\n  unownedSlotLabel: x0\n  passiveScrollRect: {fileID: 293898468}\n  passiveContentRoot: {fileID: 1664639738}\n  passiveSlotPrefab: {fileID: 7022201286035371554, guid: d03960913d524e943b070e5938191675, type: 3}\n  passiveGridLayoutGroup: {fileID: 1664639739}\n  passiveContentSizeFitter: {fileID: 1664639740}\n  passiveCountText: {fileID: 910200013}\n  passiveEmptyRoot: {fileID: 0}\n  resetScrollPositionOnOpen: 1\n  selectedPassiveRoot: {fileID: 721280883}\n  selectedPassiveEmptyRoot: {fileID: 822727328}\n  selectedPassiveIconImage: {fileID: 843795983}\n  selectedPassiveNameText: {fileID: 703338306}\n  selectedPassiveCategoryText: {fileID: 0}\n  selectedPassiveRarityText: {fileID: 1348035431}\n  selectedPassiveRarityBadgeImage: {fileID: 2087719476}\n  selectedPassiveOwnedText: {fileID: 0}\n  selectedPassiveLevelText: {fileID: 1087315238}\n  selectedPassiveDescriptionText: {fileID: 1308589466}\n  selectedPassiveEffectText: {fileID: 1482405353}\n  selectedPassiveFlavorRoot: {fileID: 1990386231}\n  selectedPassiveFlavorText: {fileID: 1990386233}\n  traitFlavorOverrides: []\n  playerObject: {fileID: 0}\n  playerHealth: {fileID: 0}\n  cargoController: {fileID: 0}\n  reinforcementController: {fileID: 0}\n  shipVisualController: {fileID: 0}\n  shipDefinitions: []\n  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}\n  includeInspectorTraitDefinitions: 1\n  traitDefinitions: []\n  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}\n  includeInspectorReinforcementDefinitions: 1\n  reinforcementDefinitions: []\n  fallbackShipIcon: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  fallbackTraitIcon: {fileID: -9136572144232859775, guid: b3a9629e610c20448a0807cf00d7b908, type: 3}\n  fallbackReinforcementIcon: {fileID: 7843416716369364892, guid: b3a9629e610c20448a0807cf00d7b908, type: 3}\n  fallbackShipDescription: \"\\uAE30\\uCCB4 \\uC124\\uBA85\\uC774 \\uC5C6\\uC2B5\\uB2C8\\uB2E4.\""
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "owner": "RunTraitChoiceButtonUI",
+    "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1",
+    "fileID": "312667906",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: -22.1}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "button": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: -22.1}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rootObject": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: -22.1}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "iconImage": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/IconImage",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -100.1, y: 0}",
+          "m_SizeDelta": "{x: 30, y: 30}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rarityFrameImage": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/Line",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "titleText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/TitleText (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -3.5825958, y: 15.436}",
+          "m_SizeDelta": "{x: -93.435, y: -33.6}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "13",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공격 강화"
+        }
+      },
+      "categoryText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/CategoryLine/CategoryText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공유"
+        }
+      },
+      "descriptionText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/DescriptionText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -4.6543, y: 0.8661003}",
+          "m_SizeDelta": "{x: -91.292, y: -39.26}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "서얼명"
+        }
+      },
+      "levelText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/LevelLine/LevelText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "일반"
+        }
+      },
+      "effectText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_1/EffectText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -4.654297, y: -12.373791}",
+          "m_SizeDelta": "{x: -91.292, y: -32.26}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공증 15% ㅇㅇ"
+        }
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 312667904}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: a0608743a8d077a4cae6a82b9f206c01, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  button: {fileID: 312667907}\n  rootObject: {fileID: 312667904}\n  iconImage: {fileID: 828103062}\n  rarityFrameImage: {fileID: 1813794014}\n  titleText: {fileID: 137840322}\n  categoryText: {fileID: 599752687}\n  descriptionText: {fileID: 1157382941}\n  levelText: {fileID: 1204906720}\n  effectText: {fileID: 1882316344}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "owner": "RunTraitChoiceButtonUI",
+    "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0",
+    "fileID": "735212629",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: 31.1}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "button": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: 31.1}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rootObject": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: 31.1}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "iconImage": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/IconImage",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -100.1, y: -0}",
+          "m_SizeDelta": "{x: 30, y: 30}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rarityFrameImage": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/Line",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "titleText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/TitleText (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -3.5825958, y: 15.436}",
+          "m_SizeDelta": "{x: -93.435, y: -33.6}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "13",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공격 강화"
+        }
+      },
+      "categoryText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/CategoryLine/CategoryText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공유"
+        }
+      },
+      "descriptionText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/DescriptionText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -4.6543, y: 1.3853}",
+          "m_SizeDelta": "{x: -91.292, y: -40.2987}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "서얼명"
+        }
+      },
+      "levelText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/LevelLine/LevelText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "일반"
+        }
+      },
+      "effectText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_0/EffectText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -4.6543, y: -12.7596}",
+          "m_SizeDelta": "{x: -91.292, y: -31.4884}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공증 15% ㅇㅇ"
+        }
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 735212627}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: a0608743a8d077a4cae6a82b9f206c01, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  button: {fileID: 735212630}\n  rootObject: {fileID: 735212627}\n  iconImage: {fileID: 1956899012}\n  rarityFrameImage: {fileID: 838903118}\n  titleText: {fileID: 73404476}\n  categoryText: {fileID: 159612631}\n  descriptionText: {fileID: 703939305}\n  levelText: {fileID: 163880862}\n  effectText: {fileID: 1882008790}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "owner": "RunTraitChoiceButtonUI",
+    "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2",
+    "fileID": "1078823779",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: -74.5}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "button": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: -74.5}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rootObject": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -0.037149, y: -74.5}",
+          "m_SizeDelta": "{x: 250, y: 50}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "iconImage": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/IconImage",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -100.1, y: 0}",
+          "m_SizeDelta": "{x: 30, y: 30}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rarityFrameImage": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/Line",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "titleText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/TitleText (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -4.091507, y: 16.3837}",
+          "m_SizeDelta": "{x: -94.4527, y: -35.4956}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "13",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공격 강화"
+        }
+      },
+      "categoryText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/CategoryLine/CategoryText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공유"
+        }
+      },
+      "descriptionText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/DescriptionText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -5.1631927, y: 0.8661003}",
+          "m_SizeDelta": "{x: -92.309, y: -39.26}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "서얼명"
+        }
+      },
+      "levelText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/LevelLine/LevelText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "7",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "일반"
+        }
+      },
+      "effectText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Choice_2/EffectText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: -5.1631, y: -13.0964}",
+          "m_SizeDelta": "{x: -92.309, y: -30.8149}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "8",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "공증 15% ㅇㅇ"
+        }
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1078823777}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: a0608743a8d077a4cae6a82b9f206c01, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  button: {fileID: 1078823780}\n  rootObject: {fileID: 1078823777}\n  iconImage: {fileID: 1963998279}\n  rarityFrameImage: {fileID: 2142696785}\n  titleText: {fileID: 633792022}\n  categoryText: {fileID: 2025601372}\n  descriptionText: {fileID: 1011459539}\n  levelText: {fileID: 142746272}\n  effectText: {fileID: 1709921774}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "owner": "ReinforcementSlotUI",
+    "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime",
+    "fileID": "1245009287",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -220, y: -109.5}",
+          "m_SizeDelta": "{x: 28, y: 28}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "root": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -220, y: -109.5}",
+          "m_SizeDelta": "{x: 28, y: 28}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "canvasGroup": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: -220, y: -109.5}",
+          "m_SizeDelta": "{x: 28, y: 28}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "iconImage": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/Icon",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: -4, y: -4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "iconRechargeFillImage": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/RechargeFill",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: -4, y: -4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "activeDurationFillImage": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/DurationFill",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: -4, y: -4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "readyGlowRoot": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/ReadyGlow",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 4, y: 4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "readyGlowImage": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/ReadyGlow",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 4, y: 4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "chargeText": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/Charges",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: -4, y: -4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6",
+          "m_fontSizeMin": "0",
+          "m_fontSizeMax": "0",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "1"
+        }
+      },
+      "keyText": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/Binding",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0.1, y: -18.5}",
+          "m_SizeDelta": "{x: 27.8, y: 9}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6",
+          "m_fontSizeMin": "0",
+          "m_fontSizeMax": "0",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "1"
+        }
+      },
+      "disabledOverlayImage": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/DisabledOverlay",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: -4, y: -4}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "stateFrameImage": {
+        "path": "Canvas_ExpeditionHUD/ReinforcementSlotUI_Runtime/EquipmentStateFrame",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1245009284}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 9f745c5e0b9d4d2c9843e8bc79a1f4a3, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  root: {fileID: 1245009284}\n  canvasGroup: {fileID: 1245009286}\n  equippedRoot: {fileID: 0}\n  emptyRoot: {fileID: 0}\n  readyRoot: {fileID: 0}\n  rechargingRoot: {fileID: 0}\n  unavailableRoot: {fileID: 0}\n  iconImage: {fileID: 1676617568}\n  defaultIcon: {fileID: 0}\n  readyIconColor: {r: 1, g: 1, b: 1, a: 1}\n  disabledIconColor: {r: 0.42, g: 0.42, b: 0.42, a: 0.78}\n  emptyIconColor: {r: 0.35, g: 0.35, b: 0.35, a: 0.45}\n  iconRechargeFillImage: {fileID: 68847322}\n  useIconRechargeFill: 1\n  hideLegacyGaugeWhenUsingIconFill: 1\n  iconFillMethod: 0\n  iconFillOrigin: 0\n  iconFillClockwise: 1\n  activeDurationFillImage: {fileID: 1290494876}\n  activeDurationColor: {r: 0.35, g: 0.9, b: 1, a: 0.55}\n  readyGlowRoot: {fileID: 1595854266}\n  readyGlowImage: {fileID: 1595854268}\n  readyGlowColor: {r: 0.65, g: 0.95, b: 1, a: 0.2}\n  chargeText: {fileID: 1620379020}\n  keyText: {fileID: 1106920322}\n  chargeTextFormat: '{0}'\n  hideChargeTextWhenSingleCharge: 1\n  disabledOverlayImage: {fileID: 521077688}\n  disabledOverlayColor: {r: 0, g: 0, b: 0, a: 0.42}\n  rechargeGaugeRoot: {fileID: 0}\n  rechargeSlider: {fileID: 0}\n  rechargeFillImage: {fileID: 0}\n  rechargeGauge: {fileID: 0}\n  gaugeReadyColor: {r: 1, g: 1, b: 1, a: 1}\n  gaugeChargingColor: {r: 0.75, g: 0.75, b: 0.75, a: 1}\n  gaugeDisabledColor: {r: 0.35, g: 0.35, b: 0.35, a: 1}\n  hideGaugeForOneShot: 1\n  showPartialRechargeWhileUsable: 1\n  stateFrameImage: {fileID: 1177193618}\n  idleFrame: {fileID: 21300000, guid: 19e7853ea29c99549b17669130547fb0, type: 3}\n  equippedFrame: {fileID: 21300000, guid: 56f62e8c89138904ca583b57f1b8fad2, type: 3}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "owner": "RunLevelTraitSelectionUI",
+    "path": "Canvas_ExpeditionHUD",
+    "fileID": "2139051973",
+    "fields": {
+      "m_GameObject": {
+        "path": "Canvas_ExpeditionHUD",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 0}"
+        },
+        "text": {}
+      },
+      "expeditionHUD": {
+        "path": "Canvas_ExpeditionHUD",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 0, y: 0}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0, y: 0}"
+        },
+        "text": {}
+      },
+      "panelRoot": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 300, y: 240}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "canvasGroup": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 300, y: 240}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "titleText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Top/TitleText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 82.2}",
+          "m_SizeDelta": "{x: 140, y: -77.6319}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "15",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "특성 선택"
+        }
+      },
+      "bodyText": {
+        "path": "Canvas_ExpeditionHUD/RunLevelTraitSelectionPanel/Top/BodyText",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0.00049591064, y: 52.1673}",
+          "m_SizeDelta": "{x: 140, y: -72.5673}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "10",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "설명하는말\n"
+        }
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2139051965}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: ca4ef4daa2690ed4f80a3c623b107132, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  expeditionHUD: {fileID: 2139051972}\n  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}\n  includeInspectorTraitDefinitions: 1\n  includeHiddenTraits: 0\n  traitDefinitions: []\n  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}\n  includeInspectorReinforcementDefinitions: 1\n  reinforcementDefinitions: []\n  panelRoot: {fileID: 241991795}\n  canvasGroup: {fileID: 241991800}\n  titleText: {fileID: 752274762}\n  bodyText: {fileID: 674490806}\n  choiceButtons:\n  - {fileID: 735212629}\n  - {fileID: 312667906}\n  - {fileID: 1078823779}\n  choiceCount: 3\n  pauseGameplayWhileSelecting: 1"
+  },
+  {
+    "asset": "Assets/03_Prefabs/TestSlotButton.prefab",
+    "owner": "BuildStatusSlotButtonUI",
+    "path": "TestSlotButton",
+    "fileID": "7022201286035371554",
+    "fields": {
+      "m_GameObject": {
+        "path": "TestSlotButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 44, y: 44}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "button": {
+        "path": "TestSlotButton",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 44, y: 44}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "iconImage": {
+        "path": "TestSlotButton/Image",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 8}",
+          "m_SizeDelta": "{x: 18, y: 18}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "rarityFrameImage": {
+        "path": "TestSlotButton/Line",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -21}",
+          "m_SizeDelta": "{x: 12, y: 1}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "amountText": {
+        "path": "TestSlotButton/Text (TMP)",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -16}",
+          "m_SizeDelta": "{x: 40, y: 9}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6.5",
+          "m_fontSizeMin": "5",
+          "m_fontSizeMax": "5",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "New Text"
+        }
+      },
+      "kindText": {
+        "path": "TestSlotButton/Kind",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: -7}",
+          "m_SizeDelta": "{x: 36, y: 9}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {
+          "m_fontSize": "6.5",
+          "m_fontSizeMin": "18",
+          "m_fontSizeMax": "72",
+          "m_enableAutoSizing": "0",
+          "m_overflowMode": "0",
+          "m_text": "일반"
+        }
+      },
+      "selectedRoot": {
+        "path": "TestSlotButton/Selected",
+        "rect": {
+          "m_AnchorMin": "{x: 0.5, y: 0.5}",
+          "m_AnchorMax": "{x: 0.5, y: 0.5}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 45, y: 36}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "stateFrameImage": {
+        "path": "TestSlotButton/EquipmentStateFrame",
+        "rect": {
+          "m_AnchorMin": "{x: 0, y: 0}",
+          "m_AnchorMax": "{x: 1, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      },
+      "equippedMarkerImage": {
+        "path": "TestSlotButton/EquipmentEquippedMarker",
+        "rect": {
+          "m_AnchorMin": "{x: 0.375, y: 0.8125}",
+          "m_AnchorMax": "{x: 0.625, y: 1}",
+          "m_AnchoredPosition": "{x: 0, y: 0}",
+          "m_SizeDelta": "{x: 0, y: 0}",
+          "m_Pivot": "{x: 0.5, y: 0.5}"
+        },
+        "text": {}
+      }
+    },
+    "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 3251341916637139187}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 98d089d6fae65cf449168f496b8da6ce, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  button: {fileID: 8636091953840575794}\n  iconImage: {fileID: 7404861026077779213}\n  rarityFrameImage: {fileID: 671480693524914165}\n  amountText: {fileID: 5044225322453404304}\n  kindText: {fileID: 5944046692769224446}\n  amountRoot: {fileID: 0}\n  selectedRoot: {fileID: 8379842333452166617}\n  ownedRoot: {fileID: 0}\n  unownedRoot: {fileID: 0}\n  unownedOverlayImage: {fileID: 0}\n  fallbackIcon: {fileID: 0}\n  fallbackRarityColor: {r: 1, g: 1, b: 1, a: 1}\n  ownedIconColor: {r: 1, g: 1, b: 1, a: 1}\n  unownedIconColor: {r: 0.35, g: 0.35, b: 0.35, a: 0.7}\n  unownedOverlayColor: {r: 0, g: 0, b: 0, a: 0.5}\n  stateFrameImage: {fileID: 7263048758590398446}\n  equippedMarkerImage: {fileID: 3355164939789918557}\n  idleFrame: {fileID: 21300000, guid: 19e7853ea29c99549b17669130547fb0, type: 3}\n  selectedFrame: {fileID: 21300000, guid: cfa4d7a1dd624094482e22e8e0d67328, type: 3}\n  equippedFrame: {fileID: 21300000, guid: 56f62e8c89138904ca583b57f1b8fad2, type: 3}\n  lockedFrame: {fileID: 21300000, guid: ca4035ea82a183441add7071d3e16ff3, type: 3}"
+  }
+]

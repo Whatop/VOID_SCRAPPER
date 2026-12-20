@@ -1,0 +1,63 @@
+{
+  "coordinateSystem": "Body source pixels, top-left; center at (16,16); multiply by 8 for new source coordinates. Inspection derives owner transforms, not runtime firing verification.",
+  "craftInheritedAnchorCoordinates": {
+    "centerFire": [
+      16,
+      2.1248
+    ],
+    "machineGunLeft": [
+      6.8352,
+      7.7056
+    ],
+    "machineGunRight": [
+      25.2672,
+      7.552
+    ],
+    "exhaustLeft": [
+      9.728,
+      27.7248
+    ],
+    "exhaustRight": [
+      21.9136,
+      27.904
+    ]
+  },
+  "playerTransforms": {
+    "player": 0.6,
+    "body": 1.25,
+    "effectiveBody": 0.75,
+    "FirePointLocalAimRoot": [
+      0,
+      0.542
+    ],
+    "MGLeftLocalFirePoint": [
+      -0.358,
+      -0.218
+    ],
+    "MGRightLocalFirePoint": [
+      0.362,
+      -0.212
+    ],
+    "exhaustLeftLocalVisualRoot": [
+      -0.245,
+      -0.458
+    ],
+    "exhaustRightLocalVisualRoot": [
+      0.231,
+      -0.465
+    ]
+  },
+  "deviceInteractionAnchorLocal": [
+    0,
+    1
+  ],
+  "coreInteractionAnchorLocal": [
+    0,
+    1.2
+  ],
+  "shieldPickupPromptAnchorLocal": [
+    0,
+    1.18
+  ],
+  "pickupCenter": "Full canvas center; preserve SpriteRenderer visualRoot bob/pulse and PoolManager transforms."
+}

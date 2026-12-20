@@ -1,0 +1,67 @@
+[
+  {
+    "case": "Base",
+    "approval": "proposal only",
+    "basePellets": 6,
+    "aimChokeStrength": 0,
+    "spreadDegrees": 40,
+    "baseRangeUnits": 8,
+    "rangeVariation": 0.03,
+    "jitterDegrees": 1.25,
+    "centerWeightExponent": 1.55,
+    "slugLevel": 0,
+    "overpressureEquipped": false,
+    "nominalAngles": [
+      -20.0,
+      -9.060755967693337,
+      -1.6505416541446352,
+      1.6505416541446352,
+      9.060755967693341,
+      20.0
+    ],
+    "scalePixelsPerUnit": 32
+  },
+  {
+    "case": "FullChoke",
+    "approval": "proposal only",
+    "basePellets": 6,
+    "aimChokeStrength": 1,
+    "spreadDegrees": 24.0,
+    "baseRangeUnits": 8,
+    "rangeVariation": 0.03,
+    "jitterDegrees": 1.25,
+    "centerWeightExponent": 1.55,
+    "slugLevel": 0,
+    "overpressureEquipped": false,
+    "nominalAngles": [
+      -12.0,
+      -5.436453580616002,
+      -0.9903249924867812,
+      0.9903249924867812,
+      5.436453580616004,
+      12.0
+    ],
+    "scalePixelsPerUnit": 32
+  },
+  {
+    "case": "SlugL3",
+    "approval": "proposal only",
+    "basePellets": 6,
+    "aimChokeStrength": 0,
+    "spreadDegrees": 40,
+    "baseRangeUnits": 8,
+    "rangeVariation": 0.03,
+    "jitterDegrees": 1.25,
+    "centerWeightExponent": 1.55,
+    "slugLevel": 3,
+    "overpressureEquipped": true,
+    "nominalAngles": [
+      -20.0,
+      -9.060755967693337,
+      0,
+      9.060755967693341,
+      20.0
+    ],
+    "scalePixelsPerUnit": 32
+  }
+]

@@ -32,6 +32,8 @@ public partial class MachineGunWeapon : PlayerWeaponBase
     [Header("Machine Gun Fire Points")]
     [SerializeField] private Transform leftFirePoint;
     [SerializeField] private Transform rightFirePoint;
+    [SerializeField] private Transform leftMuzzleVisualPoint;
+    [SerializeField] private Transform rightMuzzleVisualPoint;
     [SerializeField] private bool startFromLeft = true;
 
     [Header("Optional Heat")]
@@ -278,6 +280,13 @@ public partial class MachineGunWeapon : PlayerWeaponBase
     private void NotifyHeatChanged()
     {
         HeatChanged?.Invoke(currentHeat, MaxHeat, IsOverheated);
+    }
+
+    protected override Transform GetMuzzleVisualPoint(Transform shotPoint)
+    {
+        if (shotPoint == leftFirePoint && leftMuzzleVisualPoint != null) return leftMuzzleVisualPoint;
+        if (shotPoint == rightFirePoint && rightMuzzleVisualPoint != null) return rightMuzzleVisualPoint;
+        return base.GetMuzzleVisualPoint(shotPoint);
     }
 
     private Transform GetCurrentFirePoint(out MachineGunShotSide shotSide)

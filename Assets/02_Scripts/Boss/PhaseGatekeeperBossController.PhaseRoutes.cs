@@ -16,6 +16,7 @@ public sealed partial class PhaseGatekeeperBossController
     [SerializeField, Min(.1f)] private float lensTransitionDuration = .8f;
     private PhaseCombatVfx entryPortal, exitPortal, precisionMarker, redirectFlash;
     private MeteorObstacle[] phaseMeteors;
+    private ExpeditionOperationController phaseOperationPresentation;
     private Vector2 routeEntry, routeExit, routeEnd, routeOrigin;
     private RouteStage routeStage;
     private int lensEscalationCount, routeAttackCount;
@@ -41,6 +42,8 @@ public sealed partial class PhaseGatekeeperBossController
     private void BeginPhaseRouteArena()
     {
         ActivePhaseEncounter = this;
+        phaseOperationPresentation = FindFirstObjectByType<ExpeditionOperationController>(FindObjectsInactive.Include);
+        phaseOperationPresentation?.RefreshRunOperationLabel();
         Vector2 center = ((Vector2)transform.position + (Vector2)playerHealth.transform.position) * .5f;
         Bounds safe = cameraSafeBounds.size.x > 1 ? cameraSafeBounds : encounterBounds;
         Vector2 half = new Vector2(Mathf.Min(phaseArenaHalfSize.x, safe.extents.x - .5f), Mathf.Min(phaseArenaHalfSize.y, safe.extents.y - .5f));
@@ -199,10 +202,7 @@ public sealed partial class PhaseGatekeeperBossController
         yield return PhaseWait(laserLockDuration);
         if (ShouldStopCombat()) yield break;
         HideTelegraphChain(); ReleasePhaseVfx(ref precisionMarker);
-        var instance = PoolManager.Instance.Get(laserHazardPrefab.gameObject, routeOrigin, Quaternion.identity);
-        var beam = instance.GetComponent<BossLaserHazard>(); activeLaserHazards[0] = beam;
-        beam.InitializeBetweenAttached(transform, routeOrigin, redirect ? routeEntry : routeEnd, phaseBeamWidth,
-            laserFireDuration, laserDamage, laserDamageInterval, laserMaterial, activeLaserColor, laserSortingLayerName, -2);
+        var beam = CreatePhaseRouteBeam(redirect);
         state = EncounterState.Firing; routeStage = redirect ? RouteStage.Entering : RouteStage.PrecisionFire;
         AudioManager.PlayAt(SoundEventIds.BossChargeFire, routeOrigin);
         timer = 0; bool transferred = false;
@@ -233,6 +233,18 @@ public sealed partial class PhaseGatekeeperBossController
         routeStage = RouteStage.Recovery;
         yield return PhaseWait(phaseTwoActive ? phaseEscalatedRecovery : laserRecoveryDuration);
     }
+    private BossLaserHazard CreatePhaseRouteBeam(bool redirect)
+    {
+        var instance = PoolManager.Instance.Get(laserHazardPrefab.gameObject, routeOrigin, Quaternion.identity);
+        var beam = instance.GetComponent<BossLaserHazard>(); activeLaserHazards[0] = beam;
+        beam.InitializeBetweenAttached(transform, routeOrigin, redirect ? routeEntry : routeEnd, phaseBeamWidth,
+            laserFireDuration, laserDamage, laserDamageInterval, laserMaterial, activeLaserColor, laserSortingLayerName, -2);
+        // RuntimeOwner and activeLaserHazards retain encounter ownership. Keep the beam
+        // outside this hierarchy so OnDisable can return it to the pool immediately;
+        // Unity cannot reparent a child while its parent is being deactivated.
+        beam.transform.SetParent(null, true);
+        return beam;
+    }
     private void ShowPhaseRouteLines(bool redirect, Vector2 target, bool committed)
     {
         Vector2 output = redirect ? routeExit : routeOrigin;
@@ -258,6 +270,8 @@ public sealed partial class PhaseGatekeeperBossController
     {
         ClearPhaseAttacks(); routeStage = RouteStage.Stopped;
         if (ActivePhaseEncounter == this) ActivePhaseEncounter = null;
+        if (phaseOperationPresentation != null) phaseOperationPresentation.RefreshRunOperationLabel();
+        phaseOperationPresentation = null;
         if (expeditionHud != null) expeditionHud.SetRegionBossPresentation(this, false);
         if (phaseMeteors != null)
             for (int i = 0; i < phaseMeteors.Length; i++) if (phaseMeteors[i] != null) phaseMeteors[i].ResumeAfterSectorEncounter();

@@ -1,0 +1,50 @@
+PROPOSAL FOR REVIEW — NOT APPROVED PRODUCTION ART
+
+This proposal records the missing art decisions. It does not authorize gameplay
+changes or replace the existing saved cursor/structure bindings.
+
+CURSOR VISUAL DIRECTION CANDIDATE
+Reuse the existing cyan/white/dark-metal identity. A possible compact alternative
+is a 24x24 transparent canvas with a one-pixel dark outer edge and a white inner
+edge so it separates from both space and bright industrial floors. Exact physical
+display size/DPI policy must be agreed before final pixel construction.
+
+Requested state | Proposed artwork | Proposed top-left-origin hotspot
+Default         | Compact arrow, visible tip with no glow cloud | (2,2)
+Enemy aiming    | Open-center four jaws plus small cyan center | (12,12)
+Interaction     | Open-center diamond/grip, distinct silhouette | (12,12)
+Shotgun         | Reuse the aiming center; separate sparse range/spread marks
+
+These hotspot values are proposals, not changes to the current (0,0)/(32,32)
+presets. Center-targeted sprites would use a centered pivot if the developer
+chooses a UI renderer. Do not reinterpret existing Hover/Select/Pressed states
+as world interaction or enemy acquisition. The developer must provide the
+existing/new state projection and rendering path; art does not choose priority.
+
+For a shotgun, propose sparse end brackets and separated boundary/pellet marks,
+with a transparent interior. Do not bake a fixed cone, fixed pellet count,
+distance, recoil expansion or damage threshold into an image. Approval must
+define whether effective range means projectile travel, close-damage benefit,
+reliable spread coverage or another metric. The renderer must receive the
+authoritative final range, spread/choke and pellet information. Slug Coupler,
+extra pellets and existing range/angle variation must remain represented correctly.
+
+Pending inputs for final cursor art: approved canvas/display scale, accepted
+silhouettes/colors, hotspot convention, state list and semantic range/spread
+contract. Only existing cursor textures were used in delivered native previews.
+
+STRUCTURE LAYOUT GATE
+Reuse the existing station and four Raider structure sources first. They already
+cover civilian service identity and command/turret/power/storage roles. A new
+module pack needs an approved drawing derived from the existing functional map:
+- Visit purposes and combat/harvest/trade regions, with playable walkable bounds.
+- Actual collision footprint and forbidden blocking/occlusion areas.
+- Player approach, interaction reach, gates, NPC/rescue and portal arrival/exit.
+- Power/shield ownership, neutral/warning/recovery/hostile/destroyed state mapping.
+- Required module dimensions, attachment points, sorting and foreground occlusion.
+
+The existing Field Base A/B and shop hierarchy provide current functional data;
+they do not approve a newly invented modular arrangement. No decorative wall,
+closed gate, docking throat or shield ring should change the playable contract.
+No new final structure layout was produced. Existing source assets and runtime
+bindings are listed in structure_reuse_mapping.json for the developer to reuse.

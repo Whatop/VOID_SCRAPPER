@@ -1,0 +1,15 @@
+{
+  "baselineFiles": 15144,
+  "unchanged": 15138,
+  "changed": [
+    "Assets/01_Scenes/Expedition.unity",
+    "Assets/01_Scenes/Tutorial.unity",
+    "Assets/02_Scripts/UI/Editor/CombatReadabilityAuthoring.cs",
+    "Assets/02_Scripts/UI/Editor/PlayerReadabilityAuthoring.cs",
+    "Assets/02_Scripts/UI/Editor/Tests/PlayerReadabilityIntegrationTests.cs",
+    "Assets/02_Scripts/UI/Editor/Tests/SectorFollowupTests.cs"
+  ],
+  "missing": [],
+  "taskWritesOnly": "ArtTools/Aseprite/Output/45_PlayerWorldArt",
+  "noCommitOrPush": true
+}

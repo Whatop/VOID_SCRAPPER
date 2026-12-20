@@ -1,0 +1,1012 @@
+{
+  "result": "PASS: art/static checks only",
+  "masters": 32,
+  "transparentExports": 32,
+  "nativePreviews": 8,
+  "outputSizePreviews": 12,
+  "sourceReopenAgreement": true,
+  "assets": [
+    {
+      "asset": "MachineGun_Smooth",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        13,
+        33,
+        498,
+        451
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 106257,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "9599d4102ba59a78dc2c93bd7ba2670db0845b2f3df5e50935eaac4bef728b31",
+      "exportSha256": "e30d5e88165ea294e40ff03fe87459b4a0ede882824aaee2229f51dd75151966"
+    },
+    {
+      "asset": "Shotgun_Smooth",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        12,
+        33,
+        499,
+        450
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 101775,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "59a4f9c1f2b22505192838a31a3db68dca589fc6f8c7c27e218301d6c0c129bd",
+      "exportSha256": "14451d5fb01fa6ef1793d122e685a886681f9c85661e014f52ce9b3da15ed009"
+    },
+    {
+      "asset": "Sniper_Smooth",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        71,
+        33,
+        438,
+        449
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 53958,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "0a2ef04c8455ac5d9e1bf6970ee90bc5ee6db925e9f9fd3802cecd1805616f07",
+      "exportSha256": "b0261caeaa22d5ff36a4c4f612750ba97ff0d84657763e76d9adde051af742e5"
+    },
+    {
+      "asset": "EnemyBasic_Smooth",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        47,
+        25,
+        466,
+        502
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 93845,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "026df89ecf0217536bc832804391a167561dc023836a8be98bf79da175d9d382",
+      "exportSha256": "a7999395f22d18f3abdbc9ba4e9e1bd8316716b946f04a55006bcab239ae4ae8"
+    },
+    {
+      "asset": "MachineGun_Pixel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        1,
+        2,
+        31,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Hull silhouette and wing understructure",
+        "02 Beveled white armor planes",
+        "03 Twin sockets and engine housings",
+        "04 Oxide identity panels",
+        "05 Recessed cockpit glass"
+      ],
+      "sourceSha256": "15484171f32a51770e0af14762452154d1ffe18eb4f4174caef2e5bac31071e0",
+      "exportSha256": "8a748d630054a0496dc0358260cdefe71fdc98496b616963e006e4aa8b65869f"
+    },
+    {
+      "asset": "Shotgun_Pixel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        1,
+        2,
+        31,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Broad hull and recessed structure",
+        "02 Swept broad armor bevels",
+        "03 Single shotgun and twin drives",
+        "04 Broad orange breech and livery",
+        "05 Cockpit and controlled highlights"
+      ],
+      "sourceSha256": "c71344c10c9d9ac1f6b2b30ef085b21b19623798849f380f79d2d9970c21aa58",
+      "exportSha256": "9c61f79069649d31f083c71a4f1fc28b2e222bbe8b303f27d9babe7087d852d4"
+    },
+    {
+      "asset": "Sniper_Pixel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        4,
+        2,
+        27,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Needle spine and aft frame",
+        "02 White segmented armor and swept fins",
+        "03 Railgun and paired rear engines",
+        "04 Restrained oxide frame strips",
+        "05 Precision canopy"
+      ],
+      "sourceSha256": "69758827eea9204c4b2ac74646629e343061c6b5300b66317d519e2af95b1b0f",
+      "exportSha256": "ee8df92e0940a982fbcf59592c87fb3b3f910614dde0f465788cd6af6ce86e3d"
+    },
+    {
+      "asset": "EnemyBasic_Pixel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        31
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Asymmetric salvage chassis",
+        "02 Salvaged pale armor",
+        "03 One gun, offset feed and staggered engines",
+        "04 Raider faction plates",
+        "05 Green Raider sensor canopy"
+      ],
+      "sourceSha256": "4a390e9e8505b2fa8bda2a854c6bafd4f988f6a20df00ea484cc51ddf71c2b74",
+      "exportSha256": "293154551078cf4c5ecf41cd0e762a7be77f6335ac7e963595b949cf4fa2d331"
+    },
+    {
+      "asset": "MachineGun_Smooth_Death_UpperLeft",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        72,
+        33,
+        256,
+        256
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 19278,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "85827c2e207531b0908a3ed2af21e91391d051c2c0d767a209585abc387b6b7f",
+      "exportSha256": "ed81bf531ccd890717e6d53a73b4acf3586c95ddc901396d537d2d449e8eb74c"
+    },
+    {
+      "asset": "MachineGun_Smooth_Death_UpperRight",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        256,
+        33,
+        440,
+        256
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 19303,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "dcf08e44be596898eb6a43473abe25db522c406f1d08cf534304ac0495897ffc",
+      "exportSha256": "75ea26053398027ec5259c24512b77379489534c1072b4253b0a718b9d0f98e6"
+    },
+    {
+      "asset": "MachineGun_Smooth_Death_LowerLeft",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        13,
+        256,
+        256,
+        451
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 33959,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "03d8e45ea0cae0d90ce4e20c9820ed7a3bd22f6f25ecf3ec79f10af9c5a9e42f",
+      "exportSha256": "7097334c873ac87658596cc8d776d3c849286078bbcf25fb67a20b6fd2d3e7d3"
+    },
+    {
+      "asset": "MachineGun_Smooth_Death_LowerRight",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        256,
+        256,
+        498,
+        451
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 33717,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "c1223e22e0078259947507f798920197b56bc9b142c4d6f011b43984ec4e320b",
+      "exportSha256": "cc9ff0699ef397e9741f96562b82bde4c8c641b4ffeb173e9f2d4bd006ae0a8d"
+    },
+    {
+      "asset": "MachineGun_Pixel_Death_UpperLeft",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        5,
+        2,
+        16,
+        16
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Hull silhouette and wing understructure",
+        "02 Beveled white armor planes",
+        "03 Twin sockets and engine housings",
+        "04 Oxide identity panels",
+        "05 Recessed cockpit glass"
+      ],
+      "sourceSha256": "f15a15cc89a5ef31a6509896c08d9efd20994a9003dde6c70cd27e21e4d671b2",
+      "exportSha256": "ae570443bb866705491463558755fb6a348937ff3b188e782f6d23a850a57ba7"
+    },
+    {
+      "asset": "MachineGun_Pixel_Death_UpperRight",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        16,
+        2,
+        27,
+        16
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Hull silhouette and wing understructure",
+        "02 Beveled white armor planes",
+        "03 Twin sockets and engine housings",
+        "04 Oxide identity panels",
+        "05 Recessed cockpit glass"
+      ],
+      "sourceSha256": "3affa64cdf54e54a3e4c39fbe5f7a8106ecdff1b3feb4f2938e156ad909a1739",
+      "exportSha256": "c1718be9c2dae81778e0e88c02078838436bac77133978b3ea9ff0beb209b138"
+    },
+    {
+      "asset": "MachineGun_Pixel_Death_LowerLeft",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        1,
+        16,
+        16,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Hull silhouette and wing understructure",
+        "02 Beveled white armor planes",
+        "03 Twin sockets and engine housings",
+        "04 Oxide identity panels",
+        "05 Recessed cockpit glass"
+      ],
+      "sourceSha256": "47672eae273e54cb91a5d7cd6379e36eba301a118ee8ee243583cf0041ea349b",
+      "exportSha256": "c2834404d30f3244060db1018d8c92dd165e9471c37df596c0949558adc771e1"
+    },
+    {
+      "asset": "MachineGun_Pixel_Death_LowerRight",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        16,
+        16,
+        31,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Hull silhouette and wing understructure",
+        "02 Beveled white armor planes",
+        "03 Twin sockets and engine housings",
+        "04 Oxide identity panels",
+        "05 Recessed cockpit glass"
+      ],
+      "sourceSha256": "9527bd9537b961573f7288cd13e45c070a934f4150fccf79d863321e56de8d8c",
+      "exportSha256": "807172e0dae7b6a550c554d342f95d26b37581194312478e17929f31ea2abb41"
+    },
+    {
+      "asset": "Shotgun_Smooth_Death_UpperLeft",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        91,
+        33,
+        256,
+        256
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 16883,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "40fa2680a81f8e23278876f7240deb8da7e87d25bf7f5a420e625d1a5edf7ad8",
+      "exportSha256": "026d454114b124e2d42d46416887d293dda1cc67108765f0dda6c84c1f1cbcc2"
+    },
+    {
+      "asset": "Shotgun_Smooth_Death_UpperRight",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        256,
+        33,
+        421,
+        256
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 16954,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "46623da25f5eb9d8883e560148f1db6361a64bb280d63bdd48acabf7afe3708b",
+      "exportSha256": "137c90cb0f8095ce68006f010c55a6dbdbc9e7a5d66b7ca5a459d2846374445b"
+    },
+    {
+      "asset": "Shotgun_Smooth_Death_LowerLeft",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        12,
+        256,
+        256,
+        450
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 34019,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "3eb0dc8ced5e95dbd08b490d04fdb8ec4056979b8f379117ce73cef102ed87d4",
+      "exportSha256": "908b319b75d325fb4d201e3585cfebec85db9a2345d57a0f0ddadb440b9c7ce1"
+    },
+    {
+      "asset": "Shotgun_Smooth_Death_LowerRight",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        256,
+        256,
+        499,
+        450
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 33919,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "48bb52c248b5a2cb12e1f34344a9181bff5b3a5c94cd92e5bf7f423881c2313f",
+      "exportSha256": "cba7d22954d724d10b474fec7ad7c80b898bde8dbf8cdb2727d50d8e5f0e5d77"
+    },
+    {
+      "asset": "Shotgun_Pixel_Death_UpperLeft",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        6,
+        2,
+        16,
+        16
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Broad hull and recessed structure",
+        "02 Swept broad armor bevels",
+        "03 Single shotgun and twin drives",
+        "04 Broad orange breech and livery",
+        "05 Cockpit and controlled highlights"
+      ],
+      "sourceSha256": "c8f9f6113f784c5440b6ae3d750cf97deafd4d2845e9c7f08c4e05afa53435ad",
+      "exportSha256": "722704ead6c3fd10c137da0eaa973a802c1716783586880517312d7f0051f205"
+    },
+    {
+      "asset": "Shotgun_Pixel_Death_UpperRight",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        16,
+        2,
+        26,
+        16
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Broad hull and recessed structure",
+        "02 Swept broad armor bevels",
+        "03 Single shotgun and twin drives",
+        "04 Broad orange breech and livery",
+        "05 Cockpit and controlled highlights"
+      ],
+      "sourceSha256": "8dacd17558d364383cd6ce2837645a8e920665a02518b9f43c1deff9537578b4",
+      "exportSha256": "d05e3cc5b9bbec1d60cb65c1fc373418d07f8461abbba7078cca3e468df8917e"
+    },
+    {
+      "asset": "Shotgun_Pixel_Death_LowerLeft",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        1,
+        16,
+        16,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Broad hull and recessed structure",
+        "02 Swept broad armor bevels",
+        "03 Single shotgun and twin drives",
+        "04 Broad orange breech and livery",
+        "05 Cockpit and controlled highlights"
+      ],
+      "sourceSha256": "5be0d23a2d370f007d1aa414be5d102b7957bb0b0d15b5e70f709aa9091a50b9",
+      "exportSha256": "f235f8ce7b03167cac3287770af2721d7d1829872f8f6b119b3a261f92178671"
+    },
+    {
+      "asset": "Shotgun_Pixel_Death_LowerRight",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        16,
+        16,
+        31,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Broad hull and recessed structure",
+        "02 Swept broad armor bevels",
+        "03 Single shotgun and twin drives",
+        "04 Broad orange breech and livery",
+        "05 Cockpit and controlled highlights"
+      ],
+      "sourceSha256": "25ad48eefb63b5db80de6ca150e9ba42692c14ee326c0c9af1dfd2452992e160",
+      "exportSha256": "8384ac11298626de6bac4ccf0e320bb3fd9b9fdc654d70b93a5443c6030997a3"
+    },
+    {
+      "asset": "Sniper_Smooth_Death_UpperLeft",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        203,
+        33,
+        256,
+        256
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 6135,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "a030f6d8bf07dc7ea0c9cadd59955f011f180676ca650e7ce7afde0ec5efaf12",
+      "exportSha256": "22c2cb17ec1d5cef3717c1e932b5b76ceb8ab6c9e04b51c1019c59f20ae7129a"
+    },
+    {
+      "asset": "Sniper_Smooth_Death_UpperRight",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        256,
+        33,
+        308,
+        256
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 5966,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "d9f31b31613b43dc31a65572601a29c2adb158738ddc7449a98afd1ec2354bad",
+      "exportSha256": "cde1a341ac17a7fd99b2fce8c20318357903541a01c3cdb5f0c9247f65f5c8ae"
+    },
+    {
+      "asset": "Sniper_Smooth_Death_LowerLeft",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        71,
+        256,
+        256,
+        449
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 21233,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "599fe8334039a137b89a4c61af8e0b5fcc603fd21f82993197e9608dabd78723",
+      "exportSha256": "7a7019de4a97cfe8fc329cd0af02c03872c255a9a1799ee0e39acfe4516d34f3"
+    },
+    {
+      "asset": "Sniper_Smooth_Death_LowerRight",
+      "dimensions": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        256,
+        256,
+        438,
+        449
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 20624,
+      "layers": [
+        "Mechanics and recesses",
+        "Armor material",
+        "Faction paint",
+        "Cockpit glass"
+      ],
+      "sourceSha256": "0908e7f88e02da979bcaacd8f0df7a72d56666ac375b7262a0b75b7550b7521f",
+      "exportSha256": "45c5627c21c74ccd67913ef8c99d80850ef2597bb3480584091bb525c88cc638"
+    },
+    {
+      "asset": "Sniper_Pixel_Death_UpperLeft",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        12,
+        2,
+        16,
+        16
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Needle spine and aft frame",
+        "02 White segmented armor and swept fins",
+        "03 Railgun and paired rear engines",
+        "04 Restrained oxide frame strips",
+        "05 Precision canopy"
+      ],
+      "sourceSha256": "7943d2bc2be0d70e8c2da86b5b035af9957596d52619785b82b1c97849ef1d87",
+      "exportSha256": "cf9f123a5b388d3782bfb133ddb076c6125bc400f411f22be02e66f4907d46dd"
+    },
+    {
+      "asset": "Sniper_Pixel_Death_UpperRight",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        16,
+        2,
+        19,
+        16
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Needle spine and aft frame",
+        "02 White segmented armor and swept fins",
+        "03 Railgun and paired rear engines",
+        "04 Restrained oxide frame strips",
+        "05 Precision canopy"
+      ],
+      "sourceSha256": "f54cc1410a5db3a7750078c9a242553e6a109f9cdbcce001072a6a4fc83f3724",
+      "exportSha256": "1aae81f562243e26c4c2332dc8734a9dbd2338df1e378669017a0e1977f07f92"
+    },
+    {
+      "asset": "Sniper_Pixel_Death_LowerLeft",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        4,
+        16,
+        16,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Needle spine and aft frame",
+        "02 White segmented armor and swept fins",
+        "03 Railgun and paired rear engines",
+        "04 Restrained oxide frame strips",
+        "05 Precision canopy"
+      ],
+      "sourceSha256": "f9b350bc95e3149f980dc42832cf2f4c46caa8d1bcfc7610877c66d34419c45d",
+      "exportSha256": "4957559ac015dfc888559abe4f070ab7238fb4c78bbee7e47df1317b1ee0da98"
+    },
+    {
+      "asset": "Sniper_Pixel_Death_LowerRight",
+      "dimensions": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        16,
+        16,
+        27,
+        28
+      ],
+      "edgePixelsOccupied": 0,
+      "hiddenRgbPixels": 0,
+      "partialAlphaPixels": 0,
+      "layers": [
+        "01 Needle spine and aft frame",
+        "02 White segmented armor and swept fins",
+        "03 Railgun and paired rear engines",
+        "04 Restrained oxide frame strips",
+        "05 Precision canopy"
+      ],
+      "sourceSha256": "8f33758719affd5ab61c27078cb608fd78fe172a17cb6c6a3414923e42e55480",
+      "exportSha256": "40d9eba475aba102aa62b94230ff10fc51213172396ef0210edcfab9ecee6d03"
+    }
+  ],
+  "pairs": [
+    {
+      "pairID": "craft.MachineGun",
+      "worldCanvasEqual": true,
+      "centerPivotEqual": true,
+      "alphaEdgeDifferenceIn32pxCoordinates": [
+        0.1875,
+        0.0625,
+        0.125,
+        0.1875
+      ],
+      "alphaCentroidsNormalizedTopLeft": [
+        [
+          0.4993913302463916,
+          0.5508202937356834
+        ],
+        [
+          0.49910612128146453,
+          0.5656822082379863
+        ]
+      ],
+      "centroidDifferenceInTutorialScreenPixels": [
+        -0.0068450151582495344,
+        0.35668594805526954
+      ],
+      "note": "Raster occupancy differences measured, not gameplay acceptance. Same transform/pivot/PPU ratio; no automatic centroid recentering."
+    },
+    {
+      "pairID": "craft.Shotgun",
+      "worldCanvasEqual": true,
+      "centerPivotEqual": true,
+      "alphaEdgeDifferenceIn32pxCoordinates": [
+        0.25,
+        0.0625,
+        0.1875,
+        0.125
+      ],
+      "alphaCentroidsNormalizedTopLeft": [
+        [
+          0.4997395650850686,
+          0.558121475797786
+        ],
+        [
+          0.49985189573459715,
+          0.5673133886255924
+        ]
+      ],
+      "centroidDifferenceInTutorialScreenPixels": [
+        0.0026959355886848613,
+        0.22060590786735368
+      ],
+      "note": "Raster occupancy differences measured, not gameplay acceptance. Same transform/pivot/PPU ratio; no automatic centroid recentering."
+    },
+    {
+      "pairID": "craft.Sniper",
+      "worldCanvasEqual": true,
+      "centerPivotEqual": true,
+      "alphaEdgeDifferenceIn32pxCoordinates": [
+        0.4375,
+        0.0625,
+        0.375,
+        0.0625
+      ],
+      "alphaCentroidsNormalizedTopLeft": [
+        [
+          0.49675135839461154,
+          0.6324341565809044
+        ],
+        [
+          0.4917106807511737,
+          0.6287411971830986
+        ]
+      ],
+      "centroidDifferenceInTutorialScreenPixels": [
+        -0.12097626344250845,
+        -0.08863102554733882
+      ],
+      "note": "Raster occupancy differences measured, not gameplay acceptance. Same transform/pivot/PPU ratio; no automatic centroid recentering."
+    },
+    {
+      "pairID": "craft.EnemyBasic",
+      "worldCanvasEqual": true,
+      "centerPivotEqual": true,
+      "alphaEdgeDifferenceIn32pxCoordinates": [
+        0.9375,
+        0.4375,
+        0.875,
+        0.375
+      ],
+      "alphaCentroidsNormalizedTopLeft": [
+        [
+          0.5279667934191685,
+          0.5631924643961413
+        ],
+        [
+          0.5375710227272728,
+          0.5519176136363636
+        ]
+      ],
+      "centroidDifferenceInTutorialScreenPixels": [
+        0.18440120271560118,
+        -0.21647713458773268
+      ],
+      "note": "Raster occupancy differences measured, not gameplay acceptance. Same transform/pivot/PPU ratio; no automatic centroid recentering."
+    }
+  ],
+  "deathReconstruction": [
+    {
+      "identity": "MachineGun",
+      "style": "Smooth",
+      "pixelExactReconstruction": true,
+      "overlapPixels": 0,
+      "restCenterReconstructsTutorialAndExpedition": true
+    },
+    {
+      "identity": "MachineGun",
+      "style": "Pixel",
+      "pixelExactReconstruction": true,
+      "overlapPixels": 0,
+      "restCenterReconstructsTutorialAndExpedition": true
+    },
+    {
+      "identity": "Shotgun",
+      "style": "Smooth",
+      "pixelExactReconstruction": true,
+      "overlapPixels": 0,
+      "restCenterReconstructsTutorialAndExpedition": true
+    },
+    {
+      "identity": "Shotgun",
+      "style": "Pixel",
+      "pixelExactReconstruction": true,
+      "overlapPixels": 0,
+      "restCenterReconstructsTutorialAndExpedition": true
+    },
+    {
+      "identity": "Sniper",
+      "style": "Smooth",
+      "pixelExactReconstruction": true,
+      "overlapPixels": 0,
+      "restCenterReconstructsTutorialAndExpedition": true
+    },
+    {
+      "identity": "Sniper",
+      "style": "Pixel",
+      "pixelExactReconstruction": true,
+      "overlapPixels": 0,
+      "restCenterReconstructsTutorialAndExpedition": true
+    }
+  ],
+  "nativeFiles": [
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/MachineGun_Pixel_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/MachineGun_Smooth_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/Rotations_Pixel_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/Rotations_Smooth_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/Shotgun_Pixel_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/Shotgun_Smooth_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/Sniper_Pixel_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/50_PairedSpacecraft/Previews/Sniper_Smooth_480x270.png",
+      "dimensions": [
+        480,
+        270
+      ]
+    }
+  ],
+  "preservedBaselineFiles": 17772,
+  "changedBaselineFiles": [],
+  "gitRemovedLines": [],
+  "gitAddedOnlyOwnPack": true,
+  "notExecuted": [
+    "Unity import/compile",
+    "Test Runner",
+    "new Play Mode",
+    "human gameplay acceptance"
+  ]
+}

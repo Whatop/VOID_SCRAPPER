@@ -1,0 +1,1562 @@
+[
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "53565298",
+    "path": "World/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 53565297}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "81216067",
+    "path": "Canvas_GameplayHUD/OperationStatus/Accent",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 81216066}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1683281183}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 1}\n  m_AnchoredPosition: {x: 2, y: 0}\n  m_SizeDelta: {x: 2, y: -4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "81624460",
+    "path": "Canvas_Tutorial/TutorialPrompt/ProgressText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 81624459}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 801982358}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -25, y: 0}\n  m_SizeDelta: {x: 34, y: -16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "88434799",
+    "path": "Canvas_GameplayHUD/StatusRoot/DashSlot/ReadyGlow",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 88434796}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1056381596}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "89008462",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/CurrentItemRoot/CurrentItemDescription",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 89008461}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1366862130}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 8, y: -8}\n  m_SizeDelta: {x: 164, y: 18}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "93465391",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/Fill Area/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 93465390}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 725235193}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "120712135",
+    "path": "Canvas_GameplayHUD/ResourceRoot/CreditsCounter",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 120712134}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1468006078}\n  m_Father: {fileID: 943260011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 143.2, y: 119}\n  m_SizeDelta: {x: 25, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "128945304",
+    "path": "Canvas_GameplayHUD/ResourceRoot/TuningChipCounter",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 128945303}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2129096667}\n  m_Father: {fileID: 943260011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 143.2, y: 71}\n  m_SizeDelta: {x: 25, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "130416394",
+    "path": "Canvas_GameplayHUD/StatusRoot/CargoStatus",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 130416393}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 493786822}\n  - {fileID: 1766959388}\n  - {fileID: 573289063}\n  - {fileID: 1525160747}\n  - {fileID: 1749258510}\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -180, y: 70}\n  m_SizeDelta: {x: 104, y: 22}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "147546081",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/ValueRow/ValueText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 147546080}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1966662133}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "182768389",
+    "path": "Canvas_WorldHUD/ItemDetailRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 182768388}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1865614968}\n  - {fileID: 526306960}\n  - {fileID: 2097450844}\n  - {fileID: 1763803760}\n  - {fileID: 728461014}\n  - {fileID: 629732883}\n  - {fileID: 1366862130}\n  - {fileID: 1961440547}\n  - {fileID: 999193810}\n  m_Father: {fileID: 1084699095}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: 0, y: 8}\n  m_SizeDelta: {x: 236, y: 142}\n  m_Pivot: {x: 0.5, y: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "192510556",
+    "path": "TutorialRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 192510555}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1218177569}\n  - {fileID: 2017223103}\n  - {fileID: 1071186336}\n  - {fileID: 920400001}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "209348331",
+    "path": "World/Player/AimVisualRoot/FirePoint",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 209348330}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0.542, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 964293404}\n  - {fileID: 630764181}\n  m_Father: {fileID: 990691002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "267003681",
+    "path": "Canvas_GameplayHUD/StatusRoot/WeaponHeatStatus/Fill Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 267003680}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1727252761}\n  m_Father: {fileID: 1741000327}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 90, y: 2}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "270583128",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider/Text (TMP) (1)",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 270583127}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1126722747}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -120.8952, y: -0.3000002}\n  m_SizeDelta: {x: -91.1244, y: 2.2116}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "274146723",
+    "path": "Canvas_GameplayHUD/RadarPanelRoot/FunctionalRadarRoot/RadarArea",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 274146721}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1655030820}\n  m_Father: {fileID: 974374943}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "303086748",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/BgSlider",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 303086747}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1453488587}\n  - {fileID: 1458536978}\n  - {fileID: 440129981}\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 25.300014, y: -1.6000061}\n  m_SizeDelta: {x: 160, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "329924707",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Toggle",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 329924706}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 633398520}\n  - {fileID: 1560430983}\n  m_Father: {fileID: 1546352105}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -50.9, y: -29.2}\n  m_SizeDelta: {x: 160, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "337847297",
+    "path": "Canvas_WorldHUD/InteractionPromptUI/ParomptText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 337847296}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1736659389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 200, y: 50}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "340040468",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/EquipmentStateFrame",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 340040467}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "351758322",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/DisabledOverlay",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 351758321}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -4, y: -4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "354113141",
+    "path": "World/Player",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 990691002}\n  - {fileID: 748417706}\n  - {fileID: 1861481655}\n  m_Father: {fileID: 911093136}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "440129981",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/BgSlider/Text (TMP)",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 440129980}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 303086748}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -124.39998, y: -1.0999908}\n  m_SizeDelta: {x: -98.134, y: 2.2115936}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "459250995",
+    "path": "?",
+    "serialized": "Transform:\n  m_CorrespondingSourceObject: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}\n  m_PrefabInstance: {fileID: 459250994}\n  m_PrefabAsset: {fileID: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "478130800",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/HPAccent",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 478130799}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2036095777}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -46, y: 0}\n  m_SizeDelta: {x: 2, y: 16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "493786822",
+    "path": "Canvas_GameplayHUD/StatusRoot/CargoStatus/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 493786821}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 130416394}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0.5, y: -5.5}\n  m_SizeDelta: {x: 95, y: 5}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "511745483",
+    "path": "World/TutorialContent/SignalRelay/Visual",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 511745482}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 2.25, y: 2.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1094238180}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "515097225",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider/Text (TMP)",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 515097224}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1765169616}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -124.4, y: -1.1}\n  m_SizeDelta: {x: -98.134, y: 2.2115936}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "526306960",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/NewItemName",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 526306959}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: -25, y: 130}\n  m_SizeDelta: {x: 104, y: 16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "535544337",
+    "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 535544336}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.25, y: 1.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1778125790}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "544918987",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Viewport",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 544918986}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 854851959}\n  m_Father: {fileID: 1949141306}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -18, y: 0}\n  m_Pivot: {x: 0, y: 1}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "561095053",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Arrow",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 561095052}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1174299714}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 1, y: 0.5}\n  m_AnchorMax: {x: 1, y: 0.5}\n  m_AnchoredPosition: {x: -15, y: 0}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "564204165",
+    "path": "TutorialBackgroundPresentation/RegionParallax",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 564204164}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1311494683}\n  - {fileID: 1528254394}\n  - {fileID: 683212592}\n  m_Father: {fileID: 930000001}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "568327495",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Scrollbar",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 568327494}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2057360756}\n  m_Father: {fileID: 1949141306}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 1, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 0}\n  m_Pivot: {x: 1, y: 1}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "573289063",
+    "path": "Canvas_GameplayHUD/StatusRoot/CargoStatus/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 573289062}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 130416394}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0.5, y: -5.5}\n  m_SizeDelta: {x: 93, y: 3}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "614811912",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/CurrentItemRoot/CurrentItemName",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 614811911}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1366862130}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 8, y: 9}\n  m_SizeDelta: {x: 164, y: 14}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "622997464",
+    "path": "Canvas_GameplayHUD/OperationStatus/Detail",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 622997463}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1683281183}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0.5, y: -7}\n  m_SizeDelta: {x: -13, y: -22}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "626928560",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Viewport/Content/Item/Item Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 626928559}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2075510672}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "629732883",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/ItemStateText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 629732882}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: 0, y: 64}\n  m_SizeDelta: {x: 216, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "630764181",
+    "path": "World/Player/AimVisualRoot/FirePoint/MachineGun_RightFirePoint",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 630764180}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0.362, y: -0.212, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 209348331}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "631518770",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/DurationFill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 631518769}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -4, y: -4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "633398520",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Toggle/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 633398519}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1909714540}\n  m_Father: {fileID: 329924707}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 1}\n  m_AnchorMax: {x: 0, y: 1}\n  m_AnchoredPosition: {x: 10, y: -10}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "636080222",
+    "path": "Canvas_GameplayHUD/StatusRoot/DashSlot/BaseIconGray",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 636080221}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1056381596}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 16, y: 16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "661341659",
+    "path": "Canvas_GameplayHUD/ResourceRoot/'CoreShardCounter '/Icon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 661341658}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1163045270}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 21.799988, y: 0.000030517578}\n  m_SizeDelta: {x: 15, y: 15}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "683212592",
+    "path": "TutorialBackgroundPresentation/RegionParallax/NearDebris",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 683212590}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 10}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 564204165}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "709307323",
+    "path": "Canvas_GameplayHUD/ResourceRoot/ScrapCounter",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 709307322}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1084220696}\n  m_Father: {fileID: 943260011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 143.20001, y: 107}\n  m_SizeDelta: {x: 25, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "725235193",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/Fill Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 725235192}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 93465391}\n  m_Father: {fileID: 2036095777}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: -4.5}\n  m_SizeDelta: {x: 84, y: 3}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "728461014",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/NewItemDescription",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 728461013}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: 8, y: 88}\n  m_SizeDelta: {x: 204, y: 38}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "748417706",
+    "path": "World/Player/WorldCollider",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 748417705}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 354113141}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "762486015",
+    "path": "Canvas_WorldHUD/InteractionPromptUI/ProgressRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 762486014}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1629962966}\n  m_Father: {fileID: 1736659389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 100, y: 100}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "767929907",
+    "path": "Canvas_Tutorial",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 767929903}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0, y: 0, z: 0}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 801982358}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0, y: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "771235681",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/Binding",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 771235680}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0.1, y: -18.5}\n  m_SizeDelta: {x: 27.8, y: 9}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467352",
+    "path": "EventSystem",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 796467349}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "801982358",
+    "path": "Canvas_Tutorial/TutorialPrompt",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 801982357}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1173183946}\n  - {fileID: 81624460}\n  m_Father: {fileID: 767929907}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 1}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: -14}\n  m_SizeDelta: {x: 360, y: 48}\n  m_Pivot: {x: 0.5, y: 1}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "827722797",
+    "path": "Canvas_GameplayHUD/StatusRoot/MenuKeyHints/MapHintIcon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 827722796}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1923614242}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -24, y: 4.5}\n  m_SizeDelta: {x: 9, y: 9}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "845510833",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/OptionText (TMP)",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 845510832}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -103.4, y: 68.6}\n  m_SizeDelta: {x: -220.3591, y: -141.57591}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "854851959",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Viewport/Content",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 854851958}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2075510672}\n  m_Father: {fileID: 544918987}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 1}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 28}\n  m_Pivot: {x: 0.5, y: 1}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "865921894",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Label",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 865921893}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1174299714}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -7.5, y: -0.5}\n  m_SizeDelta: {x: -35, y: -13}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "879109190",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider/Handle Slide Area/Handle",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 879109189}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1901033259}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "905215245",
+    "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 905215244}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "909591299",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/BgSlider/Handle Slide Area/Handle",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 909591298}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1458536978}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300001",
+    "path": "World/TutorialContent/AlienSignalSource",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910300000}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 16, y: 13, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 910300011}\n  - {fileID: 910300041}\n  - {fileID: 910300031}\n  m_Father: {fileID: 1959825549}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300011",
+    "path": "World/TutorialContent/AlienSignalSource/VisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910300010}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 910300021}\n  m_Father: {fileID: 910300001}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300021",
+    "path": "World/TutorialContent/AlienSignalSource/VisualRoot/CoreVisual",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910300020}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.15, y: 1.15, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 910300011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300031",
+    "path": "World/TutorialContent/AlienSignalSource/PulseVisual",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910300030}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.36, y: 0.36, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 910300001}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300041",
+    "path": "World/TutorialContent/AlienSignalSource/InteractionPromptAnchor",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910300040}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 1.2, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 910300001}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910310001",
+    "path": "Canvas_GameplayHUD/StatusRoot/StatusEffectRow",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910310000}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -210, y: 97.2}\n  m_SizeDelta: {x: 136, y: 16}\n  m_Pivot: {x: 0, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "911093136",
+    "path": "World",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 911093135}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 354113141}\n  - {fileID: 1959825549}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "914989907",
+    "path": "World/Player/AimVisualRoot/VisualRoot/Exhaust_Left",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 914989906}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.245, y: -0.458, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "920400001",
+    "path": "TutorialRoot/RescueDialogueTrigger",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 920400000}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 192510556}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "921595199",
+    "path": "World/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 921595198}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.40625, y: 1.40625, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "924759541",
+    "path": "TutorialBackgroundPresentation/RegionPlateVisual",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 924759540}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1117399915}\n  m_Father: {fileID: 930000001}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000001",
+    "path": "TutorialBackgroundPresentation",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000000}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 930000011}\n  - {fileID: 924759541}\n  - {fileID: 564204165}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000011",
+    "path": "TutorialBackgroundPresentation/__Generated_SpaceBackground",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000010}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 10}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 930000021}\n  - {fileID: 930000031}\n  - {fileID: 930000041}\n  m_Father: {fileID: 930000001}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000021",
+    "path": "TutorialBackgroundPresentation/__Generated_SpaceBackground/AuthoredStarfield",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000020}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.4, y: 1.4, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000031",
+    "path": "TutorialBackgroundPresentation/__Generated_SpaceBackground/AuthoredDistantPlanet",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000030}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 12, y: 10, z: -0.05}\n  m_LocalScale: {x: 0.9, y: 0.9, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000041",
+    "path": "TutorialBackgroundPresentation/__Generated_SpaceBackground/AuthoredDistantDebris",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000040}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0.258819, w: 0.9659258}\n  m_LocalPosition: {x: -9, y: 13, z: -0.03}\n  m_LocalScale: {x: 2.4, y: 2.4, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 30}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000101",
+    "path": "TutorialSectorBoundary",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000100}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 930000111}\n  - {fileID: 930000121}\n  - {fileID: 930000131}\n  - {fileID: 930000141}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000111",
+    "path": "TutorialSectorBoundary/BoundaryLeft",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000110}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -20.5, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000101}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000121",
+    "path": "TutorialSectorBoundary/BoundaryRight",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000120}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 20.5, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000101}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000131",
+    "path": "TutorialSectorBoundary/BoundaryBottom",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000130}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: -20.5, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000101}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000141",
+    "path": "TutorialSectorBoundary/BoundaryTop",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 930000140}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 20.5, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 930000101}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "943260011",
+    "path": "Canvas_GameplayHUD/ResourceRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 943260010}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 120712135}\n  - {fileID: 709307323}\n  - {fileID: 1163045270}\n  - {fileID: 2071873160}\n  - {fileID: 128945304}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 58.400024, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "964293404",
+    "path": "World/Player/AimVisualRoot/FirePoint/MachineGun_LeftFirePoint",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 964293403}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: -0.358, y: -0.218, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 209348331}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "973110534",
+    "path": "Canvas_WorldHUD/InteractionPromptUI/ProgressRoot/Slider/Fill Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 973110533}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1396964181}\n  m_Father: {fileID: 1629962966}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "974255355",
+    "path": "World/Player/AimVisualRoot/DeathParts",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 974255354}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1345951877}\n  - {fileID: 53565298}\n  - {fileID: 905215245}\n  - {fileID: 1277484238}\n  m_Father: {fileID: 990691002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "974374943",
+    "path": "Canvas_GameplayHUD/RadarPanelRoot/FunctionalRadarRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 974374942}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 274146723}\n  m_Father: {fileID: 1119045440}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "990100003",
+    "path": "GameplayPauseMenu",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 990100002}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "990691002",
+    "path": "World/Player/AimVisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 990691001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2053175803}\n  - {fileID: 209348331}\n  - {fileID: 974255355}\n  m_Father: {fileID: 354113141}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "990693202",
+    "path": "GameplayCameraRig/ShakeRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 990693201}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1863008034}\n  m_Father: {fileID: 992861178}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "992861178",
+    "path": "GameplayCameraRig",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 992861177}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: -10}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 990693202}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200002",
+    "path": "Canvas_GameplayHUD/EmergencyReturnGaugeRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 995200001}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 995200011}\n  - {fileID: 995200021}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 49.2}\n  m_SizeDelta: {x: 150, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200011",
+    "path": "Canvas_GameplayHUD/EmergencyReturnGaugeRoot/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 995200010}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 995200002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200021",
+    "path": "Canvas_GameplayHUD/EmergencyReturnGaugeRoot/Fill Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 995200020}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 995200031}\n  m_Father: {fileID: 995200002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200031",
+    "path": "Canvas_GameplayHUD/EmergencyReturnGaugeRoot/Fill Area/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 995200030}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 995200021}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200041",
+    "path": "Canvas_GameplayHUD/EmergencyReturnPreparingText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 995200040}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 25.13567}\n  m_SizeDelta: {x: 355.03, y: 28.329}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "999193810",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/DismantleActionText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 999193809}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: 57, y: 10}\n  m_SizeDelta: {x: 108, y: 16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1010402092",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/ArmorTrack/ArmorFill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1010402089}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1566262157}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1013552761",
+    "path": "Canvas_GameplayHUD",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1013552755}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0, y: 0, z: 0}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1032338706}\n  - {fileID: 1119045440}\n  - {fileID: 1911840863}\n  - {fileID: 995200002}\n  - {fileID: 995200041}\n  - {fileID: 1683281183}\n  - {fileID: 943260011}\n  - {fileID: 1982370683}\n  - {fileID: 1723097979}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0, y: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1016925456",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1016925455}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1740556311}\n  - {fileID: 1357308270}\n  - {fileID: 1765169616}\n  - {fileID: 303086748}\n  - {fileID: 1126722747}\n  - {fileID: 845510833}\n  - {fileID: 1546352105}\n  m_Father: {fileID: 1911840863}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.0074074077}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 3.2556152, y: -6.010086}\n  m_SizeDelta: {x: 182.2251, y: 85.16754}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1032338706",
+    "path": "Canvas_GameplayHUD/StatusRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1032338705}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1264132799}\n  - {fileID: 2036095777}\n  - {fileID: 1056381596}\n  - {fileID: 910310001}\n  - {fileID: 130416394}\n  - {fileID: 1741000327}\n  - {fileID: 1923614242}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1035014835",
+    "path": "Canvas_GameplayHUD/RadarPanelRoot/MarkerPrefab",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1035014832}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1119045440}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 5, y: 5}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1045315120",
+    "path": "Global Light 2D",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1045315118}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 960, y: 540, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1056381596",
+    "path": "Canvas_GameplayHUD/StatusRoot/DashSlot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1056381595}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 88434799}\n  - {fileID: 636080222}\n  - {fileID: 1602665377}\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -222, y: 97.2}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1059251390",
+    "path": "World/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1059251389}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.25, y: 1.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1071186336",
+    "path": "TutorialRoot/TutorialFlowController",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1071186335}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1272287316}\n  m_Father: {fileID: 192510556}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1084220696",
+    "path": "Canvas_GameplayHUD/ResourceRoot/ScrapCounter/Icon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1084220695}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 709307323}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 21.799969, y: 0.2}\n  m_SizeDelta: {x: 10, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1084699095",
+    "path": "Canvas_WorldHUD",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1084699092}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0, y: 0, z: 0}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1736659389}\n  - {fileID: 182768389}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0, y: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1094238180",
+    "path": "World/TutorialContent/SignalRelay",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1094238179}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -8.9, y: 15.33, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 511745483}\n  - {fileID: 1390936898}\n  m_Father: {fileID: 1959825549}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1117399915",
+    "path": "TutorialBackgroundPresentation/RegionPlateVisual/AuthoredRegionPlate",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1117399913}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 924759541}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1119045440",
+    "path": "Canvas_GameplayHUD/RadarPanelRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1119045439}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 974374943}\n  - {fileID: 1035014835}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 42, y: 72}\n  m_SizeDelta: {x: 60, y: 60}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1126722747",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1126722746}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1237659563}\n  - {fileID: 1508813265}\n  - {fileID: 1456178566}\n  - {fileID: 270583128}\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 25.3, y: 22.899994}\n  m_SizeDelta: {x: 160, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1163045270",
+    "path": "Canvas_GameplayHUD/ResourceRoot/'CoreShardCounter '",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1163045269}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 661341659}\n  m_Father: {fileID: 943260011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 143.20001, y: 95}\n  m_SizeDelta: {x: 25, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1167700938",
+    "path": "World/Player/AimVisualRoot/VisualRoot/CurseSquareFragments",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1167700937}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1168381706",
+    "path": "World/Player/AimVisualRoot/VisualRoot/RectangularTrace",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1168381705}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.6666666, y: 1.6666666, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1173183946",
+    "path": "Canvas_Tutorial/TutorialPrompt/InstructionText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1173183945}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 801982358}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: -15, y: 0}\n  m_SizeDelta: {x: -54, y: -16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1174299714",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1174299713}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 865921894}\n  - {fileID: 561095053}\n  - {fileID: 1949141306}\n  m_Father: {fileID: 1546352105}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -50.8, y: -62.5}\n  m_SizeDelta: {x: 160, y: 30}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1180066723",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/Charges",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1180066722}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -4, y: -4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1218177569",
+    "path": "TutorialRoot/PlayerSpawn",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1218177568}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -16, y: -12, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 192510556}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1221206872",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/ReadyGlow",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1221206871}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 4, y: 4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1237659563",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1237659562}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1126722747}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1264132799",
+    "path": "Canvas_GameplayHUD/StatusRoot/HpBackground",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1264132798}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -184.17812, y: 123}\n  m_SizeDelta: {x: 98.6438, y: 22.1293}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1272287316",
+    "path": "TutorialRoot/TutorialFlowController/DashPracticeZone",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1272287315}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1071186336}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1277484238",
+    "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1277484237}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1299698829",
+    "path": "Canvas_WorldHUD/InteractionPromptUI/ProgressRoot/Slider/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1299698828}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1629962966}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0.000005722}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1311494683",
+    "path": "TutorialBackgroundPresentation/RegionParallax/FarSpace",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1311494682}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 10}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 564204165}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1332926229",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider/Fill Area/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1332926228}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1508813265}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 10, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1345951877",
+    "path": "World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1345951876}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1352272469",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/RechargeFill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1352272468}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -4, y: -4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1357308270",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/CloseButton",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1357308269}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1758768653}\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 100.3, y: -62.3}\n  m_SizeDelta: {x: 61.866, y: 22.2116}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1366862130",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/CurrentItemRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1366862129}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1812320695}\n  - {fileID: 614811912}\n  - {fileID: 89008462}\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: 0, y: 39}\n  m_SizeDelta: {x: 216, y: 34}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1372073570",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider/Handle Slide Area/Handle",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1372073569}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1456178566}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1390936898",
+    "path": "World/TutorialContent/SignalRelay/InteractionPromptAnchor",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1390936897}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 1, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1094238180}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1396964181",
+    "path": "Canvas_WorldHUD/InteractionPromptUI/ProgressRoot/Slider/Fill Area/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1396964180}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 973110534}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0.00001001358}\n  m_SizeDelta: {x: 0, y: -0.0000038147}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1443394742",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/ValueRow/AmmorValueText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1443394741}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1966662133}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -9.660004, y: 3.5442352}\n  m_SizeDelta: {x: 27, y: 9}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1453488587",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/BgSlider/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1453488586}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 303086748}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1456178566",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider/Handle Slide Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1456178565}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1372073570}\n  m_Father: {fileID: 1126722747}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1458536978",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/BgSlider/Handle Slide Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1458536977}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 909591299}\n  m_Father: {fileID: 303086748}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1468006078",
+    "path": "Canvas_GameplayHUD/ResourceRoot/CreditsCounter/Icon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1468006077}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 120712135}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 21.4, y: 0.00003624}\n  m_SizeDelta: {x: 15, y: 15}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1480533549",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Scrollbar/Sliding Area/Handle",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1480533548}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2057360756}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 0.2}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1496346575",
+    "path": "Canvas_GameplayHUD/OperationStatus/Title",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1496346574}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1683281183}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 1, y: 11}\n  m_SizeDelta: {x: -12, y: -28}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1504274085",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Viewport/Content/Item/Item Checkmark",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1504274084}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2075510672}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.5}\n  m_AnchorMax: {x: 0, y: 0.5}\n  m_AnchoredPosition: {x: 10, y: 0}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1508813265",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/SfxSlider/Fill Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1508813264}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1332926229}\n  m_Father: {fileID: 1126722747}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: -5, y: 0}\n  m_SizeDelta: {x: -20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1525160747",
+    "path": "Canvas_GameplayHUD/StatusRoot/CargoStatus/CargoAccent",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1525160746}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 130416394}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -50, y: 0}\n  m_SizeDelta: {x: 2, y: 18}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1528254394",
+    "path": "TutorialBackgroundPresentation/RegionParallax/MidStars",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1528254393}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 10}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 564204165}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1546352105",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1546352104}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 329924707}\n  - {fileID: 1174299714}\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 100, y: 100}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1560430983",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Toggle/Label",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1560430982}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 329924707}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 9, y: -0.5}\n  m_SizeDelta: {x: -28, y: -3}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1566262157",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/ArmorTrack",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1566262156}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1010402092}\n  m_Father: {fileID: 2036095777}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: -8.5}\n  m_SizeDelta: {x: 84, y: 1}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1602665377",
+    "path": "Canvas_GameplayHUD/StatusRoot/DashSlot/RechargeFill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1602665376}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1056381596}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 16, y: 16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1629962966",
+    "path": "Canvas_WorldHUD/InteractionPromptUI/ProgressRoot/Slider",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1629962965}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1299698829}\n  - {fileID: 973110534}\n  m_Father: {fileID: 762486015}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 40}\n  m_SizeDelta: {x: 50, y: 6.02}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1655030820",
+    "path": "Canvas_GameplayHUD/RadarPanelRoot/FunctionalRadarRoot/RadarArea/RadarScopePresentation",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1655030819}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1715740882}\n  m_Father: {fileID: 274146723}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1659742858",
+    "path": "Canvas_GameplayHUD/StatusRoot/MenuKeyHints/InventoryHintIcon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1659742857}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1923614242}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 10, y: 4.5}\n  m_SizeDelta: {x: 9, y: 9}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1665832108",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1665832107}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1765169616}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1683281183",
+    "path": "Canvas_GameplayHUD/OperationStatus",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1683281182}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 81216067}\n  - {fileID: 1496346575}\n  - {fileID: 622997464}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 1}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: -14}\n  m_SizeDelta: {x: 214, y: 44}\n  m_Pivot: {x: 0.5, y: 1}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1714223613",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider/Fill Area/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1714223612}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1720438836}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0.5, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 10, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1715740882",
+    "path": "Canvas_GameplayHUD/RadarPanelRoot/FunctionalRadarRoot/RadarArea/RadarScopePresentation/ScanSweep",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1715740881}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1655030820}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 1, y: 1}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1720438836",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider/Fill Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1720438835}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1714223613}\n  m_Father: {fileID: 1765169616}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.25}\n  m_AnchorMax: {x: 1, y: 0.75}\n  m_AnchoredPosition: {x: -5, y: 0}\n  m_SizeDelta: {x: -20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1723097979",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1723097978}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.8, y: 0.8, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 340040468}\n  - {fileID: 2138908506}\n  - {fileID: 1352272469}\n  - {fileID: 631518770}\n  - {fileID: 1221206872}\n  - {fileID: 351758322}\n  - {fileID: 1180066723}\n  - {fileID: 771235681}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -220, y: -109.5}\n  m_SizeDelta: {x: 28, y: 28}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1727252761",
+    "path": "Canvas_GameplayHUD/StatusRoot/WeaponHeatStatus/Fill Area/Fill",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1727252760}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 267003681}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 0, y: 0}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1736659389",
+    "path": "Canvas_WorldHUD/InteractionPromptUI",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1736659388}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 337847297}\n  - {fileID: 762486015}\n  m_Father: {fileID: 1084699095}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: -69.6}\n  m_SizeDelta: {x: 200, y: 50}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1740556311",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/Line",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1740556310}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -0.00063038, y: -0.00085163}\n  m_SizeDelta: {x: 282.22, y: 184.43}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1741000327",
+    "path": "Canvas_GameplayHUD/StatusRoot/WeaponHeatStatus",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1741000326}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 267003681}\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -186, y: 109.75}\n  m_SizeDelta: {x: 92, y: 4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1749258510",
+    "path": "Canvas_GameplayHUD/StatusRoot/CargoStatus/CargoLabel",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1749258509}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 130416394}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -23.5, y: 5}\n  m_SizeDelta: {x: 43, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1758768653",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/CloseButton/Text (TMP)",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1758768652}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1357308270}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1763803760",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/NewItemRarity",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1763803759}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: 88, y: 130}\n  m_SizeDelta: {x: 48, y: 14}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1765169616",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1765169615}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1665832108}\n  - {fileID: 1720438836}\n  - {fileID: 1901033259}\n  - {fileID: 515097225}\n  m_Father: {fileID: 1016925456}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 25.3, y: 45.9}\n  m_SizeDelta: {x: 160, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1766959388",
+    "path": "Canvas_GameplayHUD/StatusRoot/CargoStatus/CargoValue",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1766959387}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 130416394}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 26, y: 5}\n  m_SizeDelta: {x: 42, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1778125790",
+    "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1778125789}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 535544337}\n  - {fileID: 2131215223}\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1784134559",
+    "path": "World/Player/AimVisualRoot/VisualRoot/ApprovedCurseStatus",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1784134558}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.6666666, y: 1.6666666, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1812320695",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/CurrentItemRoot/CurrentItemIcon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1812320694}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1366862130}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -91, y: 0}\n  m_SizeDelta: {x: 28, y: 28}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1861481655",
+    "path": "World/Player/CameraTarget",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1861481654}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 354113141}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1863008034",
+    "path": "GameplayCameraRig/ShakeRoot/Main Camera",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1863008028}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 990693202}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1865614968",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/NewItemIcon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1865614967}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: -96, y: 116}\n  m_SizeDelta: {x: 34, y: 34}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1901033259",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/MasterSlider/Handle Slide Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1901033258}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 879109190}\n  m_Father: {fileID: 1765169616}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -20, y: 0}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1909714540",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Toggle/Background/Checkmark",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1909714539}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 633398520}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 20, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1911840863",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1911840862}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1016925456}\n  m_Father: {fileID: 1013552761}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 100, y: 100}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1923614242",
+    "path": "Canvas_GameplayHUD/StatusRoot/MenuKeyHints",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1923614241}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2107523834}\n  - {fileID: 827722797}\n  - {fileID: 1950096995}\n  - {fileID: 1659742858}\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -160, y: -118.4}\n  m_SizeDelta: {x: 96, y: 24}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1949141306",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1949141305}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 544918987}\n  - {fileID: 568327495}\n  m_Father: {fileID: 1174299714}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 0}\n  m_AnchoredPosition: {x: 0, y: 2}\n  m_SizeDelta: {x: 0, y: 150}\n  m_Pivot: {x: 0.5, y: 1}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1950096995",
+    "path": "Canvas_GameplayHUD/StatusRoot/MenuKeyHints/InventoryHint",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1950096994}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1923614242}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 10, y: -6}\n  m_SizeDelta: {x: 46, y: 8}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1959825549",
+    "path": "World/TutorialContent",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1959825548}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1094238180}\n  - {fileID: 459250995}\n  - {fileID: 910300001}\n  m_Father: {fileID: 911093136}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1961440547",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/InteractActionText",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1961440546}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: -56, y: 10}\n  m_SizeDelta: {x: 104, y: 16}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1966662133",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/ValueRow",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1966662132}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 147546081}\n  - {fileID: 1443394742}\n  m_Father: {fileID: 2036095777}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 12, y: 4}\n  m_SizeDelta: {x: 62, y: 12}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1968101276",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/Background",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1968101275}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2036095777}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: -4.5}\n  m_SizeDelta: {x: 86, y: 5}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1982370683",
+    "path": "?",
+    "serialized": "RectTransform:\n  m_CorrespondingSourceObject: {fileID: 9000000000000000002, guid: f6a02c9b4d5e4e83a6f3c8b27e1049aa, type: 3}\n  m_PrefabInstance: {fileID: 1982370682}\n  m_PrefabAsset: {fileID: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1999836391",
+    "path": "World/Player/AimVisualRoot/VisualRoot/Exhaust_Right",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1999836390}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.231, y: -0.465, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2013671887",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Viewport/Content/Item/Item Label",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2013671886}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2075510672}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 5, y: -0.5}\n  m_SizeDelta: {x: -30, y: -3}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2017223103",
+    "path": "TutorialRoot/IntroRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2017223102}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 192510556}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2021836054",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '/HPLabel",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2021836053}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2036095777}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -32.5, y: 4}\n  m_SizeDelta: {x: 17, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2036095777",
+    "path": "Canvas_GameplayHUD/StatusRoot/'HPGauge '",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2036095776}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1566262157}\n  - {fileID: 1968101276}\n  - {fileID: 725235193}\n  - {fileID: 1966662133}\n  - {fileID: 478130800}\n  - {fileID: 2021836054}\n  m_Father: {fileID: 1032338706}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -184, y: 123}\n  m_SizeDelta: {x: 96, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2053175803",
+    "path": "World/Player/AimVisualRoot/VisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2053175802}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1059251390}\n  - {fileID: 914989907}\n  - {fileID: 1999836391}\n  - {fileID: 921595199}\n  - {fileID: 1778125790}\n  - {fileID: 1168381706}\n  - {fileID: 1784134559}\n  - {fileID: 1167700938}\n  m_Father: {fileID: 990691002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2057360756",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Scrollbar/Sliding Area",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2057360755}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1480533549}\n  m_Father: {fileID: 568327495}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -20, y: -20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2071873160",
+    "path": "Canvas_GameplayHUD/ResourceRoot/StabilizedAlloyCounter",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2071873159}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2098330158}\n  m_Father: {fileID: 943260011}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 143.2, y: 83}\n  m_SizeDelta: {x: 25, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2075510672",
+    "path": "Canvas_GameplayHUD/EscSettingsRoot/SettingPanel/ScreenSettingsPanelUI/Dropdown/Template/Viewport/Content/Item",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2075510671}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 626928560}\n  - {fileID: 1504274085}\n  - {fileID: 2013671887}\n  m_Father: {fileID: 854851959}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0.5}\n  m_AnchorMax: {x: 1, y: 0.5}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: 0, y: 20}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2097450844",
+    "path": "Canvas_WorldHUD/ItemDetailRoot/NewItemCategory",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2097450843}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 182768389}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0}\n  m_AnchorMax: {x: 0.5, y: 0}\n  m_AnchoredPosition: {x: -18, y: 113}\n  m_SizeDelta: {x: 118, y: 14}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2098330158",
+    "path": "Canvas_GameplayHUD/ResourceRoot/StabilizedAlloyCounter/Icon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2098330157}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2071873160}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 21.799969, y: 0.2}\n  m_SizeDelta: {x: 10, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2107523834",
+    "path": "Canvas_GameplayHUD/StatusRoot/MenuKeyHints/MapHint",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2107523833}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1923614242}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -24, y: -6}\n  m_SizeDelta: {x: 46, y: 8}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2129096667",
+    "path": "Canvas_GameplayHUD/ResourceRoot/TuningChipCounter/Icon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2129096666}\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 128945304}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 21.799969, y: 0.2}\n  m_SizeDelta: {x: 10, y: 10}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2131215223",
+    "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2131215222}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.02, y: 1.02, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1778125790}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2138908506",
+    "path": "Canvas_GameplayHUD/ReinforcementSlotUI_Runtime/Icon",
+    "serialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2138908505}\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1723097979}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0, y: 0}\n  m_AnchorMax: {x: 1, y: 1}\n  m_AnchoredPosition: {x: 0, y: 0}\n  m_SizeDelta: {x: -4, y: -4}\n  m_Pivot: {x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "274234201926276759",
+    "path": "Enemy_Basic/firepoint",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1461995287578829267}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0.45, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "4067529883599593599",
+    "path": "Enemy_Basic/effetpoint (1)",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1646217402769430381}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.071, y: -0.36, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "696228067925897586",
+    "path": "Enemy_Basic/WorldCollider2D",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4112139414170692036}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "807216512557240236",
+    "path": "Enemy_Basic",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 3.778, y: 2.608, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 274234201926276759}\n  - {fileID: 3077860321395333832}\n  - {fileID: 4067529883599593599}\n  - {fileID: 696228067925897586}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "3077860321395333832",
+    "path": "Enemy_Basic/effetpoint",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8898435797988744819}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.079, y: -0.474, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_blue.prefab",
+    "fileID": "7244509705227469997",
+    "path": "CorePulse_blue",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4077051429969426931}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_green.prefab",
+    "fileID": "3193850060982844175",
+    "path": "CorePulse_green",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6673998505649346033}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_orange.prefab",
+    "fileID": "2215791645278412094",
+    "path": "CorePulse_orange",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 625345856920198032}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_purple_corrupted.prefab",
+    "fileID": "13931071442701788",
+    "path": "CorePulse_purple_corrupted",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7388368554605874942}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CurseDash.prefab",
+    "fileID": "2893748736459489613",
+    "path": "CurseDash",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2986105886865762931}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/Dash.prefab",
+    "fileID": "2730263260745412853",
+    "path": "Dash",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6743481428927527730}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/GenericHit.prefab",
+    "fileID": "4444060462580440654",
+    "path": "GenericHit",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4015065637175285272}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/MachineGunMuzzle.prefab",
+    "fileID": "4106579691324262441",
+    "path": "MachineGunMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 5056708944456945571}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.55, y: 0.55, z: 0.55}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/PickupSparkle.prefab",
+    "fileID": "5713208220816142858",
+    "path": "PickupSparkle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4080222700910342601}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/ShieldHit.prefab",
+    "fileID": "5942058486409794288",
+    "path": "ShieldHit",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4638355833176401828}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/ShotgunMuzzle.prefab",
+    "fileID": "7810087613544770998",
+    "path": "ShotgunMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7911371336939263355}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.65, y: 0.65, z: 0.65}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/SniperMuzzle.prefab",
+    "fileID": "2982636529795555069",
+    "path": "SniperMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 3839158565887427187}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.35, y: 0.35, z: 0.35}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/PF_FX_Death_Common.prefab",
+    "fileID": "8041235529876648319",
+    "path": "PF_FX_Death_Common/Flare",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7285101217416936087}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 5953330878019873654}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/PF_FX_Death_Common.prefab",
+    "fileID": "5953330878019873654",
+    "path": "PF_FX_Death_Common",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8200224275209536821}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 8041235529876648319}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/PF_FX_MoveExhaust.prefab",
+    "fileID": "400000",
+    "path": "PF_FX_MoveExhaust/Flare",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 100000}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 400002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/PF_FX_MoveExhaust.prefab",
+    "fileID": "400002",
+    "path": "PF_FX_MoveExhaust",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 100002}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 400000}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Explosion.prefab",
+    "fileID": "8041235529876648319",
+    "path": "Explosion/Flare",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7285101217416936087}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 5953330878019873654}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Explosion.prefab",
+    "fileID": "5953330878019873654",
+    "path": "Explosion",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8200224275209536821}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 8041235529876648319}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/HighValueWreck.prefab",
+    "fileID": "5129401523389354889",
+    "path": "HighValueWreck",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 9130793367736434943}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: -1.518, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab",
+    "fileID": "4320297221657537345",
+    "path": "PF_SupplyContainer/Root",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6504314415275233707}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 5185779299026906184}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab",
+    "fileID": "3024380451503977604",
+    "path": "PF_SupplyContainer/VisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7025038797466042472}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 5185779299026906184}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab",
+    "fileID": "5185779299026906184",
+    "path": "PF_SupplyContainer",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7619617139882337849}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.5, y: 0.5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 4320297221657537345}\n  - {fileID: 3024380451503977604}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n"
+  },
+  {
+    "asset": "Assets/03_Prefabs/DashShockwave.prefab",
+    "fileID": "8020750742412176500",
+    "path": "DashShockwave",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 708775973121913217}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 6.98, y: 4.88, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 4812543121385730013}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/DashShockwave.prefab",
+    "fileID": "4812543121385730013",
+    "path": "DashShockwave/Effect",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1262931550821163177}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8020750742412176500}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab",
+    "fileID": "7019121461111739089",
+    "path": "PF_Bullet_Player_MachineGun/ApprovedProjectileVisual",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 315274084205095425}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab",
+    "fileID": "4365855804678051678",
+    "path": "PF_Bullet_Player_MachineGun",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.012, y: 0.983, z: 0}\n  m_LocalScale: {x: 0.2, y: 0.2, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 7019121461111739089}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+    "fileID": "4265585375797726661",
+    "path": "MachineGunMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6667513451687813765}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+    "fileID": "770010000000000002",
+    "path": "PF_Bullet_Player_Sniper/SniperStreak",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 770010000000000001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: -1.2, z: 0}\n  m_LocalScale: {x: 0.65, y: 2.8, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+    "fileID": "4365855804678051678",
+    "path": "PF_Bullet_Player_Sniper",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.012, y: 0.983, z: 0}\n  m_LocalScale: {x: 0.2, y: 0.2, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 3994359352564392168}\n  - {fileID: 770010000000000002}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+    "fileID": "3994359352564392168",
+    "path": "PF_Bullet_Player_Sniper/ApprovedProjectileVisual",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 9215873970404756120}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+    "fileID": "5169553998295809473",
+    "path": "SniperMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8025369173214601544}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab",
+    "fileID": "700000000000000002",
+    "path": "PF_Bullet_Player_Shotgun/VisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 700000000000000001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab",
+    "fileID": "4365855804678051678",
+    "path": "PF_Bullet_Player_Shotgun",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.012, y: 0.983, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 700000000000000002}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+    "fileID": "7177370563610833613",
+    "path": "ShotgunMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8199352480034675303}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Blue.prefab",
+    "fileID": "8020750742412176500",
+    "path": "Blue",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 708775973121913217}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 6.98, y: 4.88, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 4812543121385730013}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Blue.prefab",
+    "fileID": "4812543121385730013",
+    "path": "Blue/Effect",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1262931550821163177}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8020750742412176500}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+    "fileID": "920300002",
+    "path": "ReinforcementPickup/InteractionPromptAnchor",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 920300001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 1.18, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 6974645436736401059}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+    "fileID": "5436484972234398079",
+    "path": "ReinforcementPickup/IconSprite",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 513482774230531952}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 6974645436736401059}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+    "fileID": "6974645436736401059",
+    "path": "ReinforcementPickup",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6892540781590499913}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 4.538267, y: -0.20446979, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 8023259512113164255}\n  - {fileID: 5436484972234398079}\n  - {fileID: 920300002}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+    "fileID": "8023259512113164255",
+    "path": "ReinforcementPickup/'BubbleSprite '",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8635171111285041417}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 6974645436736401059}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Purple.prefab",
+    "fileID": "8020750742412176500",
+    "path": "Purple",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 708775973121913217}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 6.98, y: 4.88, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 4812543121385730013}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Purple.prefab",
+    "fileID": "4812543121385730013",
+    "path": "Purple/Effect",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1262931550821163177}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8020750742412176500}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+    "fileID": "7178108876794521875",
+    "path": "EnemyLightMuzzle",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 3464607110985009130}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.18, y: 0.18, z: 0.18}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+    "fileID": "1433819073360524642",
+    "path": "RewardPickup/bubble",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1001272351216021125}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 2, y: 2, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8542456354909322465}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+    "fileID": "8542456354909322465",
+    "path": "RewardPickup",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2036679911429542958}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -7.1400003, y: -2.29, z: 0}\n  m_LocalScale: {x: 0.5, y: 0.5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 4988858253263396575}\n  - {fileID: 1433819073360524642}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+    "fileID": "4988858253263396575",
+    "path": "RewardPickup/VisualRoot",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 3198523971596070527}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8542456354909322465}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunImpact.prefab",
+    "fileID": "8884895840194712262",
+    "path": "MachineGunImpact",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 5875311663615923899}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunImpact.prefab",
+    "fileID": "6938182575483554540",
+    "path": "ShotgunImpact",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7694117228671217414}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperImpact.prefab",
+    "fileID": "5595282491225636762",
+    "path": "SniperImpact",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7537399668609987571}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab",
+    "fileID": "4365855804678051678",
+    "path": "PF_Bullet_Enemy_Basic",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.012, y: 0.921, z: 0}\n  m_LocalScale: {x: 0.5, y: 0.5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/TraitPickup.prefab",
+    "fileID": "920200002",
+    "path": "TraitPickup/InteractionPromptAnchor",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 920200001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 1.18, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 3017875591291958695}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/TraitPickup.prefab",
+    "fileID": "8076082658247506124",
+    "path": "TraitPickup/IconSprite",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2025134339840257359}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 3017875591291958695}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/TraitPickup.prefab",
+    "fileID": "5788023321733266276",
+    "path": "TraitPickup/'BubbleSprite '",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2937715675992610717}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 3017875591291958695}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/TraitPickup.prefab",
+    "fileID": "3017875591291958695",
+    "path": "TraitPickup",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6498854584686171141}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 4.538267, y: -0.20446979, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 5788023321733266276}\n  - {fileID: 8076082658247506124}\n  - {fileID: 920200002}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/PF_FX_Hit_Enemy.prefab",
+    "fileID": "8041235529876648319",
+    "path": "PF_FX_Hit_Enemy/Flare",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7285101217416936087}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 5953330878019873654}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  },
+  {
+    "asset": "Assets/03_Prefabs/PF_FX_Hit_Enemy.prefab",
+    "fileID": "5953330878019873654",
+    "path": "PF_FX_Hit_Enemy",
+    "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8200224275209536821}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 8041235529876648319}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+  }
+]

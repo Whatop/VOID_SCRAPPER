@@ -1,0 +1,362 @@
+[
+  {
+    "pairID": "PCO_Device_SignalRelay",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.0,
+      0.0625,
+      0.96875,
+      0.90625
+    ],
+    "newBounds": [
+      0.0,
+      0.0625,
+      0.96875,
+      0.90625
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      0.0296,
+      0.0134
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.99592,
+    "transparentPixelCount": 34223,
+    "partialAlphaPixelCount": 922,
+    "opaqueRGBColors": 1125,
+    "edgeContactInheritedFromReference": true,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Core_Purple",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.09375,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "newBounds": [
+      0.09375,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      -0.044,
+      0.0211
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.8497,
+    "transparentPixelCount": 198068,
+    "partialAlphaPixelCount": 3529,
+    "opaqueRGBColors": 1301,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Craft_MachineGun",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.03125,
+      0.125,
+      0.96875,
+      0.9375
+    ],
+    "newBounds": [
+      0.03125,
+      0.125,
+      0.96875,
+      0.9375
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      -0.0343,
+      0.0005
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.99219,
+    "transparentPixelCount": 32596,
+    "partialAlphaPixelCount": 382,
+    "opaqueRGBColors": 1469,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Harvest_Supply01",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.171875,
+      0.0625,
+      0.828125,
+      0.875
+    ],
+    "newBounds": [
+      0.171875,
+      0.0625,
+      0.828125,
+      0.875
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      0.0,
+      0.0
+    ],
+    "silhouetteIoUAtOriginalGrid": 1.0,
+    "transparentPixelCount": 61958,
+    "partialAlphaPixelCount": 236,
+    "opaqueRGBColors": 1410,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Harvest_Wreck03",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.09375,
+      0.078125,
+      0.9375,
+      0.90625
+    ],
+    "newBounds": [
+      0.09375,
+      0.078125,
+      0.9375,
+      0.90625
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      -0.0122,
+      -0.0412
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.99817,
+    "transparentPixelCount": 121678,
+    "partialAlphaPixelCount": 2059,
+    "opaqueRGBColors": 2850,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Craft_Shotgun",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.03125,
+      0.0625,
+      0.96875,
+      0.96875
+    ],
+    "newBounds": [
+      0.03125,
+      0.0625,
+      0.96875,
+      0.96875
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      0.0027,
+      0.0156
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.99636,
+    "transparentPixelCount": 29443,
+    "partialAlphaPixelCount": 863,
+    "opaqueRGBColors": 1475,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Craft_Sniper",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.0625,
+      0.03125,
+      0.9375,
+      1.0
+    ],
+    "newBounds": [
+      0.0625,
+      0.03125,
+      0.9375,
+      1.0
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      0.0093,
+      -0.0013
+    ],
+    "silhouetteIoUAtOriginalGrid": 1.0,
+    "transparentPixelCount": 39217,
+    "partialAlphaPixelCount": 554,
+    "opaqueRGBColors": 1172,
+    "edgeContactInheritedFromReference": true,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Resource_Credits",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.125,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "newBounds": [
+      0.125,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      0.0694,
+      0.0323
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.95161,
+    "transparentPixelCount": 8510,
+    "partialAlphaPixelCount": 76,
+    "opaqueRGBColors": 307,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Resource_Scrap",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.0625,
+      0.125,
+      0.9375,
+      0.9375
+    ],
+    "newBounds": [
+      0.0625,
+      0.125,
+      0.9375,
+      0.9375
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      0.0375,
+      0.0403
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.96694,
+    "transparentPixelCount": 8374,
+    "partialAlphaPixelCount": 437,
+    "opaqueRGBColors": 346,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Resource_Alloy",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.078125,
+      0.0,
+      0.90625,
+      0.984375
+    ],
+    "newBounds": [
+      0.078125,
+      0.0,
+      0.90625,
+      0.984375
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      -0.001,
+      0.0001
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.99921,
+    "transparentPixelCount": 99403,
+    "partialAlphaPixelCount": 914,
+    "opaqueRGBColors": 1979,
+    "edgeContactInheritedFromReference": true,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Resource_Heal",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.125,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "newBounds": [
+      0.125,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      -0.0379,
+      0.1943
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.95195,
+    "transparentPixelCount": 37681,
+    "partialAlphaPixelCount": 155,
+    "opaqueRGBColors": 397,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  },
+  {
+    "pairID": "PCO_Item_ShieldCell",
+    "sourceExportMismatch": 0,
+    "dimensions8x": true,
+    "worldCanvasEqual": true,
+    "normalizedBoundsEqual": true,
+    "originalBounds": [
+      0.21875,
+      0.09375,
+      0.78125,
+      0.90625
+    ],
+    "newBounds": [
+      0.21875,
+      0.09375,
+      0.78125,
+      0.90625
+    ],
+    "alphaCentroidDeltaOriginalPixels": [
+      -0.0038,
+      0.0803
+    ],
+    "silhouetteIoUAtOriginalGrid": 0.99625,
+    "transparentPixelCount": 159934,
+    "partialAlphaPixelCount": 289,
+    "opaqueRGBColors": 436,
+    "edgeContactInheritedFromReference": false,
+    "frames": 1,
+    "tags": 0
+  }
+]

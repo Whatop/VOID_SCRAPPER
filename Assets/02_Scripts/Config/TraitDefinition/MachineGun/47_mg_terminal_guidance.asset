@@ -21,7 +21,7 @@ MonoBehaviour:
   displayNameKey: 
   descriptionKey: 
   requiredStoryPartAnalysis: 0
-  icon: {fileID: 21300000, guid: f3e9a0631c8c4d2831663d8cdbd191a4, type: 3}
+  icon: {fileID: 21300000, guid: bbc4acfe848fc504fb65202da75c9bc7, type: 3}
   rarity: 2
   category: 1
   weaponTreeType: 2

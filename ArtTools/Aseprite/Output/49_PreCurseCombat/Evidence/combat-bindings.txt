@@ -1,0 +1,635 @@
+
+Assets/01_Scenes/Tutorial.unity 354113142 Assets/02_Scripts/Player/PlayerDash.cs
+ 
+  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce [Assets/04_Input/PlayerControls.inputactions], type: 3}
+  actionMapName: Player
+  dashActionName: Dash
+  weaponController: {fileID: 354113143}
+  fallbackWeaponTree: 2
+  dashDistance: 2.5
+  dashDuration: 0.12
+  dashCooldown: 2
+  projectileClearLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  projectileClearRadius: 3
+  knockbackLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  knockbackRadius: 1.2
+  knockbackDistance: 1.5
+  machineGunDashInvincibleOnly: 1
+  shotgunUsesNormalKnockback: 1
+  sniperUsesNormalKnockback: 0
+  sniperClearsProjectiles: 1
+  shotgunShockwaveRequiresUnlock: 1
+  shotgunShockwaveUnlocked: 0
+  useShockwave: 1
+  shockwavePrefab: {fileID: 708775973121913217, guid: 1198ce77258758242b6bb8d5d29073b3 [Assets/03_Prefabs/DashShockwave.prefab], type: 3}
+  shockwaveVfxRadius: 2.2
+  shockwaveVfxDuration: 1
+  shockwaveProjectileClearRadius: 2.2
+  shockwaveKnockbackRadius: 2
+  shockwaveKnockbackDistance: 2
+
+Assets/01_Scenes/Tutorial.unity 354113144 Assets/02_Scripts/Player/MachineGunWeapon.cs
+ 
+  weaponDefinition: {fileID: 11400000, guid: 715f17ae583e03c4aa06b3f4a221631a [Assets/02_Scripts/Config/Weapon_MachineGun.asset], type: 2}
+  projectileDefinitionOverride: {fileID: 11400000, guid: 1e27537e09a8403489044b5f7b02b91b [Assets/02_Scripts/Config/ProjectileDefinition/Projectile_MachineGun.asset], type: 2}
+  fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: 50b69ab450da83f4793909f48072e7d0 [Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab], type: 3}
+  muzzleEffectPrefab: {fileID: 6667513451687813765, guid: d70549c7b20764f4b97f2f154f4fef1f [Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab], type: 3}
+  muzzleEffectLifeTime: 0.099999994
+  rotateMuzzleEffectToShotDirection: 1
+  muzzleEffectRotationOffset: -90
+  fallbackDamage: 1
+  fallbackSpeed: 14
+  fallbackRange: 9
+  fallbackFireInterval: 0.1
+  fallbackProjectileCount: 1
+  fallbackSpreadAngle: 6
+  fallbackPierceCount: 0
+  terminalGuidanceTurnRateBonus: 150
+  terminalGuidanceAcquisitionRangeBonus: 1.5
+  terminalGuidanceRetentionRangeMultiplier: 1.5
+  terminalGuidanceCloseSteeringDistance: 0.75
+  leftFirePoint: {fileID: 964293404}
+  rightFirePoint: {fileID: 630764181}
+  startFromLeft: 1
+  useHeatSystem: 1
+  maxHeat: 100
+  heatPerShot: 4
+  coolingStartDelay: 0.25
+  coolingPerSecond: 55
+  overheatRecoveryRatio: 0.35
+  resetHeatOnEquip: 1
+
+Assets/01_Scenes/Tutorial.unity 354113145 Assets/02_Scripts/Player/SniperWeapon.cs
+ 
+  weaponDefinition: {fileID: 11400000, guid: 29136609a73d37345be47df7df4fc676 [Assets/02_Scripts/Config/Weapon_Sniper.asset], type: 2}
+  projectileDefinitionOverride: {fileID: 11400000, guid: 2d59536954b8197419a709c5b1951da5 [Assets/02_Scripts/Config/ProjectileDefinition/Projectile_Sniper.asset], type: 2}
+  fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: ba4aef1757256894fae5f9a459c8efbc [Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab], type: 3}
+  muzzleEffectPrefab: {fileID: 8025369173214601544, guid: 5e0e8525752d4de47b12c8c19ef3e74e [Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab], type: 3}
+  muzzleEffectLifeTime: 0.12
+  rotateMuzzleEffectToShotDirection: 1
+  muzzleEffectRotationOffset: -90
+  fallbackMinDamage: 4
+  fallbackMaxDamage: 10
+  fallbackSpeed: 22
+  fallbackRange: 16
+  fallbackPierceCount: 3
+  fallbackMaxChargeTime: 1.2
+  minimumChargeTime: 0.15
+  chargeAudioStartDelay: 0.08
+  rapidClickLockout: 0.22
+  suppressCancelSoundBeforeMinimumCharge: 1
+  nextChargeDelay: 0.25
+  cancelChargeOnMove: 1
+  allowChargeWhileMoving: 1
+  movingChargeSpeedMultiplier: 0.6
+  enableSemiAutoWithoutTrait: 0
+  semiAutoProjectileDefinition: {fileID: 0}
+  fallbackSemiAutoDamage: 2.4
+  fallbackSemiAutoSpeed: 28
+  fallbackSemiAutoRange: 12
+  fallbackSemiAutoPierceCount: 1
+  semiAutoFireInterval: 0.28
+  semiAutoSoundVolumeMultiplier: 0.65
+  semiAutoAnimationPowerRatio: 0.3
+  delayChargePresentationUntilMinimumCharge: 1
+  stationaryAimOffsetMultiplier: 1.65
+  stationaryMouseDistanceMultiplier: 1.5
+  stationaryAimAssistByCharge:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  cameraZoomController: {fileID: 0}
+  autoResolveCameraZoomController: 1
+  fallbackChargeZoomBonus: 0.2
+  gungeonStyleCamera: {fileID: 0}
+  autoResolveGungeonStyleCamera: 1
+  chargeLoopChannel: sniper_charge
+  fallbackToStartSoundAsLoop: 1
+  chargeLoopStartPitchMultiplier: 0.78
+  chargeLoopEndPitchMultiplier: 1.34
+  chargeLoopStartVolumeMultiplier: 0.55
+  chargeLoopEndVolumeMultiplier: 1
+  chargeAudioCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  showChargeAimLine: 1
+  createRuntimeChargeLineIfMissing: 1
+  chargeAimLine: {fileID: 0}
+  chargeLineMaterial: {fileID: 0}
+  chargeLineStartColor: {r: 0.2, g: 0.85, b: 1, a: 0.25}
+  chargeLineReadyColor: {r: 1, g: 0.9, b: 0.2, a: 0.95}
+  chargeLineMinWidth: 0.025
+  chargeLineMaxWidth: 0.085
+  chargeLineSortingLayerName: Default
+  chargeLineSortingOrder: 70
+  logProjectileFailure: 1
+
+Assets/01_Scenes/Tutorial.unity 354113146 Assets/02_Scripts/Player/ShotgunWeapon.cs
+ 
+  weaponDefinition: {fileID: 11400000, guid: a3e5a1d20d5b8bc40916c7a38f2510c2 [Assets/02_Scripts/Config/Weapon_Shotgun.asset], type: 2}
+  projectileDefinitionOverride: {fileID: 11400000, guid: 91c660533ad229f46ad2663fc60e31be [Assets/02_Scripts/Config/ProjectileDefinition/Projectile_Shotgun.asset], type: 2}
+  fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: 743aa03d59494304a925c4990c102479 [Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab], type: 3}
+  muzzleEffectPrefab: {fileID: 8199352480034675303, guid: 440995649546ce64c9e8ec828cfb3e32 [Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab], type: 3}
+  muzzleEffectLifeTime: 0.12
+  rotateMuzzleEffectToShotDirection: 1
+  muzzleEffectRotationOffset: -90
+  fallbackDamage: 1.8
+  fallbackSpeed: 12
+  fallbackRange: 6.5
+  fallbackFireInterval: 0.85
+  fallbackProjectileCount: 6
+  fallbackSpreadAngle: 40
+  fallbackPierceCount: 0
+  useCenterWeightedSpread: 1
+  centerWeightExponent: 1.55
+  angleJitter: 1.25
+  projectileSpeedVariation: 0.04
+  projectileRangeVariation: 0.03
+  fullChokeAimError: 0.2
+  chokeFalloffEndAimError: 0.95
+  maximumChokeSpreadReduction: 0.4
+  minimumChokedSpreadAngle: 12
+  overpressureFullBonusDistance: 1.25
+  overpressureFalloffEndDistance: 4
+
+Assets/01_Scenes/Tutorial.unity 354113148 Assets/02_Scripts/Player/PlayerHealth.cs
+ 
+  maxHp: 20
+  invincibleTimeAfterHit: 0.2
+  armor: {fileID: 354113151}
+  componentShield: {fileID: 354113150}
+  spriteHitFlash: {fileID: 0}
+  autoCreateSpriteHitFlash: 1
+  useProceduralHitFeedback: 1
+  proceduralHitIntensity: 1.15
+  hitShakeAmplitude: 0.17
+  hitShakeDuration: 0.14
+  deathShakeAmplitude: 0.34
+  deathShakeDuration: 0.32
+  deathEffectPrefab: {fileID: 0}
+  deathEffectLifeTime: 0.5
+  useProceduralDeathEffectWhenPrefabMissing: 1
+  disableColliderOnDeath: 1
+  componentsToDisableOnDeath:
+  - {fileID: 354113153}
+  - {fileID: 354113142}
+  - {fileID: 354113149}
+  - {fileID: 354113143}
+  completeRunDirectlyOnDeath: 0
+
+Assets/01_Scenes/Tutorial.unity 354113151 Assets/02_Scripts/UI/PlayerArmor.cs
+ 
+  maxArmor: 0
+  currentArmor: 0
+
+Assets/01_Scenes/Tutorial.unity 354113156 Assets/02_Scripts/Player/PlayerReinforcementController.cs
+ 
+  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce [Assets/04_Input/PlayerControls.inputactions], type: 3}
+  actionMapName: Player
+  useActionName: UseReinforcement
+  allowKeyboardFallback: 1
+  fallbackKey: 32
+  emergencyReturnController: {fileID: 354113163}
+  defaultEnemyLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  defaultProjectileLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  useEffectPrefab: {fileID: 0}
+  useEffectLifetime: 0.35
+  dropCurrentEquipmentOnReplace: 1
+  dropPickupPrefab: {fileID: 5731060007047836178, guid: 68a782fdd93f485418b72f76aa265798 [Assets/03_Prefabs/Object/ReinforcementPickup.prefab], type: 3}
+  dropOrigin: {fileID: 0}
+  dropDistance: 1.25
+  dropPickupBlockSeconds: 0.5
+  fallbackDropDirection: {x: 0, y: -1}
+  logUseResult: 0
+
+Assets/01_Scenes/Tutorial.unity 354113158 Assets/02_Scripts/Player/PlayerAnimationController.cs
+ 
+  disableOnAwake: 1
+
+Assets/01_Scenes/Tutorial.unity 354113167 Assets/02_Scripts/Player/ShipDeathBreakup.cs
+ 
+  normalVisualRoot: {fileID: 2053175802}
+  parts:
+  - {fileID: 1345951878}
+  - {fileID: 53565299}
+  - {fileID: 905215246}
+  - {fileID: 1277484239}
+  directionSpace: 0
+  directions:
+  - {x: -1, y: 1}
+  - {x: 1, y: 1}
+  - {x: -1, y: -1}
+  - {x: 1, y: -1}
+  minSpeed: 2.5
+  maxSpeed: 5
+  minAngularSpeed: 180
+  maxAngularSpeed: 540
+  linearDamping: 1.5
+  angularDamping: 1.5
+  destroyPartsAfterLifetime: 1
+  partLifetime: 2.5
+
+Assets/01_Scenes/Tutorial.unity 1059251392 Assets/02_Scripts/UI/PlayerDashAfterimage.cs
+ 
+  playerDash: {fileID: 354113142}
+  normalDashPrefab: {fileID: 6743481428927527730, guid: 577f3368a5b1b254993bb21e565b3913 [Assets/02_Scripts/Resources/VFX/Approved/Dash.prefab], type: 3}
+  curseDashPrefab: {fileID: 2986105886865762931, guid: ae9b1d479e9ae8e45a103dc2d7754b9f [Assets/02_Scripts/Resources/VFX/Approved/CurseDash.prefab], type: 3}
+  approvedEffectLifetime: 0.18
+  visualRoot: {fileID: 2053175803}
+  sourceRenderers: []
+  afterimageParent: {fileID: 0}
+  spawnInterval: 0.035
+  lifeTime: 0.22
+  afterimageColor: {r: 1, g: 1, b: 1, a: 0.35}
+  sortingOrderOffset: -1
+  copySourceMaterial: 0
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 7006271743018026112 Assets/02_Scripts/UI/RadarTarget.cs
+ 
+  markerType: 0
+  markerTransform: {fileID: 807216512557240236}
+  visible: 1
+  markerSprite: {fileID: 21300000, guid: 49b2bca3a3f8d7a48bbc281b2a42304c [Assets/Dark UI/New Icons/White Disc.png], type: 3}
+  markerColor: {r: 1, g: 1, b: 1, a: 1}
+  markerScale: 1
+  showOnMap: 1
+  mapMarkerLifetime: 6
+  mapDiscovered: 0
+  enemyAI: {fileID: 0}
+  allowShotgunTaunt: 0
+  alertOnMachineGunScan: 0
+  alertOnSniperScan: 0
+  lastScannedTime: -999
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 1306671448937924775 Assets/02_Scripts/Enemies/EnemyHealth.cs
+ 
+  maxHp: 10
+  rewardDropper: {fileID: 2963155244060544709}
+  spriteHitFlash: {fileID: 0}
+  autoCreateSpriteHitFlash: 1
+  useProceduralHitFeedback: 0
+  proceduralHitIntensity: 1
+  hitShakeAmplitude: 0.04
+  hitShakeDuration: 0.065
+  deathShakeAmplitude: 0.11
+  deathShakeDuration: 0.13
+  bossFeedbackMultiplier: 1.65
+  useSmoothKnockback: 1
+  knockbackDuration: 0.14
+  knockbackDistanceMultiplier: 1
+  clearVelocityDuringKnockback: 1
+  deathEffectPrefab: {fileID: 0}
+  deathEffectLifeTime: 0.45
+  useProceduralDeathEffectWhenPrefabMissing: 1
+  dropRewardOnDeath: 1
+  releaseOnDeath: 1
+  releaseDelayOnDeath: 0.25
+  disableCollidersOnDeath: 1
+  collidersToDisableOnDeath: []
+  componentsToDisableOnDeath: []
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 7656713806787065888 Assets/02_Scripts/Enemies/EnemyBaseAI.cs
+ 
+  enemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86 [Assets/02_Scripts/Config/EnemyDefinition/Basic_enemy.asset], type: 2}
+  awarenessIndicatorFont: {fileID: 11400000, guid: a515e1cce8497f2428a48929b1d41724 [Assets/07_Txt/neodgm_pro.asset], type: 2}
+  player: {fileID: 0}
+  playerTag: Player
+  visualRoot: {fileID: 0}
+  rotateToFacingDirection: 1
+  rotationOffset: -90
+  turnSpeed: 720
+  moveSpeed: 2.5
+  patrolRadius: 5
+  arriveDistance: 0.15
+  ambusherMoveSpeedMultiplier: 1.15
+  interceptorMoveSpeedMultiplier: 1.35
+  sentinelStrafeSpeedMultiplier: 0.75
+  navigationAgent: {fileID: 8651907387187161616}
+  useNavigationAgent: 1
+  visionRange: 9
+  loseSightTime: 2
+  radarCanTrackExactPlayerPosition: 0
+  cancelAttackImmediatelyOnSightLoss: 1
+  alertDuration: 3
+  searchDuration: 2.5
+  defaultTauntDuration: 4
+  preferredCombatDistanceRatio: 0.75
+  closeCombatDistanceRatio: 0.45
+  scoutManeuverSpeedMultiplier: 0.7
+  scoutApproachLateralBlend: 0.35
+  ambusherInterceptLeadTime: 0.4
+  ambusherMaximumLeadDistance: 2
+  ambusherFlankDistanceRatio: 0.22
+  interceptorApproachLeadTime: 0.35
+  interceptorMaximumLeadDistance: 1.75
+  chargingPreferredDistanceMinRatio: 0.55
+  chargingPreferredDistanceMaxRatio: 0.82
+  chargingRepositionDuration: 1
+  chargingRepositionSpeedMultiplier: 0.9
+  currentState: 0
+  purpose: 0
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 7757727176635614241 Assets/02_Scripts/Enemies/EnemyAttackController.cs
+ 
+  enemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86 [Assets/02_Scripts/Config/EnemyDefinition/Basic_enemy.asset], type: 2}
+  firePoint: {fileID: 274234201926276759}
+  runtimeCenterFirePoint: {fileID: 0}
+  runtimeMachineGunLeftFirePoint: {fileID: 0}
+  runtimeMachineGunRightFirePoint: {fileID: 0}
+  projectileOwner: 1
+  ignoreShopSecurityTargets: 0
+  projectileSourceRoot: {fileID: 0}
+  projectileDefinition: {fileID: 11400000, guid: a461677f565b052499eb7847e2058dee [Assets/02_Scripts/Config/ProjectileDefinition/Projectile_Enemy.asset], type: 2}
+  attackRange: 9
+  attackInterval: 1.2
+  projectileCount: 1
+  spreadAngle: 0
+  chargeTime: 0
+  useSecondaryProjectile: 0
+  secondaryProjectileDefinition: {fileID: 0}
+  secondaryProjectileCount: 1
+  secondarySpreadAngle: 0
+  rangedAttackPattern: 1
+  burstShotCount: 10
+  burstShotInterval: 0.1
+  burstHalfAngle: 10
+  burstTrackTargetEachShot: 0
+  shakeLateralSpeed: 1.35
+  shakeFrequency: 4.5
+  staggeredVolleyCount: 2
+  staggeredVolleyInterval: 0.25
+  staggeredVolleyAngleOffset: 9
+  staggeredTrackTargetEachVolley: 1
+  splitProjectileDefinition: {fileID: 0}
+  splitProjectileCount: 6
+  splitDelay: 0.95
+  splitAngleOffset: 0
+  removeParentProjectileOnSplit: 1
+  predictiveShotChance: 0
+  predictiveMinimumTargetSpeed: 0.5
+  predictiveMaxLeadTime: 0.65
+  predictiveVelocityMultiplier: 1
+  showAimLineDuringCharge: 1
+  trackAimDuringEarlyCharge: 1
+  chargeAimLockFraction: 0.75
+  aimLineRenderer: {fileID: 0}
+  autoCreateAimLineRenderer: 1
+  aimLineColor: {r: 1, g: 0.05, b: 0.05, a: 0.85}
+  lockedAimLineColor: {r: 1, g: 0.82, b: 0.18, a: 1}
+  aimLineWidth: 0.045
+  lockedAimLineWidthMultiplier: 1.65
+  aimLineLength: 12
+  aimLineBlockLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  isAttacking: 0
+  isCharging: 0
+  muzzleFlashPrefab: {fileID: 3348743499460803659, guid: 9f01ff6b2e03ea044a5b4c5e96b228a4 [Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab], type: 3}
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 2963155244060544709 Assets/02_Scripts/Enemies/RewardDropper.cs
+ 
+  rewardDefinition: {fileID: 11400000, guid: d2c045ea2f82ffe4a8784c62046d6e08 [Assets/02_Scripts/Config/BasicEnemyReward.asset], type: 2}
+  rewardPickupPrefab: {fileID: 2036679911429542958, guid: 31dd73d4f0b2b9748b2d6213437b8fe9 [Assets/03_Prefabs/Object/RewardPickup.prefab], type: 3}
+  legacyHealPickupPrefab: {fileID: 3676966635386126382, guid: a7f1f0c9c5ee96c4ea79449c8394d7a9 [?], type: 3}
+  fallbackReinforcementCatalog: {fileID: 0}
+  reinforcementPickupPrefab: {fileID: 0}
+  reinforcementMinScatterRadius: 0.35
+  reinforcementMaxScatterRadius: 1.25
+  reinforcementScatterSpeed: 1.5
+  fallbackTraitCatalog: {fileID: 0}
+  traitPickupPrefab: {fileID: 0}
+  traitMinScatterRadius: 0.25
+  traitMaxScatterRadius: 1.05
+  traitScatterSpeed: 1.25
+  compactCurrencyDrops: 1
+  compactAmountPerShard: 5
+  compactMaxShardsPerCurrency: 8
+  usePerCurrencyShardSize: 1
+  creditsAmountPerShard: 5
+  scrapAmountPerShard: 1
+  coreAmountPerShard: 1
+  stabilizedAlloyAmountPerShard: 1
+  tuningChipAmountPerShard: 1
+  experienceAmountPerShard: 3
+  amountPerShard: 1
+  maxShardsPerCurrency: 24
+  minScatterRadius: 0.15
+  maxScatterRadius: 0.75
+  minScatterSpeed: 1.2
+  maxScatterSpeed: 3.2
+  angleJitter: 15
+  runtimeCurrencyMultiplier: 1
+  logMissingPrefab: 1
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 8651907387187161616 Assets/02_Scripts/Enemies/EnemyNavigationAgent2D.cs
+ 
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 72704
+  bodyRadius: 0.28
+  forwardProbeDistance: 1.4
+  sideProbeDistance: 1.8
+  avoidanceAngle: 68
+  ignoreTriggerColliders: 1
+  targetDirectionWeight: 0.35
+  angledDirectionWeight: 0.75
+  wallFollowWeight: 1.15
+  sideHoldDuration: 0.65
+  sideSwitchAdvantage: 0.25
+  stuckCheckInterval: 0.45
+  stuckMoveDistance: 0.05
+  stuckSideLockDuration: 0.9
+  drawDebugGizmos: 0
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 790074474918850027 Assets/02_Scripts/Enemies/EnemyCargoHold.cs
+ 
+  capacity: 24
+  experienceWeight: 1
+  creditsWeight: 1
+  scrapWeight: 1
+  coreShardWeight: 12
+  stabilizedAlloyWeight: 2
+  allowExperience: 0
+  allowCredits: 1
+  allowScrap: 1
+  allowCoreShards: 1
+  allowStabilizedAlloy: 1
+  dropCargoOnDeath: 1
+  rewardDropper: {fileID: 2963155244060544709}
+  experience: 0
+  credits: 0
+  scrapParts: 0
+  coreShards: 0
+  stabilizedAlloy: 0
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 4412942735317678970 Assets/02_Scripts/Enemies/EnemyRoleSimulationGate.cs
+ 
+  roleType: 0
+  currentLevel: 0
+  playerTag: Player
+  startGraceSeconds: 12
+  startMovementUnlockDistance: 8
+  previewDistance: 26
+  activeDistance: 18
+  activeHoldSeconds: 8
+  radarPreviewDuration: 10
+  maxConcurrentRivalActions: 1
+  maxConcurrentScavengerActions: 1
+  radarTarget: {fileID: 7006271743018026112}
+  logTransitions: 0
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab -6040960296592684178 Assets/02_Scripts/Enemies/EnemyRoleController.cs
+ 
+  roleType: 0
+  currentPhase: 0
+  simulationGate: {fileID: 4412942735317678970}
+  protectedTarget: {fileID: 0}
+  defenderPatrolRadius: 2.5
+  defenderWarningRadius: 8
+  defenderAggroRadius: 6
+  defenderLeashRadius: 11
+  defenderDisengageRadius: 13
+  harvestSearchRadius: 35
+  harvestRange: 1.2
+  harvestWarmupDuration: 1.5
+  harvestTickInterval: 0.75
+  harvestDamagePerTick: 0.75
+  maxHarvestObjectsBeforeEscape: 1
+  harvesterMoveSpeedMultiplier: 1.05
+  collectLootDuration: 4
+  collectedLootSearchRadius: 7
+  rivalPlayerEngageRange: 7
+  rivalFleeHealthRatio: 0.3
+  rivalEscapeCargoRatio: 0.75
+  rivalCargoCapacity: 14
+  scavengerSearchRadius: 20
+  scavengerCollectRange: 0.45
+  pickupCollectChannelDuration: 0.5
+  scavengerMoveSpeedMultiplier: 1.25
+  scavengerPanicRange: 5
+  scavengerPanicDuration: 2.5
+  scavengerIdleBeforeEscape: 3
+  scavengerEscapeCargoRatio: 0.65
+  scavengerCargoCapacity: 12
+  targetSearchInterval: 0.35
+  idlePatrolRadius: 3
+  idleArriveDistance: 0.2
+  escapePreparationDuration: 3
+  escapeSpeedMultiplier: 1.7
+  escapeArrivalDistance: 0.6
+  escapeOutsidePadding: 1.5
+  homeBase: {fileID: 0}
+  returnCargoToBase: 1
+  autoFindNearestBaseWhenMissing: 1
+  useBaseCargoRoutes: 1
+  cargoDepositDuration: 0.8
+  cargoReturnWarning: "\uC801 \uD654\uBB3C\uC120\uC774 \uAE30\uC9C0\uB85C \uBCF5\uADC0\uD569\uB2C8\uB2E4"
+  cargoDepositWarning: "\uC801 \uAE30\uC9C0 \uC790\uC6D0 \uBCF4\uAD00\uB7C9\uC774
+    \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4"
+  applyRoleRadarVisual: 1
+  roleMarkerSprite: {fileID: 0}
+  defenderMarkerColor: {r: 1, g: 0.35, b: 0.12, a: 1}
+  rivalMarkerColor: {r: 1, g: 0.75, b: 0.12, a: 1}
+  scavengerMarkerColor: {r: 0.95, g: 0.2, b: 0.85, a: 1}
+  roleMarkerScale: 1.15
+  harvestBeam: {fileID: 0}
+  roleNotificationDistance: 22
+  roleNotificationCooldown: 2
+  logRoleFlow: 0
+
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 3353652879400759374 Assets/02_Scripts/VFX/EnemyThrusterVFX2D.cs
+ 
+  enemyAI: {fileID: 7656713806787065888}
+  enemyHealth: {fileID: 1306671448937924775}
+  body: {fileID: 8656573508738637437}
+  movementReference: {fileID: 807216512557240236}
+  exhaustPoints:
+  - {fileID: 4067529883599593599}
+  - {fileID: 3077860321395333832}
+  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d [Assets/03_Prefabs/PF_FX_MoveExhaust.prefab], type: 3}
+  moveSpawnInterval: 0.09
+  effectLifeTime: 0.25
+  minimumMoveSpeed: 0.05
+  useRigidbodyVelocity: 1
+  useAiDesiredVelocity: 1
+  useMeasuredTransformMovement: 1
+  teleportIgnoreDistance: 1.5
+  spawnAllExhaustPoints: 1
+  useExhaustPointRotation: 1
+  rotateAgainstMoveDirection: 0
+  rotationOffset: -90
+  positionJitter: 0.015
+  drawExhaustPointGizmos: 1
+
+Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab 212338926142561793 Assets/02_Scripts/Player/Bullet.cs
+ 
+  fallbackSpeed: 8
+  fallbackLifeTime: 2
+  fallbackRange: 8
+  fallbackDamage: 1
+  fallbackPierceCount: 0
+  enemyTargetLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  playerTargetLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  rotationOffset: -90
+  blockOnUnhandledSolidCollider: 1
+  assignProjectileLayerByOwner: 1
+  playerProjectileLayerName: PlayerProjectile
+  enemyProjectileLayerName: EnemyProjectile
+  shopDefenseProjectileLayerName: PlayerProjectile
+  applyOwnerLayerToColliderChildren: 1
+  impactEffectPrefab: {fileID: 8200224275209536821, guid: 2a32310c19eec6149a88819e2dc064ae [Assets/03_Prefabs/PF_FX_Hit_Enemy.prefab], type: 3}
+  impactEffectLifeTime: 0.18
+  rotateImpactEffectToBullet: 1

@@ -1,0 +1,21 @@
+{
+  "passed_art_preservation": true,
+  "all_snapshot_hashes_unchanged": false,
+  "checked_files": 4084,
+  "unchanged_files": 4082,
+  "concurrent_external_changes": [
+    {
+      "path": "Assets/02_Scripts/Boss/FrigateTriadBossController.DefenseOverseer.cs",
+      "baseline_sha256": "b4b094325dd72dddc2db4360d7bab522326547bbc8a91be86d7640051e9bb153",
+      "current_sha256": "582be26eaa153e4f1a5efd0e0b56cc1e58495377b21d146c826bf58c7c8d57d0",
+      "handling": "Outside art scope; not written or reverted by this task."
+    },
+    {
+      "path": "Assets/02_Scripts/RunRuntime/ExpeditionOperationController.Briefing.cs",
+      "baseline_sha256": "a39ddffb1f88ef1ea00fbf0b42e0da9afc562506791ea81f1f33404b8dda766a",
+      "current_sha256": "66246a332a8b38302eeb8575988418b04040f7a91f0bb453b26f66df62a3968a",
+      "handling": "Outside art scope; not written or reverted by this task."
+    }
+  ],
+  "scope": "Task-start hashes of existing first-party scenes, definitions, code, prefabs, art, sources/exports/scripts and design documents; tracked and untracked files included. No blanket claim for ignored logs or vendor files."
+}

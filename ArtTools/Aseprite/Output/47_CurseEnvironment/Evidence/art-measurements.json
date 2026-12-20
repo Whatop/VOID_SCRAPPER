@@ -1,0 +1,256 @@
+[
+  {
+    "pairID": "MET_menu_mid32",
+    "silhouetteIoUAtOriginalGrid": 1.0,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.00832877025860057,
+      0.01372025678769262
+    ],
+    "originalBounds": [
+      0.234375,
+      0.234375,
+      0.765625,
+      0.765625
+    ],
+    "smoothBounds": [
+      0.234375,
+      0.234375,
+      0.765625,
+      0.765625
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 847,
+    "opaqueColors": 2023
+  },
+  {
+    "pairID": "MET_menu_small12",
+    "silhouetteIoUAtOriginalGrid": 0.998675,
+    "alphaCentroidDeltaInOriginalPixels": [
+      -0.027312929600402214,
+      0.024474885991054407
+    ],
+    "originalBounds": [
+      0.0,
+      0.03125,
+      1.0,
+      0.96875
+    ],
+    "smoothBounds": [
+      0.0,
+      0.03125,
+      1.0,
+      0.96875
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 756,
+    "opaqueColors": 1815
+  },
+  {
+    "pairID": "MET_menu_mid1",
+    "silhouetteIoUAtOriginalGrid": 0.99609,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.0011007749614435625,
+      0.02873314541882266
+    ],
+    "originalBounds": [
+      0.15625,
+      0.125,
+      0.828125,
+      0.875
+    ],
+    "smoothBounds": [
+      0.15625,
+      0.125,
+      0.828125,
+      0.875
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 1216,
+    "opaqueColors": 1931
+  },
+  {
+    "pairID": "MET_menu_mid17",
+    "silhouetteIoUAtOriginalGrid": 0.998834,
+    "alphaCentroidDeltaInOriginalPixels": [
+      -0.005093603968703064,
+      0.0004464544329181308
+    ],
+    "originalBounds": [
+      0.234375,
+      0.234375,
+      0.765625,
+      0.765625
+    ],
+    "smoothBounds": [
+      0.234375,
+      0.234375,
+      0.765625,
+      0.765625
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 835,
+    "opaqueColors": 1979
+  },
+  {
+    "pairID": "MET_tutorial_large1",
+    "silhouetteIoUAtOriginalGrid": 0.99125,
+    "alphaCentroidDeltaInOriginalPixels": [
+      -0.016487233761083075,
+      0.16246042524159066
+    ],
+    "originalBounds": [
+      0.0390625,
+      0.140625,
+      0.9609375,
+      0.8671875
+    ],
+    "smoothBounds": [
+      0.0390625,
+      0.140625,
+      0.9609375,
+      0.8671875
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 2799,
+    "opaqueColors": 4133
+  },
+  {
+    "pairID": "MET_tutorial_large2",
+    "silhouetteIoUAtOriginalGrid": 0.992528,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.05216107080883603,
+      0.1857622920450268
+    ],
+    "originalBounds": [
+      0.046875,
+      0.046875,
+      0.9453125,
+      0.9453125
+    ],
+    "smoothBounds": [
+      0.046875,
+      0.046875,
+      0.9453125,
+      0.9453125
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 3144,
+    "opaqueColors": 3978
+  },
+  {
+    "pairID": "MET_tutorial_small1",
+    "silhouetteIoUAtOriginalGrid": 0.996759,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.015037691443648527,
+      0.004655941787188311
+    ],
+    "originalBounds": [
+      0.0,
+      0.03125,
+      0.96875,
+      0.96875
+    ],
+    "smoothBounds": [
+      0.0,
+      0.03125,
+      0.96875,
+      0.96875
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 756,
+    "opaqueColors": 1729
+  },
+  {
+    "pairID": "MET_tutorial_small2",
+    "silhouetteIoUAtOriginalGrid": 0.992647,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.012122614304974633,
+      -0.11831765536085825
+    ],
+    "originalBounds": [
+      0.0,
+      0.03125,
+      0.96875,
+      1.0
+    ],
+    "smoothBounds": [
+      0.0,
+      0.03125,
+      0.96875,
+      1.0
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 829,
+    "opaqueColors": 1872
+  },
+  {
+    "pairID": "MET_tutorial_small3b",
+    "silhouetteIoUAtOriginalGrid": 0.994737,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.030418652272722113,
+      -0.12432405101280786
+    ],
+    "originalBounds": [
+      0.03125,
+      0.0,
+      0.96875,
+      1.0
+    ],
+    "smoothBounds": [
+      0.03125,
+      0.0,
+      0.96875,
+      1.0
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 802,
+    "opaqueColors": 1878
+  },
+  {
+    "pairID": "MET_tutorial_small3",
+    "silhouetteIoUAtOriginalGrid": 1.0,
+    "alphaCentroidDeltaInOriginalPixels": [
+      0.0018850700607124793,
+      0.016642898542706064
+    ],
+    "originalBounds": [
+      0.1875,
+      0.171875,
+      0.8125,
+      0.828125
+    ],
+    "smoothBounds": [
+      0.1875,
+      0.171875,
+      0.8125,
+      0.828125
+    ],
+    "boundsEqual": true,
+    "partialAlphaPixels": 965,
+    "opaqueColors": 2033
+  },
+  {
+    "pairID": "BG_FarSpace",
+    "seamXEqual": true,
+    "seamYEqual": true,
+    "partialAlphaPixels": 0,
+    "meanLuma": 9.689122917175293,
+    "packExportMatchesProduction": true
+  },
+  {
+    "pairID": "BG_MidDistanceSpace",
+    "seamXEqual": true,
+    "seamYEqual": true,
+    "partialAlphaPixels": 184,
+    "meanLuma": 0.04106884536743163,
+    "packExportMatchesProduction": true
+  },
+  {
+    "pairID": "BG_NearDebris",
+    "seamXEqual": true,
+    "seamYEqual": true,
+    "partialAlphaPixels": 764,
+    "meanLuma": 0.04788323078155517,
+    "packExportMatchesProduction": true
+  }
+]

@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 4866137799166032104}
   - component: {fileID: 3674808315896201390}
   - component: {fileID: 6781308267194363319}
+  - component: {fileID: 4720147562735020245}
   m_Layer: 0
   m_Name: HighValueWreck
   m_TagString: Untagged
@@ -138,6 +139,16 @@ MonoBehaviour:
   reinforcementSpawnRadius: 1.75
   setPlayerAsEnemyTarget: 1
   playerTag: Player
+  useReinforcementArrival: 1
+  reinforcementWarningTime: 0.8
+  reinforcementTravelTime: 0.32
+  reinforcementReadyDelay: 0.25
+  reinforcementOffscreenEntryDistance: 10.5
+  reinforcementArrivalMarkerRadius: 0.85
+  reinforcementSpawnClearance: 0.55
+  reinforcementDestinationBlockingLayers:
+    serializedVersion: 2
+    m_Bits: 0
   takeDamageFromPlayerProjectiles: 1
   takeDamageFromEnemyProjectiles: 1
   blockProjectileWhenDamageIgnored: 1
@@ -178,6 +189,7 @@ MonoBehaviour:
   creditsAmountPerShard: 5
   scrapAmountPerShard: 1
   coreAmountPerShard: 1
+  stabilizedAlloyAmountPerShard: 1
   tuningChipAmountPerShard: 1
   experienceAmountPerShard: 3
   amountPerShard: 1
@@ -207,6 +219,9 @@ MonoBehaviour:
   markerSprite: {fileID: 21300000, guid: 49b2bca3a3f8d7a48bbc281b2a42304c, type: 3}
   markerColor: {r: 1, g: 1, b: 0, a: 1}
   markerScale: 1
+  showOnMap: 1
+  mapMarkerLifetime: 6
+  mapDiscovered: 0
   enemyAI: {fileID: 0}
   allowShotgunTaunt: 1
   alertOnMachineGunScan: 0
@@ -277,3 +292,19 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &4720147562735020245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9130793367736434943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 8775469340773344928}
+  image: {fileID: 0}
+  pixelSprite: {fileID: 21300000, guid: 687aa196c28c63e4d856e4092678eb9e, type: 3}
+  smoothSprite: {fileID: 21300000, guid: f89dc5a9720927f4883ff7a4546b07e0, type: 3}

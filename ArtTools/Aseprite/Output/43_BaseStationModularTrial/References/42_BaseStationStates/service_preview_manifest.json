@@ -1,0 +1,98 @@
+[
+  {
+    "file": "Service_Floor_Dark_480x270.png",
+    "dimensions": [
+      480,
+      270
+    ],
+    "label": "MOCKUP",
+    "cameraRootRelative": [
+      0,
+      -1.125
+    ],
+    "serviceWorldCenter": [
+      0.032,
+      -2.682005
+    ],
+    "serviceWorldSize": [
+      3,
+      2
+    ],
+    "serviceCanvasPixels": [
+      96,
+      64
+    ],
+    "stationCanvasPixels": 71.232,
+    "playerCanvasPixels": [
+      14,
+      14
+    ],
+    "foregroundOrder": "Illustrative composition only; developer must validate Unity sorting",
+    "background": "Earlier native space crop",
+    "limitation": "No new Play Mode capture, reachable-area test or live prompt validation. Cargo is a conservative existing-art silhouette probe."
+  },
+  {
+    "file": "Service_Floor_Bright_480x270.png",
+    "dimensions": [
+      480,
+      270
+    ],
+    "label": "MOCKUP",
+    "cameraRootRelative": [
+      0,
+      -1.125
+    ],
+    "serviceWorldCenter": [
+      0.032,
+      -2.682005
+    ],
+    "serviceWorldSize": [
+      3,
+      2
+    ],
+    "serviceCanvasPixels": [
+      96,
+      64
+    ],
+    "stationCanvasPixels": 71.232,
+    "playerCanvasPixels": [
+      14,
+      14
+    ],
+    "foregroundOrder": "Illustrative composition only; developer must validate Unity sorting",
+    "background": "Earlier native floor tile crop for contrast stress",
+    "limitation": "No new Play Mode capture, reachable-area test or live prompt validation. Cargo is a conservative existing-art silhouette probe."
+  },
+  {
+    "file": "Service_Floor_Overlap_480x270.png",
+    "dimensions": [
+      480,
+      270
+    ],
+    "label": "MOCKUP",
+    "cameraRootRelative": [
+      0,
+      -1.125
+    ],
+    "serviceWorldCenter": [
+      0.032,
+      -2.682005
+    ],
+    "serviceWorldSize": [
+      3,
+      2
+    ],
+    "serviceCanvasPixels": [
+      96,
+      64
+    ],
+    "stationCanvasPixels": 71.232,
+    "playerCanvasPixels": [
+      14,
+      14
+    ],
+    "foregroundOrder": "Illustrative composition only; developer must validate Unity sorting",
+    "background": "Earlier native space crop",
+    "limitation": "No new Play Mode capture, reachable-area test or live prompt validation. Cargo is a conservative existing-art silhouette probe."
+  }
+]

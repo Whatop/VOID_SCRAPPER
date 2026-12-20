@@ -1,0 +1,18 @@
+{
+  "pointer_tip": [
+    0,
+    0
+  ],
+  "pointer_states_verified": 7,
+  "crosshair_hotspot": [
+    32,
+    32
+  ],
+  "symmetric_both_axes": true,
+  "clear_centre_physical_rect": [
+    24,
+    24,
+    40,
+    40
+  ]
+}

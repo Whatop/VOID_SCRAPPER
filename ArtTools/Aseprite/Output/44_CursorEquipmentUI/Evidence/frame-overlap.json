@@ -1,0 +1,145 @@
+{
+  "method": "integer nearest approximation, not Unity rasterization; latest saved 44 card / 18 icon at 13,5 / marker8x8 at33,3 preserve aspect =>8x6 at33,4. Initial frame retained for before/after evidence only.",
+  "rows": [
+    {
+      "id": "sn_semi_auto_laser",
+      "initial_locked_frame_intersection": 11,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_close_quarters_overpressure",
+      "initial_locked_frame_intersection": 12,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_terminal_guidance",
+      "initial_locked_frame_intersection": 20,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "shared_periodic_reflector",
+      "initial_locked_frame_intersection": 19,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_dash_missile_salvo",
+      "initial_locked_frame_intersection": 11,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sn_dash_echo_shot",
+      "initial_locked_frame_intersection": 8,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_traverse_servo",
+      "initial_locked_frame_intersection": 14,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_heat_exchanger",
+      "initial_locked_frame_intersection": 25,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_line_penetrator",
+      "initial_locked_frame_intersection": 18,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_target_distributor",
+      "initial_locked_frame_intersection": 2,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "mg_twin_feed",
+      "initial_locked_frame_intersection": 20,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_cycle_actuator",
+      "initial_locked_frame_intersection": 10,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_pellet_penetrator",
+      "initial_locked_frame_intersection": 10,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_impact_ejector",
+      "initial_locked_frame_intersection": 20,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_breach_compensator",
+      "initial_locked_frame_intersection": 20,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_slug_coupler",
+      "initial_locked_frame_intersection": 1,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sg_breach_sequencer",
+      "initial_locked_frame_intersection": 20,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sn_ballistic_alignment",
+      "initial_locked_frame_intersection": 24,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sn_mobile_charge_coupler",
+      "initial_locked_frame_intersection": 11,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sn_charge_aperture",
+      "initial_locked_frame_intersection": 27,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sn_anchor_optics",
+      "initial_locked_frame_intersection": 14,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "sn_reserve_capacitor",
+      "initial_locked_frame_intersection": 23,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "shared_lightweight_frame",
+      "initial_locked_frame_intersection": 11,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "shared_standard_frame",
+      "initial_locked_frame_intersection": 16,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "shared_heavy_frame",
+      "initial_locked_frame_intersection": 24,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "special_sector_stabilization",
+      "initial_locked_frame_intersection": 21,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "special_matter_compression",
+      "initial_locked_frame_intersection": 4,
+      "current_corner_marker_intersection": 0
+    },
+    {
+      "id": "special_phase_navigation",
+      "initial_locked_frame_intersection": 20,
+      "current_corner_marker_intersection": 0
+    }
+  ]
+}

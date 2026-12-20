@@ -80,6 +80,16 @@ MonoBehaviour:
   reinforcementSpawnRadius: 1.75
   setPlayerAsEnemyTarget: 1
   playerTag: Player
+  useReinforcementArrival: 1
+  reinforcementWarningTime: 0.8
+  reinforcementTravelTime: 0.32
+  reinforcementReadyDelay: 0.25
+  reinforcementOffscreenEntryDistance: 10.5
+  reinforcementArrivalMarkerRadius: 0.85
+  reinforcementSpawnClearance: 0.55
+  reinforcementDestinationBlockingLayers:
+    serializedVersion: 2
+    m_Bits: 0
   takeDamageFromPlayerProjectiles: 1
   takeDamageFromEnemyProjectiles: 1
   blockProjectileWhenDamageIgnored: 1
@@ -166,6 +176,7 @@ MonoBehaviour:
   creditsAmountPerShard: 5
   scrapAmountPerShard: 1
   coreAmountPerShard: 1
+  stabilizedAlloyAmountPerShard: 1
   tuningChipAmountPerShard: 1
   experienceAmountPerShard: 3
   amountPerShard: 5
@@ -195,6 +206,9 @@ MonoBehaviour:
   markerSprite: {fileID: 21300000, guid: 0a5e3355c8b94fb439bb3416622c7886, type: 3}
   markerColor: {r: 1, g: 1, b: 0, a: 1}
   markerScale: 1
+  showOnMap: 1
+  mapMarkerLifetime: 6
+  mapDiscovered: 0
   enemyAI: {fileID: 0}
   allowShotgunTaunt: 1
   alertOnMachineGunScan: 0
@@ -211,6 +225,7 @@ GameObject:
   - component: {fileID: 3024380451503977604}
   - component: {fileID: 7660012157684558576}
   - component: {fileID: 754160708135713315}
+  - component: {fileID: 4075895156082606254}
   m_Layer: 11
   m_Name: VisualRoot
   m_TagString: Untagged
@@ -317,6 +332,22 @@ MonoBehaviour:
   scalePulseDuration: 2
   useUnscaledTime: 0
   restoreBaseTransformOnDisable: 1
+--- !u!114 &4075895156082606254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7025038797466042472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 7660012157684558576}
+  image: {fileID: 0}
+  pixelSprite: {fileID: 21300000, guid: 1990fc04cb42b94459f4e79d33922f67, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 1d0b5cebc5ef1b44698fe0018ce492e6, type: 3}
 --- !u!1 &7619617139882337849
 GameObject:
   m_ObjectHideFlags: 0

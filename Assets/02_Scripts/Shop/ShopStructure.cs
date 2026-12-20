@@ -39,6 +39,10 @@ public class ShopStructure : MonoBehaviour, IDamageable, IInteractable, IKnockba
     [Tooltip("적 기지 포탈에서 이동했을 때 플레이어가 도착할 안전한 위치입니다. 상점 BodyCollider 밖에 두세요.")]
     [SerializeField] private Transform portalArrivalPoint;
 
+    [Header("Front Service Area")]
+    [Tooltip("Query-only trigger matching the floor marking. The player's center must be inside it.")]
+    [SerializeField] private BoxCollider2D serviceArea;
+
     [Header("Health")]
     [SerializeField] private float maxShield = 24f;
     [SerializeField] private float maxBodyHp = 42f;
@@ -229,6 +233,7 @@ public class ShopStructure : MonoBehaviour, IDamageable, IInteractable, IKnockba
 
     private void OnDisable()
     {
+        StateChanged?.Invoke(this);
         ActiveShops.Remove(this);
         GlobalHostilityChanged -= HandleGlobalHostilityChanged;
 
@@ -388,7 +393,22 @@ public class ShopStructure : MonoBehaviour, IDamageable, IInteractable, IKnockba
 
     public bool CanInteract(GameObject interactor)
     {
-        return CanTrade;
+        return CanUseService(interactor);
+    }
+
+    public bool CanUseService(GameObject playerObject)
+    {
+        if (!isActiveAndEnabled || !CanTrade || playerObject == null ||
+            !playerObject.activeInHierarchy || serviceArea == null || !serviceArea.isActiveAndEnabled)
+            return false;
+
+        PlayerHealth health = playerObject.GetComponentInParent<PlayerHealth>();
+        if (health != null && health.IsDead) return false;
+        Vector2 position = serviceArea.transform.InverseTransformPoint(
+            health != null ? health.transform.position : playerObject.transform.position);
+        Vector2 delta = position - serviceArea.offset;
+        Vector2 halfSize = serviceArea.size * 0.5f;
+        return Mathf.Abs(delta.x) <= halfSize.x && Mathf.Abs(delta.y) <= halfSize.y;
     }
 
     public void Interact(GameObject interactor)
@@ -398,7 +418,7 @@ public class ShopStructure : MonoBehaviour, IDamageable, IInteractable, IKnockba
 
     private void OpenTradeUI(GameObject playerObject)
     {
-        if (!CanTrade)
+        if (!CanUseService(playerObject))
         {
             return;
         }
@@ -678,7 +698,7 @@ public class ShopStructure : MonoBehaviour, IDamageable, IInteractable, IKnockba
 
     public bool CanBuyRepair(GameObject playerObject)
     {
-        if (!CanTrade || !ShopRunBridge.CanSpendCredits(repairCost))
+        if (!CanUseService(playerObject) || !ShopRunBridge.CanSpendCredits(repairCost))
         {
             return false;
         }

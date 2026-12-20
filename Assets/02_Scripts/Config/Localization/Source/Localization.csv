@@ -1,4 +1,4 @@
-TextKey,ko,en,ja,zh-Hans,zh-Hant,Context,Notes,MaxLengthHint
+﻿TextKey,ko,en,ja,zh-Hans,zh-Hant,Context,Notes,MaxLengthHint
 ui.settlement.nav.recovery,정착지 복구,Recovery,,,,Settlement recovery hub,Stable primary slot before assembled,16
 ui.settlement.nav.route_core,항로 코어,Route Core,,,,Settlement recovery hub,Stable primary slot at assembled and activated,16
 ui.settlement.route_core.status.assembled,조립 완료 · 활성화 필요,Assembled · Activation needed,,,,Settlement recovery hub,Authoritative assembled state,40
@@ -291,3 +291,43 @@ ui.hangar.homing_angle,유도 각도,Homing angle,,,,Hangar fresh deployment,Pre
 ui.hangar.homing_range,유도 거리,Homing range,,,,Hangar fresh deployment,Presentation only,
 ui.hangar.projectiles,탄 수,Projectiles,,,,Hangar fresh deployment,Presentation only,
 ui.hangar.pierce,관통 횟수,Pierce count,,,,Hangar fresh deployment,Presentation only,
+operation.recovery.title,회수 작전,Recovery Operation,,,,Expedition run operation,Uses existing target rewards and authored Region A bonus,24
+operation.recovery.briefing,새 회수 작전입니다. 지도에 표시된 현장 목표를 완료하십시오.,Recovery operation assigned. Complete a marked field objective.,,,,Expedition run operation,Uses existing target rewards and authored Region A bonus,90
+operation.recovery.reward,목표의 보상을 회수하십시오. A 해역 작전 보너스는 안정화 합금 1개입니다. 적재 공간을 확보하십시오.,Recover the objective rewards. Region A bonus: 1 stabilized alloy. Leave cargo space.,,,,Expedition run operation,Uses existing target rewards and authored Region A bonus,120
+operation.recovery.hud,회수 작전 · 지도에서 현장 목표 확인,RECOVERY · Field objective on map,,,,Expedition run operation,Uses existing target rewards and authored Region A bonus,45
+operation.recovery.complete,회수 작전 완료,Recovery operation complete,,,,Expedition run operation,Uses existing target rewards and authored Region A bonus,40
+operation.recovery.fallback,회수 작전 · 코어 추적 목표 완료,RECOVERY · Complete a Core Signal objective,,,,Expedition run operation,Existing Core Signal fallback when no field target is available,60
+base.portal.available,상점 이동 가능,Station travel available,,,,Base station route,Living tradable full station destination,48
+base.portal.hostile,이동 불가 · 상점 적대,No travel · Hostile station,,,,Base station route,Does not imply shield damage,48
+base.portal.destroyed,이동 불가 · 상점 파괴,No travel · Station destroyed,,,,Base station route,Bound destination destroyed,48
+base.portal.missing,이동 불가 · 연결된 상점 없음,No travel · No linked station,,,,Base station route,Placeholder is not a destination,48
+base.prison.vulnerable,선택 구조 · 감금 장치 파괴,Optional rescue · Break prison,,,,Base station objective,Rescue remains optional,48
+base.prison.protected,감금 장치 보호 중 · 전력 차단 필요,Prison shielded · Cut power,,,,Base station objective,Does not imply surviving guards are safe,48
+mission.recovery.hud,"[회수] Scrap {owned}/{target} · {state}
+실제 반입 {target}개 목표 · 보상 {reward}","[Recovery] Scrap {owned}/{target} · {state}
+Import {target} to settlement · Reward {reward}",,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.secured,목표 수량 확보,Target secured,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.progress,진행 중,In progress,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.notice,"오퍼레이터: Scrap {target}개를 실제 반입하십시오.
+추가 보상: {reward}","Operator: Return with {target} committed Scrap.
+Bonus: {reward}",,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.preview,"긴급귀환 예상 · Scrap 보유 {owned} → 반입 {committed}
+목표 {target} · {outcome}
+현재 화물 기준 추정 · 정산 시 재계산","Emergency estimate · Scrap {owned} → import {committed}
+Target {target} · {outcome}
+Current cargo estimate · Recalculated on return",,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.expected_success,완료 예상,Completion expected,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.expected_shortfall,{shortfall}개 미달 예상,Expected shortfall: {shortfall},,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.unavailable,예상 확인 불가,Estimate unavailable,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.result,"회수 임무 · {state}
+실제 반입 Scrap {committed}/{target}
+추가 보상: {reward}","Recovery mission · {state}
+Committed Scrap {committed}/{target}
+Bonus: {reward}",,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.Completed,완료,Completed,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.NotAchieved,미달성,Not achieved,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.Failed,실패,Failed,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.no_reward,없음,None,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.currency.ScrapParts,Scrap,Scrap,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.currency.CoreShards,Core,Core,,,,Phase 1 recovery mission,Production disabled; reward pending approval,
+mission.recovery.currency.StabilizedAlloy,안정화 합금,Stabilized Alloy,,,,Phase 1 recovery mission,Production disabled; reward pending approval,

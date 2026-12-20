@@ -3185,7 +3185,7 @@ public class ExpeditionMapGenerator : MonoBehaviour
                 continue;
             }
 
-            GameObject prefab = PickPrefab(fieldNpcPrefabs, null);
+            GameObject prefab = PickFieldNpcPrefab(ResolveFieldNpcService(i));
             GameObject spawned = prefab != null
                 ? Spawn(prefab, position, $"FieldNPC_{i:00}")
                 : CreateFallbackFieldNpc(position, i);
@@ -3199,6 +3199,18 @@ public class ExpeditionMapGenerator : MonoBehaviour
             occupiedPositions.Add(position);
             importantPositions.Add(position);
         }
+    }
+
+    private GameObject PickFieldNpcPrefab(FieldNpcServiceType service)
+    {
+        // Keep the complete authored craft (body, exhaust and anchors) with its service.
+        // Missing roles use the neutral fallback instead of another service's artwork.
+        var candidates = new List<GameObject>();
+        if (fieldNpcPrefabs != null)
+            foreach (var prefab in fieldNpcPrefabs)
+                if (prefab != null && prefab.TryGetComponent<FieldNpcObjective>(out var npc) && npc.ServiceType == service)
+                    candidates.Add(prefab);
+        return PickPrefab(candidates.ToArray(), null);
     }
 
     private GameObject CreateFallbackFieldNpc(Vector2 position, int index)

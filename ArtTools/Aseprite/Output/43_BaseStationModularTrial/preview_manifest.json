@@ -1,0 +1,224 @@
+{
+  "previews": [
+    {
+      "id": "Station_Arrival",
+      "file": "Previews/Station_Arrival_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutFinalAll/Rendered/station-arrival.png",
+      "referenceSha256": "1f5cf6422676588f4a37cbeb1586e436dab6c9db176a7e69fd64ebca403f2e10",
+      "layout": "station",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        351,
+        -2
+      ],
+      "integerRegisteredCameraRelative": [
+        -3.46875,
+        -4.28125
+      ],
+      "flatGeometryRegistrationMatch": 1.0,
+      "replacedDeckPixels": 17406,
+      "replacedWallPixels": 0,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Station_Service_HUD_Retained",
+      "file": "Previews/Station_Service_HUD_Retained_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutFinalAll/Rendered/station-service.png",
+      "referenceSha256": "34c4ef2709c760125fb11dcc95b905113197c37e4917a02642072d4650fab5d2",
+      "layout": "station",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        233,
+        72
+      ],
+      "integerRegisteredCameraRelative": [
+        0.21875,
+        -1.96875
+      ],
+      "flatGeometryRegistrationMatch": 0.9991077735231793,
+      "replacedDeckPixels": 26186,
+      "replacedWallPixels": 689,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Station_Pickup",
+      "file": "Previews/Station_Pickup_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutTradeFinalRetry/Rendered/station-native-pickup.png",
+      "referenceSha256": "a77069721ced5f7fa0b1fac09d1212b1ddcb64e9d9360ba5c3e582762d2f589b",
+      "layout": "station",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        240,
+        71
+      ],
+      "integerRegisteredCameraRelative": [
+        0.0,
+        -2.0
+      ],
+      "flatGeometryRegistrationMatch": 0.9992414498202565,
+      "replacedDeckPixels": 29626,
+      "replacedWallPixels": 672,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Station_Warning",
+      "file": "Previews/Station_Warning_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutFinalAll/Rendered/station-warning-shots.png",
+      "referenceSha256": "a6f684e487c1066882e4e9c577a8f75334a9613357376eaf1731b9e42e88f9c2",
+      "layout": "station",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        240,
+        85
+      ],
+      "integerRegisteredCameraRelative": [
+        0.0,
+        -1.5625
+      ],
+      "flatGeometryRegistrationMatch": 1.0,
+      "replacedDeckPixels": 16177,
+      "replacedWallPixels": 822,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Base_A_Security_HUD_Retained",
+      "file": "Previews/Base_A_Security_HUD_Retained_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutCorrectedBases/Rendered/base-A-security-online.png",
+      "referenceSha256": "93f6e863d152eebd28ddde67f49070232bd2788811130b31249dd8dbc1ffef5c",
+      "layout": "base",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        240,
+        -1
+      ],
+      "integerRegisteredCameraRelative": [
+        0.0,
+        -4.25
+      ],
+      "flatGeometryRegistrationMatch": 1.0,
+      "replacedDeckPixels": 20506,
+      "replacedWallPixels": 3990,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Base_A_Cargo",
+      "file": "Previews/Base_A_Cargo_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutEdgesFinal/Rendered/cargo-FieldBase_00-CargoRouteRight-deposit.png",
+      "referenceSha256": "4ef690a4616e8ce707a494d83a84ba5386bc402aa066b295c116c6385bd4b290",
+      "layout": "base",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        336,
+        117
+      ],
+      "integerRegisteredCameraRelative": [
+        -3.0,
+        -0.5625
+      ],
+      "flatGeometryRegistrationMatch": 0.9995945877464146,
+      "replacedDeckPixels": 37614,
+      "replacedWallPixels": 1836,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Base_B_Storage",
+      "file": "Previews/Base_B_Storage_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutCorrectedBases/Rendered/base-B-storage-branch.png",
+      "referenceSha256": "13d188378ae6d985454b1f418487083065892cb950a9d236771c089861c32bf0",
+      "layout": "base",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        344,
+        168
+      ],
+      "integerRegisteredCameraRelative": [
+        -3.25,
+        1.03125
+      ],
+      "flatGeometryRegistrationMatch": 0.999144296122439,
+      "replacedDeckPixels": 38659,
+      "replacedWallPixels": 2208,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    },
+    {
+      "id": "Base_B_Prison",
+      "file": "Previews/Base_B_Prison_480x270.png",
+      "reference": "Logs/BaseStationBlockout/BlockoutEdgesFinal/Rendered/edge-prison-protected.png",
+      "referenceSha256": "f3cf0fb155b8de3c9a37cb198c10f1a3db523d634f2681557b23e7bcf74b5509",
+      "layout": "base",
+      "dimensions": [
+        480,
+        270
+      ],
+      "screenPixelsPerWorldUnit": 32,
+      "rootPixel": [
+        104,
+        179
+      ],
+      "integerRegisteredCameraRelative": [
+        4.25,
+        1.375
+      ],
+      "flatGeometryRegistrationMatch": 0.9997663473413665,
+      "replacedDeckPixels": 27240,
+      "replacedWallPixels": 2712,
+      "nonFlatPixelsChangedBeforeLabel": 0,
+      "player": "Actual captured player, unchanged; no substituted actor or resize",
+      "hud": "Actual captured HUD and existing overlap retained. Baked translucent panel blends are retained, not recomputed.",
+      "caveat": "Exact flat-mesh pixels replaced only; original lighting/blended edges and dynamic VFX stay captured. This is not a new runtime capture or import/sorting proof. Label replaces bottom x128..479,y259..269 only."
+    }
+  ],
+  "contact": "Previews/Contact_Sheet.png",
+  "seams": "Previews/Seams_Native.png",
+  "geometry": "Previews/Geometry_Fit.png",
+  "mockupMethod": "Only registered temporary flat deck/wall RGB pixels in corrected native captures replaced; all other pixels preserved before labeled footer."
+}

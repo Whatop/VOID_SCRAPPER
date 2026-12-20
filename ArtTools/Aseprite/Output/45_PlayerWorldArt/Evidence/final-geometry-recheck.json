@@ -1,0 +1,12 @@
+[
+  {
+    "scene": "Assets/01_Scenes/Tutorial.unity",
+    "bodyAndAnchorsUnchangedSinceAudit": true,
+    "currentSceneSHA256": "68dfa73f7299906a0851f863bcfce44dfa3e94999b895ee9e7ac59edaab3ce82"
+  },
+  {
+    "scene": "Assets/01_Scenes/Expedition.unity",
+    "bodyAndAnchorsUnchangedSinceAudit": true,
+    "currentSceneSHA256": "e96a06d39ea98223befc6a7521dc18c1c754c1351332c0b76698828d0aaf0135"
+  }
+]

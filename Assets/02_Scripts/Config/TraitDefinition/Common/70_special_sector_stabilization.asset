@@ -13,13 +13,16 @@ MonoBehaviour:
   m_Name: 70_special_sector_stabilization
   m_EditorClassIdentifier: 
   traitId: special_sector_stabilization
-  displayName: "안정화 회수 모듈"
-  description: "구획 안정기 분석으로 개발한 특수 장비. 체력과 회복 효율을 높이고 긴급복귀 시 화물 보존 한도를 늘립니다."
+  displayName: "\uC548\uC815\uD654 \uD68C\uC218 \uBAA8\uB4C8"
+  description: "\uAD6C\uD68D \uC548\uC815\uAE30 \uBD84\uC11D\uC73C\uB85C \uAC1C\uBC1C\uD55C
+    \uD2B9\uC218 \uC7A5\uBE44. \uCCB4\uB825\uACFC \uD68C\uBCF5 \uD6A8\uC728\uC744
+    \uB192\uC774\uACE0 \uAE34\uAE09\uBCF5\uADC0 \uC2DC \uD654\uBB3C \uBCF4\uC874
+    \uD55C\uB3C4\uB97C \uB298\uB9BD\uB2C8\uB2E4."
   localizationCatalog: {fileID: 11400000, guid: 72f3724e1a6c4694831c6dc6fdb2fcf8, type: 2}
   displayNameKey: equipment.special_sector_stabilization.name
   descriptionKey: equipment.special_sector_stabilization.description
   requiredStoryPartAnalysis: 1
-  icon: {fileID: 21300000, guid: 4a0a01f292ff35c613e6cc6a7822a8e5, type: 3}
+  icon: {fileID: 21300000, guid: b57dd73d018e5b947b004dbb9bc603e3, type: 3}
   rarity: 2
   category: 0
   weaponTreeType: 2

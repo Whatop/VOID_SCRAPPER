@@ -2962,6 +2962,7 @@ MonoBehaviour:
   reasonText: {fileID: 977721712}
   summaryText: {fileID: 979229413}
   detailText: {fileID: 1598527091}
+  recoveryMissionResultText: {fileID: 1357547893}
   committedScrapCounter: {fileID: 944973224}
   committedCoreCounter: {fileID: 1486207615}
   lostScrapCounter: {fileID: 572970851}
@@ -3279,6 +3280,7 @@ GameObject:
   - component: {fileID: 225980653}
   - component: {fileID: 225980655}
   - component: {fileID: 225980654}
+  - component: {fileID: 225980656}
   m_Layer: 0
   m_Name: StaticStar_26
   m_TagString: Untagged
@@ -3343,6 +3345,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 225980652}
   m_CullTransparentMesh: 1
+--- !u!114 &225980656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 225980652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 225980654}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &232898827
 GameObject:
   m_ObjectHideFlags: 0
@@ -3634,6 +3652,7 @@ GameObject:
   - component: {fileID: 252155742}
   - component: {fileID: 252155744}
   - component: {fileID: 252155743}
+  - component: {fileID: 252155745}
   m_Layer: 0
   m_Name: StaticStar_28
   m_TagString: Untagged
@@ -3698,6 +3717,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 252155741}
   m_CullTransparentMesh: 1
+--- !u!114 &252155745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252155741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 252155743}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &253122478
 GameObject:
   m_ObjectHideFlags: 0
@@ -4411,6 +4446,7 @@ GameObject:
   - component: {fileID: 276660578}
   - component: {fileID: 276660580}
   - component: {fileID: 276660579}
+  - component: {fileID: 276660581}
   m_Layer: 0
   m_Name: StaticStar_02
   m_TagString: Untagged
@@ -4475,6 +4511,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 276660577}
   m_CullTransparentMesh: 1
+--- !u!114 &276660581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 276660577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 276660579}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &277332691
 GameObject:
   m_ObjectHideFlags: 0
@@ -5281,6 +5333,7 @@ GameObject:
   - component: {fileID: 320518053}
   - component: {fileID: 320518055}
   - component: {fileID: 320518054}
+  - component: {fileID: 320518056}
   m_Layer: 0
   m_Name: StaticStar_12
   m_TagString: Untagged
@@ -5345,6 +5398,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 320518052}
   m_CullTransparentMesh: 1
+--- !u!114 &320518056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320518052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 320518054}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &332015435
 GameObject:
   m_ObjectHideFlags: 0
@@ -5568,6 +5637,7 @@ GameObject:
   - component: {fileID: 335839728}
   - component: {fileID: 335839730}
   - component: {fileID: 335839729}
+  - component: {fileID: 335839731}
   m_Layer: 0
   m_Name: StaticStar_23
   m_TagString: Untagged
@@ -5632,6 +5702,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 335839727}
   m_CullTransparentMesh: 1
+--- !u!114 &335839731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335839727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 335839729}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &337505215
 GameObject:
   m_ObjectHideFlags: 0
@@ -7015,6 +7101,7 @@ GameObject:
   - component: {fileID: 394642880}
   - component: {fileID: 394642882}
   - component: {fileID: 394642881}
+  - component: {fileID: 394642883}
   m_Layer: 0
   m_Name: MenuAsteroid_03
   m_TagString: Untagged
@@ -7079,6 +7166,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 394642879}
   m_CullTransparentMesh: 1
+--- !u!114 &394642883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 394642879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 394642881}
+  pixelSprite: {fileID: 21300000, guid: 4d19d038afdafd741ae1705f155b8c3a, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 45c86362516edeb43ae254dbed564584, type: 3}
 --- !u!1 &402482173
 GameObject:
   m_ObjectHideFlags: 0
@@ -8097,6 +8200,7 @@ GameObject:
   - component: {fileID: 451038801}
   - component: {fileID: 451038803}
   - component: {fileID: 451038802}
+  - component: {fileID: 451038804}
   m_Layer: 0
   m_Name: StaticStar_27
   m_TagString: Untagged
@@ -8161,6 +8265,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 451038800}
   m_CullTransparentMesh: 1
+--- !u!114 &451038804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451038800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 451038802}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &451411888
 GameObject:
   m_ObjectHideFlags: 0
@@ -8298,116 +8418,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 451411888}
   m_CullTransparentMesh: 1
---- !u!1 &457783128
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 457783131}
-  - component: {fileID: 457783130}
-  - component: {fileID: 457783129}
-  m_Layer: 0
-  m_Name: Boss02
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!95 &457783129
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 457783128}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 1dd54bd8b5c515948a1054e025a85573, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!212 &457783130
-SpriteRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 457783128}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 94bde60dcfcd48945b26b2565d7f2ac6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 4, y: 4}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
---- !u!4 &457783131
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 457783128}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &458206103
 GameObject:
   m_ObjectHideFlags: 0
@@ -8419,6 +8429,7 @@ GameObject:
   - component: {fileID: 458206104}
   - component: {fileID: 458206106}
   - component: {fileID: 458206105}
+  - component: {fileID: 458206107}
   m_Layer: 0
   m_Name: StaticStar_05
   m_TagString: Untagged
@@ -8483,6 +8494,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 458206103}
   m_CullTransparentMesh: 1
+--- !u!114 &458206107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 458206103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 458206105}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &469132751
 GameObject:
   m_ObjectHideFlags: 0
@@ -8775,6 +8802,7 @@ GameObject:
   - component: {fileID: 471649523}
   - component: {fileID: 471649525}
   - component: {fileID: 471649524}
+  - component: {fileID: 471649526}
   m_Layer: 0
   m_Name: StaticStar_24
   m_TagString: Untagged
@@ -8839,6 +8867,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 471649522}
   m_CullTransparentMesh: 1
+--- !u!114 &471649526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 471649522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 471649524}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &472444132
 GameObject:
   m_ObjectHideFlags: 0
@@ -9404,6 +9448,7 @@ GameObject:
   - component: {fileID: 490916907}
   - component: {fileID: 490916909}
   - component: {fileID: 490916908}
+  - component: {fileID: 490916910}
   m_Layer: 0
   m_Name: StaticStar_20
   m_TagString: Untagged
@@ -9468,6 +9513,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 490916906}
   m_CullTransparentMesh: 1
+--- !u!114 &490916910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 490916906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 490916908}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &497541486
 GameObject:
   m_ObjectHideFlags: 0
@@ -9479,6 +9540,7 @@ GameObject:
   - component: {fileID: 497541487}
   - component: {fileID: 497541489}
   - component: {fileID: 497541488}
+  - component: {fileID: 497541490}
   m_Layer: 0
   m_Name: StaticStar_08
   m_TagString: Untagged
@@ -9543,6 +9605,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 497541486}
   m_CullTransparentMesh: 1
+--- !u!114 &497541490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497541486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 497541488}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &499478777
 GameObject:
   m_ObjectHideFlags: 0
@@ -10151,6 +10229,7 @@ GameObject:
   - component: {fileID: 542689445}
   - component: {fileID: 542689447}
   - component: {fileID: 542689446}
+  - component: {fileID: 542689448}
   m_Layer: 0
   m_Name: StaticStar_13
   m_TagString: Untagged
@@ -10215,6 +10294,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 542689444}
   m_CullTransparentMesh: 1
+--- !u!114 &542689448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 542689444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 542689446}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &550349057
 GameObject:
   m_ObjectHideFlags: 0
@@ -10500,6 +10595,7 @@ GameObject:
   - component: {fileID: 561418454}
   - component: {fileID: 561418456}
   - component: {fileID: 561418455}
+  - component: {fileID: 561418457}
   m_Layer: 0
   m_Name: MenuAsteroid_01
   m_TagString: Untagged
@@ -10564,6 +10660,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 561418453}
   m_CullTransparentMesh: 1
+--- !u!114 &561418457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 561418453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 561418455}
+  pixelSprite: {fileID: 21300000, guid: 4d19d038afdafd741ae1705f155b8c3a, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 45c86362516edeb43ae254dbed564584, type: 3}
 --- !u!1 &561985047
 GameObject:
   m_ObjectHideFlags: 0
@@ -11158,6 +11270,7 @@ GameObject:
   - component: {fileID: 580548420}
   - component: {fileID: 580548422}
   - component: {fileID: 580548421}
+  - component: {fileID: 580548423}
   m_Layer: 0
   m_Name: StaticStar_07
   m_TagString: Untagged
@@ -11222,6 +11335,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 580548419}
   m_CullTransparentMesh: 1
+--- !u!114 &580548423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 580548419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 580548421}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &586454908
 GameObject:
   m_ObjectHideFlags: 0
@@ -12569,12 +12698,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 7.5
-  m_fontSizeBase: 7.5
+  m_fontSize: 8
+  m_fontSizeBase: 8
   m_fontWeight: 400
   m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMin: 8
+  m_fontSizeMax: 8
   m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 4096
@@ -13664,6 +13793,7 @@ GameObject:
   - component: {fileID: 762916245}
   - component: {fileID: 762916247}
   - component: {fileID: 762916246}
+  - component: {fileID: 762916248}
   m_Layer: 0
   m_Name: StaticStar_19
   m_TagString: Untagged
@@ -13728,6 +13858,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 762916244}
   m_CullTransparentMesh: 1
+--- !u!114 &762916248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 762916244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 762916246}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &764217362
 GameObject:
   m_ObjectHideFlags: 0
@@ -13890,6 +14036,7 @@ GameObject:
   - component: {fileID: 789711667}
   - component: {fileID: 789711669}
   - component: {fileID: 789711668}
+  - component: {fileID: 789711670}
   m_Layer: 0
   m_Name: StaticStar_25
   m_TagString: Untagged
@@ -13954,6 +14101,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 789711666}
   m_CullTransparentMesh: 1
+--- !u!114 &789711670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 789711666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 789711668}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &797043597
 GameObject:
   m_ObjectHideFlags: 0
@@ -15638,6 +15801,7 @@ GameObject:
   - component: {fileID: 877214511}
   - component: {fileID: 877214513}
   - component: {fileID: 877214512}
+  - component: {fileID: 877214514}
   m_Layer: 0
   m_Name: StaticStar_17
   m_TagString: Untagged
@@ -15702,6 +15866,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 877214510}
   m_CullTransparentMesh: 1
+--- !u!114 &877214514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 877214510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 877214512}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &880385042
 GameObject:
   m_ObjectHideFlags: 0
@@ -17398,6 +17578,7 @@ RectTransform:
   - {fileID: 1598527090}
   - {fileID: 1954469938}
   - {fileID: 977110025}
+  - {fileID: 1357547892}
   m_Father: {fileID: 1596543257}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -17454,6 +17635,7 @@ GameObject:
   - component: {fileID: 960595202}
   - component: {fileID: 960595204}
   - component: {fileID: 960595203}
+  - component: {fileID: 960595205}
   m_Layer: 0
   m_Name: StaticStar_04
   m_TagString: Untagged
@@ -17518,6 +17700,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 960595201}
   m_CullTransparentMesh: 1
+--- !u!114 &960595205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 960595201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 960595203}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &970141543
 GameObject:
   m_ObjectHideFlags: 0
@@ -17923,12 +18121,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 7
+  m_fontSize: 9
   m_fontSizeBase: 7
   m_fontWeight: 400
-  m_enableAutoSizing: 1
-  m_fontSizeMin: 5.5
-  m_fontSizeMax: 7
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 9
+  m_fontSizeMax: 9
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -19039,6 +19237,7 @@ GameObject:
   - component: {fileID: 1027418335}
   - component: {fileID: 1027418337}
   - component: {fileID: 1027418336}
+  - component: {fileID: 1027418338}
   m_Layer: 0
   m_Name: StaticStar_10
   m_TagString: Untagged
@@ -19103,6 +19302,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1027418334}
   m_CullTransparentMesh: 1
+--- !u!114 &1027418338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027418334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1027418336}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1034026052
 GameObject:
   m_ObjectHideFlags: 0
@@ -19688,6 +19903,7 @@ GameObject:
   - component: {fileID: 1071747602}
   - component: {fileID: 1071747604}
   - component: {fileID: 1071747603}
+  - component: {fileID: 1071747605}
   m_Layer: 0
   m_Name: StaticStar_16
   m_TagString: Untagged
@@ -19752,6 +19968,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1071747601}
   m_CullTransparentMesh: 1
+--- !u!114 &1071747605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071747601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1071747603}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1073819896
 GameObject:
   m_ObjectHideFlags: 0
@@ -20050,6 +20282,7 @@ GameObject:
   - component: {fileID: 1092385428}
   - component: {fileID: 1092385430}
   - component: {fileID: 1092385429}
+  - component: {fileID: 1092385431}
   m_Layer: 0
   m_Name: StaticStar_29
   m_TagString: Untagged
@@ -20114,6 +20347,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1092385427}
   m_CullTransparentMesh: 1
+--- !u!114 &1092385431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092385427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1092385429}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1101664528
 GameObject:
   m_ObjectHideFlags: 0
@@ -20172,6 +20421,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c9acaf39f5af8e64982d4f15f441ca5b, type: 2}
   equipmentLoadoutTraitIds: []
   manufacturedEquipmentIds: []
+  recoveryMissionReceipts: []
   scrapParts: 0
   coreShards: 0
   stabilizedAlloy: 0
@@ -20277,7 +20527,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e25356cc8c5abe4eb8782a66b4d6a20, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  poolDefinitions: []
+  poolDefinitions:
+  - prefab: {fileID: 6667513451687813765, guid: d70549c7b20764f4b97f2f154f4fef1f, type: 3}
+    initialSize: 8
+    maxSize: 64
+  - prefab: {fileID: 8199352480034675303, guid: 440995649546ce64c9e8ec828cfb3e32, type: 3}
+    initialSize: 8
+    maxSize: 64
+  - prefab: {fileID: 8025369173214601544, guid: 5e0e8525752d4de47b12c8c19ef3e74e, type: 3}
+    initialSize: 8
+    maxSize: 64
+  - prefab: {fileID: 5875311663615923899, guid: 732330a3427d23542a34b464c4fba6e1, type: 3}
+    initialSize: 8
+    maxSize: 64
+  - prefab: {fileID: 7694117228671217414, guid: 1c7936045f283194486ef9706a4f95b4, type: 3}
+    initialSize: 8
+    maxSize: 64
+  - prefab: {fileID: 7537399668609987571, guid: d9638e023182e0c42ab62775c0378999, type: 3}
+    initialSize: 8
+    maxSize: 64
   prewarmOnAwake: 1
 --- !u!114 &1101664545
 MonoBehaviour:
@@ -20291,8 +20559,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c33ba44315dcfe439af36c75cb2caca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  recoveryMissionDefinition: {fileID: 11400000, guid: aebb9034a838c2641b9a548681f423fb, type: 2}
   balanceConfig: {fileID: 11400000, guid: b94197a8fa7723a4e856c982727917ed, type: 2}
   currentRun:
+    expeditionId: 
+    recoveryAssignment: 0
+    recoveryAssignmentReason: 
+    recoveryMission:
+      missionId: 
+      conditionId: 
+      target: 0
+      currentOwned: 0
+      state: 0
+      noticeShown: 0
+      rewards: []
     isActive: 0
     selectedWeaponTree: 0
     selectedShipId: basic_ship
@@ -21234,6 +21514,7 @@ GameObject:
   - component: {fileID: 1137998264}
   - component: {fileID: 1137998266}
   - component: {fileID: 1137998265}
+  - component: {fileID: 1137998267}
   m_Layer: 0
   m_Name: StaticStar_00
   m_TagString: Untagged
@@ -21298,6 +21579,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1137998263}
   m_CullTransparentMesh: 1
+--- !u!114 &1137998267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1137998263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1137998265}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1141175494
 GameObject:
   m_ObjectHideFlags: 0
@@ -22037,12 +22334,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 6.5
-  m_fontSizeBase: 6.5
+  m_fontSize: 8
+  m_fontSizeBase: 8
   m_fontWeight: 400
   m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMin: 8
+  m_fontSizeMax: 8
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 4096
@@ -22730,6 +23027,7 @@ GameObject:
   - component: {fileID: 1212086175}
   - component: {fileID: 1212086177}
   - component: {fileID: 1212086176}
+  - component: {fileID: 1212086178}
   m_Layer: 0
   m_Name: StaticStar_11
   m_TagString: Untagged
@@ -22794,6 +23092,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1212086174}
   m_CullTransparentMesh: 1
+--- !u!114 &1212086178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212086174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1212086176}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1217449221
 GameObject:
   m_ObjectHideFlags: 0
@@ -22805,6 +23119,7 @@ GameObject:
   - component: {fileID: 1217449222}
   - component: {fileID: 1217449224}
   - component: {fileID: 1217449223}
+  - component: {fileID: 1217449225}
   m_Layer: 0
   m_Name: StaticStar_03
   m_TagString: Untagged
@@ -22869,6 +23184,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1217449221}
   m_CullTransparentMesh: 1
+--- !u!114 &1217449225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217449221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1217449223}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1221638888
 GameObject:
   m_ObjectHideFlags: 0
@@ -23667,12 +23998,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 6.5
+  m_fontSize: 8
   m_fontSizeBase: 6.5
   m_fontWeight: 400
-  m_enableAutoSizing: 1
-  m_fontSizeMin: 5
-  m_fontSizeMax: 6.5
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 8
+  m_fontSizeMax: 8
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -23881,6 +24212,7 @@ GameObject:
   - component: {fileID: 1279876445}
   - component: {fileID: 1279876447}
   - component: {fileID: 1279876446}
+  - component: {fileID: 1279876448}
   m_Layer: 0
   m_Name: StaticStar_18
   m_TagString: Untagged
@@ -23945,6 +24277,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1279876444}
   m_CullTransparentMesh: 1
+--- !u!114 &1279876448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1279876444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1279876446}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1301453919
 GameObject:
   m_ObjectHideFlags: 0
@@ -24379,6 +24727,7 @@ GameObject:
   - component: {fileID: 1343477982}
   - component: {fileID: 1343477984}
   - component: {fileID: 1343477983}
+  - component: {fileID: 1343477985}
   m_Layer: 0
   m_Name: MenuAsteroid_02
   m_TagString: Untagged
@@ -24443,6 +24792,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1343477981}
   m_CullTransparentMesh: 1
+--- !u!114 &1343477985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1343477981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1343477983}
+  pixelSprite: {fileID: 21300000, guid: 4d19d038afdafd741ae1705f155b8c3a, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 45c86362516edeb43ae254dbed564584, type: 3}
 --- !u!1 &1347411885
 GameObject:
   m_ObjectHideFlags: 0
@@ -24592,6 +24957,143 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1351995646}
+  m_CullTransparentMesh: 1
+--- !u!1 &1357547891
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1357547892}
+  - component: {fileID: 1357547894}
+  - component: {fileID: 1357547893}
+  m_Layer: 0
+  m_Name: RecoveryMissionResult
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1357547892
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357547891}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 954217119}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 22}
+  m_SizeDelta: {x: 180, y: 36}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1357547893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357547891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: a515e1cce8497f2428a48929b1d41724, type: 2}
+  m_sharedMaterial: {fileID: -1651241253263036495, guid: a515e1cce8497f2428a48929b1d41724, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.75, g: 0.91, b: 0.85, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 8
+  m_fontSizeBase: 8
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1357547894
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357547891}
   m_CullTransparentMesh: 1
 --- !u!1 &1385987019
 GameObject:
@@ -26388,6 +26890,7 @@ GameObject:
   - component: {fileID: 1488399572}
   - component: {fileID: 1488399574}
   - component: {fileID: 1488399573}
+  - component: {fileID: 1488399575}
   m_Layer: 0
   m_Name: StaticStar_22
   m_TagString: Untagged
@@ -26452,6 +26955,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1488399571}
   m_CullTransparentMesh: 1
+--- !u!114 &1488399575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1488399571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1488399573}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1492817078
 GameObject:
   m_ObjectHideFlags: 0
@@ -27084,6 +27603,7 @@ GameObject:
   - component: {fileID: 1531365942}
   - component: {fileID: 1531365944}
   - component: {fileID: 1531365943}
+  - component: {fileID: 1531365945}
   m_Layer: 0
   m_Name: StaticStar_09
   m_TagString: Untagged
@@ -27148,6 +27668,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1531365941}
   m_CullTransparentMesh: 1
+--- !u!114 &1531365945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1531365941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1531365943}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1536167412
 GameObject:
   m_ObjectHideFlags: 0
@@ -27159,6 +27695,7 @@ GameObject:
   - component: {fileID: 1536167413}
   - component: {fileID: 1536167415}
   - component: {fileID: 1536167414}
+  - component: {fileID: 1536167416}
   m_Layer: 0
   m_Name: StaticStar_15
   m_TagString: Untagged
@@ -27223,6 +27760,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1536167412}
   m_CullTransparentMesh: 1
+--- !u!114 &1536167416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536167412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1536167414}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1537713399
 GameObject:
   m_ObjectHideFlags: 0
@@ -27616,6 +28169,7 @@ GameObject:
   - component: {fileID: 1563760744}
   - component: {fileID: 1563760746}
   - component: {fileID: 1563760745}
+  - component: {fileID: 1563760747}
   m_Layer: 0
   m_Name: StaticStar_14
   m_TagString: Untagged
@@ -27680,6 +28234,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1563760743}
   m_CullTransparentMesh: 1
+--- !u!114 &1563760747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1563760743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1563760745}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1565630851
 GameObject:
   m_ObjectHideFlags: 0
@@ -28004,6 +28574,7 @@ GameObject:
   - component: {fileID: 1587752541}
   - component: {fileID: 1587752543}
   - component: {fileID: 1587752542}
+  - component: {fileID: 1587752544}
   m_Layer: 0
   m_Name: MenuAsteroid_06
   m_TagString: Untagged
@@ -28068,6 +28639,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1587752540}
   m_CullTransparentMesh: 1
+--- !u!114 &1587752544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587752540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1587752542}
+  pixelSprite: {fileID: 21300000, guid: 458f0bcd30a877744a06942e9c20dc6c, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 07924f0bea4717d4e814160009f52f21, type: 3}
 --- !u!1 &1596543256
 GameObject:
   m_ObjectHideFlags: 0
@@ -28235,12 +28822,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 7
+  m_fontSize: 9
   m_fontSizeBase: 7
   m_fontWeight: 400
-  m_enableAutoSizing: 1
-  m_fontSizeMin: 5.5
-  m_fontSizeMax: 7
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 9
+  m_fontSizeMax: 9
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
@@ -28573,6 +29160,7 @@ GameObject:
   - component: {fileID: 1612855005}
   - component: {fileID: 1612855007}
   - component: {fileID: 1612855006}
+  - component: {fileID: 1612855008}
   m_Layer: 0
   m_Name: MenuAsteroid_05
   m_TagString: Untagged
@@ -28637,6 +29225,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1612855004}
   m_CullTransparentMesh: 1
+--- !u!114 &1612855008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1612855004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1612855006}
+  pixelSprite: {fileID: 21300000, guid: 4f417af06ad83164a902e08c9218de65, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 61c3e1c1631ef6040b19fc5fd017075f, type: 3}
 --- !u!1 &1616731418
 GameObject:
   m_ObjectHideFlags: 0
@@ -29255,12 +29859,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 7
-  m_fontSizeBase: 7
+  m_fontSize: 8
+  m_fontSizeBase: 8
   m_fontWeight: 400
   m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMin: 8
+  m_fontSizeMax: 8
   m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 4096
@@ -29914,6 +30518,7 @@ GameObject:
   - component: {fileID: 1683467966}
   - component: {fileID: 1683467968}
   - component: {fileID: 1683467967}
+  - component: {fileID: 1683467969}
   m_Layer: 0
   m_Name: MenuAsteroid_04
   m_TagString: Untagged
@@ -29978,6 +30583,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1683467965}
   m_CullTransparentMesh: 1
+--- !u!114 &1683467969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683467965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1683467967}
+  pixelSprite: {fileID: 21300000, guid: 1c47953dec518824d8314e185c5f92e0, type: 3}
+  smoothSprite: {fileID: 21300000, guid: d7a0bd784f182e44d93265d375c28552, type: 3}
 --- !u!1 &1696330978
 GameObject:
   m_ObjectHideFlags: 0
@@ -30462,6 +31083,7 @@ GameObject:
   - component: {fileID: 1732507501}
   - component: {fileID: 1732507503}
   - component: {fileID: 1732507502}
+  - component: {fileID: 1732507504}
   m_Layer: 0
   m_Name: StaticStar_21
   m_TagString: Untagged
@@ -30526,6 +31148,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1732507500}
   m_CullTransparentMesh: 1
+--- !u!114 &1732507504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732507500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1732507502}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1734134152
 GameObject:
   m_ObjectHideFlags: 0
@@ -34889,6 +35527,7 @@ GameObject:
   - component: {fileID: 1988658155}
   - component: {fileID: 1988658157}
   - component: {fileID: 1988658156}
+  - component: {fileID: 1988658158}
   m_Layer: 0
   m_Name: StaticStar_01
   m_TagString: Untagged
@@ -34953,6 +35592,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1988658154}
   m_CullTransparentMesh: 1
+--- !u!114 &1988658158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1988658154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1988658156}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &1991626774
 GameObject:
   m_ObjectHideFlags: 0
@@ -34964,6 +35619,7 @@ GameObject:
   - component: {fileID: 1991626775}
   - component: {fileID: 1991626777}
   - component: {fileID: 1991626776}
+  - component: {fileID: 1991626778}
   m_Layer: 0
   m_Name: StaticStar_06
   m_TagString: Untagged
@@ -35028,6 +35684,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1991626774}
   m_CullTransparentMesh: 1
+--- !u!114 &1991626778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1991626774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 1991626776}
+  pixelSprite: {fileID: 0}
+  smoothSprite: {fileID: 21300000, guid: 634a9ec7ce332cc429f8248734c3e613, type: 3}
 --- !u!1 &2007770758
 GameObject:
   m_ObjectHideFlags: 0
@@ -35081,6 +35753,7 @@ GameObject:
   - component: {fileID: 2022563841}
   - component: {fileID: 2022563843}
   - component: {fileID: 2022563842}
+  - component: {fileID: 2022563844}
   m_Layer: 0
   m_Name: MenuAsteroid_00
   m_TagString: Untagged
@@ -35145,6 +35818,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2022563840}
   m_CullTransparentMesh: 1
+--- !u!114 &2022563844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2022563840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  image: {fileID: 2022563842}
+  pixelSprite: {fileID: 21300000, guid: 458f0bcd30a877744a06942e9c20dc6c, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 07924f0bea4717d4e814160009f52f21, type: 3}
 --- !u!1 &2023247422
 GameObject:
   m_ObjectHideFlags: 0
@@ -37358,6 +38047,5 @@ SceneRoots:
   - {fileID: 1467353307}
   - {fileID: 2137000102}
   - {fileID: 2140000100}
-  - {fileID: 457783131}
   - {fileID: 402482175}
   - {fileID: 1939943470}

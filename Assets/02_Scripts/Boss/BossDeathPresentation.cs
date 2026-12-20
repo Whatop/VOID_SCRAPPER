@@ -43,6 +43,8 @@ public sealed class BossDeathPresentation : MonoBehaviour
     private bool completed;
     private bool hasDeathPositionOverride;
     private Vector3 deathPositionOverride;
+    private enum BreakupIdentity { Default, Sector, Defense, Phase, Assault, Carrier, Sniper }
+    private BreakupIdentity breakupIdentity;
 
     public float RequiredBossLifetime =>
         Mathf.Max(0.05f, destabilizeDuration) +
@@ -159,7 +161,7 @@ public sealed class BossDeathPresentation : MonoBehaviour
         CombatFeedbackManager.PlayBreak(
             presentationPosition,
             CombatFeedbackKind.Boss,
-            2.1f,
+            breakupIdentity == BreakupIdentity.Phase || breakupIdentity == BreakupIdentity.Sniper ? 0.75f : 2.1f,
             breakupShakeAmplitude,
             breakupShakeDuration,
             true
@@ -170,7 +172,7 @@ public sealed class BossDeathPresentation : MonoBehaviour
         CombatFeedbackManager.PlayBreak(
             presentationPosition,
             CombatFeedbackKind.Boss,
-            1.45f,
+            breakupIdentity == BreakupIdentity.Phase || breakupIdentity == BreakupIdentity.Sniper ? 0.5f : 1.45f,
             breakupShakeAmplitude * 0.65f,
             breakupShakeDuration * 0.8f,
             true
@@ -200,20 +202,40 @@ public sealed class BossDeathPresentation : MonoBehaviour
             float horizontalSign = (step & 1) == 0 ? -1f : 1f;
             float verticalSign = (step & 2) == 0 ? -0.5f : 0.5f;
 
-            transform.position = originalPosition + new Vector3(
+            Vector3 offset = new Vector3(
                 horizontalSign * positionJitter * intensity,
                 verticalSign * positionJitter * intensity,
                 0f
             );
+            float tilt = horizontalSign * rotationJitter * intensity;
+            if (breakupIdentity == BreakupIdentity.Sector)
+            {
+                // The controller's rigid grid unseats without the Raider tumble.
+                offset = (step & 1) == 0 ? new Vector3(offset.x, 0f, 0f) : new Vector3(0f, offset.y, 0f);
+                tilt = 0f;
+            }
+            else if (breakupIdentity == BreakupIdentity.Defense || breakupIdentity == BreakupIdentity.Carrier)
+            {
+                offset *= 0.5f;
+                tilt *= 0.25f;
+            }
+            else if (breakupIdentity == BreakupIdentity.Phase || breakupIdentity == BreakupIdentity.Sniper)
+            {
+                offset = Vector3.zero;
+                tilt = 0f;
+            }
+            transform.position = originalPosition + offset;
             transform.rotation = originalRotation * Quaternion.Euler(
                 0f,
                 0f,
-                horizontalSign * rotationJitter * intensity
+                tilt
             );
 
             if (bodyRenderer != null)
             {
-                bodyRenderer.color = Color.Lerp(originalColor, destabilizeColor, intensity * 0.72f);
+                float flash = breakupIdentity == BreakupIdentity.Sniper ? Mathf.Pow(normalized, 4f) : intensity;
+                Color color = Color.Lerp(originalColor, destabilizeColor, flash * 0.72f);
+                bodyRenderer.color = color;
             }
 
             step++;
@@ -303,6 +325,7 @@ public sealed class BossDeathPresentation : MonoBehaviour
                 outward.Normalize();
                 fragmentBody.linearVelocity = outward * Random.Range(fragmentMinSpeed, fragmentMaxSpeed);
                 fragmentBody.angularVelocity = Random.Range(-fragmentAngularSpeed, fragmentAngularSpeed);
+                ApplyFragmentIdentity(fragmentBody, renderer, sourceTransform, localX, localY);
 
                 Destroy(fragment, Mathf.Max(0.2f, fragmentLifetime));
                 Destroy(pieceSprite, Mathf.Max(0.25f, fragmentLifetime + 0.05f));
@@ -310,8 +333,70 @@ public sealed class BossDeathPresentation : MonoBehaviour
         }
     }
 
+    private void ApplyFragmentIdentity(Rigidbody2D fragment, SpriteRenderer renderer, Transform source, float localX, float localY)
+    {
+        // Reuse the same six source-art pieces and random samples. Presentation must not
+        // consume extra global random values that could change subsequent generation.
+        float speed = fragment.linearVelocity.magnitude;
+        float side = Mathf.Abs(localX) > 0.001f ? Mathf.Sign(localX) : Mathf.Sign(localY);
+        switch (breakupIdentity)
+        {
+            case BreakupIdentity.Sector:
+                Vector3 axis = Mathf.Abs(localX) > Mathf.Abs(localY) ? source.right * Mathf.Sign(localX) : source.up * Mathf.Sign(localY);
+                fragment.linearVelocity = axis * speed * 0.7f;
+                fragment.angularVelocity = 0f;
+                break;
+            case BreakupIdentity.Defense:
+                fragment.linearVelocity = (source.right * side + source.up * Mathf.Sign(localY) * 0.2f).normalized * speed * 0.45f;
+                fragment.angularVelocity *= 0.12f;
+                break;
+            case BreakupIdentity.Phase:
+                fragment.simulated = false;
+                StartCoroutine(FoldPhaseFragment(renderer, source.position));
+                break;
+            case BreakupIdentity.Assault:
+                fragment.linearVelocity = ((Vector2)source.up + fragment.linearVelocity.normalized * 0.8f).normalized * speed;
+                break;
+            case BreakupIdentity.Carrier:
+                fragment.linearVelocity = (source.up + source.right * side * 0.65f).normalized * speed * 0.6f;
+                fragment.angularVelocity *= 0.4f;
+                break;
+            case BreakupIdentity.Sniper:
+                fragment.linearVelocity = source.right * side * speed * 0.65f;
+                fragment.angularVelocity = 0f;
+                break;
+        }
+    }
+
+    private IEnumerator FoldPhaseFragment(SpriteRenderer fragment, Vector3 center)
+    {
+        Vector3 position = fragment.transform.position;
+        Vector3 scale = fragment.transform.localScale;
+        Color color = fragment.color;
+        float duration = Mathf.Min(0.55f, Mathf.Max(0.2f, fragmentLifetime));
+        float elapsed = 0f;
+        while (fragment != null && elapsed < duration)
+        {
+            float progress = Mathf.SmoothStep(0f, 1f, elapsed / duration);
+            fragment.transform.position = Vector3.Lerp(position, center, progress);
+            fragment.transform.localScale = scale * (1f - progress);
+            fragment.color = new Color(color.r, color.g, color.b, color.a * (1f - progress));
+            elapsed += Time.unscaledDeltaTime;
+            yield return null;
+        }
+        if (fragment != null) fragment.enabled = false;
+    }
+
     private void ResolveReferences()
     {
+        var sector = GetComponent<BossPatternController>();
+        var defense = GetComponent<FrigateTriadBossController>();
+        breakupIdentity = sector != null && sector.UsesSectorControl ? BreakupIdentity.Sector :
+            defense != null && defense.UsesDefenseOverseerSequence ? BreakupIdentity.Defense :
+            GetComponent<PhaseGatekeeperBossController>() != null ? BreakupIdentity.Phase :
+            GetComponent<RaiderSalvageCarrierBossController>() != null ? BreakupIdentity.Carrier :
+            GetComponent<RaiderSniperCommanderBossController>() != null ? BreakupIdentity.Sniper :
+            GetComponent<PirateCommanderBossController>() != null ? BreakupIdentity.Assault : BreakupIdentity.Default;
         if (bodyRenderer == null)
         {
             bodyRenderer = GetComponentInChildren<SpriteRenderer>();

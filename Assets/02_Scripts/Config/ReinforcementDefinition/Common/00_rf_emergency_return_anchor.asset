@@ -12,10 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 00_rf_emergency_return_anchor
   m_EditorClassIdentifier: 
-  equipmentId: "rf_emergency_return_anchor"
-  displayName: "긴급복귀 앵커"
-  description: "R을 유지해 긴급복귀를 준비한다. 긴급복귀 시 기체 용량의 일부까지만 자원을 보존한다."
-  icon: {fileID: 21300000, guid: 2b4fbdb61334b654639cf0d9bee5c176, type: 3}
+  equipmentId: rf_emergency_return_anchor
+  displayName: "\uAE34\uAE09\uBCF5\uADC0 \uC575\uCEE4"
+  description: "R\uC744 \uC720\uC9C0\uD574 \uAE34\uAE09\uBCF5\uADC0\uB97C \uC900\uBE44\uD55C\uB2E4.
+    \uAE34\uAE09\uBCF5\uADC0 \uC2DC \uAE30\uCCB4 \uC6A9\uB7C9\uC758 \uC77C\uBD80\uAE4C\uC9C0\uB9CC
+    \uC790\uC6D0\uC744 \uBCF4\uC874\uD55C\uB2E4."
+  icon: {fileID: 21300000, guid: 9566c1ef78d229f47abea725c0cdc543, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,8 +35,14 @@ MonoBehaviour:
     value: 0
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

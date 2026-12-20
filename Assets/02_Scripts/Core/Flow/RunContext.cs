@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [Serializable]
-public class RunContext
+public partial class RunContext
 {
     [SerializeField] private bool isActive;
     [SerializeField] private WeaponTreeType selectedWeaponTree;
@@ -49,6 +49,30 @@ public class RunContext
     [NonSerialized] private bool firstStoryClearThisRegion;
     [NonSerialized] private float carriedPlayerHp;
     [NonSerialized] private float carriedPlayerArmor;
+
+    // Run-only presentation/progress latch; not added to permanent save data.
+    [NonSerialized] private bool recoveryOperationAssigned;
+    [NonSerialized] private bool recoveryOperationBriefed;
+    [NonSerialized] private bool recoveryOperationCompleted;
+    public const string RecoveryOperationId = "operation.recovery.field";
+    public bool RecoveryOperationAssigned => recoveryOperationAssigned;
+    public bool RecoveryOperationBriefed => recoveryOperationBriefed;
+    public bool RecoveryOperationCompleted => recoveryOperationCompleted;
+    public bool EstablishRecoveryOperation()
+    {
+        if (!isActive || recoveryOperationAssigned) return false;
+        recoveryOperationAssigned = true; return true;
+    }
+    public bool MarkRecoveryOperationBriefed()
+    {
+        if (!isActive || !recoveryOperationAssigned || recoveryOperationBriefed) return false;
+        recoveryOperationBriefed = true; return true;
+    }
+    public bool CompleteRecoveryOperation()
+    {
+        if (!isActive || !recoveryOperationAssigned || recoveryOperationCompleted) return false;
+        recoveryOperationCompleted = true; return true;
+    }
 
     public bool IsActive => isActive;
     public WeaponTreeType SelectedWeaponTree => selectedWeaponTree;
@@ -142,6 +166,8 @@ public class RunContext
         string shipId,
         SeaRegionType selectedSeaRegionType)
     {
+        recoveryOperationAssigned = recoveryOperationBriefed = recoveryOperationCompleted = false;
+        BeginRecoveryMission();
         preparedEquipmentIds.Clear();
         PermanentProgress preparation = PermanentProgress.Instance;
         preparation?.AppendEffectiveEquipment(preparedEquipmentIds, weaponTreeType);
@@ -575,6 +601,7 @@ public struct RunSettlementResourceResult
 [Serializable]
 public class RunResultData
 {
+    public RecoveryMissionResult recoveryMission;
     public RunEndReason endReason;
     public WeaponTreeType selectedWeaponTree;
     public string selectedShipId;

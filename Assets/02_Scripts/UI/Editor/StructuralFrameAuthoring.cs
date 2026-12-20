@@ -74,7 +74,6 @@ public static class StructuralFrameAuthoring
         string[] ids = { StructuralFrameProfile.LightweightId, StructuralFrameProfile.StandardId, StructuralFrameProfile.HeavyId };
         string[] names = { "경량 프레임", "표준 프레임", "중갑 프레임" };
         string[] descriptions = { "내구성과 적재량을 줄여 기동성을 극대화합니다.", "전투와 자원 회수, 적재 성능을 안정적으로 보조합니다.", "기동성을 줄여 내구성과 장거리 탐사 적재량을 높입니다." };
-        string[] iconSources = { "shared_engine_tuning", "shared_cargo_bay", "shared_reinforced_plating" };
         int[] scrap = { 20, 18, 18 }, core = { 0, 0, 1 };
         for (int i = 0; i < ids.Length; i++)
         {
@@ -92,7 +91,7 @@ public static class StructuralFrameAuthoring
                 data.FindProperty("traitId").stringValue = ids[i];
                 data.FindProperty("displayName").stringValue = names[i];
                 data.FindProperty("description").stringValue = descriptions[i];
-                data.FindProperty("icon").objectReferenceValue = catalog.FindById(iconSources[i]).Icon;
+                data.FindProperty("icon").objectReferenceValue = EquipmentNpcArtAuthoring.IconForTrait(ids[i]);
                 data.FindProperty("category").intValue = (int)TraitCategory.Shared;
                 data.FindProperty("rarity").intValue = (int)TraitRarity.Common;
                 data.FindProperty("maxLevel").intValue = 1;

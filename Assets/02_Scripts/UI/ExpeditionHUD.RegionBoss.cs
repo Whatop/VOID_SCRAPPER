@@ -27,7 +27,7 @@ public partial class ExpeditionHUD
         SetOperationBriefingSuppressed(regionBossOwners, true);
         RefreshObjectiveProgress();
         warningMessageUI?.SetRegionBossPriority(true);
-        BossHealthBarUI.Instance?.SetRegionPresentation(true);
+        BossHealthBarUI.Instance?.SetRegionPresentation(true, owner is PhaseGatekeeperBossController);
         regionBossPrompt = FindFirstObjectByType<InteractionPromptUI>(FindObjectsInactive.Include);
         regionBossPrompt?.SetRegionBossSuppressed(true);
         regionBossPlayer = FindFirstObjectByType<PlayerHealth>();

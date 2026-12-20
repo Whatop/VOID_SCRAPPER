@@ -16,7 +16,11 @@ MonoBehaviour:
   displayName: "\uC808\uB2E8 \uD0C4\uC57D"
   description: "\uC794\uD574 \uC808\uB2E8\uC744 \uBE60\uB974\uAC8C \uD558\uACE0 \uC77C\uBC18
     \uC804\uD22C \uD654\uB825\uB3C4 \uC870\uAE08 \uBCF4\uAC15\uD55C\uB2E4."
-  icon: {fileID: 21300000, guid: 04e2bb347222cd9f35a7b3fed7795dff, type: 3}
+  localizationCatalog: {fileID: 0}
+  displayNameKey: 
+  descriptionKey: 
+  requiredStoryPartAnalysis: 0
+  icon: {fileID: 21300000, guid: c2e51212bc23b504c8106589ede5672a, type: 3}
   rarity: 1
   category: 0
   weaponTreeType: 2

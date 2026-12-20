@@ -43,6 +43,17 @@ public class ShipDeathBreakup : MonoBehaviour
 
     private bool broken;
 
+    public void RefreshSprites(Sprite canonical, bool cursed)
+    {
+        if (broken || CursePresentation.Palette == null) return;
+        for (int i = 0; i < parts.Length; i++)
+        {
+            var sprite = CursePresentation.Palette.ResolveFragment(canonical, cursed, i);
+            var renderer = parts[i] != null ? parts[i].GetComponent<SpriteRenderer>() : null;
+            if (renderer != null && sprite != null) renderer.sprite = sprite;
+        }
+    }
+
     public void Break()
     {
         if (broken)
@@ -50,6 +61,9 @@ public class ShipDeathBreakup : MonoBehaviour
             return;
         }
 
+        var visual = GetComponent<PlayerVisualStateController>();
+        if (visual != null && CursePresentation.TryGetState(out bool cursed))
+            RefreshSprites(visual.CanonicalBodySprite, cursed);
         broken = true;
         AudioManager.PlayAt(SoundEventIds.ShipDeathBreakup, transform.position);
 

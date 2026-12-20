@@ -1,0 +1,2616 @@
+{
+  "asset": "Assets/01_Scenes/Expedition.unity",
+  "renderers": [
+    {
+      "fileID": "156192823",
+      "path": "World_Object/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+      "sprite": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+      "sprite_guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+      "sprite_fileID": -2121484141,
+      "rect": {
+        "x": 0.0,
+        "y": 8.0,
+        "width": 8.0,
+        "height": 8.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "DeathParts",
+          "fileID": "1191131371",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "' Part_UpperLeft'",
+          "fileID": "156192822",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            -0.25,
+            0.25,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.36,
+        0.36,
+        1.0
+      ],
+      "native_canvas": [
+        2.88,
+        2.88
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "native_solid_size": [
+        2.88,
+        2.88
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_156192823.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "264771298",
+      "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+      "sprite": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+      "sprite_guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+      "sprite_fileID": 1410795175,
+      "rect": {
+        "x": 8.0,
+        "y": 0.0,
+        "width": 8.0,
+        "height": 8.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "DeathParts",
+          "fileID": "1191131371",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Part_LowerRight",
+          "fileID": "264771299",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.25,
+            -0.25,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.36,
+        0.36,
+        1.0
+      ],
+      "native_canvas": [
+        2.88,
+        2.88
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "native_solid_size": [
+        2.88,
+        2.88
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_264771298.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "843989355",
+      "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+      "sprite": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+      "sprite_guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+      "sprite_fileID": 1283368532,
+      "rect": {
+        "x": 8.0,
+        "y": 8.0,
+        "width": 8.0,
+        "height": 8.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "DeathParts",
+          "fileID": "1191131371",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Part_UpperRight",
+          "fileID": "843989354",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.25,
+            0.25,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.36,
+        0.36,
+        1.0
+      ],
+      "native_canvas": [
+        2.88,
+        2.88
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "native_solid_size": [
+        2.88,
+        2.88
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_843989355.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "910026700",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+      "sprite": "Assets/Space Kit/Player/MuchineGun.png",
+      "sprite_guid": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+      "sprite_fileID": -1300307241,
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 32.0,
+        "height": 32.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "VisualRoot",
+          "fileID": "304464737",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Body_StaticSprite",
+          "fileID": "910026699",
+          "scale": [
+            1.25,
+            1.25,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.44999999999999996,
+        0.44999999999999996,
+        1.0
+      ],
+      "native_canvas": [
+        14.399999999999999,
+        14.399999999999999
+      ],
+      "alpha_bounds": [
+        1,
+        4,
+        31,
+        30
+      ],
+      "native_solid_size": [
+        13.499999999999998,
+        11.7
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_910026700.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "1"
+    },
+    {
+      "fileID": "1023787508",
+      "path": "CoreRoot/SpaceBackgroundRoot/RegionParallax/NearDebris",
+      "sprite": "Assets/Art/ApprovedIntegration/ParallaxBackground/BG_NearDebris.png",
+      "sprite_guid": "9c009c3e45039d144b025a089abf3274",
+      "sprite_fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1024
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "CoreRoot",
+          "fileID": "1377865083",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "SpaceBackgroundRoot",
+          "fileID": "2107357542",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "RegionParallax",
+          "fileID": "1426324634",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "NearDebris",
+          "fileID": "1023787509",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "native_canvas": [
+        1024.0,
+        1024.0
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "native_solid_size": [
+        1024.0,
+        1024.0
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_1023787508.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "-118"
+    },
+    {
+      "fileID": "1036896328",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/ApprovedCurseStatus",
+      "sprite": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_Curse_Activation.png",
+      "sprite_guid": "ae19c9e633cbe0b41b82a7cbb9574433",
+      "sprite_fileID": 1419923689,
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 48.0,
+        "height": 48.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "VisualRoot",
+          "fileID": "304464737",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "ApprovedCurseStatus",
+          "fileID": "1036896326",
+          "scale": [
+            2.7777777,
+            2.7777777,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.999999972,
+        0.999999972,
+        1.0
+      ],
+      "native_canvas": [
+        47.999998656,
+        47.999998656
+      ],
+      "alpha_bounds": [
+        5,
+        6,
+        43,
+        42
+      ],
+      "native_solid_size": [
+        37.999998936,
+        35.999998992
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_1036896328.png",
+      "enabled": "0",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "1122164104",
+      "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+      "sprite": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+      "sprite_guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+      "sprite_fileID": 1121910924,
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 8.0,
+        "height": 8.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "DeathParts",
+          "fileID": "1191131371",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Part_LowerLeft",
+          "fileID": "1122164103",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            -0.25,
+            -0.25,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.36,
+        0.36,
+        1.0
+      ],
+      "native_canvas": [
+        2.88,
+        2.88
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "native_solid_size": [
+        2.88,
+        2.88
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_1122164104.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "1181458258",
+      "path": "CoreRoot/SpaceBackgroundRoot/RegionParallax/FarSpace",
+      "sprite": "Assets/Art/ApprovedIntegration/ParallaxBackground/BG_FarSpace.png",
+      "sprite_guid": "143ccb8d783090f4c8f59da746f78427",
+      "sprite_fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "CoreRoot",
+          "fileID": "1377865083",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "SpaceBackgroundRoot",
+          "fileID": "2107357542",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "RegionParallax",
+          "fileID": "1426324634",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "FarSpace",
+          "fileID": "1181458257",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "native_canvas": [
+        512.0,
+        512.0
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native_solid_size": [
+        512.0,
+        512.0
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_1181458258.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "-120"
+    },
+    {
+      "fileID": "1455184178",
+      "path": "CoreRoot/SpaceBackgroundRoot/RegionPlateVisual/AuthoredRegionPlate",
+      "sprite": "Assets/Art/ApprovedIntegration/RegionPresentation/BG_RegionA.png",
+      "sprite_guid": "71f5367fa0bd204439add0bc6b22a0db",
+      "sprite_fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 270
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "CoreRoot",
+          "fileID": "1377865083",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "SpaceBackgroundRoot",
+          "fileID": "2107357542",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "RegionPlateVisual",
+          "fileID": "597836507",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AuthoredRegionPlate",
+          "fileID": "1455184179",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "native_canvas": [
+        480.0,
+        270.0
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        480,
+        270
+      ],
+      "native_solid_size": [
+        480.0,
+        270.0
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_1455184178.png",
+      "enabled": "0",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "-120"
+    },
+    {
+      "fileID": "1846636443",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/RectangularTrace",
+      "sprite": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_RectTraceStates_Neutral_Idle.png",
+      "sprite_guid": "1b366840255a13044b67bff6e71203e5",
+      "sprite_fileID": 1476112295,
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 32.0,
+        "height": 32.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "VisualRoot",
+          "fileID": "304464737",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "RectangularTrace",
+          "fileID": "1846636442",
+          "scale": [
+            2.7777777,
+            2.7777777,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.999999972,
+        0.999999972,
+        1.0
+      ],
+      "native_canvas": [
+        31.999999104,
+        31.999999104
+      ],
+      "alpha_bounds": [
+        2,
+        5,
+        27,
+        27
+      ],
+      "native_solid_size": [
+        24.9999993,
+        21.999999384
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_1846636443.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 0.32}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "-1"
+    },
+    {
+      "fileID": "2099000103",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+      "sprite": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+      "sprite_guid": "d93ae4718d718314e8e3542d556782db",
+      "sprite_fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "VisualRoot",
+          "fileID": "304464737",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "WeaponAccent",
+          "fileID": "2099000102",
+          "scale": [
+            1.40625,
+            1.40625,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.50625,
+        0.50625,
+        1.0
+      ],
+      "native_canvas": [
+        8.1,
+        8.1
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "native_solid_size": [
+        8.1,
+        8.1
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_2099000103.png",
+      "enabled": "1",
+      "color": "{r: 0.25, g: 1, b: 0.35, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "2099000122",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+      "sprite": "Assets/Space Kit/Player/MuchineGun.png",
+      "sprite_guid": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+      "sprite_fileID": -1300307241,
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 32.0,
+        "height": 32.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "VisualRoot",
+          "fileID": "304464737",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "CurseVisualRoot",
+          "fileID": "2099000111",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "CurseEdge",
+          "fileID": "2099000121",
+          "scale": [
+            1.25,
+            1.25,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.44999999999999996,
+        0.44999999999999996,
+        1.0
+      ],
+      "native_canvas": [
+        14.399999999999999,
+        14.399999999999999
+      ],
+      "alpha_bounds": [
+        1,
+        4,
+        31,
+        30
+      ],
+      "native_solid_size": [
+        13.499999999999998,
+        11.7
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_2099000122.png",
+      "enabled": "0",
+      "color": "{r: 0.65, g: 0.2, b: 1, a: 0.38}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "-1"
+    },
+    {
+      "fileID": "2099000132",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+      "sprite": "Assets/Space Kit/Player/MuchineGun.png",
+      "sprite_guid": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+      "sprite_fileID": -1300307241,
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 32.0,
+        "height": 32.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "World_Object",
+          "fileID": "868975668",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "Player",
+          "fileID": "1606697998",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "AimVisualRoot",
+          "fileID": "990690002",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "VisualRoot",
+          "fileID": "304464737",
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "CurseVisualRoot",
+          "fileID": "2099000111",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "CurseAfterimage",
+          "fileID": "2099000131",
+          "scale": [
+            1.02,
+            1.02,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        0.36719999999999997,
+        0.36719999999999997,
+        1.0
+      ],
+      "native_canvas": [
+        11.750399999999999,
+        11.750399999999999
+      ],
+      "alpha_bounds": [
+        1,
+        4,
+        31,
+        30
+      ],
+      "native_solid_size": [
+        11.015999999999998,
+        9.5472
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_2099000132.png",
+      "enabled": "0",
+      "color": "{r: 0.75, g: 0.25, b: 1, a: 0.55}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "0"
+    },
+    {
+      "fileID": "2119140809",
+      "path": "CoreRoot/SpaceBackgroundRoot/RegionParallax/MidStars",
+      "sprite": "Assets/Art/ApprovedIntegration/ParallaxBackground/BG_MidDistanceSpace.png",
+      "sprite_guid": "fbc6c1c64473b2d4ebe8f0a41b536133",
+      "sprite_fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 32.0,
+      "scale_chain": [
+        {
+          "path_part": "CoreRoot",
+          "fileID": "1377865083",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "SpaceBackgroundRoot",
+          "fileID": "2107357542",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "RegionParallax",
+          "fileID": "1426324634",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "path_part": "MidStars",
+          "fileID": "2119140808",
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "native_canvas": [
+        512.0,
+        512.0
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "native_solid_size": [
+        512.0,
+        512.0
+      ],
+      "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Expedition_2119140809.png",
+      "enabled": "1",
+      "color": "{r: 1, g: 1, b: 1, a: 1}",
+      "flipX": "0",
+      "flipY": "0",
+      "sortingLayer": "0",
+      "sortingOrder": "-119"
+    }
+  ],
+  "owners": [
+    {
+      "fileID": "116849717",
+      "path": "Canvas_ExpeditionHUD/MenuRoot/InterfaceTab",
+      "script": "Assets/02_Scripts/UI/PlayerBuildStatusPanelUI.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 116849712}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: efbfb357f5a84624482d5dd244c724b5, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  equipmentTabButton: {fileID: 960200005}\n  cargoTabButton: {fileID: 960200014}\n  equipmentContentRoot: {fileID: 920000030}\n  cargoContentRoot: {fileID: 1334581682}\n  runResourcesText: {fileID: 1411407775}\n  cargoReturnProjectionText: {fileID: 960200077}\n  equipmentDetailScrollRect: {fileID: 960200060}\n  activeEffectsScrollRect: {fileID: 960200032}\n  activeHeadingText: {fileID: 166423718}\n  storageHeadingText: {fileID: 918658331}\n  cargoHeadingText: {fileID: 910100013}\n  storyProgressInspectButton: {fileID: 970300005}\n  storyProgressInspectionRoot: {fileID: 970300010}\n  storyProgressSummaryText: {fileID: 970300017}\n  storyProgressCloseButton: {fileID: 970300022}\n  structuralFrameLocalization: {fileID: 11400000, guid: 72f3724e1a6c4694831c6dc6fdb2fcf8, type: 2}\n  structuralFrameInspectButton: {fileID: 177075068}\n  structuralFrameInspectionRoot: {fileID: 728298923}\n  structuralFrameInspectionText: {fileID: 156758953}\n  structuralFrameCloseButton: {fileID: 1116184874}\n  storyRecoveryTitle: {fileID: 950100006}\n  storyRecoverySlots:\n  - part: 1\n    definition: {fileID: 11400000, guid: 81a700d18502403b9cb3725cb1b3cafc, type: 2}\n    root: {fileID: 950100008}\n    canvasGroup: {fileID: 950100011}\n    iconImage: {fileID: 950100019}\n    nameText: {fileID: 950100023}\n    statusText: {fileID: 950100027}\n    acquiredHighlight: {fileID: 950100015}\n    fallbackIcon: {fileID: 21300000, guid: cd5250470cdda1942aa31380318af9c5, type: 3}\n  - part: 2\n    definition: {fileID: 11400000, guid: 87c12dffd07c4bfdae9951ef7fe70517, type: 2}\n    root: {fileID: 950100029}\n    canvasGroup: {fileID: 950100032}\n    iconImage: {fileID: 950100040}\n    nameText: {fileID: 950100044}\n    statusText: {fileID: 950100048}\n    acquiredHighlight: {fileID: 950100036}\n    fallbackIcon: {fileID: 21300000, guid: cd5250470cdda1942aa31380318af9c5, type: 3}\n  - part: 3\n    definition: {fileID: 11400000, guid: e5f815d590894ec8a91112c0adfd1daa, type: 2}\n    root: {fileID: 950100050}\n    canvasGroup: {fileID: 950100053}\n    iconImage: {fileID: 950100061}\n    nameText: {fileID: 950100065}\n    statusText: {fileID: 950100069}\n    acquiredHighlight: {fileID: 950100057}\n    fallbackIcon: {fileID: 21300000, guid: cd5250470cdda1942aa31380318af9c5, type: 3}\n  root: {fileID: 1160451698}\n  canvasGroup: {fileID: 116849716}\n  deactivateVisualRootWhenClosed: 1\n  closeButton: {fileID: 0}\n  uiFont: {fileID: 11400000, guid: a515e1cce8497f2428a48929b1d41724, type: 2}\n  externalMenuControlsLifecycle: 1\n  holdTabToOpen: 1\n  fallbackKey: 3\n  pauseWhileOpen: 0\n  blockOpenWhileAnotherPauseActive: 1\n  showCursorWhileOpen: 1\n  unlockCursorWhileOpen: 1\n  shipPreviewImage: {fileID: 1802912941}\n  shipNameText: {fileID: 177075066}\n  shipWeaponText: {fileID: 0}\n  hpValueText: {fileID: 0}\n  coreSignalValueText: {fileID: 0}\n  cargoValueText: {fileID: 0}\n  tuningChipValueText: {fileID: 0}\n  emergencyReturnValueText: {fileID: 0}\n  tuningChipValueFormat: \"{0}\\uAC1C\"\n  shipDescriptionText: {fileID: 0}\n  shipPassiveText: {fileID: 0}\n  shipTipText: {fileID: 0}\n  normalStatColor: {r: 1, g: 1, b: 1, a: 1}\n  coreReadyColor: {r: 0.35, g: 1, b: 0.45, a: 1}\n  coreTrackingTip: \"\\uCF54\\uC5B4 \\uCD94\\uC801 \\uC2E0\\uD638\\uB97C \\uC218\\uC9D1\\uD574\n    \\uCF54\\uC5B4 \\uC704\\uCE58\\uB97C \\uCD94\\uC801\\uD558\\uC2ED\\uC2DC\\uC624.\\n\\uAE34\\uAE09\\uBCF5\\uADC0\n    \\uC2DC \\uBCF4\\uC874 \\uD55C\\uB3C4\\uB97C \\uCD08\\uACFC\\uD55C \\uC801\\uC7AC\\uBB3C\\uC740\n    \\uC190\\uC2E4\\uB429\\uB2C8\\uB2E4.\"\n  coreReadyTip: \"\\uCF54\\uC5B4 \\uC704\\uCE58\\uAC00 \\uACF5\\uAC1C\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4.\\n\\uBCF4\\uC2A4\\uC804\\uC5D0\n    \\uC9C4\\uC785\\uD558\\uAE30 \\uC804\\uC5D0 \\uCCB4\\uB825\\uACFC \\uC801\\uC7AC\\uB7C9\\uC744\n    \\uD655\\uC778\\uD558\\uC2ED\\uC2DC\\uC624.\"\n  region3InvestigationTip: \"\\uD655\\uC778\\uB418\\uC9C0 \\uC54A\\uC740 \\uC704\\uC0C1 \\uC2E0\\uD638\n    \\uC704\\uCE58\\uB97C \\uC870\\uC0AC\\uD558\\uC2ED\\uC2DC\\uC624.\\n\\uC9C0\\uB3C4\\uC640\n    \\uB808\\uC774\\uB354\\uC758 \\uBBF8\\uD655\\uC778 \\uD45C\\uC2DD\\uC744 \\uCD94\\uC801\\uD558\\uC2ED\\uC2DC\\uC624.\"\n  activeEquippedRoot: {fileID: 1344584798}\n  activeEmptyRoot: {fileID: 1088696052}\n  activeIconImage: {fileID: 1344584800}\n  activeNameText: {fileID: 276661664}\n  activeDescriptionText: {fileID: 863506903}\n  activeEffectText: {fileID: 960200022}\n  activeCooldownText: {fileID: 263229388}\n  activeChargeText: {fileID: 960200036}\n  activeStateText: {fileID: 960200040}\n  activeChargeSlider: {fileID: 0}\n  activeChargeFillImage: {fileID: 0}\n  activeReadyColor: {r: 0.35, g: 1, b: 0.45, a: 1}\n  activeChargingColor: {r: 0.35, g: 0.85, b: 1, a: 1}\n  activeUnavailableColor: {r: 0.65, g: 0.65, b: 0.65, a: 1}\n  showDefaultActiveOutsideRun: 1\n  fallbackDefaultReinforcementId: rf_emergency_return_anchor\n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  playerActionMapName: Player\n  fieldDropActionName: Dismantle\n  fieldDropKey: 21\n  activeSlotSelectButton: {fileID: 960200050}\n  activeFieldDropButton: {fileID: 960200045}\n  passiveFieldDropButton: {fileID: 960200065}\n  fieldDropHintText: {fileID: 960200073}\n  activeDropSelectedIndicator: {fileID: 0}\n  traitDropPickupPrefab: {fileID: 8404357525554655194, guid: 3ea6e25599d305746ac5ac564f71b728, type: 3}\n  cargoDropPickupPrefab: {fileID: 1684876249657189372, guid: 31dd73d4f0b2b9748b2d6213437b8fe9, type: 3}\n  fieldDropOrigin: {fileID: 0}\n  fieldDropDistance: 1.25\n  fieldDropBlockSeconds: 0.5\n  fallbackFieldDropDirection: {x: 0, y: -1}\n  cargoJettisonHoldDuration: 0.65\n  scrapJettisonAmount: 5\n  rareCargoJettisonAmount: 1\n  cargoJettisonDistance: 2\n  cargoRepickupBlockSeconds: 0.85\n  cargoManagementRoot: {fileID: 1334581683}\n  cargoLoadText: {fileID: 932000043}\n  cargoLoadSlider: {fileID: 932000014}\n  cargoManifestRows:\n  - currencyType: 2\n    root: {fileID: 223347013}\n    button: {fileID: 910000001}\n    backgroundImage: {fileID: 223347015}\n    iconImage: {fileID: 1254350148}\n    primaryText: {fileID: 944648126}\n    secondaryText: {fileID: 1051651446}\n    selectionOutline: {fileID: 910000004}\n  - currencyType: 3\n    root: {fileID: 123976797}\n    button: {fileID: 910000002}\n    backgroundImage: {fileID: 123976799}\n    iconImage: {fileID: 1045329025}\n    primaryText: {fileID: 264497455}\n    secondaryText: {fileID: 169857232}\n    selectionOutline: {fileID: 910000005}\n  - currencyType: 5\n    root: {fileID: 1917799652}\n    button: {fileID: 910000003}\n    backgroundImage: {fileID: 1917799654}\n    iconImage: {fileID: 1842619195}\n    primaryText: {fileID: 1041721795}\n    secondaryText: {fileID: 902837952}\n    selectionOutline: {fileID: 1917799656}\n  cargoShowAllButton: {fileID: 934000014}\n  cargoShowAllText: {fileID: 910000013}\n  cargoDetailActionsRoot: {fileID: 2103852625}\n  selectedCargoIconImage: {fileID: 12258555}\n  selectedCargoNameText: {fileID: 459408834}\n  selectedCargoStatsText: {fileID: 910000023}\n  selectedCargoQuantityText: {fileID: 910000033}\n  selectedCargoEmptyText: {fileID: 910000043}\n  selectedCargoAutoPickupText: {fileID: 910000108}\n  cargoQuantitySlider: {fileID: 910000054}\n  cargoQuantityOneButton: {fileID: 910000074}\n  cargoQuantityHalfButton: {fileID: 910000084}\n  cargoQuantityMaxButton: {fileID: 910000094}\n  cargoJettisonButton: {fileID: 910000114}\n  cargoAutoPickupButton: {fileID: 910000104}\n  passiveListMode: 0\n  passiveSortMode: 0\n  includePermanentActiveTraits: 1\n  includeRuntimeTraits: 1\n  includeHiddenTraits: 0\n  passiveColumnCount: 4\n  ownedSlotLabelFormat: Lv.{0}\n  unownedSlotLabel: x0\n  passiveScrollRect: {fileID: 293898468}\n  passiveContentRoot: {fileID: 1664639738}\n  passiveSlotPrefab: {fileID: 7022201286035371554, guid: d03960913d524e943b070e5938191675, type: 3}\n  passiveGridLayoutGroup: {fileID: 1664639739}\n  passiveContentSizeFitter: {fileID: 1664639740}\n  passiveCountText: {fileID: 910200013}\n  passiveEmptyRoot: {fileID: 0}\n  resetScrollPositionOnOpen: 1\n  selectedPassiveRoot: {fileID: 721280883}\n  selectedPassiveEmptyRoot: {fileID: 822727328}\n  selectedPassiveIconImage: {fileID: 843795983}\n  selectedPassiveNameText: {fileID: 703338306}\n  selectedPassiveCategoryText: {fileID: 0}\n  selectedPassiveRarityText: {fileID: 1348035431}\n  selectedPassiveRarityBadgeImage: {fileID: 2087719476}\n  selectedPassiveOwnedText: {fileID: 0}\n  selectedPassiveLevelText: {fileID: 1087315238}\n  selectedPassiveDescriptionText: {fileID: 1308589466}\n  selectedPassiveEffectText: {fileID: 1482405353}\n  selectedPassiveFlavorRoot: {fileID: 1990386231}\n  selectedPassiveFlavorText: {fileID: 1990386233}\n  traitFlavorOverrides: []\n  playerObject: {fileID: 0}\n  playerHealth: {fileID: 0}\n  cargoController: {fileID: 0}\n  reinforcementController: {fileID: 0}\n  shipVisualController: {fileID: 0}\n  shipDefinitions: []\n  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}\n  includeInspectorTraitDefinitions: 1\n  traitDefinitions: []\n  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}\n  includeInspectorReinforcementDefinitions: 1\n  reinforcementDefinitions: []\n  fallbackShipIcon: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  fallbackTraitIcon: {fileID: -9136572144232859775, guid: b3a9629e610c20448a0807cf00d7b908, type: 3}\n  fallbackReinforcementIcon: {fileID: 7843416716369364892, guid: b3a9629e610c20448a0807cf00d7b908, type: 3}\n  fallbackShipDescription: \"\\uAE30\\uCCB4 \\uC124\\uBA85\\uC774 \\uC5C6\\uC2B5\\uB2C8\\uB2E4.\""
+    },
+    {
+      "fileID": "910026701",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+      "script": "Assets/02_Scripts/UI/PlayerDashAfterimage.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910026698}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 2d568b2a906f8614b8e6913148b201c7, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerDash: {fileID: 1606698005}\n  normalDashPrefab: {fileID: 6743481428927527730, guid: 577f3368a5b1b254993bb21e565b3913, type: 3}\n  curseDashPrefab: {fileID: 2986105886865762931, guid: ae9b1d479e9ae8e45a103dc2d7754b9f, type: 3}\n  approvedEffectLifetime: 0.18\n  visualRoot: {fileID: 304464737}\n  sourceRenderers: []\n  afterimageParent: {fileID: 0}\n  spawnInterval: 0.035\n  lifeTime: 0.22\n  afterimageColor: {r: 1, g: 1, b: 1, a: 0.35}\n  sortingOrderOffset: -1\n  copySourceMaterial: 0"
+    },
+    {
+      "fileID": "1606697994",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerController2D.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 90635f8914a5b1c449f3b1036db64b1c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  actionMapName: Player\n  moveActionName: Move\n  moveSpeed: 5\n  aimVisualRoot: {fileID: 990690002}\n  rotationOffset: -90\n  aimDeadZoneDistance: 0.28\n  rotationSmoothSpeed: 28\n  useUnscaledRotationTime: 1\n  aimRotationStepDegrees: 0\n  defaultExternalPushDuration: 0.22\n  repositionBlockingLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  repositionClearancePadding: 0.04"
+    },
+    {
+      "fileID": "1606698000",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerHealth.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: dd801e4dfc27b2d49a00538a9b12fafb, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  maxHp: 20\n  invincibleTimeAfterHit: 0.2\n  armor: {fileID: 1606698018}\n  componentShield: {fileID: 1606698022}\n  spriteHitFlash: {fileID: 0}\n  autoCreateSpriteHitFlash: 1\n  useProceduralHitFeedback: 1\n  proceduralHitIntensity: 1.15\n  hitShakeAmplitude: 0.17\n  hitShakeDuration: 0.14\n  deathShakeAmplitude: 0.34\n  deathShakeDuration: 0.32\n  deathEffectPrefab: {fileID: 0}\n  deathEffectLifeTime: 0.5\n  useProceduralDeathEffectWhenPrefabMissing: 1\n  disableColliderOnDeath: 1\n  componentsToDisableOnDeath:\n  - {fileID: 1606697994}\n  - {fileID: 1606698005}\n  - {fileID: 1606698004}\n  - {fileID: 1606698002}\n  completeRunDirectlyOnDeath: 0"
+    },
+    {
+      "fileID": "1606698002",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerWeaponController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: da545a9f4527e364ab7f1ab866e99742, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  actionMapName: Player\n  fireActionName: Fire\n  firePoint: {fileID: 1641723303}\n  playerController: {fileID: 1606697994}\n  combatState: {fileID: 1606698003}\n  playerHealth: {fileID: 1606698000}\n  weaponModifiers: {fileID: 1606698009}\n  defaultWeaponTree: 2\n  loadout:\n  - weaponTreeType: 0\n    weapon: {fileID: 1606698008}\n  - weaponTreeType: 1\n    weapon: {fileID: 1606698007}\n  - weaponTreeType: 2\n    weapon: {fileID: 1606698006}\n  requireGameplayState: 0\n  blockFireOverUi: 1\n  blockOnlyInteractiveUi: 1"
+    },
+    {
+      "fileID": "1606698003",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerCombatState.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: be98f2d30f2ee8641956cc21b44ea057, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  noAttackTime: 2\n  noHitTime: 2\n  threatCheckRadius: 16\n  enemyLayer:\n    serializedVersion: 2\n    m_Bits: 64"
+    },
+    {
+      "fileID": "1606698004",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerInteractor.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: e57145d08f1bda741aa904091684eef0, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  actionMapName: Player\n  interactActionName: Interact\n  interactFallbackKey: 20\n  interactRadius: 1.5\n  interactableLayer:\n    serializedVersion: 2\n    m_Bits: 4352"
+    },
+    {
+      "fileID": "1606698005",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerDash.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: bea7e2cdd776310428a9ceafcd5c460a, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  actionMapName: Player\n  dashActionName: Dash\n  weaponController: {fileID: 1606698002}\n  fallbackWeaponTree: 2\n  dashDistance: 2.5\n  dashDuration: 0.12\n  dashCooldown: 2\n  projectileClearLayer:\n    serializedVersion: 2\n    m_Bits: 128\n  projectileClearRadius: 3\n  knockbackLayer:\n    serializedVersion: 2\n    m_Bits: 64\n  knockbackRadius: 1.2\n  knockbackDistance: 1.5\n  machineGunDashInvincibleOnly: 1\n  shotgunUsesNormalKnockback: 1\n  sniperUsesNormalKnockback: 0\n  sniperClearsProjectiles: 1\n  shotgunShockwaveRequiresUnlock: 1\n  shotgunShockwaveUnlocked: 0\n  useShockwave: 1\n  shockwavePrefab: {fileID: 708775973121913217, guid: 1198ce77258758242b6bb8d5d29073b3, type: 3}\n  shockwaveVfxRadius: 2.2\n  shockwaveVfxDuration: 1\n  shockwaveProjectileClearRadius: 2.2\n  shockwaveKnockbackRadius: 2\n  shockwaveKnockbackDistance: 2"
+    },
+    {
+      "fileID": "1606698006",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/MachineGunWeapon.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: e8fe561bc40f62242a8f922ec65fb12f, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  weaponDefinition: {fileID: 11400000, guid: 715f17ae583e03c4aa06b3f4a221631a, type: 2}\n  projectileDefinitionOverride: {fileID: 11400000, guid: 1e27537e09a8403489044b5f7b02b91b, type: 2}\n  fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: 50b69ab450da83f4793909f48072e7d0, type: 3}\n  muzzleEffectPrefab: {fileID: 6667513451687813765, guid: d70549c7b20764f4b97f2f154f4fef1f, type: 3}\n  muzzleEffectLifeTime: 0.099999994\n  rotateMuzzleEffectToShotDirection: 1\n  muzzleEffectRotationOffset: -90\n  fallbackDamage: 1\n  fallbackSpeed: 14\n  fallbackRange: 9\n  fallbackFireInterval: 0.1\n  fallbackProjectileCount: 1\n  fallbackSpreadAngle: 6\n  fallbackPierceCount: 0\n  terminalGuidanceTurnRateBonus: 150\n  terminalGuidanceAcquisitionRangeBonus: 1.5\n  terminalGuidanceRetentionRangeMultiplier: 1.5\n  terminalGuidanceCloseSteeringDistance: 0.75\n  leftFirePoint: {fileID: 1855713292}\n  rightFirePoint: {fileID: 1093548747}\n  startFromLeft: 1\n  useHeatSystem: 1\n  maxHeat: 100\n  heatPerShot: 4\n  coolingStartDelay: 0.25\n  coolingPerSecond: 55\n  overheatRecoveryRatio: 0.35\n  resetHeatOnEquip: 1"
+    },
+    {
+      "fileID": "1606698007",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/SniperWeapon.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 7c50eebf11bcaaf42a6ba8f1db82ea2d, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  weaponDefinition: {fileID: 11400000, guid: 29136609a73d37345be47df7df4fc676, type: 2}\n  projectileDefinitionOverride: {fileID: 11400000, guid: 2d59536954b8197419a709c5b1951da5, type: 2}\n  fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: ba4aef1757256894fae5f9a459c8efbc, type: 3}\n  muzzleEffectPrefab: {fileID: 8025369173214601544, guid: 5e0e8525752d4de47b12c8c19ef3e74e, type: 3}\n  muzzleEffectLifeTime: 0.12\n  rotateMuzzleEffectToShotDirection: 1\n  muzzleEffectRotationOffset: -90\n  fallbackMinDamage: 4\n  fallbackMaxDamage: 10\n  fallbackSpeed: 22\n  fallbackRange: 16\n  fallbackPierceCount: 3\n  fallbackMaxChargeTime: 1.2\n  minimumChargeTime: 0.15\n  chargeAudioStartDelay: 0.08\n  rapidClickLockout: 0.22\n  suppressCancelSoundBeforeMinimumCharge: 1\n  nextChargeDelay: 0.25\n  cancelChargeOnMove: 1\n  allowChargeWhileMoving: 1\n  movingChargeSpeedMultiplier: 0.6\n  enableSemiAutoWithoutTrait: 0\n  semiAutoProjectileDefinition: {fileID: 0}\n  fallbackSemiAutoDamage: 2.4\n  fallbackSemiAutoSpeed: 28\n  fallbackSemiAutoRange: 12\n  fallbackSemiAutoPierceCount: 1\n  semiAutoFireInterval: 0.28\n  semiAutoSoundVolumeMultiplier: 0.65\n  semiAutoAnimationPowerRatio: 0.3\n  delayChargePresentationUntilMinimumCharge: 1\n  stationaryAimOffsetMultiplier: 1.65\n  stationaryMouseDistanceMultiplier: 1.5\n  stationaryAimAssistByCharge:\n    serializedVersion: 2\n    m_Curve:\n    - serializedVersion: 3\n      time: 0\n      value: 0\n      inSlope: 0\n      outSlope: 0\n      tangentMode: 0\n      weightedMode: 0\n      inWeight: 0\n      outWeight: 0\n    - serializedVersion: 3\n      time: 1\n      value: 1\n      inSlope: 0\n      outSlope: 0\n      tangentMode: 0\n      weightedMode: 0\n      inWeight: 0\n      outWeight: 0\n    m_PreInfinity: 2\n    m_PostInfinity: 2\n    m_RotationOrder: 4\n  cameraZoomController: {fileID: 0}\n  autoResolveCameraZoomController: 1\n  fallbackChargeZoomBonus: 0.2\n  gungeonStyleCamera: {fileID: 0}\n  autoResolveGungeonStyleCamera: 1\n  chargeLoopChannel: sniper_charge\n  fallbackToStartSoundAsLoop: 1\n  chargeLoopStartPitchMultiplier: 0.78\n  chargeLoopEndPitchMultiplier: 1.34\n  chargeLoopStartVolumeMultiplier: 0.55\n  chargeLoopEndVolumeMultiplier: 1\n  chargeAudioCurve:\n    serializedVersion: 2\n    m_Curve:\n    - serializedVersion: 3\n      time: 0\n      value: 0\n      inSlope: 0\n      outSlope: 0\n      tangentMode: 0\n      weightedMode: 0\n      inWeight: 0\n      outWeight: 0\n    - serializedVersion: 3\n      time: 1\n      value: 1\n      inSlope: 0\n      outSlope: 0\n      tangentMode: 0\n      weightedMode: 0\n      inWeight: 0\n      outWeight: 0\n    m_PreInfinity: 2\n    m_PostInfinity: 2\n    m_RotationOrder: 4\n  showChargeAimLine: 1\n  createRuntimeChargeLineIfMissing: 1\n  chargeAimLine: {fileID: 0}\n  chargeLineMaterial: {fileID: 0}\n  chargeLineStartColor: {r: 0.2, g: 0.85, b: 1, a: 0.25}\n  chargeLineReadyColor: {r: 1, g: 0.9, b: 0.2, a: 0.95}\n  chargeLineMinWidth: 0.025\n  chargeLineMaxWidth: 0.085\n  chargeLineSortingLayerName: Default\n  chargeLineSortingOrder: 70\n  logProjectileFailure: 1"
+    },
+    {
+      "fileID": "1606698008",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/ShotgunWeapon.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: d6a2eff3bb8c9f64894827146060e172, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  weaponDefinition: {fileID: 11400000, guid: a3e5a1d20d5b8bc40916c7a38f2510c2, type: 2}\n  projectileDefinitionOverride: {fileID: 11400000, guid: 91c660533ad229f46ad2663fc60e31be, type: 2}\n  fallbackProjectilePrefab: {fileID: 4939712952834317954, guid: 743aa03d59494304a925c4990c102479, type: 3}\n  muzzleEffectPrefab: {fileID: 8199352480034675303, guid: 440995649546ce64c9e8ec828cfb3e32, type: 3}\n  muzzleEffectLifeTime: 0.12\n  rotateMuzzleEffectToShotDirection: 1\n  muzzleEffectRotationOffset: -90\n  fallbackDamage: 1.8\n  fallbackSpeed: 12\n  fallbackRange: 6.5\n  fallbackFireInterval: 0.85\n  fallbackProjectileCount: 6\n  fallbackSpreadAngle: 40\n  fallbackPierceCount: 0\n  useCenterWeightedSpread: 1\n  centerWeightExponent: 1.55\n  angleJitter: 1.25\n  projectileSpeedVariation: 0.04\n  projectileRangeVariation: 0.03\n  fullChokeAimError: 0.2\n  chokeFalloffEndAimError: 0.95\n  maximumChokeSpreadReduction: 0.4\n  minimumChokedSpreadAngle: 12\n  overpressureFullBonusDistance: 1.25\n  overpressureFalloffEndDistance: 4"
+    },
+    {
+      "fileID": "1606698009",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerWeaponModifiers.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 45e22069ed9a72e4db52147fde6e3323, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  damageMultiplier: 1\n  projectileSpeedMultiplier: 1\n  rangeMultiplier: 1\n  fireIntervalMultiplier: 1\n  spreadMultiplier: 1\n  projectileCountBonus: 0\n  pierceBonus: 0\n  removePierceDamageFalloffCount: 0\n  homingAngleBonus: 0\n  homingRangeBonus: 0\n  machineGunTerminalGuidanceCount: 0\n  shotgunCloseRangeDamagePercent: 0\n  chargeTimeMultiplier: 1\n  chargeDamageMultiplier: 1\n  sniperSemiAutoUnlockCount: 0"
+    },
+    {
+      "fileID": "1606698012",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerRuntimeStatApplier.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: a8d6699090142c24fa77ba5f2aa189b1, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerHealth: {fileID: 1606698000}\n  playerArmor: {fileID: 1606698018}\n  playerController: {fileID: 1606697994}\n  playerDash: {fileID: 1606698005}\n  weaponController: {fileID: 1606698002}\n  weaponModifiers: {fileID: 1606698009}\n  runtimeBonusState: {fileID: 1606698013}\n  cargoController: {fileID: 1606698028}\n  shipVisualController: {fileID: 1606698017}\n  baseMaxHp: 20\n  baseMaxArmor: 0\n  baseStartingArmor: 0\n  baseMoveSpeed: 6\n  baseDashDistance: 2\n  baseDashCooldown: 2\n  baseCargoCapacity: 100\n  baseEmergencyReturnCapacityRatio: 0.7\n  scrapCargoWeight: 2\n  coreShardCargoWeight: 12\n  stabilizedAlloyCargoWeight: 2\n  applyTraitEffectsCumulatively: 0\n  logApplyResult: 1"
+    },
+    {
+      "fileID": "1606698013",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerRuntimeBonusState.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: a329626ea44173d48a27566388b78cf1, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  scrapGainMultiplier: 1\n  creditsGainMultiplier: 1\n  harvestYieldMultiplier: 1\n  healEfficiencyMultiplier: 1\n  repairEfficiencyMultiplier: 1\n  pickupRangeBonus: 0\n  cargoCapacityBonus: 0\n  emergencyReturnCapacityRatioBonus: 0\n  harvestObjectDamageMultiplier: 1\n  radarScanRadiusBonus: 0\n  activeCooldownMultiplier: 1\n  radarTauntDurationBonus: 0\n  radarStealthDurationBonus: 0"
+    },
+    {
+      "fileID": "1606698015",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/ShipDeathBreakup.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 2f313c5b3f617eb4abb4fba7540d9204, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  normalVisualRoot: {fileID: 304464734}\n  parts:\n  - {fileID: 156192824}\n  - {fileID: 843989356}\n  - {fileID: 1122164105}\n  - {fileID: 264771297}\n  directionSpace: 0\n  directions:\n  - {x: -1, y: 1}\n  - {x: 1, y: 1}\n  - {x: -1, y: -1}\n  - {x: 1, y: -1}\n  minSpeed: 2.5\n  maxSpeed: 5\n  minAngularSpeed: 180\n  maxAngularSpeed: 540\n  linearDamping: 1.5\n  angularDamping: 1.5\n  destroyPartsAfterLifetime: 1\n  partLifetime: 2.5"
+    },
+    {
+      "fileID": "1606698016",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerAnimationController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 0\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 7d53cff076efc4648a66ee7883c2fdec, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  disableOnAwake: 1"
+    },
+    {
+      "fileID": "1606698017",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerShipVisualController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 89822d40a40a78b4bbd816ecf949d06c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  targetSpriteRenderer: {fileID: 910026700}\n  weaponController: {fileID: 1606698002}\n  defaultShipDefinition: {fileID: 11400000, guid: 5df70dd6b7c2a5d44973d79446078c7d, type: 2}\n  applyOnEnable: 1\n  disableLegacyAnimatorOnSpriteObject: 1\n  logMissingSprite: 1"
+    },
+    {
+      "fileID": "1606698018",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/UI/PlayerArmor.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: cbe6f9365c7ce2d4189d69b783d39f12, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  maxArmor: 0\n  currentArmor: 0"
+    },
+    {
+      "fileID": "1606698019",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Temp/PlayerRadarScanner.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: dbfe4ab68dcddf0499ebe525bbb0670c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  actionMapName: Player\n  radarActionName: Radar\n  radarFallbackKey: 31\n  quickScanActionName: RadarQuickScan\n  quickScanFallbackDisplay: Mouse 4\n  playerHealth: {fileID: 1606698000}\n  weaponController: {fileID: 1606698002}\n  runtimeBonusState: {fileID: 0}\n  radarPanelAnimator: {fileID: 1416371282}\n  radarHUD: {fileID: 146453324}\n  radarVFX: {fileID: 1606698020}\n  mapDiscoveryController: {fileID: 0}\n  objectiveDirector: {fileID: 0}\n  scanRadius: 22\n  radarTargetLayer:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  scanCooldown: 0.5\n  scanPulseVolumeScale: 0.75\n  enablePassiveRadar: 1\n  passiveRadarRadiusRatio: 0.5\n  passiveRadarTravelStep: 0.75\n  passiveRadarRefreshInterval: 0.35\n  includeGloballyRevealedCore: 0\n  sniperLingerTime: 6\n  drawScanRadius: 1"
+    },
+    {
+      "fileID": "1606698020",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/UI/PlayerRadarVFXController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 9ab9adadbc7c5144fa7a0dcde45f2ca9, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  effectOrigin: {fileID: 1606697998}\n  scanPulseEffectPrefab: {fileID: 708775973121913217, guid: 592a78b750174f64da883963fa93fa0d, type: 3}\n  scanPulseLifeTime: 2\n  scalePulseByScanRadius: 1\n  scanRadius: 15\n  scanPulseScaleMultiplier: 2\n  usePoolForPulse: 1\n  scanPulseColor: {r: 0.15, g: 0.82, b: 1, a: 0.15}"
+    },
+    {
+      "fileID": "1606698021",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Core/Flow/PlayerDeathSequenceController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 5ee6fd639b6c9af408dc51a0f82fee4c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerHealth: {fileID: 1606698000}\n  deathBreakup: {fileID: 1606698015}\n  delayBeforeResult: 0.8\n  deathReason: 3"
+    },
+    {
+      "fileID": "1606698025",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/EmergencyReturnExitSequence.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: bcd0f21023dafec4ba465ddaa5c5ffc2, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  visualRoot: {fileID: 304464737}\n  exitDirectionWorld: {x: 1, y: 0}\n  exitDistance: 12\n  exitDuration: 0.75\n  exitMoveCurve:\n    serializedVersion: 2\n    m_Curve:\n    - serializedVersion: 3\n      time: 0\n      value: 0\n      inSlope: 0\n      outSlope: 0\n      tangentMode: 0\n      weightedMode: 0\n      inWeight: 0\n      outWeight: 0\n    - serializedVersion: 3\n      time: 1\n      value: 1\n      inSlope: 0\n      outSlope: 0\n      tangentMode: 0\n      weightedMode: 0\n      inWeight: 0\n      outWeight: 0\n    m_PreInfinity: 2\n    m_PostInfinity: 2\n    m_RotationOrder: 4\n  scaleDuringExit: 1\n  endScaleMultiplier: 0.75\n  hideVisualAfterMove: 1\n  useScreenFade: 1\n  fadeInDuration: 0.35\n  blackHoldBeforeResult: 0.05\n  waitResultPanelBeforeFadeOut: 0.25\n  fadeOutDuration: 0.35\n  screenFader: {fileID: 513467716}\n  playerRigidbody: {fileID: 1606697997}\n  playerController: {fileID: 1606697994}\n  playerDash: {fileID: 1606698005}\n  playerWeaponController: {fileID: 1606698002}\n  playerInteractor: {fileID: 1606698004}\n  collidersToDisableDuringExit: []\n  extraComponentsToDisableDuringExit: []"
+    },
+    {
+      "fileID": "1606698026",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/VFX/PlayerThrusterVFX.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: b17d27e83ff259442a7c3c724e491305, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerController: {fileID: 1606697994}\n  playerDash: {fileID: 1606698005}\n  playerHealth: {fileID: 1606698000}\n  exhaustPoints:\n  - {fileID: 1715224682}\n  - {fileID: 1665838939}\n  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}\n  dashExhaustPrefab: {fileID: 0}\n  moveSpawnInterval: 0.08\n  dashSpawnInterval: 0.035\n  effectLifeTime: 0.25\n  spawnWhileMoving: 1\n  spawnWhileDashing: 1\n  spawnAllExhaustPoints: 1\n  useExhaustPointRotation: 1\n  rotateAgainstMoveDirection: 0\n  rotationOffset: -90\n  positionJitter: 0.02"
+    },
+    {
+      "fileID": "1606698027",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerReinforcementController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 0571bb73b9e070a449251dabde610ec8, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  inputActions: {fileID: -944628639613478452, guid: 99f22a85a3f432e418ee7d4a8d4a77ce, type: 3}\n  actionMapName: Player\n  useActionName: UseReinforcement\n  allowKeyboardFallback: 1\n  fallbackKey: 32\n  emergencyReturnController: {fileID: 1606698023}\n  defaultEnemyLayer:\n    serializedVersion: 2\n    m_Bits: 64\n  defaultProjectileLayer:\n    serializedVersion: 2\n    m_Bits: 128\n  useEffectPrefab: {fileID: 0}\n  useEffectLifetime: 0.35\n  dropCurrentEquipmentOnReplace: 1\n  dropPickupPrefab: {fileID: 5731060007047836178, guid: 68a782fdd93f485418b72f76aa265798, type: 3}\n  dropOrigin: {fileID: 0}\n  dropDistance: 1.25\n  dropPickupBlockSeconds: 0.5\n  fallbackDropDirection: {x: 0, y: -1}\n  logUseResult: 0"
+    },
+    {
+      "fileID": "1606698028",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerCargoController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 2bbad85b53b7f2f4fa3ae6fe6eadc582, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  fallbackCapacity: 100\n  fallbackEmergencyReturnRatio: 0.7\n  overloadedRatio: 0.8\n  criticalRatio: 0.95\n  overloadedMoveSpeedMultiplier: 0.95\n  overloadedDashCooldownMultiplier: 1.1\n  criticalMoveSpeedMultiplier: 0.92\n  criticalDashCooldownMultiplier: 1.2"
+    },
+    {
+      "fileID": "1606698029",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerMovementAudioController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: a5fc459b76a74a90944e47d5ba1eb8c1, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  movePuffEventId: ship_move_puff\n  interval: 0.14\n  minimumInputMagnitude: 0.15\n  volumeScale: 0.25\n  playerController: {fileID: 1606697994}\n  playerDash: {fileID: 1606698005}\n  playerHealth: {fileID: 1606698000}"
+    },
+    {
+      "fileID": "1830192615",
+      "path": "Canvas_WorldHUD/PlayerChargeGauge",
+      "script": "Assets/02_Scripts/UI/PlayerChargeGaugeUI.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1830192609}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: bdb9c7cd859a56b4e8447384b5d9480a, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerTarget: {fileID: 1606697998}\n  chargeGauge: {fileID: 1830192614}\n  follower: {fileID: 1830192616}\n  canvasGroup: {fileID: 1830192611}\n  weaponController: {fileID: 0}\n  weaponSources: []\n  chargingTextFormat: '{0:0}%'\n  hideOnAwake: 1\n  hideWhenReleased: 1\n  chargeColor: {r: 0.35, g: 0.8, b: 1, a: 1}\n  machineGunCoolingColor: {r: 0.25, g: 1, b: 0.35, a: 1}\n  machineGunReadyColor: {r: 0.75, g: 1, b: 0.78, a: 1}\n  readyPulseHoldSeconds: 0.3"
+    },
+    {
+      "fileID": "2099000100",
+      "path": "World_Object/Player",
+      "script": "Assets/02_Scripts/Player/PlayerVisualStateController.cs",
+      "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 4f72c35ad8de46e08af46ef083311934, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  curseStatusVfx: {fileID: 1036896327}\n  curseStatusParticles: {fileID: 1054265553}\n  rectTraceRenderer: {fileID: 1846636443}\n  rectTraceFrames:\n  - {fileID: 1476112295, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: 1162952273, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -1460953804, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -425248210, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -1423456871, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -391679716, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -2051832336, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -1456830323, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  shipVisualController: {fileID: 1606698017}\n  weaponController: {fileID: 1606698002}\n  playerHealth: {fileID: 1606698000}\n  baseSpriteRenderer: {fileID: 910026700}\n  normalMachineGunSprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  cursedBaseSprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}\n  weaponAccentRenderer: {fileID: 2099000103}\n  curseVisualRoot: {fileID: 2099000110}\n  curseEdgeRenderer: {fileID: 2099000122}\n  curseAfterimageRenderer: {fileID: 2099000132}\n  curseFragmentParticles: {fileID: 0}\n  curseTraitDefinition: {fileID: 11400000, guid: 2acdf8b0594e4b7b9ebaae09a8860b6a, type: 2}\n  curseEdgeColor: {r: 0.65, g: 0.2, b: 1, a: 0.38}\n  curseAfterimageColor: {r: 0.75, g: 0.25, b: 1, a: 0.55}\n  machineGunColor: {r: 0.25, g: 1, b: 0.35, a: 1}\n  shotgunColor: {r: 1, g: 0.55, b: 0.12, a: 1}\n  sniperColor: {r: 0.2, g: 0.72, b: 1, a: 1}\n  recoilVisualRoot: {fileID: 0}\n  machineGunRecoilDistance: 0.018\n  shotgunRecoilDistance: 0.11\n  sniperRecoilDistance: 0.1\n  machineGunCameraAmplitude: 0.018\n  shotgunCameraAmplitude: 0.07\n  sniperCameraAmplitude: 0.06\n  machineGunCameraMinimumInterval: 0.18\n  overpressurePresentationMultiplier: 1.12\n  glitchOffset: 0.04\n  ambientGlitchDuration: 0.12\n  ambientGlitchIntervalMin: 2.5\n  ambientGlitchIntervalMax: 5"
+    }
+  ],
+  "colliders": [
+    {
+      "fileID": "1606697995",
+      "path": "World_Object/Player",
+      "type": "58",
+      "world_scale": [
+        0.6,
+        0.6,
+        1.0
+      ],
+      "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 0\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.17020631"
+    },
+    {
+      "fileID": "1993470172",
+      "path": "World_Object/Player/WorldCollider",
+      "type": "61",
+      "world_scale": [
+        0.6,
+        0.6,
+        1.0
+      ],
+      "serialized": "BoxCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1993470170}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 0\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: -0.002405554, y: 0.0024055094}\n  m_SpriteTilingProperty:\n    border: {x: 0, y: 0, z: 0, w: 0}\n    pivot: {x: 0, y: 0}\n    oldSize: {x: 0, y: 0}\n    newSize: {x: 0, y: 0}\n    adaptiveTilingThreshold: 0\n    drawMode: 0\n    adaptiveTiling: 0\n  m_AutoTiling: 0\n  m_Size: {x: 0.60549396, y: 0.605494}\n  m_EdgeRadius: 0"
+    },
+    {
+      "fileID": "2107357543",
+      "path": "CoreRoot/SpaceBackgroundRoot",
+      "type": "60",
+      "world_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serialized": "PolygonCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2107357540}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_SpriteTilingProperty:\n    border: {x: 0, y: 0, z: 0, w: 0}\n    pivot: {x: 0.5, y: 0.5}\n    oldSize: {x: 128, y: 128}\n    newSize: {x: 40.96, y: 40.96}\n    adaptiveTilingThreshold: 0.5\n    drawMode: 0\n    adaptiveTiling: 0\n  m_AutoTiling: 0\n  m_Points:\n    m_Paths:\n    - - {x: -20.172398, y: 20.758102}\n      - {x: -20.56287, y: -20.758102}\n      - {x: 20.367638, y: -21.343803}\n      - {x: 20.758106, y: 20.562866}\n  m_UseDelaunayMesh: 0"
+    }
+  ],
+  "anchors": [
+    {
+      "fileID": "1093548747",
+      "path": "World_Object/Player/AimVisualRoot/FirePoint/MachineGun_RightFirePoint",
+      "position": [
+        0.261,
+        -0.144,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale_chain": [
+        {
+          "name": "World_Object",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Player",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "AimVisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "FirePoint",
+          "position": [
+            0.0,
+            0.491,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "MachineGun_RightFirePoint",
+          "position": [
+            0.261,
+            -0.144,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "fileID": "1641723303",
+      "path": "World_Object/Player/AimVisualRoot/FirePoint",
+      "position": [
+        0.0,
+        0.491,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale_chain": [
+        {
+          "name": "World_Object",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Player",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "AimVisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "FirePoint",
+          "position": [
+            0.0,
+            0.491,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "fileID": "1665838939",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/Exhaust_Right",
+      "position": [
+        0.231,
+        -0.605,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale_chain": [
+        {
+          "name": "World_Object",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Player",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "AimVisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "VisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "Exhaust_Right",
+          "position": [
+            0.231,
+            -0.605,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "fileID": "1715224682",
+      "path": "World_Object/Player/AimVisualRoot/VisualRoot/Exhaust_Left",
+      "position": [
+        -0.245,
+        -0.59800005,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale_chain": [
+        {
+          "name": "World_Object",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Player",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "AimVisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "VisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "Exhaust_Left",
+          "position": [
+            -0.245,
+            -0.59800005,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "fileID": "1855713292",
+      "path": "World_Object/Player/AimVisualRoot/FirePoint/MachineGun_LeftFirePoint",
+      "position": [
+        -0.276,
+        -0.148,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale_chain": [
+        {
+          "name": "World_Object",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Player",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "name": "AimVisualRoot",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "FirePoint",
+          "position": [
+            0.0,
+            0.491,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "MachineGun_LeftFirePoint",
+          "position": [
+            -0.276,
+            -0.148,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "nested_prefab_modifications": [
+    "PrefabInstance:\n  m_ObjectHideFlags: 0\n  serializedVersion: 2\n  m_Modification:\n    serializedVersion: 3\n    m_TransformParent: {fileID: 868975668}\n    m_Modifications:\n    - target: {fileID: 2193728957727496535, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_Name\n      value: FieldNPC_Base\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalPosition.x\n      value: -2.969\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalPosition.y\n      value: -0.153\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalPosition.z\n      value: -0.04199885\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalRotation.w\n      value: 1\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalRotation.x\n      value: 0\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalRotation.y\n      value: 0\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalRotation.z\n      value: 0\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalEulerAnglesHint.x\n      value: 0\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalEulerAnglesHint.y\n      value: 0\n      objectReference: {fileID: 0}\n    - target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}\n      propertyPath: m_LocalEulerAnglesHint.z\n      value: 0\n      objectReference: {fileID: 0}\n    m_RemovedComponents: []\n    m_RemovedGameObjects: []\n    m_AddedGameObjects: []\n    m_AddedComponents: []\n  m_SourcePrefab: {fileID: 100100000, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+  ]
+}

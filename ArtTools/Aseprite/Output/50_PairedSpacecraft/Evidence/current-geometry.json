@@ -1,0 +1,3576 @@
+[
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "entries": [
+      {
+        "fileID": "53565298",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "fileID": "53565298",
+          "localPosition": {
+            "x": 0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.15,
+            0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 53565297}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "53565299",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "fileID": "53565298",
+          "localPosition": {
+            "x": 0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.15,
+            0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 53565297}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "53565300",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "fileID": "53565298",
+          "localPosition": {
+            "x": 0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.15,
+            0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 53565297}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1283368532, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "209348331",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/FirePoint",
+          "fileID": "209348331",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.542,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.3252
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 209348330}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0.542, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 964293404}\n  - {fileID: 630764181}\n  m_Father: {fileID: 990691002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "354113141",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 990691002}\n  - {fileID: 748417706}\n  - {fileID: 1861481655}\n  m_Father: {fileID: 911093136}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "354113157",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/VFX/PlayerThrusterVFX.cs",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: b17d27e83ff259442a7c3c724e491305, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerController: {fileID: 354113153}\n  playerDash: {fileID: 354113142}\n  playerHealth: {fileID: 354113148}\n  exhaustPoints:\n  - {fileID: 914989907}\n  - {fileID: 1999836391}\n  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}\n  dashExhaustPrefab: {fileID: 0}\n  moveSpawnInterval: 0.08\n  dashSpawnInterval: 0.035\n  effectLifeTime: 0.25\n  spawnWhileMoving: 1\n  spawnWhileDashing: 1\n  spawnAllExhaustPoints: 1\n  useExhaustPointRotation: 1\n  rotateAgainstMoveDirection: 0\n  rotationOffset: -90\n  positionJitter: 0.02"
+      },
+      {
+        "fileID": "354113159",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Player/PlayerVisualStateController.cs",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 4f72c35ad8de46e08af46ef083311934, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  curseStatusVfx: {fileID: 1784134560}\n  curseStatusParticles: {fileID: 1167700940}\n  rectTraceRenderer: {fileID: 1168381707}\n  rectTraceFrames:\n  - {fileID: 1476112295, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: 1162952273, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -1460953804, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -425248210, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -1423456871, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -391679716, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -2051832336, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -1456830323, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  shipVisualController: {fileID: 354113160}\n  weaponController: {fileID: 354113143}\n  playerHealth: {fileID: 354113148}\n  baseSpriteRenderer: {fileID: 1059251391}\n  normalMachineGunSprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  cursedBaseSprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}\n  weaponAccentRenderer: {fileID: 921595200}\n  curseVisualRoot: {fileID: 1778125789}\n  curseEdgeRenderer: {fileID: 535544338}\n  curseAfterimageRenderer: {fileID: 2131215224}\n  curseFragmentParticles: {fileID: 0}\n  curseTraitDefinition: {fileID: 11400000, guid: 2acdf8b0594e4b7b9ebaae09a8860b6a, type: 2}\n  curseEdgeColor: {r: 0.65, g: 0.2, b: 1, a: 0.38}\n  curseAfterimageColor: {r: 0.75, g: 0.25, b: 1, a: 0.55}\n  machineGunColor: {r: 0.25, g: 1, b: 0.35, a: 1}\n  shotgunColor: {r: 1, g: 0.55, b: 0.12, a: 1}\n  sniperColor: {r: 0.2, g: 0.72, b: 1, a: 1}\n  recoilVisualRoot: {fileID: 0}\n  machineGunRecoilDistance: 0.018\n  shotgunRecoilDistance: 0.11\n  sniperRecoilDistance: 0.1\n  machineGunCameraAmplitude: 0.018\n  shotgunCameraAmplitude: 0.07\n  sniperCameraAmplitude: 0.06\n  machineGunCameraMinimumInterval: 0.18\n  overpressurePresentationMultiplier: 1.12\n  glitchOffset: 0.04\n  ambientGlitchDuration: 0.12\n  ambientGlitchIntervalMin: 2.5\n  ambientGlitchIntervalMax: 5"
+      },
+      {
+        "fileID": "354113160",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Player/PlayerShipVisualController.cs",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 89822d40a40a78b4bbd816ecf949d06c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  targetSpriteRenderer: {fileID: 1059251391}\n  weaponController: {fileID: 354113143}\n  defaultShipDefinition: {fileID: 11400000, guid: 5df70dd6b7c2a5d44973d79446078c7d, type: 2}\n  applyOnEnable: 1\n  disableLegacyAnimatorOnSpriteObject: 1\n  logMissingSprite: 1"
+      },
+      {
+        "fileID": "354113167",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Player/ShipDeathBreakup.cs",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 2f313c5b3f617eb4abb4fba7540d9204, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  normalVisualRoot: {fileID: 2053175802}\n  parts:\n  - {fileID: 1345951878}\n  - {fileID: 53565299}\n  - {fileID: 905215246}\n  - {fileID: 1277484239}\n  directionSpace: 0\n  directions:\n  - {x: -1, y: 1}\n  - {x: 1, y: 1}\n  - {x: -1, y: -1}\n  - {x: 1, y: -1}\n  minSpeed: 2.5\n  maxSpeed: 5\n  minAngularSpeed: 180\n  maxAngularSpeed: 540\n  linearDamping: 1.5\n  angularDamping: 1.5\n  destroyPartsAfterLifetime: 1\n  partLifetime: 2.5"
+      },
+      {
+        "fileID": "354113170",
+        "type": "CircleCollider2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0.014524102, y: -0.038544938}\n  m_Radius: 0.17020631",
+        "radius": "0.17020631",
+        "offset": {
+          "x": 0.014524102,
+          "y": -0.038544938
+        },
+        "isTrigger": "1",
+        "polygon": []
+      },
+      {
+        "fileID": "354113171",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 354113140}\n  m_BodyType: 0\n  m_Simulated: 1\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 1\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 4"
+      },
+      {
+        "fileID": "535544337",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+          "fileID": "535544337",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.75,
+            0.75
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 535544336}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.25, y: 1.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1778125790}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "535544338",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+          "fileID": "535544337",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.75,
+            0.75
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 535544336}\n  m_Enabled: 0\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -1\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 0.65, g: 0.2, b: 1, a: 0.38}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "630764181",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/FirePoint/MachineGun_RightFirePoint",
+          "fileID": "630764181",
+          "localPosition": {
+            "x": 0.362,
+            "y": -0.212,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.21719999999999998,
+            0.198
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 630764180}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0.362, y: -0.212, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 209348331}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "748417706",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/WorldCollider",
+          "fileID": "748417706",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 748417705}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 354113141}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "748417707",
+        "type": "PolygonCollider2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player/WorldCollider",
+          "fileID": "748417706",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "PolygonCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 748417705}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 0\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_SpriteTilingProperty:\n    border: {x: 0, y: 0, z: 0, w: 0}\n    pivot: {x: 0.5, y: 0.5}\n    oldSize: {x: 0.8125, y: 0.90625}\n    newSize: {x: 0.8125, y: 0.90625}\n    adaptiveTilingThreshold: 0.5\n    drawMode: 0\n    adaptiveTiling: 0\n  m_AutoTiling: 0\n  m_Points:\n    m_Paths:\n    - - {x: 0.07902971, y: 0.45737737}\n      - {x: -0.071581885, y: 0.45912075}\n      - {x: -0.24908893, y: 0.31068146}\n      - {x: -0.31231636, y: 0.1722351}\n      - {x: -0.34621945, y: 0.044951722}\n      - {x: -0.37733534, y: -0.044823967}\n      - {x: -0.40300614, y: -0.17052734}\n      - {x: -0.40225285, y: -0.23073791}\n      - {x: -0.24709037, y: -0.45912075}\n      - {x: 0.2558121, y: -0.46111935}\n      - {x: 0.3762712, y: -0.2966913}\n      - {x: 0.4138217, y: -0.23337002}\n      - {x: 0.29632765, y: 0.24436796}\n      - {x: 0.24872881, y: 0.30123228}\n  m_UseDelaunayMesh: 0",
+        "radius": "",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "isTrigger": "0",
+        "polygon": [
+          [
+            0.07902971,
+            0.45737737
+          ],
+          [
+            -0.071581885,
+            0.45912075
+          ],
+          [
+            -0.24908893,
+            0.31068146
+          ],
+          [
+            -0.31231636,
+            0.1722351
+          ],
+          [
+            -0.34621945,
+            0.044951722
+          ],
+          [
+            -0.37733534,
+            -0.044823967
+          ],
+          [
+            -0.40300614,
+            -0.17052734
+          ],
+          [
+            -0.40225285,
+            -0.23073791
+          ],
+          [
+            -0.24709037,
+            -0.45912075
+          ],
+          [
+            0.2558121,
+            -0.46111935
+          ],
+          [
+            0.3762712,
+            -0.2966913
+          ],
+          [
+            0.4138217,
+            -0.23337002
+          ],
+          [
+            0.29632765,
+            0.24436796
+          ],
+          [
+            0.24872881,
+            0.30123228
+          ]
+        ]
+      },
+      {
+        "fileID": "905215245",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "fileID": "905215245",
+          "localPosition": {
+            "x": -0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.15,
+            -0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 905215244}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "905215246",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "fileID": "905215245",
+          "localPosition": {
+            "x": -0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.15,
+            -0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 905215244}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "905215247",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "fileID": "905215245",
+          "localPosition": {
+            "x": -0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.15,
+            -0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 905215244}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1121910924, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "914989907",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/Exhaust_Left",
+          "fileID": "914989907",
+          "localPosition": {
+            "x": -0.245,
+            "y": -0.458,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.147,
+            -0.2748
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 914989906}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.245, y: -0.458, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "921595199",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+          "fileID": "921595199",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.40625,
+            "y": 1.40625,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.84375,
+            0.84375
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 921595198}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.40625, y: 1.40625, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "921595200",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+          "fileID": "921595199",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.40625,
+            "y": 1.40625,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.84375,
+            0.84375
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 921595198}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 0.25, g: 1, b: 0.35, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "964293404",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/FirePoint/MachineGun_LeftFirePoint",
+          "fileID": "964293404",
+          "localPosition": {
+            "x": -0.358,
+            "y": -0.218,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.2148,
+            0.1944
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 964293403}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: -0.358, y: -0.218, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 209348331}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "974255355",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts",
+          "fileID": "974255355",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 974255354}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1345951877}\n  - {fileID: 53565298}\n  - {fileID: 905215245}\n  - {fileID: 1277484238}\n  m_Father: {fileID: 990691002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "990691002",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot",
+          "fileID": "990691002",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 990691001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2053175803}\n  - {fileID: 209348331}\n  - {fileID: 974255355}\n  m_Father: {fileID: 354113141}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1059251390",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+          "fileID": "1059251390",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.75,
+            0.75
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1059251389}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.25, y: 1.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1059251391",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+          "fileID": "1059251390",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.75,
+            0.75
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1059251389}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 1\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1167700938",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseSquareFragments",
+          "fileID": "1167700938",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1167700937}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1168381706",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/RectangularTrace",
+          "fileID": "1168381706",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.6666666,
+            "y": 1.6666666,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.99999996,
+            0.99999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1168381705}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.6666666, y: 1.6666666, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1168381707",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/RectangularTrace",
+          "fileID": "1168381706",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.6666666,
+            "y": 1.6666666,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.99999996,
+            0.99999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1168381705}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -1\n  m_Sprite: {fileID: 1476112295, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 0.32}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1218177569",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "TutorialRoot/PlayerSpawn",
+          "fileID": "1218177569",
+          "localPosition": {
+            "x": -16.0,
+            "y": -12.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            1.0,
+            1.0
+          ],
+          "worldPositionAtSavedRest": [
+            -16.0,
+            -12.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1218177568}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -16, y: -12, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 192510556}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1277484238",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "fileID": "1277484238",
+          "localPosition": {
+            "x": 0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.15,
+            -0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1277484237}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1277484239",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "fileID": "1277484238",
+          "localPosition": {
+            "x": 0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.15,
+            -0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1277484237}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "1277484240",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "fileID": "1277484238",
+          "localPosition": {
+            "x": 0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.15,
+            -0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1277484237}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1410795175, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1345951877",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "fileID": "1345951877",
+          "localPosition": {
+            "x": -0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.15,
+            0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1345951876}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1345951878",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "fileID": "1345951877",
+          "localPosition": {
+            "x": -0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.15,
+            0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1345951876}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "1345951879",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "fileID": "1345951877",
+          "localPosition": {
+            "x": -0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.15,
+            0.15
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1345951876}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: -2121484141, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1778125790",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot",
+          "fileID": "1778125790",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1778125789}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 535544337}\n  - {fileID: 2131215223}\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1784134559",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/ApprovedCurseStatus",
+          "fileID": "1784134559",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.6666666,
+            "y": 1.6666666,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.99999996,
+            0.99999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1784134558}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.6666666, y: 1.6666666, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1784134561",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/ApprovedCurseStatus",
+          "fileID": "1784134559",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.6666666,
+            "y": 1.6666666,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.99999996,
+            0.99999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1784134558}\n  m_Enabled: 0\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1419923689, guid: ae19c9e633cbe0b41b82a7cbb9574433, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1.5, y: 1.5}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1861481655",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/CameraTarget",
+          "fileID": "1861481655",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1861481654}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 354113141}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1999836391",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/Exhaust_Right",
+          "fileID": "1999836391",
+          "localPosition": {
+            "x": 0.231,
+            "y": -0.465,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.1386,
+            -0.279
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1999836390}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.231, y: -0.465, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2053175803}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2053175803",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot",
+          "fileID": "2053175803",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2053175802}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1059251390}\n  - {fileID: 914989907}\n  - {fileID: 1999836391}\n  - {fileID: 921595199}\n  - {fileID: 1778125790}\n  - {fileID: 1168381706}\n  - {fileID: 1784134559}\n  - {fileID: 1167700938}\n  m_Father: {fileID: 990691002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2131215223",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+          "fileID": "2131215223",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.02,
+            "y": 1.02,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.612,
+            0.612
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2131215222}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.02, y: 1.02, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1778125790}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2131215224",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+          "fileID": "2131215223",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.02,
+            "y": 1.02,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.612,
+            0.612
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2131215222}\n  m_Enabled: 0\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 0.75, g: 0.25, b: 1, a: 0.55}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      }
+    ]
+  },
+  {
+    "asset": "Assets/01_Scenes/Expedition.unity",
+    "entries": [
+      {
+        "fileID": "156192822",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "fileID": "156192822",
+          "localPosition": {
+            "x": -0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.09,
+            0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 156192821}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1191131371}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "156192823",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "fileID": "156192822",
+          "localPosition": {
+            "x": -0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.09,
+            0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 156192821}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: -2121484141, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "156192824",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "fileID": "156192822",
+          "localPosition": {
+            "x": -0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.09,
+            0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 156192821}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "264771297",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "fileID": "264771299",
+          "localPosition": {
+            "x": 0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.09,
+            -0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 264771296}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "264771298",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "fileID": "264771299",
+          "localPosition": {
+            "x": 0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.09,
+            -0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 264771296}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1410795175, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "264771299",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "fileID": "264771299",
+          "localPosition": {
+            "x": 0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.09,
+            -0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 264771296}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1191131371}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "304464737",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot",
+          "fileID": "304464737",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 304464734}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 910026699}\n  - {fileID: 1715224682}\n  - {fileID: 1665838939}\n  - {fileID: 2099000102}\n  - {fileID: 2099000111}\n  - {fileID: 1846636442}\n  - {fileID: 1036896326}\n  - {fileID: 1054265551}\n  m_Father: {fileID: 990690002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "843989354",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "fileID": "843989354",
+          "localPosition": {
+            "x": 0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.09,
+            0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 843989353}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1191131371}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "843989355",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "fileID": "843989354",
+          "localPosition": {
+            "x": 0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.09,
+            0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 843989353}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1283368532, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "843989356",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "fileID": "843989354",
+          "localPosition": {
+            "x": 0.25,
+            "y": 0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.09,
+            0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 843989353}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "910026699",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+          "fileID": "910026699",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.44999999999999996,
+            0.44999999999999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910026698}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.25, y: 1.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "910026700",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+          "fileID": "910026699",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.44999999999999996,
+            0.44999999999999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 910026698}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 1\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "990690002",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot",
+          "fileID": "990690002",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 990690001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 304464737}\n  - {fileID: 1641723303}\n  - {fileID: 1191131371}\n  m_Father: {fileID: 1606697998}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1036896326",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/ApprovedCurseStatus",
+          "fileID": "1036896326",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 2.7777777,
+            "y": 2.7777777,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.999999972,
+            0.999999972
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1036896325}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 2.7777777, y: 2.7777777, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1036896328",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/ApprovedCurseStatus",
+          "fileID": "1036896326",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 2.7777777,
+            "y": 2.7777777,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.999999972,
+            0.999999972
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1036896325}\n  m_Enabled: 0\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1419923689, guid: ae19c9e633cbe0b41b82a7cbb9574433, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1.5, y: 1.5}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1054265551",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseSquareFragments",
+          "fileID": "1054265551",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1054265550}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1093548747",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/FirePoint/MachineGun_RightFirePoint",
+          "fileID": "1093548747",
+          "localPosition": {
+            "x": 0.261,
+            "y": -0.144,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.1566,
+            0.2082
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1093548746}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0.261, y: -0.144, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1641723303}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1122164103",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "fileID": "1122164103",
+          "localPosition": {
+            "x": -0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.09,
+            -0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1122164102}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1191131371}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1122164104",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "fileID": "1122164103",
+          "localPosition": {
+            "x": -0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.09,
+            -0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1122164102}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 1121910924, guid: 46dd9763acd779d43aa5d44bcfd28b1c, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.25, y: 0.25}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1122164105",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "fileID": "1122164103",
+          "localPosition": {
+            "x": -0.25,
+            "y": -0.25,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.09,
+            -0.09
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1122164102}\n  m_BodyType: 0\n  m_Simulated: 0\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 0"
+      },
+      {
+        "fileID": "1191131371",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/DeathParts",
+          "fileID": "1191131371",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1191131370}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 156192822}\n  - {fileID: 843989354}\n  - {fileID: 1122164103}\n  - {fileID: 264771299}\n  m_Father: {fileID: 990690002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1505276000",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/CameraTarget",
+          "fileID": "1505276000",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1505275999}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1606697998}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1606697995",
+        "type": "CircleCollider2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 0\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.17020631",
+        "radius": "0.17020631",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "isTrigger": "0",
+        "polygon": []
+      },
+      {
+        "fileID": "1606697997",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_BodyType: 0\n  m_Simulated: 1\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 1\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 4"
+      },
+      {
+        "fileID": "1606697998",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 990690002}\n  - {fileID: 1993470171}\n  - {fileID: 1505276000}\n  m_Father: {fileID: 868975668}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1606698015",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Player/ShipDeathBreakup.cs",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 2f313c5b3f617eb4abb4fba7540d9204, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  normalVisualRoot: {fileID: 304464734}\n  parts:\n  - {fileID: 156192824}\n  - {fileID: 843989356}\n  - {fileID: 1122164105}\n  - {fileID: 264771297}\n  directionSpace: 0\n  directions:\n  - {x: -1, y: 1}\n  - {x: 1, y: 1}\n  - {x: -1, y: -1}\n  - {x: 1, y: -1}\n  minSpeed: 2.5\n  maxSpeed: 5\n  minAngularSpeed: 180\n  maxAngularSpeed: 540\n  linearDamping: 1.5\n  angularDamping: 1.5\n  destroyPartsAfterLifetime: 1\n  partLifetime: 2.5"
+      },
+      {
+        "fileID": "1606698017",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Player/PlayerShipVisualController.cs",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 89822d40a40a78b4bbd816ecf949d06c, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  targetSpriteRenderer: {fileID: 910026700}\n  weaponController: {fileID: 1606698002}\n  defaultShipDefinition: {fileID: 11400000, guid: 5df70dd6b7c2a5d44973d79446078c7d, type: 2}\n  applyOnEnable: 1\n  disableLegacyAnimatorOnSpriteObject: 1\n  logMissingSprite: 1"
+      },
+      {
+        "fileID": "1606698026",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/VFX/PlayerThrusterVFX.cs",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: b17d27e83ff259442a7c3c724e491305, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  playerController: {fileID: 1606697994}\n  playerDash: {fileID: 1606698005}\n  playerHealth: {fileID: 1606698000}\n  exhaustPoints:\n  - {fileID: 1715224682}\n  - {fileID: 1665838939}\n  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}\n  dashExhaustPrefab: {fileID: 0}\n  moveSpawnInterval: 0.08\n  dashSpawnInterval: 0.035\n  effectLifeTime: 0.25\n  spawnWhileMoving: 1\n  spawnWhileDashing: 1\n  spawnAllExhaustPoints: 1\n  useExhaustPointRotation: 1\n  rotateAgainstMoveDirection: 0\n  rotationOffset: -90\n  positionJitter: 0.02"
+      },
+      {
+        "fileID": "1641723303",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/FirePoint",
+          "fileID": "1641723303",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.491,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.2946
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1641723302}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0.491, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 1855713292}\n  - {fileID: 1093548747}\n  m_Father: {fileID: 990690002}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1665838939",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/Exhaust_Right",
+          "fileID": "1665838939",
+          "localPosition": {
+            "x": 0.231,
+            "y": -0.605,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.08316,
+            -0.2178
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1665838938}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.231, y: -0.605, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1715224682",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/Exhaust_Left",
+          "fileID": "1715224682",
+          "localPosition": {
+            "x": -0.245,
+            "y": -0.59800005,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            -0.0882,
+            -0.215280018
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1715224681}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.245, y: -0.59800005, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1846636442",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/RectangularTrace",
+          "fileID": "1846636442",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 2.7777777,
+            "y": 2.7777777,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.999999972,
+            0.999999972
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1846636441}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 2.7777777, y: 2.7777777, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1846636443",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/RectangularTrace",
+          "fileID": "1846636442",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 2.7777777,
+            "y": 2.7777777,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.999999972,
+            0.999999972
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1846636441}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -1\n  m_Sprite: {fileID: 1476112295, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 0.32}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "1855713292",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/FirePoint/MachineGun_LeftFirePoint",
+          "fileID": "1855713292",
+          "localPosition": {
+            "x": -0.276,
+            "y": -0.148,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            -0.1656,
+            0.20579999999999998
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1855713291}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: -0.276, y: -0.148, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1641723303}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "1993470171",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/WorldCollider",
+          "fileID": "1993470171",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1993470170}\n  serializedVersion: 2\n  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 1606697998}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2099000100",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Player/PlayerVisualStateController.cs",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1606697993}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 4f72c35ad8de46e08af46ef083311934, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  curseStatusVfx: {fileID: 1036896327}\n  curseStatusParticles: {fileID: 1054265553}\n  rectTraceRenderer: {fileID: 1846636443}\n  rectTraceFrames:\n  - {fileID: 1476112295, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: 1162952273, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -1460953804, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -425248210, guid: 1b366840255a13044b67bff6e71203e5, type: 3}\n  - {fileID: -1423456871, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -391679716, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -2051832336, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  - {fileID: -1456830323, guid: 3ca4b64401e456643ab2f473b9acaa03, type: 3}\n  shipVisualController: {fileID: 1606698017}\n  weaponController: {fileID: 1606698002}\n  playerHealth: {fileID: 1606698000}\n  baseSpriteRenderer: {fileID: 910026700}\n  normalMachineGunSprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  cursedBaseSprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}\n  weaponAccentRenderer: {fileID: 2099000103}\n  curseVisualRoot: {fileID: 2099000110}\n  curseEdgeRenderer: {fileID: 2099000122}\n  curseAfterimageRenderer: {fileID: 2099000132}\n  curseFragmentParticles: {fileID: 0}\n  curseTraitDefinition: {fileID: 11400000, guid: 2acdf8b0594e4b7b9ebaae09a8860b6a, type: 2}\n  curseEdgeColor: {r: 0.65, g: 0.2, b: 1, a: 0.38}\n  curseAfterimageColor: {r: 0.75, g: 0.25, b: 1, a: 0.55}\n  machineGunColor: {r: 0.25, g: 1, b: 0.35, a: 1}\n  shotgunColor: {r: 1, g: 0.55, b: 0.12, a: 1}\n  sniperColor: {r: 0.2, g: 0.72, b: 1, a: 1}\n  recoilVisualRoot: {fileID: 0}\n  machineGunRecoilDistance: 0.018\n  shotgunRecoilDistance: 0.11\n  sniperRecoilDistance: 0.1\n  machineGunCameraAmplitude: 0.018\n  shotgunCameraAmplitude: 0.07\n  sniperCameraAmplitude: 0.06\n  machineGunCameraMinimumInterval: 0.18\n  overpressurePresentationMultiplier: 1.12\n  glitchOffset: 0.04\n  ambientGlitchDuration: 0.12\n  ambientGlitchIntervalMin: 2.5\n  ambientGlitchIntervalMax: 5"
+      },
+      {
+        "fileID": "2099000102",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+          "fileID": "2099000102",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.40625,
+            "y": 1.40625,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.50625,
+            0.50625
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000101}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.40625, y: 1.40625, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2099000103",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+          "fileID": "2099000102",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.40625,
+            "y": 1.40625,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.50625,
+            0.50625
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000101}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 21300000, guid: d93ae4718d718314e8e3542d556782db, type: 3}\n  m_Color: {r: 0.25, g: 1, b: 0.35, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 0.5, y: 0.5}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "2099000111",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot",
+          "fileID": "2099000111",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36,
+            0.36
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000110}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 2099000121}\n  - {fileID: 2099000131}\n  m_Father: {fileID: 304464737}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2099000121",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+          "fileID": "2099000121",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.44999999999999996,
+            0.44999999999999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000120}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.25, y: 1.25, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2099000111}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2099000122",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+          "fileID": "2099000121",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.25,
+            "y": 1.25,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.44999999999999996,
+            0.44999999999999996
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000120}\n  m_Enabled: 0\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -1\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 0.65, g: 0.2, b: 1, a: 0.38}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "2099000131",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+          "fileID": "2099000131",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.02,
+            "y": 1.02,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36719999999999997,
+            0.36719999999999997
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000130}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1.02, y: 1.02, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 2099000111}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "2099000132",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+          "fileID": "2099000131",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.02,
+            "y": 1.02,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.36719999999999997,
+            0.36719999999999997
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2099000130}\n  m_Enabled: 0\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: -1300307241, guid: 2da69cc1c7dfd1642ae26cc7f68a2c85, type: 3}\n  m_Color: {r: 0.75, g: 0.25, b: 1, a: 0.55}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      }
+    ]
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "entries": [
+      {
+        "fileID": "274234201926276759",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic/firepoint",
+          "fileID": "274234201926276759",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.45,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.878
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1461995287578829267}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0.45, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "4067529883599593599",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic/effetpoint (1)",
+          "fileID": "4067529883599593599",
+          "localPosition": {
+            "x": -0.071,
+            "y": -0.36,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.7354,
+            2.392
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1646217402769430381}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.071, y: -0.36, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "696228067925897586",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic/WorldCollider2D",
+          "fileID": "696228067925897586",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4112139414170692036}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "8184418974121784003",
+        "type": "CircleCollider2D",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic/WorldCollider2D",
+          "fileID": "696228067925897586",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4112139414170692036}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 0\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: -0.00000019868214, y: 0}\n  m_Radius: 0.2859825",
+        "radius": "0.2859825",
+        "offset": {
+          "x": -1.9868214e-07,
+          "y": 0.0
+        },
+        "isTrigger": "0",
+        "polygon": []
+      },
+      {
+        "fileID": "807216512557240236",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 3.778, y: 2.608, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 274234201926276759}\n  - {fileID: 3077860321395333832}\n  - {fileID: 4067529883599593599}\n  - {fileID: 696228067925897586}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+      },
+      {
+        "fileID": "743191785346090253",
+        "type": "SpriteRenderer",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: 0\n  m_Sprite: {fileID: 21300000, guid: b547449570c4fc047b26e72fbe0a305a, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 0\n  m_Size: {x: 1, y: 1}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+      },
+      {
+        "fileID": "657372121908520886",
+        "type": "PolygonCollider2D",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "PolygonCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_SpriteTilingProperty:\n    border: {x: 0, y: 0, z: 0, w: 0}\n    pivot: {x: 0.5, y: 0.5}\n    oldSize: {x: 1, y: 1}\n    newSize: {x: 1, y: 1}\n    adaptiveTilingThreshold: 0.5\n    drawMode: 0\n    adaptiveTiling: 0\n  m_AutoTiling: 0\n  m_Points:\n    m_Paths:\n    - - {x: -0.21984571, y: -0.5574938}\n      - {x: 0.20173384, y: -0.5611162}\n      - {x: 0.43662676, y: -0.23780248}\n      - {x: 0.4228501, y: 0.3188243}\n      - {x: 0.31009483, y: 0.6326953}\n      - {x: -0.29922733, y: 0.6218286}\n      - {x: -0.48080724, y: 0.25}\n      - {x: -0.37504762, y: -0.32473823}\n  m_UseDelaunayMesh: 0",
+        "radius": "",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "isTrigger": "1",
+        "polygon": [
+          [
+            -0.21984571,
+            -0.5574938
+          ],
+          [
+            0.20173384,
+            -0.5611162
+          ],
+          [
+            0.43662676,
+            -0.23780248
+          ],
+          [
+            0.4228501,
+            0.3188243
+          ],
+          [
+            0.31009483,
+            0.6326953
+          ],
+          [
+            -0.29922733,
+            0.6218286
+          ],
+          [
+            -0.48080724,
+            0.25
+          ],
+          [
+            -0.37504762,
+            -0.32473823
+          ]
+        ]
+      },
+      {
+        "fileID": "8656573508738637437",
+        "type": "Rigidbody2D",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Rigidbody2D:\n  serializedVersion: 5\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_BodyType: 0\n  m_Simulated: 1\n  m_UseFullKinematicContacts: 0\n  m_UseAutoMass: 0\n  m_Mass: 1\n  m_LinearDamping: 0\n  m_AngularDamping: 0.05\n  m_GravityScale: 0\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_Interpolate: 0\n  m_SleepingMode: 1\n  m_CollisionDetection: 0\n  m_Constraints: 4"
+      },
+      {
+        "fileID": "1306671448937924775",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Enemies/EnemyHealth.cs",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 2726d4fc5be9bb841ba5675e6538f102, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  maxHp: 10\n  rewardDropper: {fileID: 2963155244060544709}\n  spriteHitFlash: {fileID: 0}\n  autoCreateSpriteHitFlash: 1\n  useProceduralHitFeedback: 0\n  proceduralHitIntensity: 1\n  hitShakeAmplitude: 0.04\n  hitShakeDuration: 0.065\n  deathShakeAmplitude: 0.11\n  deathShakeDuration: 0.13\n  bossFeedbackMultiplier: 1.65\n  useSmoothKnockback: 1\n  knockbackDuration: 0.14\n  knockbackDistanceMultiplier: 1\n  clearVelocityDuringKnockback: 1\n  deathEffectPrefab: {fileID: 0}\n  deathEffectLifeTime: 0.45\n  useProceduralDeathEffectWhenPrefabMissing: 1\n  dropRewardOnDeath: 1\n  releaseOnDeath: 1\n  releaseDelayOnDeath: 0.25\n  disableCollidersOnDeath: 1\n  collidersToDisableOnDeath: []\n  componentsToDisableOnDeath: []"
+      },
+      {
+        "fileID": "7656713806787065888",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Enemies/EnemyBaseAI.cs",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 608014e507b605d4f94e372b65bf80e6, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  enemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86, type: 2}\n  awarenessIndicatorFont: {fileID: 11400000, guid: a515e1cce8497f2428a48929b1d41724, type: 2}\n  player: {fileID: 0}\n  playerTag: Player\n  visualRoot: {fileID: 0}\n  rotateToFacingDirection: 1\n  rotationOffset: -90\n  turnSpeed: 720\n  moveSpeed: 2.5\n  patrolRadius: 5\n  arriveDistance: 0.15\n  ambusherMoveSpeedMultiplier: 1.15\n  interceptorMoveSpeedMultiplier: 1.35\n  sentinelStrafeSpeedMultiplier: 0.75\n  navigationAgent: {fileID: 8651907387187161616}\n  useNavigationAgent: 1\n  visionRange: 9\n  loseSightTime: 2\n  radarCanTrackExactPlayerPosition: 0\n  cancelAttackImmediatelyOnSightLoss: 1\n  alertDuration: 3\n  searchDuration: 2.5\n  defaultTauntDuration: 4\n  preferredCombatDistanceRatio: 0.75\n  closeCombatDistanceRatio: 0.45\n  scoutManeuverSpeedMultiplier: 0.7\n  scoutApproachLateralBlend: 0.35\n  ambusherInterceptLeadTime: 0.4\n  ambusherMaximumLeadDistance: 2\n  ambusherFlankDistanceRatio: 0.22\n  interceptorApproachLeadTime: 0.35\n  interceptorMaximumLeadDistance: 1.75\n  chargingPreferredDistanceMinRatio: 0.55\n  chargingPreferredDistanceMaxRatio: 0.82\n  chargingRepositionDuration: 1\n  chargingRepositionSpeedMultiplier: 0.9\n  currentState: 0\n  purpose: 0"
+      },
+      {
+        "fileID": "7757727176635614241",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/Enemies/EnemyAttackController.cs",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 49457bfbf6ef7b34fbb08fbc3d0a8625, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  enemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86, type: 2}\n  firePoint: {fileID: 274234201926276759}\n  runtimeCenterFirePoint: {fileID: 0}\n  runtimeMachineGunLeftFirePoint: {fileID: 0}\n  runtimeMachineGunRightFirePoint: {fileID: 0}\n  projectileOwner: 1\n  ignoreShopSecurityTargets: 0\n  projectileSourceRoot: {fileID: 0}\n  projectileDefinition: {fileID: 11400000, guid: a461677f565b052499eb7847e2058dee, type: 2}\n  attackRange: 9\n  attackInterval: 1.2\n  projectileCount: 1\n  spreadAngle: 0\n  chargeTime: 0\n  useSecondaryProjectile: 0\n  secondaryProjectileDefinition: {fileID: 0}\n  secondaryProjectileCount: 1\n  secondarySpreadAngle: 0\n  rangedAttackPattern: 1\n  burstShotCount: 10\n  burstShotInterval: 0.1\n  burstHalfAngle: 10\n  burstTrackTargetEachShot: 0\n  shakeLateralSpeed: 1.35\n  shakeFrequency: 4.5\n  staggeredVolleyCount: 2\n  staggeredVolleyInterval: 0.25\n  staggeredVolleyAngleOffset: 9\n  staggeredTrackTargetEachVolley: 1\n  splitProjectileDefinition: {fileID: 0}\n  splitProjectileCount: 6\n  splitDelay: 0.95\n  splitAngleOffset: 0\n  removeParentProjectileOnSplit: 1\n  predictiveShotChance: 0\n  predictiveMinimumTargetSpeed: 0.5\n  predictiveMaxLeadTime: 0.65\n  predictiveVelocityMultiplier: 1\n  showAimLineDuringCharge: 1\n  trackAimDuringEarlyCharge: 1\n  chargeAimLockFraction: 0.75\n  aimLineRenderer: {fileID: 0}\n  autoCreateAimLineRenderer: 1\n  aimLineColor: {r: 1, g: 0.05, b: 0.05, a: 0.85}\n  lockedAimLineColor: {r: 1, g: 0.82, b: 0.18, a: 1}\n  aimLineWidth: 0.045\n  lockedAimLineWidthMultiplier: 1.65\n  aimLineLength: 12\n  aimLineBlockLayer:\n    serializedVersion: 2\n    m_Bits: 0\n  isAttacking: 0\n  isCharging: 0\n  muzzleFlashPrefab: {fileID: 3348743499460803659, guid: 9f01ff6b2e03ea044a5b4c5e96b228a4, type: 3}"
+      },
+      {
+        "fileID": "3353652879400759374",
+        "type": "MonoBehaviour",
+        "script": "Assets/02_Scripts/VFX/EnemyThrusterVFX2D.cs",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: b257f1a28c9747f7b7e4729b7ee3e982, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  enemyAI: {fileID: 7656713806787065888}\n  enemyHealth: {fileID: 1306671448937924775}\n  body: {fileID: 8656573508738637437}\n  movementReference: {fileID: 807216512557240236}\n  exhaustPoints:\n  - {fileID: 4067529883599593599}\n  - {fileID: 3077860321395333832}\n  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}\n  moveSpawnInterval: 0.09\n  effectLifeTime: 0.25\n  minimumMoveSpeed: 0.05\n  useRigidbodyVelocity: 1\n  useAiDesiredVelocity: 1\n  useMeasuredTransformMovement: 1\n  teleportIgnoreDistance: 1.5\n  spawnAllExhaustPoints: 1\n  useExhaustPointRotation: 1\n  rotateAgainstMoveDirection: 0\n  rotationOffset: -90\n  positionJitter: 0.015\n  drawExhaustPointGizmos: 1"
+      },
+      {
+        "fileID": "3077860321395333832",
+        "type": "Transform",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic/effetpoint",
+          "fileID": "3077860321395333832",
+          "localPosition": {
+            "x": 0.079,
+            "y": -0.474,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.8254,
+            2.3236
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "serialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8898435797988744819}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.079, y: -0.474, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 807216512557240236}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n"
+      }
+    ]
+  }
+]

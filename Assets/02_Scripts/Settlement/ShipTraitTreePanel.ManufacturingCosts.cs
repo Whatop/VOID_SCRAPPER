@@ -31,7 +31,7 @@ public partial class ShipTraitTreePanel
     private void RefreshManufacturingCosts(TraitDefinition trait)
     {
         PermanentProgress progress = PermanentProgress.Instance;
-        bool visible = trait != null && progress != null && trait.IsDevelopmentRoster && trait.HasValidManufacturingRecipe &&
+        bool visible = trait != null && progress != null && trait.IsManufacturableBlueprint && trait.HasValidManufacturingRecipe &&
             progress.IsEquipmentResearched(trait) && !progress.IsEquipmentManufactured(trait.TraitId);
         equipmentCostHeading.gameObject.SetActive(visible);
         equipmentCostHeading.text = EquipmentText("cost_heading");

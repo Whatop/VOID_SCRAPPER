@@ -78,7 +78,9 @@ public sealed partial class SettlementAdditionalTraitsUIAuthoringTests
         data.scrapParts = 127; data.coreShards = 13; data.stabilizedAlloy = 7;
         data.manufacturedEquipmentIds.Add("shared_salvage_protocol");
         data.equipmentLoadoutTraitIds.Add("shared_salvage_protocol");
-        progress.LoadFromSave(data); save.Save(progress);
+        // Match bootstrap: disk migration/sanitization precedes progression reconstruction.
+        System.IO.File.WriteAllText(savePath, JsonUtility.ToJson(data));
+        progress.LoadFromSave(save.LoadOrCreate()); save.Save(progress);
         string normalized = JsonUtility.ToJson(progress.CreateSaveData());
         for (int reload = 0; reload < 3; reload++)
         {
@@ -86,6 +88,10 @@ public sealed partial class SettlementAdditionalTraitsUIAuthoringTests
             Assert.That(progress.IsEquipmentResearched(catalog.FindById(ResearchSpecialIds[checkpoint == 3 ? 0 : checkpoint == 5 ? 1 : 2])), Is.True);
             Assert.That(progress.ManufacturedEquipmentIds, Is.EqualTo(new[] { "shared_salvage_protocol" }));
             Assert.That(progress.EquipmentLoadoutTraitIds, Is.EqualTo(new[] { "shared_salvage_protocol" }));
+            Assert.That(progress.ScrapParts, Is.EqualTo(127));
+            Assert.That(progress.CoreShards, Is.EqualTo(13));
+            Assert.That(progress.StabilizedAlloy, Is.EqualTo(7));
+            Assert.That(progress.HasUnlockFlag(PermanentProgress.EquipmentStarterMaterialsFlag), Is.False);
             Assert.That(JsonUtility.ToJson(progress.CreateSaveData()), Is.EqualTo(normalized));
         }
     }

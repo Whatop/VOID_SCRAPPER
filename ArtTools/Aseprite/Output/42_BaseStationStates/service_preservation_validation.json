@@ -1,0 +1,23 @@
+{
+  "baselineArtFiles": 110,
+  "unchanged": 103,
+  "intentionallyUpdatedMetadata": [
+    "ArtTools/Aseprite/Output/42_BaseStationStates/asset_hashes.json",
+    "ArtTools/Aseprite/Output/42_BaseStationStates/asset_manifest.json",
+    "ArtTools/Aseprite/Output/42_BaseStationStates/HANDOFF.txt",
+    "ArtTools/Aseprite/Output/42_BaseStationStates/README.txt",
+    "ArtTools/Aseprite/Output/42_BaseStationStates/REVIEW.html",
+    "ArtTools/Aseprite/Output/42_BaseStationStates/runtime_state_map.json",
+    "ArtTools/Aseprite/Output/42_BaseStationStates/validation.json"
+  ],
+  "unexpectedChanges": [],
+  "approvedPacksPreserved": true,
+  "priorSevenSourcesAndExportsPreserved": true,
+  "priorPreviewsPreserved": true,
+  "newAsset": "station_front_service_floor",
+  "newSourceExportPixels": 6144,
+  "totalSourceExportPixels": 65536,
+  "totalAssets": 8,
+  "newNativeMockups": 3,
+  "totalContextualMockups": 17
+}

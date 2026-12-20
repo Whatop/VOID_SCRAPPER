@@ -57,10 +57,12 @@ public class BossHealthBarUI : MonoBehaviour
 
     [SerializeField] private bool horizontalTriadBars;
     private bool regionPresentation;
+    private bool phaseArenaHeader;
     private Vector2 regionPreviousAnchorMin, regionPreviousAnchorMax, regionPreviousPivot, regionPreviousPosition;
     public bool IsRegionPresentation => regionPresentation;
     public bool IsVisible => canvasGroup != null && canvasGroup.alpha > .001f;
-    public void SetRegionPresentation(bool active)
+    public void SetRegionPresentation(bool active) => SetRegionPresentation(active, false);
+    public void SetRegionPresentation(bool active, bool phaseArenaHeader)
     {
         if (regionPresentation == active) return;
         CacheReferences();
@@ -71,6 +73,7 @@ public class BossHealthBarUI : MonoBehaviour
             regionPreviousPivot = rect.pivot; regionPreviousPosition = rect.anchoredPosition;
         }
         regionPresentation = active;
+        this.phaseArenaHeader = active && phaseArenaHeader;
         if (active) ApplyRegionLayout();
         else
         {
@@ -88,7 +91,9 @@ public class BossHealthBarUI : MonoBehaviour
         var rect = rootObject.transform as RectTransform;
         if (rect == null) return;
         rect.anchorMin = rect.anchorMax = new Vector2(.5f, 1);
-        rect.pivot = new Vector2(.5f, .5f); rect.anchoredPosition = new Vector2(0, -26);
+        // C's fixed arena permits a target marker close to the ceiling. Use the
+        // vacant header margin rather than covering it or changing combat framing.
+        rect.pivot = new Vector2(.5f, .5f); rect.anchoredPosition = new Vector2(0, phaseArenaHeader ? -16 : -26);
     }
 
     private EnemyHealth currentBossHealth;

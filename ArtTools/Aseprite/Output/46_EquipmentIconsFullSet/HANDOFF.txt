@@ -1,0 +1,217 @@
+VOID SCRAPPER — COMPLETE EQUIPMENT ICON FAMILY
+Art production handoff • 2026-10-17 • current local working tree
+
+DELIVERY
+113 of 113 live catalog items have new, dedicated editable artwork: 72 Traits
+and 41 Reinforcements. No item is unresolved or missing a source/export pair.
+This completes this equipment-icon art delivery; Unity integration and human
+gameplay acceptance remain pending. No production file was edited by this pass.
+
+Trait breakdown: 45 ordinary board entries + 3 structural entries = 48 board;
+3 research Specials; 3 hidden boss entries; 1 story Curse; 17 cataloged legacy.
+Reinforcement breakdown: 23 Active Equipment and 18 Rechargeable Consumables.
+Catalog membership, stable IDs, numeric filenames, legacy availability, effects,
+prices, level caps and save rules have not been changed.
+
+Excluded: Assets/02_Scripts/Config/New Trait Definition.asset. This is a blank
+uncataloged authoring template (no ID/effects); no serialized asset/scene/prefab
+consumer was found. No experimental equipment was added to the roster.
+
+FILES (relative to this folder)
+REVIEW.html                       Search/filter all 113 IDs, names and meanings.
+manifest.json                     Full catalog/definition/effect/source evidence.
+integration-map.json              Exact current binding -> new art/import map.
+contact-index.json                Per-ID location on indexed contact sheets.
+Sources/<original numeric stem>.aseprite   113 editable documents.
+Exports/<original numeric stem>.png        113 matching transparent exports.
+Previews/Contact_Board.png         48 board items + 3 research Specials.
+Previews/Contact_HiddenStory.png   Hidden boss and Curse items.
+Previews/Contact_Legacy.png        All 17 compatibility-only items, separate.
+Previews/Contact_Reinforcements.png         All 41 Reinforcements.
+Previews/Native_*_480x270.png      Every item: old/new 18px, new 10px, silhouette.
+Previews/Frames_*_480x270.png      Every item in the existing 44px slot geometry.
+Previews/State_Combinations_480x270.png     All eight selection/equipment/lock bits.
+Previews/Similar_Silhouettes_480x270.png    Nearest small-size shape comparisons.
+Previews/Settlement_480x270.png    Saved fixed-card and inspection geometry.
+Previews/Reward_Traits_480x270.png          Saved reward panel and card geometry.
+Previews/Reward_Reinforcements_480x270.png  Same geometry with active items.
+Previews/Inventory_CurrentActive_480x270.png Current Active, storage and detail.
+Previews/World_Pickup_Scale_480x270.png     Per-consumer scale reference.
+All 24 native mockups have matching *_4x.png nearest-neighbor inspection views.
+All previews are labeled MOCKUP. None is a new Play Mode capture.
+
+ART AND EDITABILITY
+All canvases are 64x64 RGBA, untrimmed, center anchor (0.5,0.5), static one-frame
+documents. Five independently visible, editable layers separate silhouette,
+beveled panels, mechanism, restrained energy and edge highlights. Every layer
+has a measurable visible contribution; the source is not a flattened PNG with
+empty layers. The 0.1s inspection frame is not an animation specification.
+No animation tags, loops or gameplay timing were authored.
+
+The palette is copied exactly from pack 41's established 17-color palette.
+Drawing uses a 32x32 logical construction grid expanded exactly 2x, binary alpha
+and transparent RGB zero. No gradients, antialiasing, baked typography, level
+numbers, rarity frames, charge indicators, selection or lock markers are present.
+Shared and Reinforcement hardware uses restrained green, MG cyan, Shotgun amber,
+Sniper purple. Shape and internal machinery provide identity independently of
+the accent. Legacy icons were newly authored without reactivating their items.
+
+The approved pack 41 and pack 44 remain reference material, unchanged. All 28
+pack-41 sources were opened read-only and their dimensions/layers recorded.
+All 113 final images differ from their currently bound reference image.
+Six first-pass silhouettes were refined after native comparison: plating,
+gyro, return container, stealth scan, phase navigation and scanner pulse.
+Twelve mechanism-layer visibility refinements followed. Only this pass's own
+new documents were revised. Their prior drafts are retained in Evidence/
+FirstDraft and Evidence/SecondRefinement; these are not integration candidates.
+
+MEANING AND IMPLEMENTATION BOUNDARIES
+Each manifest entry records the serialized production display name, definition
+path/GUID, exact existing icon GUID/fileID/atlas rect, gameplay summary, effect
+parameters, runtime enum-consumer locations, new source/export and SHA-256.
+English review names are explanatory translations, not replacement localization.
+Live localization keys/fallback fields were rechecked before handoff.
+
+Twin Feed shows paired feed hardware, not permanent double projectiles.
+Slug Coupler shows two chambers into one central barrel, not an all-slug volley.
+Target Distributor does not depict additional shots or unrestricted auto-aim.
+Reflector and barrier hardware does not promise permanent immunity.
+Warp Flare is a shielded thruster because current effects are speed/invulnerability,
+not teleportation. MG Guidance Drone is a sensor/amplifier drone: its current
+effects are deployed drone plus temporary damage, not homing-angle modifiers.
+Gravity Mine/Stasis Anchor are slowdown generators, not explosions or time stops.
+Structural frames remain the existing immutable fitted profile combination;
+research Specials remain distinct from the corresponding hidden boss effects.
+Curse is corrupt data hardware. No new Curse mechanic, animation or VFX was made.
+
+One verified description discrepancy is retained in the audit: Overdrive Injector
+says one-shot, but its saved useType is Active Equipment and its consumer applies
+temporary damage/movement modifiers. The icon follows those verified mechanics.
+No definition or text was changed; this discrepancy is not an unresolved art ID.
+
+IMPORT AND MAPPING — DEVELOPER INTEGRATION ONLY
+Do not copy the entire Output folder into Assets. Import only the 113 Exports
+named in integration-map.json. The proposed destination is a NEW folder:
+Assets/Art/ApprovedIntegration/EquipmentIconsFullSet/<existing numbered stem>.png
+No destination or GUID was created by this art task. Existing .meta files and
+approved sources remain untouched. Validate each definition GUID + stable ID
+before rebinding; do not use display names or array position as identity.
+
+Texture Type Sprite (2D and UI), Single, Full Rect, center pivot, zero border;
+Point filter, Clamp wrap, no mipmaps, no compression, sRGB, alpha transparency,
+NPOT None, maximum texture size 64. Clear conflicting platform overrides during
+the subsequent integration pass. Do not trim or pack multiple IDs into a new
+sheet merely for this handoff. UI images retain preserveAspect and their saved
+rectangles. No global camera, player or prefab scale change is proposed.
+
+CRITICAL: preserve each row's expectedPPU, not a universal project default.
+84 entries are currently PPU100; 29 are PPU32 (28 pack-41 icons and Curse).
+The saved camera is 480x270 / orthographic size 4.21875 = 32 screen pixels per
+world unit. Saved pickup root/IconSprite scales are 1. TraitPickup.ApplyVisual
+(TraitPickup.cs:512-531) normalizes manufacturable board/research sprites by
+sprite.pixelsPerUnit / 100 and restores cached authored scale on each pooled
+initialization. Their 64px canvas therefore projects to about 20.48 native px.
+ReinforcementPickup assigns the sprite without that normalization; preserve its
+PPU100. Legacy/boss PPU100 pickups also retain the ~20.48px canvas.
+Curse remains PPU32 and has preventFieldDrop enabled. The 64px world-size sample
+is a reference calculation only, not a proposal to allow Curse field drops.
+
+Additional world consumer: PlayerSupportDroneController.Configure at line 100
+uses definition.Icon for the actual drone. Repair Drone, Guard Drone and MG
+Guidance Drone therefore change their deployed visual when their icon is rebound.
+The support-drone prefab scale is 0.42 and its current PPU is 100, giving an
+approximately 8.60px canvas at native scale. Preserve scale/interception behavior
+and explicitly inspect these three moving drones after integration. Do not infer
+that UI art approval establishes world readability or collision acceptance.
+
+UI STATE / LAYOUT OBSERVATIONS
+Saved TestSlotButton is 44x44, icon 18x18 at top-left (13,5). Kind text starts at
+(4,24.5) in a 36x9 rect; amount text starts at (2,33.5) in a 40x9 rect. Icon bounds
+finish before those text areas. The equipped marker is 8x6 at (33,3). Locked uses
+an 8x8 preserveAspect rect at (33,3), rendering its 16x12 glyph near (33,4), 8x6.
+BuildStatusSlotButtonUI selects Idle/Selected independently of lock; lock suppresses
+the equipped glyph. Selected+Locked remains selected. Preserve this completed fix.
+All 113 icons were checked against all eight bit combinations: 904 geometry checks,
+zero border intersections and zero corner-marker intersections. No new marker art
+or state logic is required. Current Active is a slot role, never an icon marking.
+
+Settlement fixed cards use 10px icons and the inspection icon is 18px. Inventory
+detail and Current Active use 32px frames with 18px icons. The current inventory
+prefab's left Current Active panel is 202x100 and detail panel 208x196. Saved Reward
+panel is 448x248 with three 416x62 cards, 24px icons, 9px titles and 8px details.
+Details retain the existing 368x26 scrolling viewport. Mockups use this geometry;
+their font rasterization and sample status wording are illustrative, not TMP proof.
+Dynamic Settlement catalog layout groups were not treated as final saved positions.
+
+At 10px, silhouette and broad mechanism are useful cues; fine hardware details
+collapse. Existing full names/details remain necessary. Closest shape families
+(cargo/shield hardware, armored cores, optics and frames) have distinct internals,
+but must still be compared in human play. Current bright Selected borders command
+more attention than the dimmed Locked icon; that is existing UI presentation, not
+an icon/marker collision. This pass does not alter that visual hierarchy.
+No completed HUD, shop, scrolling or selection/equipment behavior was modified.
+
+AUTHORING / REBINDING RISKS
+RemainingUiEquipmentAuthoring.cs still reads the old 28-entry pack-41 spec, verifies
+its destinations and calls Bind on those entries. A separate integration pass
+must update or retire that import path/guard before adopting the 113-entry map;
+do not rerun it blindly after changing mappings. Its current guard may reject a
+new destination; this is not evidence it supports the new full set.
+RemainingUiEquipmentTests.cs also references pack 41 and needs an explicit new
+binding acceptance contract without deleting original-pack preservation checks.
+StructuralFrameAuthoring.cs:95 assigns borrowed icons only when creating a missing
+structural definition. Existing definitions are preserved, but a rebuild/new-project
+path still needs the dedicated mapping. Verify repeat authoring cannot resurrect
+borrowed or obsolete mappings. No authoring tools were changed or executed here.
+
+CHECKS EXECUTED
+- Recounted the two current catalogs: 72 + 41 unique definitions / stable IDs.
+- Read referenced definitions, local descriptions, applicable effect consumers,
+  spawned prefab/component contracts, current UI bindings and saved camera scale.
+- Reopened all 113 final Aseprite files: 64x64, one frame, five named visible layers.
+- Compared 462,848 flattened pixels against PNG and layer-built reference pixels;
+  compared 2,314,240 editable-layer pixels against their independent intermediates.
+- Verified exact approved palette, binary alpha, transparent RGB zero, 2px grid,
+  transparent canvas margins, no clipping, source/export mapping and SHA-256.
+- Verified distinct RGBA images at 64,24,18,10px and distinct alpha silhouettes at
+  64,18,10px. Exact uniqueness does not prove perceptual recognition.
+- Inspected every item on native before/after and state sheets, plus contact sheets,
+  nearest silhouette comparisons, native UI mockups and magnified inspection views.
+- Checked all 904 slot-state combinations geometrically. TMP overflow was not run.
+- Refreshed catalog definitions, localized fields and relevant saved UI node geometry
+  after concurrent project work. Those art-facing contracts did not drift.
+- Hashed 15,511 pre-existing files at start. All protected reference packs, original
+  icon files, equipment definitions and art files remained byte-identical. Other
+  concurrent non-art changes are listed in Evidence/preservation.json; none was
+  reverted or claimed as this task's work. No pre-existing file was deleted.
+- Aseprite batch startup emitted the pre-existing PixelLab handle-pose.lua:58 nil-dlg
+  warning. Final assembly/reopen validation exited successfully; logs are retained.
+
+Evidence/source-export-validation.json, uniqueness-and-layers.json,
+frame-compatibility.json, preservation.json, final-live-refresh.json and
+completion.json contain the executable-check results. Tools/ contains the scoped
+generation/review/validation helpers. assemble.lua is create-only; do not delete
+approved files to rerun it. Reproducibility experiments belong in a fresh copy of
+this pack. Revision helpers refuse to overwrite retained draft backups.
+
+REMAINING UNITY ACCEPTANCE — NOT EXECUTED BY THIS ART TASK
+1. Import the approved exports and validate all 113 ID/GUID/icon bindings, texture
+   settings, no missing sprites, stable catalog counts and hidden/legacy policy.
+2. Run relevant EditMode/PlayMode tests, including RemainingUiEquipmentTests,
+   EquipmentWeaponRuntimeTests, CurseEquipmentTests and applicable catalog/authoring
+   regressions. Update expected mappings only in an authorized integration task.
+3. Re-run relevant authoring paths in a safe fixture and confirm they neither restore
+   old mappings nor change IDs, effects, costs, levels or availability.
+4. Actual native 480x270 Play Mode: Settlement 10px, inventory/detail/current-active
+   18px, Reward 24px, all UI states, full localized text, costs and scrolling access.
+5. Pickup spawn/release/reuse across PPU32/100, cached scale restoration, pooling,
+   movement and full-speed combat contrast; inspect all three icon-rendered drones.
+6. Human recognition review for neighboring machinery/optics/armor at 10px and 18px.
+   Static checks and mockups do not establish full-speed readability or acceptance.
+
+PRESERVED SCOPE
+Approved packs 41/44 and all previous sources/exports; production icon/meta/GUID
+references; player/projectile visuals and +25% presentation; boss art/VFX; backgrounds;
+audio; cursor and station/base work; scenes, prefabs, code, catalog/economy/save data.
+Only additive pack-46 art, previews, manifests, helpers and evidence were written.
+No commit or push. No unrelated backlog is declared complete.

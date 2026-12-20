@@ -19,8 +19,7 @@ public static class HudHangarAuthoring
             try
             {
                 var hud = RouteCoreDeckAuthoring.Single<SettlementHUD>(snapshot);
-                var property = new SerializedObject(hud).FindProperty("cursedPreviewSprite");
-                report.AppendLine(path + ": cursedPreviewSprite=" + (property.objectReferenceValue != null ? property.objectReferenceValue.name : "NULL"));
+                report.AppendLine(path + ": craftPairs=" + CursePresentation.Palette.craftPairs.Length);
                 var errors = new System.Collections.Generic.List<string>(); hud.ValidateHangarPresentation(errors);
                 foreach (string error in errors) report.AppendLine(error);
             }

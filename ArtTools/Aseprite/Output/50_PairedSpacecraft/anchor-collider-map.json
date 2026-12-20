@@ -1,0 +1,641 @@
+[
+  {
+    "sceneOrPrefab": "Assets/01_Scenes/Tutorial.unity",
+    "bodyRendererFileID": "1059251391",
+    "path": "World/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+    "bodyWorldScale": [
+      0.75,
+      0.75
+    ],
+    "bodyWorldPositionAtSavedRest": [
+      0.0,
+      0.0
+    ],
+    "newNativeCanvas": [
+      24.0,
+      24.0
+    ],
+    "anchors": [
+      {
+        "name": "FirePoint",
+        "path": "World/Player/AimVisualRoot/FirePoint",
+        "transformFileID": "209348331",
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.542,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.0,
+          0.3252
+        ],
+        "normalizedTopLeft": [
+          0.5,
+          0.06640000000000001
+        ],
+        "pixel32": [
+          16.0,
+          2.1248000000000005
+        ]
+      },
+      {
+        "name": "MachineGun_RightFirePoint",
+        "path": "World/Player/AimVisualRoot/FirePoint/MachineGun_RightFirePoint",
+        "transformFileID": "630764181",
+        "localPosition": {
+          "x": 0.362,
+          "y": -0.212,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.21719999999999998,
+          0.198
+        ],
+        "normalizedTopLeft": [
+          0.7896,
+          0.236
+        ],
+        "pixel32": [
+          25.2672,
+          7.552
+        ]
+      },
+      {
+        "name": "Exhaust_Left",
+        "path": "World/Player/AimVisualRoot/VisualRoot/Exhaust_Left",
+        "transformFileID": "914989907",
+        "localPosition": {
+          "x": -0.245,
+          "y": -0.458,
+          "z": 0.0
+        },
+        "worldOffset": [
+          -0.147,
+          -0.2748
+        ],
+        "normalizedTopLeft": [
+          0.30400000000000005,
+          0.8664000000000001
+        ],
+        "pixel32": [
+          9.728000000000002,
+          27.724800000000002
+        ]
+      },
+      {
+        "name": "MachineGun_LeftFirePoint",
+        "path": "World/Player/AimVisualRoot/FirePoint/MachineGun_LeftFirePoint",
+        "transformFileID": "964293404",
+        "localPosition": {
+          "x": -0.358,
+          "y": -0.218,
+          "z": 0.0
+        },
+        "worldOffset": [
+          -0.2148,
+          0.1944
+        ],
+        "normalizedTopLeft": [
+          0.2136,
+          0.24080000000000001
+        ],
+        "pixel32": [
+          6.8352,
+          7.7056000000000004
+        ]
+      },
+      {
+        "name": "Exhaust_Right",
+        "path": "World/Player/AimVisualRoot/VisualRoot/Exhaust_Right",
+        "transformFileID": "1999836391",
+        "localPosition": {
+          "x": 0.231,
+          "y": -0.465,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.1386,
+          -0.279
+        ],
+        "normalizedTopLeft": [
+          0.6848,
+          0.8720000000000001
+        ],
+        "pixel32": [
+          21.9136,
+          27.904000000000003
+        ]
+      }
+    ],
+    "colliders": [
+      {
+        "fileID": "354113170",
+        "type": "CircleCollider2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player",
+          "fileID": "354113141",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "radius": "0.17020631",
+        "offset": {
+          "x": 0.014524102,
+          "y": -0.038544938
+        },
+        "isTrigger": "1",
+        "polygon": []
+      },
+      {
+        "fileID": "748417707",
+        "type": "PolygonCollider2D",
+        "script": "",
+        "transform": {
+          "path": "World/Player/WorldCollider",
+          "fileID": "748417706",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "radius": "",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "isTrigger": "0",
+        "polygon": [
+          [
+            0.07902971,
+            0.45737737
+          ],
+          [
+            -0.071581885,
+            0.45912075
+          ],
+          [
+            -0.24908893,
+            0.31068146
+          ],
+          [
+            -0.31231636,
+            0.1722351
+          ],
+          [
+            -0.34621945,
+            0.044951722
+          ],
+          [
+            -0.37733534,
+            -0.044823967
+          ],
+          [
+            -0.40300614,
+            -0.17052734
+          ],
+          [
+            -0.40225285,
+            -0.23073791
+          ],
+          [
+            -0.24709037,
+            -0.45912075
+          ],
+          [
+            0.2558121,
+            -0.46111935
+          ],
+          [
+            0.3762712,
+            -0.2966913
+          ],
+          [
+            0.4138217,
+            -0.23337002
+          ],
+          [
+            0.29632765,
+            0.24436796
+          ],
+          [
+            0.24872881,
+            0.30123228
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sceneOrPrefab": "Assets/01_Scenes/Expedition.unity",
+    "bodyRendererFileID": "910026700",
+    "path": "World_Object/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+    "bodyWorldScale": [
+      0.44999999999999996,
+      0.44999999999999996
+    ],
+    "bodyWorldPositionAtSavedRest": [
+      0.0,
+      0.0
+    ],
+    "newNativeCanvas": [
+      14.399999999999999,
+      14.399999999999999
+    ],
+    "anchors": [
+      {
+        "name": "MachineGun_RightFirePoint",
+        "path": "World_Object/Player/AimVisualRoot/FirePoint/MachineGun_RightFirePoint",
+        "transformFileID": "1093548747",
+        "localPosition": {
+          "x": 0.261,
+          "y": -0.144,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.1566,
+          0.2082
+        ],
+        "normalizedTopLeft": [
+          0.8480000000000001,
+          0.037333333333333274
+        ],
+        "pixel32": [
+          27.136000000000003,
+          1.1946666666666648
+        ]
+      },
+      {
+        "name": "FirePoint",
+        "path": "World_Object/Player/AimVisualRoot/FirePoint",
+        "transformFileID": "1641723303",
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.491,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.0,
+          0.2946
+        ],
+        "normalizedTopLeft": [
+          0.5,
+          -0.15466666666666662
+        ],
+        "pixel32": [
+          16.0,
+          -4.949333333333332
+        ]
+      },
+      {
+        "name": "Exhaust_Right",
+        "path": "World_Object/Player/AimVisualRoot/VisualRoot/Exhaust_Right",
+        "transformFileID": "1665838939",
+        "localPosition": {
+          "x": 0.231,
+          "y": -0.605,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.08316,
+          -0.2178
+        ],
+        "normalizedTopLeft": [
+          0.6848000000000001,
+          0.984
+        ],
+        "pixel32": [
+          21.913600000000002,
+          31.488
+        ]
+      },
+      {
+        "name": "Exhaust_Left",
+        "path": "World_Object/Player/AimVisualRoot/VisualRoot/Exhaust_Left",
+        "transformFileID": "1715224682",
+        "localPosition": {
+          "x": -0.245,
+          "y": -0.59800005,
+          "z": 0.0
+        },
+        "worldOffset": [
+          -0.0882,
+          -0.215280018
+        ],
+        "normalizedTopLeft": [
+          0.304,
+          0.97840004
+        ],
+        "pixel32": [
+          9.728,
+          31.30880128
+        ]
+      },
+      {
+        "name": "MachineGun_LeftFirePoint",
+        "path": "World_Object/Player/AimVisualRoot/FirePoint/MachineGun_LeftFirePoint",
+        "transformFileID": "1855713292",
+        "localPosition": {
+          "x": -0.276,
+          "y": -0.148,
+          "z": 0.0
+        },
+        "worldOffset": [
+          -0.1656,
+          0.20579999999999998
+        ],
+        "normalizedTopLeft": [
+          0.13199999999999995,
+          0.042666666666666686
+        ],
+        "pixel32": [
+          4.223999999999998,
+          1.365333333333334
+        ]
+      }
+    ],
+    "colliders": [
+      {
+        "fileID": "1606697995",
+        "type": "CircleCollider2D",
+        "script": "",
+        "transform": {
+          "path": "World_Object/Player",
+          "fileID": "1606697998",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            0.0,
+            0.0
+          ],
+          "localRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          }
+        },
+        "radius": "0.17020631",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "isTrigger": "0",
+        "polygon": []
+      }
+    ]
+  },
+  {
+    "sceneOrPrefab": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "bodyRendererFileID": "743191785346090253",
+    "path": "Enemy_Basic",
+    "bodyWorldScale": [
+      0.6,
+      0.6
+    ],
+    "bodyWorldPositionAtSavedRest": [
+      3.778,
+      2.608
+    ],
+    "newNativeCanvas": [
+      19.2,
+      19.2
+    ],
+    "anchors": [
+      {
+        "name": "firepoint",
+        "path": "Enemy_Basic/firepoint",
+        "transformFileID": "274234201926276759",
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.45,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.0,
+          0.27
+        ],
+        "normalizedTopLeft": [
+          0.5,
+          0.04999999999999993
+        ],
+        "pixel32": [
+          16.0,
+          1.5999999999999979
+        ]
+      },
+      {
+        "name": "effetpoint (1)",
+        "path": "Enemy_Basic/effetpoint (1)",
+        "transformFileID": "4067529883599593599",
+        "localPosition": {
+          "x": -0.071,
+          "y": -0.36,
+          "z": 0.0
+        },
+        "worldOffset": [
+          -0.04260000000000019,
+          -0.2160000000000002
+        ],
+        "normalizedTopLeft": [
+          0.42899999999999966,
+          0.8600000000000003
+        ],
+        "pixel32": [
+          13.727999999999989,
+          27.52000000000001
+        ]
+      },
+      {
+        "name": "effetpoint",
+        "path": "Enemy_Basic/effetpoint",
+        "transformFileID": "3077860321395333832",
+        "localPosition": {
+          "x": 0.079,
+          "y": -0.474,
+          "z": 0.0
+        },
+        "worldOffset": [
+          0.04740000000000011,
+          -0.2844000000000002
+        ],
+        "normalizedTopLeft": [
+          0.5790000000000002,
+          0.9740000000000004
+        ],
+        "pixel32": [
+          18.528000000000006,
+          31.168000000000013
+        ]
+      }
+    ],
+    "colliders": [
+      {
+        "fileID": "8184418974121784003",
+        "type": "CircleCollider2D",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic/WorldCollider2D",
+          "fileID": "696228067925897586",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "radius": "0.2859825",
+        "offset": {
+          "x": -1.9868214e-07,
+          "y": 0.0
+        },
+        "isTrigger": "0",
+        "polygon": []
+      },
+      {
+        "fileID": "657372121908520886",
+        "type": "PolygonCollider2D",
+        "script": "",
+        "transform": {
+          "path": "Enemy_Basic",
+          "fileID": "807216512557240236",
+          "localPosition": {
+            "x": 3.778,
+            "y": 2.608,
+            "z": 0.0
+          },
+          "localScale": {
+            "x": 0.6,
+            "y": 0.6,
+            "z": 1.0
+          },
+          "worldScale": [
+            0.6,
+            0.6
+          ],
+          "worldPositionAtSavedRest": [
+            3.778,
+            2.608
+          ],
+          "localRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        },
+        "radius": "",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "isTrigger": "1",
+        "polygon": [
+          [
+            -0.21984571,
+            -0.5574938
+          ],
+          [
+            0.20173384,
+            -0.5611162
+          ],
+          [
+            0.43662676,
+            -0.23780248
+          ],
+          [
+            0.4228501,
+            0.3188243
+          ],
+          [
+            0.31009483,
+            0.6326953
+          ],
+          [
+            -0.29922733,
+            0.6218286
+          ],
+          [
+            -0.48080724,
+            0.25
+          ],
+          [
+            -0.37504762,
+            -0.32473823
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6115508124978452639}
   - component: {fileID: 6680330364725810212}
   - component: {fileID: 212338926142561793}
+  - component: {fileID: 3849463463393764170}
   m_Layer: 7
   m_Name: PF_Bullet_Enemy_Basic
   m_TagString: Untagged
@@ -176,6 +177,13 @@ MonoBehaviour:
   playerTargetLayer:
     serializedVersion: 2
     m_Bits: 8
+  homingTargetRefreshInterval: 0.08
+  terminalGuidanceProjectileColor: {r: 0.55, g: 1, b: 0.4, a: 1}
+  projectileVisualRoot: {fileID: 0}
+  overpressureProjectileColor: {r: 1, g: 0.82, b: 0.28, a: 1}
+  overpressureMaximumVisualScale: 1.4
+  overpressureImpactScale: 1.4
+  pointBlankImpactScale: 1.7
   rotationOffset: -90
   blockOnUnhandledSolidCollider: 1
   assignProjectileLayerByOwner: 1
@@ -186,3 +194,19 @@ MonoBehaviour:
   impactEffectPrefab: {fileID: 8200224275209536821, guid: 2a32310c19eec6149a88819e2dc064ae, type: 3}
   impactEffectLifeTime: 0.18
   rotateImpactEffectToBullet: 1
+--- !u!114 &3849463463393764170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4939712952834317954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d015cd625b26f1d46919685a16df5fef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  frames:
+  - id: PC49_Projectile_EnemyBasic:0
+    pixel: {fileID: 21300000, guid: bd88a430be5aadb459c36e304bcf413e, type: 3}
+    smooth: {fileID: 21300000, guid: dfacd92ee0482d7458915a7d1987f6aa, type: 3}

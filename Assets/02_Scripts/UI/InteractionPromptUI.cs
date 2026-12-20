@@ -1,3 +1,4 @@
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -35,6 +36,7 @@ public class InteractionPromptUI : MonoBehaviour
     [SerializeField] private bool configureCompactPrompt = true;
     [SerializeField] private bool useSimplePromptBackground = true;
     [SerializeField] private Vector2 compactPromptSize = new Vector2(200f, 28f);
+    [SerializeField] private Vector2 compactPromptVerticalMargins = new Vector2(36f, 64f);
     [SerializeField] private Vector2 compactPromptTextSize = new Vector2(188f, 18f);
     [SerializeField] private Vector2 compactProgressRootSize = new Vector2(54f, 8f);
     [SerializeField] private Vector2 compactProgressSliderSize = new Vector2(50f, 6f);
@@ -50,6 +52,8 @@ public class InteractionPromptUI : MonoBehaviour
 
     [Header("Field Loot Detail Card Optional")]
     [SerializeField] private GameObject lootDetailRoot;
+    [SerializeField] private CanvasGroup lootEntranceGroup;
+    private Sequence lootEntrance;
     [SerializeField] private Image lootIconImage;
     [SerializeField] private TextMeshProUGUI lootNameText;
     [SerializeField] private TextMeshProUGUI lootCategoryText;
@@ -198,6 +202,7 @@ public class InteractionPromptUI : MonoBehaviour
 
     private void OnDisable()
     {
+        lootEntrance?.Kill(); lootEntrance = null;
         InputSystem.onActionChange -= HandleInputActionChange;
         UpdateMenuHintPriority(false);
 
@@ -278,6 +283,13 @@ public class InteractionPromptUI : MonoBehaviour
             SetVisible(false);
             return;
         }
+
+        // These station-route projections may change without changing the target.
+        // Keep the reason truthful while the player stands at the same console/NPC.
+        if (currentTarget is FieldBaseTransferPortal || currentTarget is FieldBasePortalConsole ||
+            currentTarget is FieldBasePrisonStatus ||
+            (currentTarget is FieldNpcObjective baseNpc && baseNpc.UseBaseRescueFlow))
+            RefreshPromptText(currentTarget);
 
         FollowTarget();
     }
@@ -936,7 +948,21 @@ public class InteractionPromptUI : MonoBehaviour
 
         if (lootDetailRoot != null && lootDetailRoot.activeSelf != visible)
         {
+            lootEntrance?.Kill(); lootEntrance = null;
+            lootDetailRoot.transform.localScale = Vector3.one;
             lootDetailRoot.SetActive(visible);
+            if (lootEntranceGroup != null)
+            {
+                lootEntranceGroup.alpha = visible ? 0f : 1f;
+                if (visible)
+                {
+                    lootDetailRoot.transform.localScale = Vector3.one * .92f;
+                    lootEntrance = DOTween.Sequence().SetUpdate(true)
+                        .Join(lootDetailRoot.transform.DOScale(Vector3.one, .18f).SetEase(Ease.OutCubic))
+                        .Join(lootEntranceGroup.DOFade(1f, .16f))
+                        .OnComplete(() => lootEntrance = null);
+                }
+            }
         }
 
         if (!visible)
@@ -1360,7 +1386,8 @@ public class InteractionPromptUI : MonoBehaviour
         Vector3 topRight = canvasRectTransform.InverseTransformPoint(lootDetailWorldCorners[2]);
         Rect bounds = canvasRectTransform.rect;
         float x = ResolveBoundsOffset(bottomLeft.x, topRight.x, bounds.xMin + 8f, bounds.xMax - 8f);
-        float y = ResolveBoundsOffset(bottomLeft.y, topRight.y, bounds.yMin + 36f, bounds.yMax - 64f);
+        float y = ResolveBoundsOffset(bottomLeft.y, topRight.y,
+            bounds.yMin + compactPromptVerticalMargins.x, bounds.yMax - compactPromptVerticalMargins.y);
         rectTransform.position += canvasRectTransform.TransformVector(new Vector3(x, y, 0f));
     }
 

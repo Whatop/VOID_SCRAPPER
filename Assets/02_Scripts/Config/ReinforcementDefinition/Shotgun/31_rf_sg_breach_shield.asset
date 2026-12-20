@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 31_rf_sg_breach_shield
   m_EditorClassIdentifier: 
-  equipmentId: "rf_sg_breach_shield"
-  displayName: "\ub3cc\uc785 \ubcf4\ud638\ub9c9"
-  description: "\uc0f7\uac74 \uae30\uccb4 \uc804\uc6a9. \uc9c4\uc785 \uc9c1\ud6c4 \uc0dd\uc874\uc744 \uc704\ud574 \uc9e7\uc740 \ubb34\uc801\uacfc Armor\ub97c \uc81c\uacf5\ud55c\ub2e4."
-  icon: {fileID: 21300000, guid: a7fce520cc9a1c97cbbbeb2b29ff5ecd, type: 3}
+  equipmentId: rf_sg_breach_shield
+  displayName: "\uB3CC\uC785 \uBCF4\uD638\uB9C9"
+  description: "\uC0F7\uAC74 \uAE30\uCCB4 \uC804\uC6A9. \uC9C4\uC785 \uC9C1\uD6C4
+    \uC0DD\uC874\uC744 \uC704\uD574 \uC9E7\uC740 \uBB34\uC801\uACFC Armor\uB97C \uC81C\uACF5\uD55C\uB2E4."
+  icon: {fileID: 21300000, guid: ceb9017e0902b8841a78d625477cbe20, type: 3}
   rarity: 1
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,17 +34,29 @@ MonoBehaviour:
     value: 2
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0
   - effectType: 1
     value: 4
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

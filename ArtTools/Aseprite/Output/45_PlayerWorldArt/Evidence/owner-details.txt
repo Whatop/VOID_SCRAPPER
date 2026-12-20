@@ -1,0 +1,212 @@
+SHIP DEF Assets/02_Scripts/Settlement/01_basic_ship.asset
+Tutorial BODY CHAIN [{'path_part': '?', 'fileID': '1982370683', 'scale': [1, 1, 1], 'position': [0, 0, 0], 'rotation': [0, 0, 0, 1]}, {'path_part': 'World', 'fileID': '911093136', 'scale': [1.0, 1.0, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'Player', 'fileID': '354113141', 'scale': [0.6, 0.6, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'AimVisualRoot', 'fileID': '990691002', 'scale': [1.0, 1.0, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'VisualRoot', 'fileID': '2053175803', 'scale': [1.0, 1.0, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'Body_StaticSprite', 'fileID': '1059251390', 'scale': [1.25, 1.25, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}]
+SHIP DEF Assets/02_Scripts/Settlement/01_basic_ship.asset
+Expedition BODY CHAIN [{'path_part': '?', 'fileID': '1187962271', 'scale': [1, 1, 1], 'position': [0, 0, 0], 'rotation': [0, 0, 0, 1]}, {'path_part': 'World_Object', 'fileID': '868975668', 'scale': [1.0, 1.0, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'Player', 'fileID': '1606697998', 'scale': [0.6, 0.6, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0]}, {'path_part': 'AimVisualRoot', 'fileID': '990690002', 'scale': [1.0, 1.0, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'VisualRoot', 'fileID': '304464737', 'scale': [0.6, 0.6, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}, {'path_part': 'Body_StaticSprite', 'fileID': '910026699', 'scale': [1.25, 1.25, 1.0], 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0]}]
+
+NPC Assets/03_Prefabs/NPC/FieldNPC_Base.prefab
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2193728957727496535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e6eddf3e5954ab788fe3d4803568b85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serviceType: 0
+  state: 0
+  requiresRescue: 1
+  oneUseService: 0
+  useDialogueBeforeService: 1
+  serviceConversationOverride:
+  useBaseRescueFlow: 0
+  baseRescueBlockedText: "\uBCF4\uC548\uC2DC\uC124\uC744 \uBA3C\uC800 \uBE44\uD65C\uC131\uD654\uD574\uB77C."
+  baseReleasedWarning: "NPC\uB97C \uAD6C\uC870\uD588\uB2E4. \uB300\uD654\uD558\uAC70\uB098
+    \uAE30\uC9C0 \uC81C\uC5B4\uAE30\uB97C \uC0AC\uC6A9\uD574 \uD3EC\uD0C8\uC744 \uC5F4
+    \uC218 \uC788\uB2E4."
+  rescueText: "\uAD6C\uC870 \uC2E0\uD638 \uD655\uC778"
+  busyText: "\uAD6C\uC870 \uC791\uC804 \uC9C4\uD589 \uC911"
+  exhaustedText: "\uC11C\uBE44\uC2A4 \uC885\uB8CC"
+  rescueBasicEnemyCount: 2
+  rescueShotgunEnemyCount: 1
+  basicEnemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86, type: 2}
+  shotgunEnemyDefinition: {fileID: 11400000, guid: 2fa9f4364489b8b48a441bfe87b8323e, type: 2}
+  basicEnemyPrefabFallback: {fileID: 6983035740697639387, guid: a69d9f77d4313b244b3a17fd1c67de4c, type: 3}
+  shotgunEnemyPrefabFallback: {fileID: 6983035740697639387, guid: 9728b73660a7a8b43a1d5d7a9cbc0f70, type: 3}
+  rescueSpawnRadiusMin: 4.5
+  rescueSpawnRadiusMax: 7
+  rescueTuningChipReward: 1
+  objectiveId: 
+  rescueRewardCapsulePrefab: {fileID: 836675783878838890, guid: 49de27477305b04449089acc93c26e73, type: 3}
+  rewardCapsuleSpawnPoint: {fileID: 8262473888714032743}
+  rewardCapsuleSpawnOffset: {x: 0, y: 0}
+  grantImmediatelyWhenCapsuleMissing: 1
+  technicianTuningChipCost: 1
+  converterCreditCost: 25
+  blackMarketCreditCost: 45
+  blackMarketChoiceCount: 3
+  registerAdditionalSignalOnContactService: 0
+  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}
+  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}
+  rewardChoiceUI: {fileID: 0}
+  radarTarget: {fileID: 5309468422038107937}
+ANCHORS [{'fileID': '3668521327038430437', 'path': 'FieldNPC_Base/ShipRotationRoot/VisualRoot/ExhaustPoints/Exhaust_R', 'position': [0.11200022, -0.678, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'FieldNPC_Base', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ShipRotationRoot', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'VisualRoot', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_R', 'position': [0.11200022, -0.678, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '5913040922976263625', 'path': 'FieldNPC_Base/PromptAnchor', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'FieldNPC_Base', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'PromptAnchor', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '7963464019014764598', 'path': 'FieldNPC_Base/InteractionEffect', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'FieldNPC_Base', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'InteractionEffect', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '5362903471644874280', 'path': 'FieldNPC_Base/ShipRotationRoot/VisualRoot/ExhaustPoints/Exhaust_L', 'position': [-0.115, -0.678, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'FieldNPC_Base', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ShipRotationRoot', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'VisualRoot', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_L', 'position': [-0.115, -0.678, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '387092379065033187', 'path': 'FieldNPC_Base/ShipRotationRoot/VisualRoot/ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'FieldNPC_Base', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ShipRotationRoot', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'VisualRoot', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}]
+COLLIDERS [{'fileID': '4629118342915328170', 'path': 'FieldNPC_Base', 'type': '58', 'world_scale': [1.0, 1.0, 1.0], 'serialized': 'CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2193728957727496535}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.5'}]
+
+NPC Assets/03_Prefabs/NPC/NPC_Converter.prefab
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2332202150602687899}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e6eddf3e5954ab788fe3d4803568b85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serviceType: 1
+  state: 0
+  requiresRescue: 1
+  oneUseService: 0
+  useDialogueBeforeService: 1
+  serviceConversationOverride:
+  useBaseRescueFlow: 0
+  baseRescueBlockedText: "\uBCF4\uC548\uC2DC\uC124\uC744 \uBA3C\uC800 \uBE44\uD65C\uC131\uD654\uD574\uB77C."
+  baseReleasedWarning: "NPC\uB97C \uAD6C\uC870\uD588\uB2E4. \uB300\uD654\uD558\uAC70\uB098
+    \uAE30\uC9C0 \uC81C\uC5B4\uAE30\uB97C \uC0AC\uC6A9\uD574 \uD3EC\uD0C8\uC744 \uC5F4
+    \uC218 \uC788\uB2E4."
+  rescueText: "\uAD6C\uC870 \uC2E0\uD638 \uD655\uC778"
+  busyText: "\uAD6C\uC870 \uC791\uC804 \uC9C4\uD589 \uC911"
+  exhaustedText: "\uC11C\uBE44\uC2A4 \uC885\uB8CC"
+  rescueBasicEnemyCount: 2
+  rescueShotgunEnemyCount: 1
+  basicEnemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86, type: 2}
+  shotgunEnemyDefinition: {fileID: 11400000, guid: 2fa9f4364489b8b48a441bfe87b8323e, type: 2}
+  basicEnemyPrefabFallback: {fileID: 6983035740697639387, guid: a69d9f77d4313b244b3a17fd1c67de4c, type: 3}
+  shotgunEnemyPrefabFallback: {fileID: 6983035740697639387, guid: 9728b73660a7a8b43a1d5d7a9cbc0f70, type: 3}
+  rescueSpawnRadiusMin: 4.5
+  rescueSpawnRadiusMax: 7
+  rescueTuningChipReward: 1
+  objectiveId: 
+  rescueRewardCapsulePrefab: {fileID: 836675783878838890, guid: 49de27477305b04449089acc93c26e73, type: 3}
+  rewardCapsuleSpawnPoint: {fileID: 615137153842384919}
+  rewardCapsuleSpawnOffset: {x: 0, y: 0}
+  grantImmediatelyWhenCapsuleMissing: 1
+  technicianTuningChipCost: 1
+  converterCreditCost: 25
+  blackMarketCreditCost: 45
+  blackMarketChoiceCount: 3
+  registerAdditionalSignalOnContactService: 0
+  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}
+  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}
+  rewardChoiceUI: {fileID: 0}
+  radarTarget: {fileID: 3374240728845842812}
+ANCHORS [{'fileID': '4557190913525511956', 'path': 'NPC_Converter/ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_Converter', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '5802402199295909012', 'path': 'NPC_Converter/InteractionEffect', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'NPC_Converter', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'InteractionEffect', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '2371530198727227128', 'path': 'NPC_Converter/ExhaustPoints/Exhaust_L', 'position': [-0.32399988, -0.5500001, 0.0], 'rotation': [-0.0, -0.0, -0.33101213, 0.9436265], 'scale_chain': [{'name': 'NPC_Converter', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_L', 'position': [-0.32399988, -0.5500001, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '8142391678789823806', 'path': 'NPC_Converter/PromptAnchor', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'NPC_Converter', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'PromptAnchor', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '3180508384424973388', 'path': 'NPC_Converter/ExhaustPoints/Exhaust_R', 'position': [0.3210001, -0.55799997, 0.0], 'rotation': [-0.0, -0.0, 0.283147, 0.9590765], 'scale_chain': [{'name': 'NPC_Converter', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_R', 'position': [0.3210001, -0.55799997, 0.0], 'scale': [1.0, 1.0, 1.0]}]}]
+COLLIDERS [{'fileID': '7600325229470509230', 'path': 'NPC_Converter', 'type': '58', 'world_scale': [1.0, 1.0, 1.0], 'serialized': 'CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2332202150602687899}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.5'}]
+
+NPC Assets/03_Prefabs/NPC/NPC_BlackMarket.prefab
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7150116412059882987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e6eddf3e5954ab788fe3d4803568b85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serviceType: 2
+  state: 0
+  requiresRescue: 1
+  oneUseService: 0
+  useDialogueBeforeService: 1
+  serviceConversationOverride:
+  useBaseRescueFlow: 0
+  baseRescueBlockedText: "\uBCF4\uC548\uC2DC\uC124\uC744 \uBA3C\uC800 \uBE44\uD65C\uC131\uD654\uD574\uB77C."
+  baseReleasedWarning: "NPC\uB97C \uAD6C\uC870\uD588\uB2E4. \uB300\uD654\uD558\uAC70\uB098
+    \uAE30\uC9C0 \uC81C\uC5B4\uAE30\uB97C \uC0AC\uC6A9\uD574 \uD3EC\uD0C8\uC744 \uC5F4
+    \uC218 \uC788\uB2E4."
+  rescueText: "\uAD6C\uC870 \uC2E0\uD638 \uD655\uC778"
+  busyText: "\uAD6C\uC870 \uC791\uC804 \uC9C4\uD589 \uC911"
+  exhaustedText: "\uC11C\uBE44\uC2A4 \uC885\uB8CC"
+  rescueBasicEnemyCount: 2
+  rescueShotgunEnemyCount: 1
+  basicEnemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86, type: 2}
+  shotgunEnemyDefinition: {fileID: 11400000, guid: 2fa9f4364489b8b48a441bfe87b8323e, type: 2}
+  basicEnemyPrefabFallback: {fileID: 6983035740697639387, guid: a69d9f77d4313b244b3a17fd1c67de4c, type: 3}
+  shotgunEnemyPrefabFallback: {fileID: 6983035740697639387, guid: 9728b73660a7a8b43a1d5d7a9cbc0f70, type: 3}
+  rescueSpawnRadiusMin: 4.5
+  rescueSpawnRadiusMax: 7
+  rescueTuningChipReward: 1
+  objectiveId: 
+  rescueRewardCapsulePrefab: {fileID: 836675783878838890, guid: 49de27477305b04449089acc93c26e73, type: 3}
+  rewardCapsuleSpawnPoint: {fileID: 1239602482154046448}
+  rewardCapsuleSpawnOffset: {x: 0, y: 0}
+  grantImmediatelyWhenCapsuleMissing: 1
+  technicianTuningChipCost: 1
+  converterCreditCost: 25
+  blackMarketCreditCost: 45
+  blackMarketChoiceCount: 3
+  registerAdditionalSignalOnContactService: 0
+  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}
+  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}
+  rewardChoiceUI: {fileID: 0}
+  radarTarget: {fileID: 2872439268018556336}
+ANCHORS [{'fileID': '6240647782754358782', 'path': 'NPC_BlackMarket/ExhaustPoints/Exhaust_R', 'position': [0.166, -0.678, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_BlackMarket', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_R', 'position': [0.166, -0.678, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '1288095924208279741', 'path': 'NPC_BlackMarket/PromptAnchor', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'NPC_BlackMarket', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'PromptAnchor', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '3642619971326505535', 'path': 'NPC_BlackMarket/ExhaustPoints/Exhaust_L', 'position': [-0.169, -0.678, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_BlackMarket', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_L', 'position': [-0.169, -0.678, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '9043839923176097712', 'path': 'NPC_BlackMarket/InteractionEffect', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'NPC_BlackMarket', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'InteractionEffect', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '7702767254213021360', 'path': 'NPC_BlackMarket/ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_BlackMarket', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}]
+COLLIDERS [{'fileID': '1775195214307894806', 'path': 'NPC_BlackMarket', 'type': '58', 'world_scale': [1.0, 1.0, 1.0], 'serialized': 'CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7150116412059882987}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.5'}]
+
+NPC Assets/03_Prefabs/NPC/NPC_RescueContact.prefab
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7681748662450583813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e6eddf3e5954ab788fe3d4803568b85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serviceType: 3
+  state: 0
+  requiresRescue: 1
+  oneUseService: 0
+  useDialogueBeforeService: 1
+  serviceConversationOverride:
+  useBaseRescueFlow: 0
+  baseRescueBlockedText: "\uBCF4\uC548\uC2DC\uC124\uC744 \uBA3C\uC800 \uBE44\uD65C\uC131\uD654\uD574\uB77C."
+  baseReleasedWarning: "NPC\uB97C \uAD6C\uC870\uD588\uB2E4. \uB300\uD654\uD558\uAC70\uB098
+    \uAE30\uC9C0 \uC81C\uC5B4\uAE30\uB97C \uC0AC\uC6A9\uD574 \uD3EC\uD0C8\uC744 \uC5F4
+    \uC218 \uC788\uB2E4."
+  rescueText: "\uAD6C\uC870 \uC2E0\uD638 \uD655\uC778"
+  busyText: "\uAD6C\uC870 \uC791\uC804 \uC9C4\uD589 \uC911"
+  exhaustedText: "\uC11C\uBE44\uC2A4 \uC885\uB8CC"
+  rescueBasicEnemyCount: 2
+  rescueShotgunEnemyCount: 1
+  basicEnemyDefinition: {fileID: 11400000, guid: e6e5bef48873ddd4488e1def09de0b86, type: 2}
+  shotgunEnemyDefinition: {fileID: 11400000, guid: 2fa9f4364489b8b48a441bfe87b8323e, type: 2}
+  basicEnemyPrefabFallback: {fileID: 6983035740697639387, guid: a69d9f77d4313b244b3a17fd1c67de4c, type: 3}
+  shotgunEnemyPrefabFallback: {fileID: 6983035740697639387, guid: 9728b73660a7a8b43a1d5d7a9cbc0f70, type: 3}
+  rescueSpawnRadiusMin: 4.5
+  rescueSpawnRadiusMax: 7
+  rescueTuningChipReward: 1
+  objectiveId: 
+  rescueRewardCapsulePrefab: {fileID: 836675783878838890, guid: 49de27477305b04449089acc93c26e73, type: 3}
+  rewardCapsuleSpawnPoint: {fileID: 8894676090510819642}
+  rewardCapsuleSpawnOffset: {x: 0, y: 0}
+  grantImmediatelyWhenCapsuleMissing: 1
+  technicianTuningChipCost: 1
+  converterCreditCost: 25
+  blackMarketCreditCost: 45
+  blackMarketChoiceCount: 3
+  registerAdditionalSignalOnContactService: 1
+  traitCatalog: {fileID: 11400000, guid: 3e5fea5df49917b46b18c1d3712065a1, type: 2}
+  reinforcementCatalog: {fileID: 11400000, guid: d810a93b6d46bc347b7603f18bf37ec6, type: 2}
+  rewardChoiceUI: {fileID: 0}
+  radarTarget: {fileID: 2975475624602813405}
+ANCHORS [{'fileID': '4876131843293970320', 'path': 'NPC_RescueContact/ExhaustPoints/Exhaust_R', 'position': [0.235, -0.693, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_RescueContact', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_R', 'position': [0.235, -0.693, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '8029956866346290716', 'path': 'NPC_RescueContact/PromptAnchor', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'NPC_RescueContact', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'PromptAnchor', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '4439752329988615029', 'path': 'NPC_RescueContact/ExhaustPoints/Exhaust_L', 'position': [-0.258, -0.678, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_RescueContact', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}, {'name': 'Exhaust_L', 'position': [-0.258, -0.678, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '5140489843873294161', 'path': 'NPC_RescueContact/ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'rotation': [-0.0, -0.0, -0.0, 1.0], 'scale_chain': [{'name': 'NPC_RescueContact', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'ExhaustPoints', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}, {'fileID': '5247037067106033987', 'path': 'NPC_RescueContact/InteractionEffect', 'position': [0.0, 0.0, 0.0], 'rotation': [0.0, 0.0, 0.0, 1.0], 'scale_chain': [{'name': 'NPC_RescueContact', 'position': [-4.06, -1.66, -0.04199885], 'scale': [1.0, 1.0, 1.0]}, {'name': 'InteractionEffect', 'position': [0.0, 0.0, 0.0], 'scale': [1.0, 1.0, 1.0]}]}]
+COLLIDERS [{'fileID': '6197670062092496129', 'path': 'NPC_RescueContact', 'type': '58', 'world_scale': [1.0, 1.0, 1.0], 'serialized': 'CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7681748662450583813}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.5'}]

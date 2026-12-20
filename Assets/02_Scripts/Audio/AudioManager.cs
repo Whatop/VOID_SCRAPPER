@@ -166,7 +166,11 @@ public class AudioManager : MonoBehaviour
 
     public static void StopLoop(string channelName)
     {
-        EnsureExists().StopLoopEvent(channelName);
+        // Teardown can outlive the manager; stopping audio must not recreate it.
+        if (Instance != null)
+        {
+            Instance.StopLoopEvent(channelName);
+        }
     }
 
     public static bool SetLoopModulation(
@@ -174,7 +178,7 @@ public class AudioManager : MonoBehaviour
         float pitchMultiplier = 1f,
         float volumeMultiplier = 1f)
     {
-        return EnsureExists().SetLoopModulationEvent(
+        return Instance != null && Instance.SetLoopModulationEvent(
             channelName,
             pitchMultiplier,
             volumeMultiplier
@@ -183,7 +187,10 @@ public class AudioManager : MonoBehaviour
 
     public static void StopAllLoops()
     {
-        EnsureExists().StopEveryLoop();
+        if (Instance != null)
+        {
+            Instance.StopEveryLoop();
+        }
     }
 
     public static void SetWorldSfxSuppressed(
@@ -191,7 +198,11 @@ public class AudioManager : MonoBehaviour
         bool suppressed,
         bool stopActiveVoices = false)
     {
-        AudioManager manager = EnsureExists();
+        AudioManager manager = suppressed ? EnsureExists() : Instance;
+        if (manager == null)
+        {
+            return;
+        }
         object resolvedOwner = owner ?? manager;
 
         if (suppressed)

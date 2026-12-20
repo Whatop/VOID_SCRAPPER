@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class RunManager : MonoBehaviour
+public partial class RunManager : MonoBehaviour
 {
     public static RunManager Instance { get; private set; }
 
@@ -43,6 +43,7 @@ public class RunManager : MonoBehaviour
 
     private void OnDisable()
     {
+        ExpeditionMapGenerator.AnyMapGenerated -= HandleRecoveryMapGenerated;
         currentPlayerStatApplier = null;
         UnsubscribeWallet();
         ReleaseRunEndingPresentationOwnership();
@@ -486,6 +487,8 @@ public class RunManager : MonoBehaviour
         GameAudioLoopController.BeginRunEndMusicTransition();
 
         RunResultData resultData = CreateRunResult(reason, currentRun);
+        resultData.recoveryMission = currentRun.EvaluateRecoveryMission(reason, resultData.committedScrapParts);
+        currentRun.FinalizeRecoveryMission(resultData.recoveryMission);
 
         if (PermanentProgress.Instance != null)
         {
@@ -497,6 +500,7 @@ public class RunManager : MonoBehaviour
             SaveManager.Instance.Save(PermanentProgress.Instance);
         }
 
+        UnsubscribeWallet();
         currentRun.End();
         currentPlayerStatApplier = null;
 
@@ -552,8 +556,10 @@ public class RunManager : MonoBehaviour
         AudioManager.StopAllLoops();
 
         UnsubscribeWallet();
+        currentRun.FinalizeRecoveryMission(currentRun.EvaluateRecoveryMission(RunEndReason.DebugAbort, 0));
         currentRun.End();
         currentRun = null;
+        RecoveryMissionChanged?.Invoke();
         currentPlayerStatApplier = null;
         // Abandon intentionally skips RunEnded/result rewards, but still ends equipment ownership for this run.
         RunRuntimeTraitStore.Instance.Clear();
@@ -854,6 +860,8 @@ public class RunManager : MonoBehaviour
     {
         if (currentRun != null)
         {
+            if (HasActiveRun && !runEndingActive) currentRun.RefreshRecoveryMission();
+            RecoveryMissionChanged?.Invoke();
             WalletChanged?.Invoke(currentRun.Wallet);
         }
     }

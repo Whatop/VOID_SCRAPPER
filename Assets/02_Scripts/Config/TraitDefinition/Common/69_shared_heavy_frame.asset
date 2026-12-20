@@ -13,9 +13,14 @@ MonoBehaviour:
   m_Name: 69_shared_heavy_frame
   m_EditorClassIdentifier: 
   traitId: shared_heavy_frame
-  displayName: "중갑 프레임"
-  description: "기동성을 줄여 내구성과 장거리 탐사 적재량을 높입니다."
-  icon: {fileID: 21300000, guid: 4a0a01f292ff35c613e6cc6a7822a8e5, type: 3}
+  displayName: "\uC911\uAC11 \uD504\uB808\uC784"
+  description: "\uAE30\uB3D9\uC131\uC744 \uC904\uC5EC \uB0B4\uAD6C\uC131\uACFC \uC7A5\uAC70\uB9AC
+    \uD0D0\uC0AC \uC801\uC7AC\uB7C9\uC744 \uB192\uC785\uB2C8\uB2E4."
+  localizationCatalog: {fileID: 0}
+  displayNameKey: 
+  descriptionKey: 
+  requiredStoryPartAnalysis: 0
+  icon: {fileID: 21300000, guid: 0c789add500eb174bbaaa1cdbde59e54, type: 3}
   rarity: 0
   category: 0
   weaponTreeType: 2

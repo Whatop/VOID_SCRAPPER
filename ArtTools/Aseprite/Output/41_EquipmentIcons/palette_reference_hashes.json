@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Assets/02_Scripts/Config/Icons/Trait/Common/05_shared_engine_tuning.png",
+    "sha256": "44e76ff45fd7daa3cb8e3a97a6f723dd637b9b8d932ee2c3bfb90a46a7714406"
+  },
+  {
+    "path": "Assets/02_Scripts/Config/Icons/Trait/Common/15_shared_return_container.png",
+    "sha256": "518ce5dc7733397fa5abfaa0e8db8bb6120b24f51593b0f49ac29dbd5447ccf2"
+  },
+  {
+    "path": "Assets/02_Scripts/Config/Icons/Trait/MachineGun/28_mg_stable_feed.png",
+    "sha256": "736d460ba783ae21de0871ef0265454e656e0d5a5273127070f9c6beb62dd7e0"
+  },
+  {
+    "path": "Assets/02_Scripts/Config/Icons/Trait/Shotgun/31_sg_choke_barrel.png",
+    "sha256": "c5012a8abc3bdfb41e6f7e77c409e9bf56511b13a4d7c3eae6bb231764027b31"
+  },
+  {
+    "path": "Assets/02_Scripts/Config/Icons/Trait/Sniper/38_sn_focus_lens.png",
+    "sha256": "997a3ca1945f6d8e17f69ee5b6300a95ddaa38f7a5654acf6af4eb8b26e3aed2"
+  },
+  {
+    "path": "Assets/02_Scripts/Config/Icons/Trait/Sniper/39_sn_high_output_core.png",
+    "sha256": "6d3e12ee1ecb415ecf492efb5cedfb87fd109f3267ef8e0b69ead226474bbb98"
+  }
+]

@@ -1,0 +1,1460 @@
+{
+  "status": "Art-only deliverable. No Unity integration or runtime acceptance.",
+  "stateAuthority": "Actual possessed 45_pixel_curse persistent story trait; retain PlayerVisualStateController authority and grant result. Never switch by scene or TutorialStep.",
+  "units": "Normalized bounds [left,top,right,bottom] in full untrimmed canvas; pivot Unity bottom-left; native camera 480x270 / ortho 4.21875 = 32 px/world unit at rest.",
+  "pairs": [
+    {
+      "pairID": "PCO_Device_SignalRelay",
+      "role": "Device_SignalRelay",
+      "productionOwner": [
+        "TutorialFlowController.ApplyCurrentStepWorldState",
+        "TutorialInteractionTarget",
+        "Tutorial.unity SpriteRenderer 511745484"
+      ],
+      "appearanceInterval": "FindSignalDevice (16) onward. Interaction only InteractSignalDevice (17), relay phase Idle. Remains after acquisition.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Yes: same live relay.",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/UI/Event_UnknownDevice.png",
+        "guid": "de80d297f7302b246914771b57e898dc",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0625,
+          0.96875,
+          0.90625
+        ],
+        "sha256": "72a3098998058ebb6df7ebec9a9dbb119a7a6933488370c56a74848aaa7f6517"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Device_SignalRelay_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Device_SignalRelay_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0625,
+          0.96875,
+          0.90625
+        ],
+        "sha256": "bf782cf93dea08b1cb2ce2ff48e9b1d03ea2a2b13cf3a060532891a28e85f8f2",
+        "layers": [
+          "01 Continuous silhouette",
+          "04 Core energy planes",
+          "04 Cool identification panels",
+          "05 Edge and inset light",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "c425edfc45122dec88ca7a501fcd698583b7d3a1b5b442aa5e8464bcca5cb5c3"
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "511745484",
+          "path": "World/TutorialContent/SignalRelay/Visual",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        0.32,
+        0.32
+      ],
+      "effectiveRestScaleInTutorial": 2.25,
+      "nativeCanvasPixelsAt480": [
+        23.04,
+        23.04
+      ],
+      "runtimeTintRest": [
+        0.15,
+        0.85,
+        0.95,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Core_Purple",
+      "role": "Core_Purple",
+      "productionOwner": [
+        "TutorialFlowController.ApplyCurrentStepWorldState / CurseTransformationRoutine / RestoreAlienSignalCoreTravelTransform",
+        "Tutorial.unity SpriteRenderer 910300022"
+      ],
+      "appearanceInterval": "RevealPurpleCore (20) through CurseTransformation (23), only without possessed Curse. Reveals/floats/receives hit feedback, transfers and is absorbed. Hidden on successful grant.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Not present at normal successful acquisition: destroyed or absorbed earlier.",
+      "pixel": {
+        "retainedReference": "Assets/Art/NullDispatcher/PurpleCoreActive.png",
+        "guid": "b10d04a974e1cc5488c07c8d9a6647fe",
+        "fileID": "1123531262",
+        "rectBottomLeft": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "source": "ArtTools/Aseprite/Output/02_Core/purple_corrupted/core_purple_corrupted_active.aseprite",
+        "sourceStatus": "Editable approved source inspected.",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.09375,
+          0.125,
+          0.875,
+          0.875
+        ],
+        "sha256": "f97d60e469a53efc89042feb9d650391e4eaeb576f93ceaefcf5b2094c3dc79f"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Core_Purple_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Core_Purple_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.09375,
+          0.125,
+          0.875,
+          0.875
+        ],
+        "sha256": "81229e741706f9ce43ae46dc30cd9ca73e9873837001ef2f9e9df17e97002fac",
+        "layers": [
+          "01 Outer diamond rim",
+          "02 Crystal housing",
+          "03 Crystal bevel",
+          "04 Lit crystal plane",
+          "05 Crystal face",
+          "06 Asymmetric continuous filament"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 512,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "54d8258d3e1e2d5bd6a32fef2d4f57410939c272ebdd0c25bab0653da0cdc5d5"
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "910300022",
+          "path": "World/TutorialContent/AlienSignalSource/VisualRoot/CoreVisual",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        2.0,
+        2.0
+      ],
+      "effectiveRestScaleInTutorial": 1.15,
+      "nativeCanvasPixelsAt480": [
+        73.6,
+        73.6
+      ],
+      "runtimeTintRest": [
+        0.82,
+        0.42,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Craft_MachineGun",
+      "role": "Craft_MachineGun",
+      "productionOwner": [
+        "PlayerRuntimeStatApplier.Apply -> PlayerShipVisualController.ApplyVisual -> PlayerVisualStateController.ResolveUncursedBaseSprite / ApplyBaseSpriteState"
+      ],
+      "appearanceInterval": "Player creation onward while Curse absent; all MachineGun weapon selections use the explicit normalMachineGunSprite override. Also muchingun_ship fallback art for other weapons.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Intentional transformation to retained CurseBase, NOT this original ship sprite.",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Player/MuchineGun.png",
+        "guid": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+        "fileID": "-1300307241",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.125,
+          0.96875,
+          0.9375
+        ],
+        "sha256": "ecee8e94d548373dc505bca7d63e8bfdcb8894fba6040c843ccaf55f7d97a05e"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Craft_MachineGun_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Craft_MachineGun_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.125,
+          0.96875,
+          0.9375
+        ],
+        "sha256": "3378d21ed55efbcca02c8d7bcb1a569404391cb7097ccc81b045b8bf52d1d50e",
+        "layers": [
+          "01 Continuous silhouette",
+          "04 Warm identification panels",
+          "04 Cool identification panels",
+          "03 Material face",
+          "05 Edge and inset light",
+          "07 Cool inset identity",
+          "07 Warm inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "fa66e4bcf989a82a72ef5662940b0925861c0acb0a8dee19bc4f11ed8f6b46a1"
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "354113159",
+          "path": "World/Player",
+          "field": "normalMachineGunSprite",
+          "script": "Assets/02_Scripts/Player/PlayerVisualStateController.cs"
+        },
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "535544338",
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseEdge",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "921595200",
+          "path": "World/Player/AimVisualRoot/VisualRoot/WeaponAccent",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1059251391",
+          "path": "World/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "2131215224",
+          "path": "World/Player/AimVisualRoot/VisualRoot/CurseVisualRoot/CurseAfterimage",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/02_Scripts/Settlement/01_basic_ship.asset",
+          "fileID": "11400000",
+          "path": "?",
+          "field": "previewSprite",
+          "script": "Assets/02_Scripts/Settlement/ShipDefinition.cs"
+        },
+        {
+          "asset": "Assets/02_Scripts/Settlement/01_basic_ship.asset",
+          "fileID": "11400000",
+          "path": "?",
+          "field": "machineGunSprite",
+          "script": "Assets/02_Scripts/Settlement/ShipDefinition.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/UI/PF_ExpeditionMapInventoryMenu.prefab",
+          "fileID": "116849717",
+          "path": "PF_ExpeditionMapInventoryMenu/MenuRoot/InterfaceTab",
+          "field": "fallbackShipIcon",
+          "script": "Assets/02_Scripts/UI/PlayerBuildStatusPanelUI.cs"
+        }
+      ],
+      "forwardAxis": "+Y in Unity / up in artwork",
+      "worldCanvasBeforeTransform": [
+        1.0,
+        1.0
+      ],
+      "effectiveRestScaleInTutorial": 0.75,
+      "nativeCanvasPixelsAt480": [
+        24.0,
+        24.0
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform.",
+      "postCursePixelReference": {
+        "path": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+        "guid": "d93ae4718d718314e8e3542d556782db",
+        "fileID": "21300000",
+        "dimensions": [
+          16,
+          16
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "nativeCanvasPixelsAt480": [
+          12,
+          12
+        ],
+        "exception": "Approved intentional 32px craft -> 16px square transformation; never scale new ship to erase this difference."
+      },
+      "runtimeBodyRenderer": {
+        "asset": "Assets/01_Scenes/Tutorial.unity",
+        "fileID": "1059251391"
+      }
+    },
+    {
+      "pairID": "PCO_Harvest_Supply01",
+      "role": "Harvest_Supply01",
+      "productionOwner": [
+        "TutorialFlowController.harvestTarget / TutorialSupplyProgression",
+        "HarvestObjectHealth",
+        "RewardDropper with TutorialCargoTeaching override",
+        "PF_SupplyContainer SpriteRenderer 7660012157684558576"
+      ],
+      "appearanceInterval": "RadarDiscoverSalvage (4) through CollectResources (9), while alive. Tutorial instance scale override 1, not prefab default 0.5. Destroyed before Curse.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Not present at normal successful acquisition: destroyed or absorbed earlier.",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/container1.png",
+        "guid": "1990fc04cb42b94459f4e79d33922f67",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          64,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          64,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.171875,
+          0.0625,
+          0.828125,
+          0.875
+        ],
+        "sha256": "d1d0ee54a25709555409fc2a4c4b261a48458f2143f50dd2ed9758b2cdc67543"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Harvest_Supply01_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Harvest_Supply01_Smooth.png",
+        "dimensions": [
+          512,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.171875,
+          0.0625,
+          0.828125,
+          0.875
+        ],
+        "sha256": "bf5b0a8072fd6423a431dc78fc74c745a09e570bc1a31f47dca6ca43d05f46ed",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Warm identification panels",
+          "03 Material face",
+          "04 Cool identification panels",
+          "05 Edge and inset light",
+          "07 Warm inset identity",
+          "07 Cool inset identity",
+          "06 Case face - broad bevel"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 512,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "79cf471cdee0c4b1de08e880eb516791e3964e6cd2bfb7d65fba4f455ba8fa70"
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab",
+          "fileID": "7660012157684558576",
+          "path": "PF_SupplyContainer/VisualRoot",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        2.0,
+        1.0
+      ],
+      "effectiveRestScaleInTutorial": 1,
+      "nativeCanvasPixelsAt480": [
+        64.0,
+        32.0
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Harvest_Wreck03",
+      "role": "Harvest_Wreck03",
+      "productionOwner": [
+        "TutorialFlowController.CreateHighValueSalvage",
+        "HarvestObjectHealth",
+        "RewardDropper with TutorialHighValueTeaching override",
+        "HighValueWreck SpriteRenderer 8775469340773344928"
+      ],
+      "appearanceInterval": "Runtime CreateHighValueSalvage at (0,0), active TravelHighValue (11) / DestroyHighValue (12) while alive. Destroyed before Curse.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Not present at normal successful acquisition: destroyed or absorbed earlier.",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/high_value_debris3.png",
+        "guid": "687aa196c28c63e4d856e4092678eb9e",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.09375,
+          0.078125,
+          0.9375,
+          0.90625
+        ],
+        "sha256": "200194344f32e0d15d8f676a204e3f6a26284294b06cba3c83aae642624f834f"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Harvest_Wreck03_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Harvest_Wreck03_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.09375,
+          0.078125,
+          0.9375,
+          0.90625
+        ],
+        "sha256": "89055fe94b9ca9d029582e6729a38d67949469039ecf09917715425144342fd3",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "03 Material face",
+          "04 Cool identification panels",
+          "05 Edge and inset light",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 512,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "b2c3c16f06f5372c2dcc11ff2dcb0c48bf95bf5873a305774b43715797be50e8"
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/HighValueWreck.prefab",
+          "fileID": "8775469340773344928",
+          "path": "HighValueWreck",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        0.64,
+        0.64
+      ],
+      "effectiveRestScaleInTutorial": 1,
+      "nativeCanvasPixelsAt480": [
+        20.48,
+        20.48
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Craft_Shotgun",
+      "role": "Craft_Shotgun",
+      "productionOwner": [
+        "PlayerRuntimeStatApplier.Apply -> PlayerShipVisualController.ApplyVisual -> PlayerVisualStateController.ResolveUncursedBaseSprite / ApplyBaseSpriteState"
+      ],
+      "appearanceInterval": "Conditional saved shotgun_ship with non-MachineGun weapon before Curse. Not an assertion that this ship is unlocked on the first Tutorial.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Intentional transformation to retained CurseBase, NOT this original ship sprite.",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Player/Shotgun.png",
+        "guid": "d6e89a8e98ada984186b925f7de7f222",
+        "fileID": "559467322",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.0625,
+          0.96875,
+          0.96875
+        ],
+        "sha256": "b62bd7946776daba26b177b27e59b3f43ef68b97ef4413114e618a04e16d5fa5"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Craft_Shotgun_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Craft_Shotgun_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.0625,
+          0.96875,
+          0.96875
+        ],
+        "sha256": "6664c83cffee6071ce2f7b846caba416707850c85386c085d005e18fe01dd6ac",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Warm identification panels",
+          "04 Core energy planes",
+          "04 Cool identification panels",
+          "03 Material face",
+          "05 Edge and inset light",
+          "07 Warm inset identity",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "4246f4c0b72efbce8a7bfaaa6a34f854c568a0e80bfed6387071f5f8c9c7933d"
+      },
+      "uses": [
+        {
+          "asset": "Assets/02_Scripts/Settlement/02_shotgun_ship.asset",
+          "fileID": "11400000",
+          "path": "?",
+          "field": "previewSprite",
+          "script": "Assets/02_Scripts/Settlement/ShipDefinition.cs"
+        },
+        {
+          "asset": "Assets/02_Scripts/Settlement/02_shotgun_ship.asset",
+          "fileID": "11400000",
+          "path": "?",
+          "field": "shotgunSprite",
+          "script": "Assets/02_Scripts/Settlement/ShipDefinition.cs"
+        }
+      ],
+      "forwardAxis": "+Y in Unity / up in artwork",
+      "worldCanvasBeforeTransform": [
+        1.0,
+        1.0
+      ],
+      "effectiveRestScaleInTutorial": 0.75,
+      "nativeCanvasPixelsAt480": [
+        24.0,
+        24.0
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform.",
+      "postCursePixelReference": {
+        "path": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+        "guid": "d93ae4718d718314e8e3542d556782db",
+        "fileID": "21300000",
+        "dimensions": [
+          16,
+          16
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "nativeCanvasPixelsAt480": [
+          12,
+          12
+        ],
+        "exception": "Approved intentional 32px craft -> 16px square transformation; never scale new ship to erase this difference."
+      },
+      "runtimeBodyRenderer": {
+        "asset": "Assets/01_Scenes/Tutorial.unity",
+        "fileID": "1059251391"
+      }
+    },
+    {
+      "pairID": "PCO_Craft_Sniper",
+      "role": "Craft_Sniper",
+      "productionOwner": [
+        "PlayerRuntimeStatApplier.Apply -> PlayerShipVisualController.ApplyVisual -> PlayerVisualStateController.ResolveUncursedBaseSprite / ApplyBaseSpriteState"
+      ],
+      "appearanceInterval": "Conditional saved sniper_ship with non-MachineGun weapon before Curse. Not an assertion that this ship is unlocked on the first Tutorial.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Intentional transformation to retained CurseBase, NOT this original ship sprite.",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Player/Sniper.png",
+        "guid": "0a01a15354de8284084df96f5005102f",
+        "fileID": "1093536261",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0625,
+          0.03125,
+          0.9375,
+          1.0
+        ],
+        "sha256": "eb31b25aba581e8a243fdfc1f11c3e13b899355e85d020701afa877e33541098"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Craft_Sniper_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Craft_Sniper_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0625,
+          0.03125,
+          0.9375,
+          1.0
+        ],
+        "sha256": "e55e2b11e669821c1556e7c012232e12f3d7077ec581b50dd8a741754ee1aad9",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Warm identification panels",
+          "03 Material face",
+          "04 Cool identification panels",
+          "05 Edge and inset light",
+          "07 Warm inset identity",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "c7abfc2ec4bd79053cfa7b4eef246cdf8a77cfdec8a3623ddc3ee4acd9ffc563"
+      },
+      "uses": [
+        {
+          "asset": "Assets/02_Scripts/Settlement/03_sniper_ship.asset",
+          "fileID": "11400000",
+          "path": "?",
+          "field": "previewSprite",
+          "script": "Assets/02_Scripts/Settlement/ShipDefinition.cs"
+        },
+        {
+          "asset": "Assets/02_Scripts/Settlement/03_sniper_ship.asset",
+          "fileID": "11400000",
+          "path": "?",
+          "field": "sniperSprite",
+          "script": "Assets/02_Scripts/Settlement/ShipDefinition.cs"
+        }
+      ],
+      "forwardAxis": "+Y in Unity / up in artwork",
+      "worldCanvasBeforeTransform": [
+        1.0,
+        1.0
+      ],
+      "effectiveRestScaleInTutorial": 0.75,
+      "nativeCanvasPixelsAt480": [
+        24.0,
+        24.0
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform.",
+      "postCursePixelReference": {
+        "path": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+        "guid": "d93ae4718d718314e8e3542d556782db",
+        "fileID": "21300000",
+        "dimensions": [
+          16,
+          16
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "nativeCanvasPixelsAt480": [
+          12,
+          12
+        ],
+        "exception": "Approved intentional 32px craft -> 16px square transformation; never scale new ship to erase this difference."
+      },
+      "runtimeBodyRenderer": {
+        "asset": "Assets/01_Scenes/Tutorial.unity",
+        "fileID": "1059251391"
+      }
+    },
+    {
+      "pairID": "PCO_Resource_Credits",
+      "role": "Resource_Credits",
+      "productionOwner": [
+        "RewardDropper.SpawnPickupObject",
+        "PoolManager.Get / Release",
+        "RewardPickup.InitializeCurrency / InitializeHeal / ApplyVisual",
+        "RewardPickup SpriteRenderer 4039176787043260158"
+      ],
+      "appearanceInterval": "Normal reward random 0..2; high-value fixed 6 plus random 0..3. Each live body expires after 30 s or collection.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Only if still live, not collected or expired; reselect art whenever pooled kind/type is initialized.",
+      "pixel": {
+        "retainedReference": "Assets/Art/ApprovedIntegration/World/Pickup_Credit.png",
+        "guid": "fb26cae911f4c1a4c94dac394543a3ee",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "source": "ArtTools/Aseprite/Output/19_WorldPickups/Pickup_Credit.aseprite",
+        "sourceStatus": "Editable approved source inspected.",
+        "dimensions": [
+          16,
+          16
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 16.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.125,
+          0.125,
+          0.875,
+          0.875
+        ],
+        "sha256": "b6ca17d5f212d635b7c0395793bebfa392e02c9b90b82dbcec111ddcc329c8c0"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Resource_Credits_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Resource_Credits_Smooth.png",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 128.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.125,
+          0.125,
+          0.875,
+          0.875
+        ],
+        "sha256": "387695f72fbd3402d3e60dad6ee1cd220bb43f9567692d741b57c44ed13f54af",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Back credit plate",
+          "03 Front plate bevel",
+          "04 Front gold face",
+          "05 Credit inset - continuous mark"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 128,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "c3f7e4114c4be2439136648071726d66f4b5427f3e3d528d427b6deadf83a07f"
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+          "fileID": "1684876249657189372",
+          "path": "RewardPickup",
+          "field": "creditsSprite",
+          "script": "Assets/02_Scripts/Enemies/RewardPickup.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+          "fileID": "4039176787043260158",
+          "path": "RewardPickup/VisualRoot",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        1.0,
+        1.0
+      ],
+      "effectiveRestScaleInTutorial": 0.28,
+      "nativeCanvasPixelsAt480": [
+        8.96,
+        8.96
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Resource_Scrap",
+      "role": "Resource_Scrap",
+      "productionOwner": [
+        "RewardDropper.SpawnPickupObject",
+        "PoolManager.Get / Release",
+        "RewardPickup.InitializeCurrency / InitializeHeal / ApplyVisual",
+        "RewardPickup SpriteRenderer 4039176787043260158"
+      ],
+      "appearanceInterval": "Normal reward fixed 1; high-value fixed 2 plus random 0..1. Each live body expires after 30 s or collection.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Only if still live, not collected or expired; reselect art whenever pooled kind/type is initialized.",
+      "pixel": {
+        "retainedReference": "Assets/Art/ApprovedIntegration/World/Pickup_Scrap.png",
+        "guid": "79f84cd4983d7dd4c8056428acc8076d",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "source": "ArtTools/Aseprite/Output/19_WorldPickups/Pickup_Scrap.aseprite",
+        "sourceStatus": "Editable approved source inspected.",
+        "dimensions": [
+          16,
+          16
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0625,
+          0.125,
+          0.9375,
+          0.9375
+        ],
+        "sha256": "20f82e49f1a3ce24d37003f354619af49368cfb1e26883373730ac08d8cc88b2"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Resource_Scrap_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Resource_Scrap_Smooth.png",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0625,
+          0.125,
+          0.9375,
+          0.9375
+        ],
+        "sha256": "73e7b2821480ce999208f63ca73ce2564c58f06c032f8e324cde74b88d5fb0bc",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Warm identification panels",
+          "03 Material face",
+          "05 Edge and inset light",
+          "07 Warm inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 128,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "825dd7241650a8c52c4e61aa68c1db283f666bacadf711673e1343a24ee128d6"
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+          "fileID": "1684876249657189372",
+          "path": "RewardPickup",
+          "field": "scrapSprite",
+          "script": "Assets/02_Scripts/Enemies/RewardPickup.cs"
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        0.5,
+        0.5
+      ],
+      "effectiveRestScaleInTutorial": 0.29,
+      "nativeCanvasPixelsAt480": [
+        4.64,
+        4.64
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Resource_Alloy",
+      "role": "Resource_Alloy",
+      "productionOwner": [
+        "RewardDropper.SpawnPickupObject",
+        "PoolManager.Get / Release",
+        "RewardPickup.InitializeCurrency / InitializeHeal / ApplyVisual",
+        "RewardPickup SpriteRenderer 4039176787043260158"
+      ],
+      "appearanceInterval": "High-value fixed 1 StabilizedAlloy at Normal expedition depth; fresh Tutorial starts Normal. Each live body expires after 30 s or collection.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Only if still live, not collected or expired; reselect art whenever pooled kind/type is initialized.",
+      "pixel": {
+        "retainedReference": "Assets/Art/ApprovedIntegration/World/AlloyPlate.png",
+        "guid": "e4ce981bf76070e4dabc0ac514a3ce5c",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 128.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.078125,
+          0.0,
+          0.90625,
+          0.984375
+        ],
+        "sha256": "f82e069f8eb2d7879a7eeebe86eb388aa5c02eb953d0c35c1348d8b8b8b08694"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Resource_Alloy_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Resource_Alloy_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 1024.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.078125,
+          0.0,
+          0.90625,
+          0.984375
+        ],
+        "sha256": "cffe2d45d92ed1ede62e6fbe0bcee12571f5d7c6cee9a1b51a264926edc3b947",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Cool identification panels",
+          "03 Material face",
+          "05 Edge and inset light",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 512,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "774523f02f018c096d35fd6c778373dacbd30e865d25de44c7f66f36420068a3"
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+          "fileID": "1684876249657189372",
+          "path": "RewardPickup",
+          "field": "stabilizedAlloySprite",
+          "script": "Assets/02_Scripts/Enemies/RewardPickup.cs"
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        0.5,
+        0.5
+      ],
+      "effectiveRestScaleInTutorial": 0.31,
+      "nativeCanvasPixelsAt480": [
+        4.96,
+        4.96
+      ],
+      "runtimeTintRest": [
+        0.82,
+        0.95,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Resource_Heal",
+      "role": "Resource_Heal",
+      "productionOwner": [
+        "RewardDropper.SpawnPickupObject",
+        "PoolManager.Get / Release",
+        "RewardPickup.InitializeCurrency / InitializeHeal / ApplyVisual",
+        "RewardPickup SpriteRenderer 4039176787043260158"
+      ],
+      "appearanceInterval": "Normal reward 25% / high-value 35%, healAmount 1. Conditional spawn; no healing or drop changes.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Only if still live, not collected or expired; reselect art whenever pooled kind/type is initialized.",
+      "pixel": {
+        "retainedReference": "Assets/Art/ApprovedIntegration/World/Pickup_Heal.png",
+        "guid": "070670ca234cb884bb70a03c1f5f2b4a",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": "ArtTools/Aseprite/Output/19_WorldPickups/Pickup_Heal.aseprite",
+        "sourceStatus": "Editable approved source inspected.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.125,
+          0.125,
+          0.875,
+          0.875
+        ],
+        "sha256": "92d2fa5b1f7736bbf3406385610a4b63598401db2e664322a53f59b404f4ce9a"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Resource_Heal_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Resource_Heal_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.125,
+          0.125,
+          0.875,
+          0.875
+        ],
+        "sha256": "aff2193558ece2e36a7e5022ba5364d4b0aafb55fd3a7ef9a4f80da57477b225",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Rigid handle",
+          "03 Case edge",
+          "04 Ceramic face",
+          "05 Upper bevel",
+          "06 Maintenance cross"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "83b51769c55b36377cf730a81eea29cff83d2de1e16db46a13764f2cf5c075db"
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+          "fileID": "1684876249657189372",
+          "path": "RewardPickup",
+          "field": "healSprite",
+          "script": "Assets/02_Scripts/Enemies/RewardPickup.cs"
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        1.0,
+        1.0
+      ],
+      "effectiveRestScaleInTutorial": 0.32,
+      "nativeCanvasPixelsAt480": [
+        10.24,
+        10.24
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    },
+    {
+      "pairID": "PCO_Item_ShieldCell",
+      "role": "Item_ShieldCell",
+      "productionOwner": [
+        "ReinforcementPickup.ApplyVisual",
+        "03_rf_shield_cell.asset icon",
+        "ReinforcementPickup SpriteRenderer 5290708778530801848"
+      ],
+      "appearanceInterval": "High-value teaching reward: enabled reinforcement drop, chance 1, count 1, explicit pool rf_shield_cell only. Equip/use teaching follows before combat and Curse.",
+      "requiredVisualStates": "One static body pose; runtime color, motion, alpha, visibility and effects remain separate. No authored animation tags or timing.",
+      "persistsAcrossCurse": "Only if still live, not collected or expired; reselect art whenever pooled kind/type is initialized.",
+      "pixel": {
+        "retainedReference": "Assets/Art/ApprovedIntegration/EquipmentIconsFullSet/03_rf_shield_cell.png",
+        "guid": "17fdbaa743495a744b571b809fb32ffc",
+        "fileID": "21300000",
+        "rectBottomLeft": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "source": "ArtTools/Aseprite/Output/46_EquipmentIconsFullSet/Sources/03_rf_shield_cell.aseprite",
+        "sourceStatus": "Editable approved source inspected.",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.21875,
+          0.09375,
+          0.78125,
+          0.90625
+        ],
+        "sha256": "783d150cfead04f710a22ff4acf023fe9be9bb563894c94ccde474e0550c7789"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Item_ShieldCell_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Item_ShieldCell_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.21875,
+          0.09375,
+          0.78125,
+          0.90625
+        ],
+        "sha256": "e6e277667a25c94231143271934ac7cecfb8d3bc27a10ae1a551324b6ca1c507",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Shield steel bevel",
+          "03 Recessed shield face",
+          "04 Cell body",
+          "05 Cell cap and steel edge"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 512,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "800583d9a724e788e4c163ee4d4ed2fc0be51bc8acba8bc4e55cb355a36cdccb"
+      },
+      "uses": [
+        {
+          "asset": "Assets/02_Scripts/Config/ReinforcementDefinition/Common/03_rf_shield_cell.asset",
+          "field": "icon",
+          "equipmentId": "rf_shield_cell",
+          "consumerPrefab": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+          "rendererFileID": "5290708778530801848",
+          "scope": "World pickup appearance only; do not replace catalog/UI icon binding."
+        }
+      ],
+      "forwardAxis": "Preserve saved orientation; no new directional gameplay axis.",
+      "worldCanvasBeforeTransform": [
+        0.64,
+        0.64
+      ],
+      "effectiveRestScaleInTutorial": 1,
+      "nativeCanvasPixelsAt480": [
+        20.48,
+        20.48
+      ],
+      "runtimeTintRest": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sizingRule": "Dimensions and PPU both x8. Preserve owner transforms, colliders, anchors and runtime scale restoration; do not SetNativeSize or compensate transform."
+    }
+  ]
+}

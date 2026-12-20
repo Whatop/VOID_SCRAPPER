@@ -751,7 +751,7 @@ MonoBehaviour:
   recoveryDuration: 0.7
   dashObstacleMask:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 203776
   obstacleProbeRadius: 0.3
   meleeHitEffectPrefab: {fileID: 0}
   meleeHitEffectLifeTime: 0.2
@@ -760,7 +760,7 @@ MonoBehaviour:
   pathMaterial: {fileID: 0}
   pathColor: {r: 1, g: 0.08, b: 0.04, a: 0.72}
   pathLineWidth: 0.045
-  pathWidth: 0.9
+  pathWidth: 1.1
   pathSortingLayer: Default
   pathSortingOrder: 12
   chargePulseRenderer: {fileID: 0}

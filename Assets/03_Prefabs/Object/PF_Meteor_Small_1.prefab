@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1400643041236353376}
   - component: {fileID: 6009008903004655402}
+  - component: {fileID: 863561699717031154}
   m_Layer: 10
   m_Name: 'VisualRoot '
   m_TagString: Untagged
@@ -87,6 +88,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &863561699717031154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535581072165111498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d1469a0ba15e64aa785fc405babdb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 6009008903004655402}
+  image: {fileID: 0}
+  pixelSprite: {fileID: 21300000, guid: 6920a6485377d5946a6f2d163625caa0, type: 3}
+  smoothSprite: {fileID: 21300000, guid: 22fc8feda10f4a74998937c694c0df29, type: 3}
 --- !u!1 &6474441654705686714
 GameObject:
   m_ObjectHideFlags: 0
@@ -208,6 +225,10 @@ MonoBehaviour:
   boundsPadding: 0.5
   hitImpulse: 0.35
   staticVisualSpinRange: {x: -3, y: 3}
+  objectRoot: {fileID: 0}
+  disableVisualsAndCollidersImmediatelyOnBreak: 1
+  renderersToDisableOnBreak: []
+  collidersToDisableOnBreak: []
   hitEffectPrefab: {fileID: 0}
   hitEffectDuration: 0.12
   useProceduralHitEffectWhenPrefabMissing: 1
@@ -234,6 +255,9 @@ MonoBehaviour:
   markerSprite: {fileID: 21300000, guid: 1b5de39e59c50464caca39d74a2ea02e, type: 3}
   markerColor: {r: 1, g: 1, b: 1, a: 1}
   markerScale: 1
+  showOnMap: 1
+  mapMarkerLifetime: 6
+  mapDiscovered: 0
   enemyAI: {fileID: 0}
   allowShotgunTaunt: 1
   alertOnMachineGunScan: 0

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scope": "Offline art/source/static-reference checks only",
+  "trait_catalog_count": 72,
+  "reinforcement_catalog_count": 41,
+  "production_item_total": 113,
+  "new_icon_count": 28,
+  "source_export_pixels_compared": 114688,
+  "source_export_passed": true,
+  "rebuild_byte_identical": true,
+  "native_480x270_mockups": 19,
+  "unchanged_existing_files": 4082,
+  "concurrently_changed_gameplay_files_left_untouched": [
+    "Assets/02_Scripts/Boss/FrigateTriadBossController.DefenseOverseer.cs",
+    "Assets/02_Scripts/RunRuntime/ExpeditionOperationController.Briefing.cs"
+  ],
+  "html_local_links_checked": 592,
+  "missing_links": [],
+  "unity_import_executed": false,
+  "unity_asset_validation_executed": false,
+  "unity_test_runner_executed": false,
+  "unity_play_mode_executed": false,
+  "open_items": [
+    "Locked badge clearance in actual UI",
+    "32 PPU pickup world size compatibility",
+    "Approved enemy/interaction cursor direction and state contract",
+    "Shotgun effective-range/spread contract",
+    "Any new modular structure footprint and pose/state contract"
+  ]
+}

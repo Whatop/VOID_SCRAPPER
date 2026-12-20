@@ -45,7 +45,7 @@ public class FieldBaseController : MonoBehaviour
 
     [Header("NPC Portal Cutscene")]
     [SerializeField] private bool autoCreatePortalAfterNpcRescue = true;
-    [SerializeField] private bool lockPlayerDuringNpcPortalCutscene = true;
+    [SerializeField] private bool lockPlayerDuringNpcPortalCutscene;
     [SerializeField] private Transform npcPortalInteractionPoint;
     [Min(0.05f)]
     [SerializeField] private float npcMoveToPortalDuration = 1.5f;
@@ -126,6 +126,13 @@ public class FieldBaseController : MonoBehaviour
     [SerializeField] private GameObject portalPrefab;
     [SerializeField] private Transform portalSpawnPoint;
     [SerializeField] private Transform shopPortalDestinationPoint;
+    [SerializeField] private ShopStructure portalDestinationShop;
+    [SerializeField] private SpriteRenderer preRescueRouteBadge;
+    [SerializeField] private Sprite routeAvailableSprite;
+    [SerializeField] private Sprite routeUnavailableSprite;
+    [SerializeField] private SpriteRenderer[] storageStateRenderers;
+    [SerializeField] private Sprite storageSealedSprite;
+    [SerializeField] private Sprite storageUnsealedSprite;
     [Tooltip("목적지를 직접 연결하지 않았을 때 가장 가까운 생존 상점의 Portal Arrival Point를 자동으로 사용합니다.")]
     [SerializeField] private bool autoFindNearestShopPortalDestination = true;
     [SerializeField] private Vector2 shopPortalDestinationOffset;
@@ -142,6 +149,10 @@ public class FieldBaseController : MonoBehaviour
     private bool portalActivationRunning;
     private bool npcRescueResolved;
     private bool npcRescueCutsceneRunning;
+    private bool destinationSelectionCompleted;
+    private PlayerController2D portalLockedPlayer;
+    private PlayerWeaponController portalLockedWeapon;
+    private FieldNpcInertialMover2D portalHeldNpc;
 
     private readonly List<BaseTurretController> runtimeTurrets = new List<BaseTurretController>();
     private readonly List<FieldBasePowerLink2D> runtimeTurretPowerLinks = new List<FieldBasePowerLink2D>();
@@ -150,6 +161,20 @@ public class FieldBaseController : MonoBehaviour
     private bool defenderSpawnPassCompleted;
 
     public bool IsPortalSpawned => activePortal != null;
+    public FieldBasePortalAvailability PortalAvailability
+    {
+        get
+        {
+            ResolveShopPortalDestinationPoint();
+            return FieldBaseTransferPortal.Evaluate(portalDestinationShop, shopPortalDestinationPoint);
+        }
+    }
+    public string PortalStatusText => FieldBaseTransferPortal.StatusText(PortalAvailability);
+    public string PrisonStatusText => BaseText(IsSecurityOffline ? "base.prison.vulnerable" : "base.prison.protected",
+        IsSecurityOffline ? "선택 구조 · 감금 장치 파괴" : "감금 장치 보호 중 · 전력 차단 필요") + "\n" + PortalStatusText;
+
+    private static string BaseText(string key, string fallback) => VoidScrapperLocalizationService.HasInstance
+        ? VoidScrapperLocalizationService.Instance.GetText(key) : fallback;
     public bool IsSecurityOffline => securityResolved || AllSecurityNodesDisabled();
     public bool IsObjectiveCompleted => securityResolved;
     public RadarTarget RadarTarget => radarTarget;
@@ -169,11 +194,49 @@ public class FieldBaseController : MonoBehaviour
     private void OnEnable()
     {
         ActiveBases.Add(this);
+        if (activePortal != null) activePortal.SetActive(true);
     }
 
     private void OnDisable()
     {
         ActiveBases.Remove(this);
+        StopAllCoroutines();
+        ReleasePortalInput();
+        npcRescueCutsceneRunning = false;
+        portalActivationRunning = false;
+        if (activePortal != null) activePortal.SetActive(false);
+    }
+
+    private void LateUpdate()
+    {
+        if (preRescueRouteBadge != null)
+        {
+            preRescueRouteBadge.enabled = !npcRescueResolved && npcPrisonMachine != null && !npcPrisonMachine.IsDead;
+            preRescueRouteBadge.sprite = PortalAvailability == FieldBasePortalAvailability.Available
+                ? routeAvailableSprite : routeUnavailableSprite;
+        }
+    }
+
+    private void LockPortalInput(PlayerController2D playerController)
+    {
+        portalLockedPlayer = playerController;
+        portalLockedWeapon = playerController != null ? playerController.GetComponent<PlayerWeaponController>() : null;
+        portalLockedPlayer?.SetExternalControlLocked(this, true);
+        portalLockedWeapon?.SetExternalInputLocked(this, true);
+    }
+
+    private void ReleasePortalInput()
+    {
+        portalLockedWeapon?.SetExternalInputLocked(this, false);
+        portalLockedPlayer?.SetExternalControlLocked(this, false);
+        portalLockedPlayer = null;
+        portalLockedWeapon = null;
+        if (portalHeldNpc != null)
+        {
+            portalHeldNpc.SetAnchorPosition(portalHeldNpc.transform.position, true);
+            portalHeldNpc.SetForcedHold(false);
+            portalHeldNpc = null;
+        }
     }
 
     private void Awake()
@@ -221,6 +284,8 @@ public class FieldBaseController : MonoBehaviour
 
     private void OnDestroy()
     {
+        ReleasePortalInput();
+        if (activePortal != null) Destroy(activePortal);
         ActiveBases.Remove(this);
         SubscribeSecurityNodes(false);
         SubscribeNpcPrisonMachine(false);
@@ -422,6 +487,8 @@ public class FieldBaseController : MonoBehaviour
     public void ConfigurePortalDestination(Transform destinationPoint, Vector2 destinationOffset)
     {
         shopPortalDestinationPoint = destinationPoint;
+        portalDestinationShop = FieldBaseTransferPortal.ResolveStation(destinationPoint);
+        destinationSelectionCompleted = true;
         shopPortalDestinationOffset = destinationOffset;
 
         if (activePortal == null)
@@ -443,7 +510,7 @@ public class FieldBaseController : MonoBehaviour
 
     public void TryActivatePortal(GameObject interactor)
     {
-        if (portalActivationRunning || npcRescueCutsceneRunning)
+        if (!isActiveAndEnabled || portalActivationRunning || npcRescueCutsceneRunning)
         {
             return;
         }
@@ -510,7 +577,7 @@ public class FieldBaseController : MonoBehaviour
 
         if (npcPrisonMachine != null && !npcPrisonMachine.IsDead)
         {
-            ShowWarning(npcMachineVulnerableWarning);
+            ShowWarning(PrisonStatusText);
         }
         else if (autoReleaseNpcWhenSecurityOffline && captiveNpc != null)
         {
@@ -534,6 +601,9 @@ public class FieldBaseController : MonoBehaviour
 
         bool resourceDamageEnabled = !lockResourceChestsUntilSecurityOffline || powerOffline;
         SetResourceChestDamageEnabled(resourceDamageEnabled);
+        if (storageStateRenderers != null)
+            foreach (var renderer in storageStateRenderers)
+                if (renderer != null) renderer.sprite = resourceDamageEnabled ? storageUnsealedSprite : storageSealedSprite;
     }
 
     private void HandleNpcPrisonMachineDestroyed(HarvestObjectHealth machine)
@@ -554,6 +624,8 @@ public class FieldBaseController : MonoBehaviour
         }
 
         npcRescueResolved = true;
+        SetObjectsActive(npcProtectionOnlineVisuals, false);
+        SetObjectsActive(npcProtectionOfflineVisuals, false);
 
         if (captiveNpc != null)
         {
@@ -579,17 +651,14 @@ public class FieldBaseController : MonoBehaviour
         npcRescueCutsceneRunning = true;
 
         PlayerController2D playerController = FindFirstObjectByType<PlayerController2D>();
-        PlayerWeaponController weaponController = playerController != null
-            ? playerController.GetComponent<PlayerWeaponController>()
-            : FindFirstObjectByType<PlayerWeaponController>();
 
         if (lockPlayerDuringNpcPortalCutscene)
         {
-            playerController?.SetMovementLocked(true);
-            weaponController?.SetExternalInputLocked(true);
+            LockPortalInput(playerController);
         }
 
         FieldNpcInertialMover2D npcMover = captiveNpc.GetComponent<FieldNpcInertialMover2D>();
+        portalHeldNpc = npcMover;
         Rigidbody2D npcBody = captiveNpc.GetComponent<Rigidbody2D>();
 
         npcMover?.SetForcedHold(true);
@@ -627,12 +696,12 @@ public class FieldBaseController : MonoBehaviour
                 SetGatesOpen(portalCornerGates, true);
             }
 
-            ShowWarning(portalReadyWarning);
+            ShowWarning(PortalAvailability == FieldBasePortalAvailability.Available ? portalReadyWarning : PortalStatusText);
             AudioManager.PlayAt(SoundEventIds.EventComplete, portalSpawnPoint != null ? portalSpawnPoint.position : transform.position, 0.9f);
         }
         else
         {
-            ShowWarning(portalMissingWarning);
+            ShowWarning(PortalAvailability == FieldBasePortalAvailability.Available ? portalMissingWarning : PortalStatusText);
             AudioManager.Play(SoundEventIds.ActionDenied);
         }
 
@@ -642,11 +711,7 @@ public class FieldBaseController : MonoBehaviour
             npcMover.SetForcedHold(false);
         }
 
-        if (lockPlayerDuringNpcPortalCutscene)
-        {
-            weaponController?.SetExternalInputLocked(false);
-            playerController?.SetMovementLocked(false);
-        }
+        ReleasePortalInput();
 
         npcRescueCutsceneRunning = false;
     }
@@ -710,14 +775,9 @@ public class FieldBaseController : MonoBehaviour
             ? interactor.GetComponentInParent<PlayerController2D>()
             : null;
 
-        PlayerWeaponController weaponController = playerController != null
-            ? playerController.GetComponent<PlayerWeaponController>()
-            : null;
-
         if (playerController != null)
         {
-            playerController.SetMovementLocked(true);
-            weaponController?.SetExternalInputLocked(true);
+            LockPortalInput(playerController);
         }
 
         bool shouldPlayCutscene = !skipCutsceneAfterFirstActivation || !portalCutscenePlayed;
@@ -739,20 +799,16 @@ public class FieldBaseController : MonoBehaviour
                 SetGatesOpen(portalCornerGates, true);
             }
 
-            ShowWarning(portalReadyWarning);
+            ShowWarning(PortalAvailability == FieldBasePortalAvailability.Available ? portalReadyWarning : PortalStatusText);
             AudioManager.PlayAt(SoundEventIds.EventComplete, transform.position, 0.9f);
         }
         else
         {
-            ShowWarning(portalMissingWarning);
+            ShowWarning(PortalAvailability == FieldBasePortalAvailability.Available ? portalMissingWarning : PortalStatusText);
             AudioManager.Play(SoundEventIds.ActionDenied);
         }
 
-        if (playerController != null)
-        {
-            weaponController?.SetExternalInputLocked(false);
-            playerController.SetMovementLocked(false);
-        }
+        ReleasePortalInput();
 
         portalActivationRunning = false;
     }
@@ -761,7 +817,7 @@ public class FieldBaseController : MonoBehaviour
     {
         Transform destinationPoint = ResolveShopPortalDestinationPoint();
 
-        if (portalPrefab == null || portalSpawnPoint == null || destinationPoint == null)
+        if (portalPrefab == null || portalSpawnPoint == null || PortalAvailability != FieldBasePortalAvailability.Available)
         {
             return false;
         }
@@ -794,58 +850,23 @@ public class FieldBaseController : MonoBehaviour
 
     private Transform ResolveShopPortalDestinationPoint()
     {
-        if (shopPortalDestinationPoint != null)
+        if (destinationSelectionCompleted) return shopPortalDestinationPoint;
+        // Resolve once. An unavailable bound station never silently retargets.
+        destinationSelectionCompleted = true;
+        portalDestinationShop = FieldBaseTransferPortal.ResolveStation(shopPortalDestinationPoint);
+        if (portalDestinationShop != null) return shopPortalDestinationPoint;
+        shopPortalDestinationPoint = null;
+        if (!autoFindNearestShopPortalDestination) return null;
+
+        ShopStructure nearest = null;
+        float nearestDistance = float.MaxValue;
+        foreach (ShopStructure shop in FindObjectsByType<ShopStructure>(FindObjectsSortMode.None))
         {
-            return shopPortalDestinationPoint;
+            if (shop == null || shop.IsDead || !shop.CanTrade || shop.PortalArrivalPoint == null) continue;
+            float distance = (shop.PortalArrivalPoint.position - transform.position).sqrMagnitude;
+            if (distance < nearestDistance) { nearest = shop; nearestDistance = distance; }
         }
-
-        if (!autoFindNearestShopPortalDestination)
-        {
-            return null;
-        }
-
-        ShopStructure[] shops = FindObjectsByType<ShopStructure>(FindObjectsSortMode.None);
-        ShopStructure bestNeutralShop = null;
-        ShopStructure bestAliveShop = null;
-        float bestNeutralSqrDistance = float.MaxValue;
-        float bestAliveSqrDistance = float.MaxValue;
-
-        for (int i = 0; i < shops.Length; i++)
-        {
-            ShopStructure shop = shops[i];
-            if (shop == null || shop.IsDead)
-            {
-                continue;
-            }
-
-            Transform arrivalPoint = shop.PortalArrivalPoint;
-            if (arrivalPoint == null)
-            {
-                continue;
-            }
-
-            float sqrDistance = (arrivalPoint.position - transform.position).sqrMagnitude;
-
-            if (sqrDistance < bestAliveSqrDistance)
-            {
-                bestAliveSqrDistance = sqrDistance;
-                bestAliveShop = shop;
-            }
-
-            if (shop.CanTrade && sqrDistance < bestNeutralSqrDistance)
-            {
-                bestNeutralSqrDistance = sqrDistance;
-                bestNeutralShop = shop;
-            }
-        }
-
-        ShopStructure selectedShop = bestNeutralShop != null ? bestNeutralShop : bestAliveShop;
-        if (selectedShop == null)
-        {
-            return null;
-        }
-
-        shopPortalDestinationPoint = selectedShop.PortalArrivalPoint;
+        if (nearest != null) ConfigurePortalDestination(nearest.PortalArrivalPoint, shopPortalDestinationOffset);
         return shopPortalDestinationPoint;
     }
 

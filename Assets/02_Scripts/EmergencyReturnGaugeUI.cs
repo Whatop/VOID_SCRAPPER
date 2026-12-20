@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 
 [DisallowMultipleComponent]
-public class EmergencyReturnGaugeUI : MonoBehaviour
+public partial class EmergencyReturnGaugeUI : MonoBehaviour
 {
     [Header("Root")]
     [SerializeField] private GameObject root;
@@ -29,6 +29,7 @@ public class EmergencyReturnGaugeUI : MonoBehaviour
     public void ShowPreparing(float ratio, float remainingSeconds)
     {
         SetVisible(true);
+        RefreshRecoveryPreview();
 
         if (gauge != null)
         {
@@ -44,6 +45,7 @@ public class EmergencyReturnGaugeUI : MonoBehaviour
     public void ShowReady(string message)
     {
         SetVisible(true);
+        RefreshRecoveryPreview();
 
         if (gauge != null)
         {
@@ -58,6 +60,7 @@ public class EmergencyReturnGaugeUI : MonoBehaviour
 
     public void Hide()
     {
+        if (recoveryPreviewText != null) recoveryPreviewText.gameObject.SetActive(false);
         if (gauge != null)
         {
             gauge.SetRatio(0f);

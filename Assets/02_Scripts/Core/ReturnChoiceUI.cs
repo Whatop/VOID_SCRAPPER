@@ -1,3 +1,4 @@
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -34,6 +35,9 @@ public abstract class ExpeditionTravelConfirmationUI : MonoBehaviour
 
     [SerializeField] private Image modalDimmer;
     [SerializeField] private Canvas modalCanvas;
+    private Sequence entranceTween;
+    private bool entranceReady;
+    private RunManager presentationRun;
     private bool missingPresentationReported;
     private PlayerInteractor playerInteractor;
     private bool isOpen;
@@ -68,6 +72,8 @@ public abstract class ExpeditionTravelConfirmationUI : MonoBehaviour
 
     protected virtual void OnEnable()
     {
+        presentationRun = RunManager.Instance;
+        if (presentationRun != null) presentationRun.RunEnded += OnPresentationRunEnded;
         if (yesButton != null)
         {
             yesButton.onClick.AddListener(HandleConfirmClicked);
@@ -81,6 +87,8 @@ public abstract class ExpeditionTravelConfirmationUI : MonoBehaviour
 
     protected virtual void OnDisable()
     {
+        if (presentationRun != null) presentationRun.RunEnded -= OnPresentationRunEnded;
+        presentationRun = null;
         if (yesButton != null)
         {
             yesButton.onClick.RemoveListener(HandleConfirmClicked);
@@ -186,7 +194,7 @@ public abstract class ExpeditionTravelConfirmationUI : MonoBehaviour
 
     private void HandleConfirmClicked()
     {
-        if (!isOpen || isConfirming)
+        if (!isOpen || isConfirming || !entranceReady)
         {
             return;
         }
@@ -278,25 +286,36 @@ public abstract class ExpeditionTravelConfirmationUI : MonoBehaviour
 
     private static string ConfirmationPath(Transform target) => target.parent != null ? ConfirmationPath(target.parent) + "/" + target.name : target.name;
 
+    private void OnPresentationRunEnded(RunResultData result) => Close();
+
     private void SetVisible(bool visible)
     {
+        entranceTween?.Kill(); entranceTween = null; entranceReady = false;
+        if (panelRoot != null) panelRoot.transform.localScale = Vector3.one;
         if (modalDimmer != null)
         {
             modalDimmer.enabled = visible;
+            modalDimmer.color = new Color(0f, 0f, 0f, 0f);
         }
-
-        if (panelRoot != null && panelRoot != gameObject)
+        if (panelRoot != null && panelRoot != gameObject) panelRoot.SetActive(visible);
+        if (canvasGroup == null) return;
+        canvasGroup.alpha = 0f;
+        canvasGroup.interactable = false;
+        canvasGroup.blocksRaycasts = visible;
+        if (!visible || panelRoot == null) return;
+        panelRoot.transform.localScale = Vector3.one * .9f;
+        entranceTween = DOTween.Sequence().SetTarget(this).SetUpdate(true)
+            .Join(panelRoot.transform.DOScale(Vector3.one, .2f).SetEase(Ease.OutCubic))
+            .Join(canvasGroup.DOFade(1f, .18f));
+        if (modalDimmer != null) entranceTween.Join(modalDimmer.DOFade(.48f, .18f));
+        entranceTween.OnComplete(() =>
         {
-            panelRoot.SetActive(visible);
-        }
-
-        if (canvasGroup != null)
-        {
-            canvasGroup.alpha = visible ? 1f : 0f;
-            canvasGroup.interactable = visible;
-            canvasGroup.blocksRaycasts = visible;
-        }
+            entranceTween = null;
+            entranceReady = isOpen;
+            canvasGroup.interactable = isOpen;
+        });
     }
+
 }
 public sealed class ReturnChoiceUI : ExpeditionTravelConfirmationUI
 {

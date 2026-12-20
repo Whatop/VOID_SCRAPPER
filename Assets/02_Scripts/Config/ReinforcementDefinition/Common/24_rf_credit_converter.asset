@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 24_rf_credit_converter
   m_EditorClassIdentifier: 
-  equipmentId: "rf_credit_converter"
-  displayName: "\ud06c\ub808\ub527 \ubcc0\ud658\uae30"
-  description: "\ud06c\ub808\ub527 20\uc744 \uc18c\ubaa8\ud574 HP 7\uc744 \ud68c\ubcf5\ud569\ub2c8\ub2e4. \ud68c\ubcf5 \ud6a8\uc728\uc774 \uc801\uc6a9\ub429\ub2c8\ub2e4."
-  icon: {fileID: 21300000, guid: 664ea3dafb4cb3c469efbb0287521aca, type: 3}
+  equipmentId: rf_credit_converter
+  displayName: "\uD06C\uB808\uB527 \uBCC0\uD658\uAE30"
+  description: "\uD06C\uB808\uB527 20\uC744 \uC18C\uBAA8\uD574 HP 7\uC744 \uD68C\uBCF5\uD569\uB2C8\uB2E4.
+    \uD68C\uBCF5 \uD6A8\uC728\uC774 \uC801\uC6A9\uB429\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: 9364785f38f457944a241ca9f39946e4, type: 3}
   rarity: 1
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,9 +34,14 @@ MonoBehaviour:
     value: 7
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
     resourceCost: 20
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

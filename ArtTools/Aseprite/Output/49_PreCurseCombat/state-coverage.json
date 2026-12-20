@@ -1,0 +1,176 @@
+[
+  {
+    "id": "EXHAUST_PLAYER_AND_BASIC",
+    "classification": "reused",
+    "owner": "PlayerThrusterVFX / EnemyThrusterVFX2D -> PF_FX_MoveExhaust",
+    "reason": "Existing smooth Flare and EM Cloud particle textures. Enabled player/enemy emitter scripts are active; disabled legacy exhaust Animators do not govern this path.",
+    "prefab": "Assets/03_Prefabs/PF_FX_MoveExhaust.prefab",
+    "materials": [
+      "Assets/Space Kit/Particles (Sprites)/Materials/Flare.mat",
+      "Assets/Space Kit/Background Elements/Dust and Nebulae/Materials/EM Cloud 1.mat"
+    ],
+    "textures": [
+      {
+        "path": "Assets/Space Kit/Particles (Sprites)/BigFlare.png",
+        "guid": "5c018e4179a9d5245900ded5edc50e91",
+        "sha256": "94c55d1f364cbcf28fdf5b88a451966c6630a66771e4c778547f2e2084c7a4a0"
+      },
+      {
+        "path": "Assets/Space Kit/Background Elements/Dust and Nebulae/EM Cloud (1).png",
+        "guid": "e7d12235dd5681843b27003b66c95efe",
+        "sha256": "cbcc524c0a6284d9db2e1358317c5c3899cad312588b5f6f699c4acb93065a46"
+      }
+    ],
+    "timing": {
+      "playerMoveInterval": 0.08,
+      "playerDashInterval": 0.035,
+      "enemyMoveInterval": 0.09,
+      "release": 0.25
+    },
+    "renderer": "ParticleSystemRenderer billboard/stretch; retain prefab modules, source materials and native texture imports. Do not switch the whole shared prefab globally."
+  },
+  {
+    "id": "IMPACT_ENEMY_BASIC",
+    "classification": "reused",
+    "owner": "Bullet.Initialize / SpawnImpactEffect -> PF_FX_Hit_Enemy",
+    "reason": "Projectile_Enemy has no impact override. Bullet.Initialize explicitly falls back to prefab impactEffectPrefab; the smooth particle effect remains the actual path.",
+    "prefab": "Assets/03_Prefabs/PF_FX_Hit_Enemy.prefab",
+    "material": "Assets/Space Kit/Particles (Sprites)/Materials/Explosion.mat",
+    "texture": {
+      "path": "Assets/Space Kit/Particles (Sprites)/Explosion.png",
+      "guid": "d30a353fc5e62e445b58e341d953d45e",
+      "sha256": "44220e4187ffad671df67ee4f9d19a4d7ed7bce8bbe223f34f54a75586411577"
+    },
+    "secondRenderer": "Built-in default particle material fileID 10301, no new texture",
+    "releaseSeconds": 0.18,
+    "validation": "PSDestroy also schedules Destroy from ParticleSystem.duration; developer must check pooled reuse and delayed destruction. Existing code unchanged."
+  },
+  {
+    "id": "HIT_WHITE_OVERLAY",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "SpriteHitFlash2D.CopyRendererState / PlayerHealth / EnemyHealth",
+    "reason": "Overlay samples current body sprite alpha. Use the same smooth body alpha; no damaged-body state.",
+    "material": "Assets/02_Scripts/Resources/VFX/M_SpriteWhiteFlash.mat",
+    "shader": "Assets/02_Scripts/Resources/VFX/SpriteWhiteFlash.shader",
+    "defaultDurationSeconds": 0.055,
+    "renderer": "Runtime child SpriteRenderer, sorting offset +1",
+    "validation": "Ensure live style switch and frame updates are copied during a flash; inactive breakup pieces should not flash prematurely."
+  },
+  {
+    "id": "DEATH_BREAK_BURST",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "CombatFeedbackManager.EmitBreak / EnsureParticleSystems",
+    "reason": "EnemyHealth has null deathEffectPrefab and procedural fallback enabled. PlayerHealth also emits the procedural burst; player additionally uses the four ShipDeathBreakup panels.",
+    "renderer": "Runtime Spark ParticleSystemRenderer Stretch plus Flash Billboard",
+    "material": "Runtime material Shader.Find(Sprites/Default), fallback Universal Render Pipeline/Particles/Unlit; no raster texture",
+    "timing": "Keep existing emission and randomized lifetime/speed. Enemy release delay .25 s, player death result delay .8 s, panel destruction 2.5 s. These are different owners.",
+    "notes": "No explosion PNG or invented animated enemy wreck."
+  },
+  {
+    "id": "ARRIVAL_WARNING_LANDING",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "TutorialFlowController.SpawnGuaranteedCombatGroup -> EnemyArrivalSpawnUtility -> EventEnemyArrivalMarker",
+    "reason": "Current default marker/impact prefab refs are null, so continuous runtime line geometry is used.",
+    "renderer": "48-point LineRenderer ring and three arrows; width .045, sorting 80",
+    "material": "Runtime Sprites/Default, fallback URP/Particles/Unlit; no raster",
+    "timing": {
+      "warning": 0.75,
+      "travel": 0.35,
+      "readyDelay": 0.25,
+      "landingBurst": 0.22
+    },
+    "geometry": {
+      "radius": 0.85,
+      "landingRadius": 0.6375
+    },
+    "notes": "Retain red warning color, camera-aware entry path, collider/AI gating and full lead time. Pack15 raster arrival art is not the active consumer."
+  },
+  {
+    "id": "ARRIVAL_AFTERIMAGES",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "EventEnemyArrivalMover.SpawnAfterimage / SpriteAfterimageGhost",
+    "reason": "Copies each active source SpriteRenderer sprite, pose, tint, flips and lossy scale; new enemy body is reused.",
+    "interval": 0.055,
+    "lifetime": 0.22,
+    "notes": "Copies are separate runtime objects. Developer must decide consistent refresh of extant ghost sprites on actual possession changes without resetting lifetime; no new trail artwork."
+  },
+  {
+    "id": "SNIPER_CHARGE_LINE",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "SniperWeapon.UpdateChargeAimLine / EnsureChargeAimLine",
+    "reason": "Two-point continuous tapered LineRenderer; range from effective ProjectileDefinition plus existing modifiers.",
+    "material": "Runtime_SniperChargeAimLine_Material using Sprites/Default, fallback URP/Particles/Unlit",
+    "widthWorld": [
+      0.025,
+      0.085
+    ],
+    "timing": "Stationary base max charge 1.2 s, minimum .15 s; moving rate .6 before actual modifiers. Ready pulse/camera assist remain runtime-owned.",
+    "notes": "No PNG line or invented distance/damage indicator. Keep line endpoint, fade, ready pulse and cancel cleanup."
+  },
+  {
+    "id": "CHARGE_AND_HEAT_UI",
+    "classification": "reused",
+    "owner": "ExpeditionHUD.EnsureWorldChargeGaugePresentation / PlayerChargeGaugeUI / WeaponHeatUI",
+    "reason": "Existing UI bars and text are UI-owned; runtime charge gauge uses untextured Image/Slider geometry. No font, HUD layout or charge threshold change in this pack.",
+    "notes": "Readability still requires native Play Mode; preserving code does not establish contrast acceptance."
+  },
+  {
+    "id": "MUZZLE_PULSE_FALLBACK",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "PlayerVisualStateController.PlayWeaponFireFeedback / PlayMuzzlePulse",
+    "reason": "Authored muzzles are bound on all three current Tutorial weapons, so normal fire suppresses this fallback. Existing untextured ParticleSystem remains for supported fallback/other calls.",
+    "material": "Runtime_WeaponMuzzlePulse_Material Sprites/Default, no texture",
+    "notes": "Do not layer it over the new authored muzzles."
+  },
+  {
+    "id": "SHIELD_CELL_ARMOR",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "rf_shield_cell -> PlayerReinforcementController.ApplyArmor -> PlayerArmor",
+    "reason": "The teaching item grants 8 Armor, effect prefab null. Receiving damage uses PlayerHealth generic hit and sprite flash even when armor absorbs it.",
+    "notes": "No shield-bubble asset, activation animation, protection timer or new mechanic is invented."
+  },
+  {
+    "id": "SHIELD_HIT_NOT_VERIFIED_PRECURSE",
+    "classification": "reused",
+    "owner": "ComponentShieldPassive -> CombatFeedbackManager ShieldHit",
+    "reason": "Shared ShieldHit exists, but there is no bound active component shield in the fresh Tutorial. boss_sector_barrier is Hidden (shopItemType 3), rejected by InitializeDeployment; ship selection alone does not grant it.",
+    "pixel": "Assets/Art/CombatReadability/ShieldHit.png",
+    "notes": "Preserve the existing sheet. Shop/boss paths are outside this verified interval. If developer exposes such a pre-Curse path, audit and produce it separately; do not substitute GenericHit for ShieldHit."
+  },
+  {
+    "id": "SHOTGUN_SHOCKWAVE_NOT_ACTIVE",
+    "classification": "reused",
+    "owner": "PlayerDash.CanUseShotgunShockwave",
+    "reason": "Saved unlock false with requiresUnlock true; Sniper profile explicitly no shockwave. Do not activate the bound unused prefab by supplying art.",
+    "notes": "Developer must re-audit if a legitimate pre-Curse unlock path is added."
+  },
+  {
+    "id": "LEGACY_RENDERERS",
+    "classification": "reused",
+    "owner": "PlayerShipVisualController / PlayerAnimationController / SniperStreak",
+    "reason": "Body Animator disabled by ship owner; legacy player animation disableOnAwake true. SniperStreak GameObject is inactive. Preserve these and do not infer extra animation coverage.",
+    "notes": "Active static bodies come from pack48; active bullet child Animators remain in scope."
+  },
+  {
+    "id": "PREPARED_EQUIPMENT_VARIATIONS",
+    "classification": "procedural/no-new-raster-needed",
+    "owner": "RunContext.Begin -> AppendEffectiveEquipment -> RunRuntimeTraitStore.InitializeDeployment -> PlayerWeaponModifiers / Bullet",
+    "reason": "Saved prepared normal traits may change count, spread, speed, width, tint, pierce and feedback. The delivered per-projectile art is reused under these actual runtime modifiers.",
+    "notes": "Examples: Sniper charged width, Shotgun slug width 1.5 / overpressure tint and scale, MG guidance tint and twin feed. Baseline previews deliberately use no equipment modifiers and do not predict their hits.",
+    "validation": "Developer should validate actual saved loadout combinations. No equipment balance or effect was authored here."
+  },
+  {
+    "id": "PLAYER_DEATH_IDENTITY",
+    "classification": "unresolved",
+    "owner": "Tutorial.unity ShipDeathBreakup 354113167 / DeathParts",
+    "reason": "The current four 8x8 square fragments do not reconstruct the chosen ship silhouette. Smooth counterparts preserve the current state and attachment. Whether to author ship-specific fragments is a separate design/development decision.",
+    "notes": "No new breakup topology, motion, post-Curse fragments or new body design in this pack."
+  },
+  {
+    "id": "ANIMATED_STATE_BINDING",
+    "classification": "unresolved",
+    "owner": "CursePresentation / CursePresentationPalette / current Animator and PhaseCombatVfx owners",
+    "reason": "Existing CurseSpritePresentation is a fixed-sprite binding. It cannot by itself preserve animated frame selection against an Animator.",
+    "notes": "Developer must resolve every frame in its existing owner (or an equivalent frame-aware projection), preserving elapsed time, loop phase, lease lifetime, blank frame and source identity. Do not add only a fixed binding to an animated renderer."
+  }
+]

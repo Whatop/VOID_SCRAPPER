@@ -1,6 +1,9 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public enum GameCursorType
 {
@@ -71,6 +74,12 @@ public class MouseCursorManager : MonoBehaviour
 
     private GameCursorType currentCursorType;
     private GameCursorType sceneDefaultCursorType;
+    private MouseCursorTarget pointerTarget;
+    private Selectable pressedSelectable;
+    private PlayerInteractor worldInteractor;
+    private PointerEventData pointerEventData;
+    private EventSystem pointerEventSystem;
+    private readonly List<RaycastResult> pointerHits = new List<RaycastResult>();
 
     private MouseCursorPreset currentPreset;
     private int currentAnimationFrameIndex;
@@ -133,6 +142,66 @@ public class MouseCursorManager : MonoBehaviour
     private void OnDisable()
     {
         UnsubscribeGameState();
+    }
+
+    private void LateUpdate()
+    {
+        GameCursorType resolved = ResolvePointerCursor();
+        if (resolved != currentCursorType) SetCursor(resolved);
+    }
+
+    private GameCursorType ResolvePointerCursor()
+    {
+        if (lockedByGameState) { pressedSelectable = null; return loadingCursorType; }
+
+        Mouse mouse = Mouse.current;
+        if (mouse == null || !mouse.leftButton.isPressed) pressedSelectable = null;
+        if (mouse != null && EventSystem.current != null)
+        {
+            if (pointerEventSystem != EventSystem.current)
+            {
+                pointerEventSystem = EventSystem.current;
+                pointerEventData = new PointerEventData(pointerEventSystem);
+            }
+            pointerEventData.position = mouse.position.ReadValue();
+            pointerHits.Clear();
+            pointerEventSystem.RaycastAll(pointerEventData, pointerHits);
+            pointerTarget = null;
+            // Use the same frontmost UI hit as pointer events, including modal backdrops.
+            foreach (RaycastResult hit in pointerHits)
+            {
+                if (hit.gameObject == null || hit.module is not GraphicRaycaster) continue;
+                var target = hit.gameObject.GetComponentInParent<MouseCursorTarget>();
+                if (target != null && target.isActiveAndEnabled)
+                {
+                    pointerTarget = target;
+                    return target.RequestedCursor;
+                }
+                var selectable = hit.gameObject.GetComponentInParent<Selectable>();
+                if (selectable != null && selectable.IsActive())
+                {
+                    if (!selectable.IsInteractable()) return GameCursorType.Disabled;
+                    if (mouse.leftButton.wasPressedThisFrame) pressedSelectable = selectable;
+                    return pressedSelectable == selectable ? GameCursorType.Pressed : GameCursorType.Hover;
+                }
+                return defaultCursorType;
+            }
+        }
+        else if (pointerTarget != null && pointerTarget.HasPointer)
+        {
+            return pointerTarget.RequestedCursor;
+        }
+
+        if (GameplayPauseManager.IsPaused) return defaultCursorType;
+        if (mouse == null || GameStateManager.Instance == null || !GameStateManager.Instance.IsGameplayState())
+            return sceneDefaultCursorType;
+
+        if (worldInteractor == null) worldInteractor = FindFirstObjectByType<PlayerInteractor>();
+        Camera camera = Camera.main;
+        if (worldInteractor != null && camera != null &&
+            worldInteractor.IsPointerOverCurrentTarget(camera.ScreenToWorldPoint(mouse.position.ReadValue())))
+            return GameCursorType.Hover;
+        return sceneDefaultCursorType;
     }
 
     private void OnDestroy()
@@ -255,6 +324,9 @@ public class MouseCursorManager : MonoBehaviour
             GameState.Settlement => settlementCursorType,
             GameState.Expedition => expeditionCursorType,
             GameState.BossBattle => expeditionCursorType,
+            GameState.SettlementDefense => expeditionCursorType,
+            GameState.FinalBossBattle => expeditionCursorType,
+            GameState.Tutorial => expeditionCursorType,
             _ => defaultCursorType
         };
 
@@ -267,13 +339,32 @@ public class MouseCursorManager : MonoBehaviour
 
         if (applyNow)
         {
-            SetCursor(sceneDefaultCursorType, true);
+            RestorePointerOrSceneCursor(true);
         }
     }
 
     public void ResetToSceneDefault()
     {
-        SetCursor(sceneDefaultCursorType);
+        RestorePointerOrSceneCursor(false);
+    }
+
+    internal void SetPointerCursor(MouseCursorTarget target)
+    {
+        pointerTarget = target;
+        SetCursor(target.RequestedCursor);
+    }
+
+    internal void ReleasePointerCursor(MouseCursorTarget target)
+    {
+        if (pointerTarget != target) return;
+        pointerTarget = null;
+        ResetToSceneDefault();
+    }
+
+    private void RestorePointerOrSceneCursor(bool force)
+    {
+        if (pointerTarget == null || !pointerTarget.HasPointer) pointerTarget = null;
+        SetCursor(pointerTarget != null ? pointerTarget.RequestedCursor : sceneDefaultCursorType, force);
     }
 
     public void SetCursor(GameCursorType cursorType)

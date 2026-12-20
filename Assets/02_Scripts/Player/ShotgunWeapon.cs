@@ -57,6 +57,7 @@ public partial class ShotgunWeapon : PlayerWeaponBase
     public override void TickWeapon(WeaponFireInput input, float deltaTime)
     {
         RefreshBreachOpportunity();
+        UpdateAimPreview();
         if (!input.PressedThisFrame)
         {
             return;
@@ -255,9 +256,14 @@ public partial class ShotgunWeapon : PlayerWeaponBase
 
     private float ResolvePelletAngleOffset(int index, int projectileCount, float totalSpreadAngle)
     {
+        return ResolvePelletBaseAngle(index, projectileCount, totalSpreadAngle) + Random.Range(-angleJitter, angleJitter);
+    }
+
+    private float ResolvePelletBaseAngle(int index, int projectileCount, float totalSpreadAngle)
+    {
         if (projectileCount <= 1)
         {
-            return Random.Range(-angleJitter, angleJitter);
+            return 0f;
         }
 
         float normalized = index / (float)(projectileCount - 1);
@@ -273,7 +279,7 @@ public partial class ShotgunWeapon : PlayerWeaponBase
         }
 
         float halfSpread = Mathf.Max(0f, totalSpreadAngle) * 0.5f;
-        return weighted * halfSpread + Random.Range(-angleJitter, angleJitter);
+        return weighted * halfSpread;
     }
 
     protected override void ConfigureSpawnedProjectile(Bullet bullet)

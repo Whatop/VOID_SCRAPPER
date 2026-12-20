@@ -1,0 +1,39 @@
+{
+  "approval": "REVIEW ONLY; no enum assignment or production binding",
+  "glyphs": [
+    {
+      "name": "EnemyCandidate",
+      "canvas": [
+        64,
+        64
+      ],
+      "hotspot_top_left": [
+        32,
+        32
+      ],
+      "sprite_pivot": "not used if hardware cursor",
+      "import": "same Cursor Texture2D settings as cursor-delivery.json if approved",
+      "logical_size_at_saved_4x": [
+        16,
+        16
+      ]
+    },
+    {
+      "name": "InteractionEligible",
+      "canvas": [
+        64,
+        64
+      ],
+      "sprite_pivot": [
+        0.5,
+        0.5
+      ],
+      "hotspot": "not applicable; proposed UI prompt child",
+      "import": "Sprite Single, Full Rect, PPU32, Point, Clamp, no mipmaps/compression, alpha, no crop",
+      "logical_UI_rect": [
+        16,
+        16
+      ]
+    }
+  ]
+}

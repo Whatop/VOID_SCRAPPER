@@ -1,0 +1,599 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "id": "Tutorial_Craft_Normal",
+      "sourceSHA256": "731e72f5c5779a15a5062b5014697f407db2c9d54ff01020baed7ae4870d6e60",
+      "exportSHA256": "bb51b2aae6d54a06f2f1962f1cbf1fdf55d019d86f2f441ed0ca3148a14686dd",
+      "canvas": [
+        32,
+        32
+      ],
+      "alphaBounds": [
+        1,
+        4,
+        31,
+        30
+      ],
+      "binaryAlpha": true,
+      "colors": 10,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Wreck_02",
+      "sourceSHA256": "2bd9b3d1dc24ffbd8415599a5d7f9bec82689aa6602e29be4745da349e54bb99",
+      "exportSHA256": "6a0a6d0c50513c21d8ec1739894bf10e2ba4c8a67d61837a5d40453ef1d0fa96",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        5,
+        5,
+        60,
+        59
+      ],
+      "binaryAlpha": true,
+      "colors": 9,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Wreck_03",
+      "sourceSHA256": "5edbd2a9ea1f8133db01545e6d70e42d749a9f8d15d9dcdd78a06baa95cc6be5",
+      "exportSHA256": "240e0417e507192645a84dfcca38cfb33feb4c64e53b52d4ae56032a6b637806",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        5,
+        6,
+        59,
+        58
+      ],
+      "binaryAlpha": true,
+      "colors": 6,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Wreck_04",
+      "sourceSHA256": "84c29a38215ed21a15b4d2c7c53805f45fd377a4a5be1a8ea8fda096471ef6a1",
+      "exportSHA256": "0c59708af3c2c1052060166858cf997b59e16dbad41d2c7a82ffd478c3ef85d7",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        5,
+        6,
+        58,
+        59
+      ],
+      "binaryAlpha": true,
+      "colors": 6,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Wreck_01",
+      "sourceSHA256": "7da893b4eff143e9ff126d3c4b75b366ba68004d01455b35d4230ae91f04d435",
+      "exportSHA256": "4fea19a58923dc779c667ecb2d31313edb1a307533d1b097de0589e48f73c106",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        6,
+        5,
+        60,
+        58
+      ],
+      "binaryAlpha": true,
+      "colors": 6,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Hull_02",
+      "sourceSHA256": "7b6e4ab518ef52dbd68347139833d5e6f25fa608c246c485135fb8cf9f8064f3",
+      "exportSHA256": "96823b15f905e94b3fc9e2f43d2096ef86f2cf0767843d2e67bd3cc745c14125",
+      "canvas": [
+        128,
+        128
+      ],
+      "alphaBounds": [
+        13,
+        34,
+        115,
+        93
+      ],
+      "binaryAlpha": true,
+      "colors": 8,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Hull_03",
+      "sourceSHA256": "d08a5a71c8c9d918a5dae4d36ee0eef4eae9c0db6464b4a34f2846e73b27f3a4",
+      "exportSHA256": "d22f00fc3c11b341aec876b36f698f5cdf2d1ee33e3ace5fbb65194bca719f8c",
+      "canvas": [
+        128,
+        128
+      ],
+      "alphaBounds": [
+        10,
+        38,
+        119,
+        93
+      ],
+      "binaryAlpha": true,
+      "colors": 8,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Hull_04",
+      "sourceSHA256": "cdeeedede8e340f569eb61df4123a7b230e24d470a1726b51b5868cdf600a426",
+      "exportSHA256": "89ae41c7a13fe99d5f1fa1daf3cd5a75270d77317df19912ec701c33a050eacb",
+      "canvas": [
+        128,
+        128
+      ],
+      "alphaBounds": [
+        16,
+        32,
+        113,
+        96
+      ],
+      "binaryAlpha": true,
+      "colors": 8,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Hull_01",
+      "sourceSHA256": "9b9e1f28bc612389c99b4b11ef7a3f83f6bc0acdc242362b38d753161e9dbf26",
+      "exportSHA256": "9f5fd31c863d03cf28de75720f1ff47885c49b84ab00cdc254185a67d1ca4d35",
+      "canvas": [
+        128,
+        128
+      ],
+      "alphaBounds": [
+        8,
+        38,
+        119,
+        91
+      ],
+      "binaryAlpha": true,
+      "colors": 8,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Supply_02",
+      "sourceSHA256": "f46dcd257771dfc19add5ec102fdcbc85158c5a28ae50434ce41f60d16f83f1a",
+      "exportSHA256": "d77cecbe4766a0cefc27876922b173350b6bffb53b44b3a48246c59c86d389a9",
+      "canvas": [
+        64,
+        32
+      ],
+      "alphaBounds": [
+        10,
+        1,
+        54,
+        30
+      ],
+      "binaryAlpha": true,
+      "colors": 6,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Supply_03",
+      "sourceSHA256": "e30e225d7df91cd17b148a5f2e7014d4a90727376f25c2805ebe8e0382a5d044",
+      "exportSHA256": "9eca46e2b1c958bb9fa92fe1628369610e2e8460fb38f097aa3aa95518daa13a",
+      "canvas": [
+        64,
+        32
+      ],
+      "alphaBounds": [
+        11,
+        2,
+        53,
+        28
+      ],
+      "binaryAlpha": true,
+      "colors": 8,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Supply_01",
+      "sourceSHA256": "022d833ff91b0b2f8d421a8964b1af885260907b603769f5ac034c632ab3a64a",
+      "exportSHA256": "9e311dd1f18a93fc7920951db1033fc662bada84673ca048c52d61f0047a91d5",
+      "canvas": [
+        64,
+        32
+      ],
+      "alphaBounds": [
+        11,
+        2,
+        53,
+        28
+      ],
+      "binaryAlpha": true,
+      "colors": 9,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "NPC_Technician",
+      "sourceSHA256": "835e787a8477c65a7b282890d4e0f16d6e1f4ebb53fa5dcd928fa9cdc244160b",
+      "exportSHA256": "5104de4a903778112f88628dcd80fe64d04f7666b63444dc59318c29f839c387",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        2,
+        1,
+        62,
+        62
+      ],
+      "binaryAlpha": true,
+      "colors": 10,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "NPC_Converter",
+      "sourceSHA256": "208a605d85a12a71dd5172c6fd712fbb793b09785156db86d281683d04df059f",
+      "exportSHA256": "0dda58ec8cfc21cb769c0fa424717f27a2df5d91cd6ac55441dd4024ce55c207",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        1,
+        6,
+        63,
+        58
+      ],
+      "binaryAlpha": true,
+      "colors": 9,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "NPC_BlackMarket",
+      "sourceSHA256": "a4bcd52fbf5e6cb6e49894da98ea9a117082a058fb9eb318cf569d62a894e507",
+      "exportSHA256": "f0efb4dd9c67adbf2913519eb72b7c52e29b0b49038de8d9bc3dc3306289fe40",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        9,
+        2,
+        55,
+        62
+      ],
+      "binaryAlpha": true,
+      "colors": 8,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "NPC_RescueContact",
+      "sourceSHA256": "a4a8925804879240aa638910f12b32fda6d221043b429ca2fb72c2f667a270f6",
+      "exportSHA256": "d72757315ea2812a2f174e6a0f8aaaebed52dd92ab2de9dbe01f641497bbc6b5",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        13,
+        2,
+        50,
+        62
+      ],
+      "binaryAlpha": true,
+      "colors": 9,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": true,
+      "originalAlphaValues": [
+        0,
+        255
+      ],
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Player_Square_Conservative",
+      "sourceSHA256": "f0424b1917a7e10c2c8115db94ee783a8e5de52f3b3a2bd2f79195627af53dbc",
+      "exportSHA256": "137709a2667801ccf2d20f1b7cef20610f345674441717eaeb3fba0469abacf2",
+      "canvas": [
+        16,
+        16
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "binaryAlpha": true,
+      "colors": 6,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": null,
+      "originalAlphaValues": null,
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Player_Square_Alternative",
+      "sourceSHA256": "9cef13fef7b65f303365388dfbcca5b3fa7c01c53351b2cabeb9ef0284a03a64",
+      "exportSHA256": "761b49f567f703b75811f70b9ef7fc4c42364867ce635f4446cb207a7c33da81",
+      "canvas": [
+        16,
+        16
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "binaryAlpha": true,
+      "colors": 7,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": null,
+      "originalAlphaValues": null,
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    },
+    {
+      "id": "Curse_Fragment_Mask",
+      "sourceSHA256": "808770a880864c5b9305a7cf51c9237404455b9e7574b550b5a3390f5a28d1eb",
+      "exportSHA256": "5b1fe598108d3983b080eb4d1687db35476e27bc9088004afa259c76dab77e95",
+      "canvas": [
+        3,
+        3
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "binaryAlpha": true,
+      "colors": 1,
+      "paletteValid": true,
+      "originalOccupiedPixelsIdentical": null,
+      "originalAlphaValues": null,
+      "grid": "integer source pixels; 2px/3px interior clusters where appropriate, contours retained at 1px"
+    }
+  ],
+  "previews": [
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Anchor_Inspection.png",
+      "size": [
+        1000,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Curse_Comparison_Native_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Curse_Comparison_Native_480x270_4x.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Curse_Motion_480x270.gif",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 80
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Harvest_AllVariants_Comparison.png",
+      "size": [
+        990,
+        920
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Harvest_Native_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Harvest_Native_480x270_4x.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/NPC_FourRole_Comparison.png",
+      "size": [
+        660,
+        460
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/NPC_Native_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/NPC_Native_480x270_4x.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Player_Comparison_Native_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Player_Comparison_Native_480x270_4x.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Player_Inspection.png",
+      "size": [
+        600,
+        210
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Tutorial_Inspection.png",
+      "size": [
+        330,
+        230
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Tutorial_Native_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/Tutorial_Native_480x270_4x.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/World_Readability_Native_480x270.png",
+      "size": [
+        480,
+        270
+      ],
+      "frames": 1
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/45_PlayerWorldArt/Previews/World_Readability_Native_480x270_4x.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "frames": 1
+    }
+  ],
+  "note": "Static art checks only; no Unity import, tests, Play Mode or human acceptance performed."
+}

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 
@@ -39,6 +40,8 @@ public class RunLevelTraitSelectionUI : MonoBehaviour
     private Action<RunRewardChoiceResult> completionCallback;
     private int tuningChipCostOnSelection;
     private bool selectionLocked;
+    private Sequence entranceTween;
+    private bool entranceReady;
 
     public bool IsShowing => showing;
     public TraitCatalog TraitCatalog => traitCatalog;
@@ -55,7 +58,7 @@ public class RunLevelTraitSelectionUI : MonoBehaviour
     private void ConfigureTypography()
     {
         ConfigureText(titleText, 11f, 8f, false);
-        ConfigureText(bodyText, 7f, 5.5f, true);
+        ConfigureText(bodyText, 8f, 8f, true);
     }
 
     private static void ConfigureText(TextMeshProUGUI text, float maximumSize, float minimumSize, bool wrap)
@@ -82,6 +85,9 @@ public class RunLevelTraitSelectionUI : MonoBehaviour
 
     private void OnDisable()
     {
+        entranceTween?.Kill(); entranceTween = null; entranceReady = false;
+        completionCallback = null;
+        currentOptions.Clear();
         if (showing && pauseGameplayWhileSelecting)
         {
             GameplayPauseManager.Instance.PopPause(this);
@@ -380,7 +386,7 @@ public class RunLevelTraitSelectionUI : MonoBehaviour
 
     private void HandleRewardSelected(RunRewardOption option)
     {
-        if (!showing || selectionLocked || option == null)
+        if (!showing || selectionLocked || !entranceReady || option == null)
         {
             return;
         }
@@ -608,16 +614,27 @@ public class RunLevelTraitSelectionUI : MonoBehaviour
 
     private void SetVisible(bool visible)
     {
+        entranceTween?.Kill(); entranceTween = null; entranceReady = false;
+        if (panelRoot != null) panelRoot.transform.localScale = Vector3.one;
         if (panelRoot != null && panelRoot != gameObject)
         {
+            if (visible) panelRoot.transform.SetAsLastSibling();
             panelRoot.SetActive(visible);
         }
 
         if (canvasGroup != null)
         {
-            canvasGroup.alpha = visible ? 1f : 0f;
-            canvasGroup.interactable = visible;
+            canvasGroup.alpha = 0f;
+            canvasGroup.interactable = false;
             canvasGroup.blocksRaycasts = visible;
+            if (visible && panelRoot != null)
+            {
+                panelRoot.transform.localScale = Vector3.one * .92f;
+                entranceTween = DOTween.Sequence().SetUpdate(true)
+                    .Join(panelRoot.transform.DOScale(Vector3.one, .18f).SetEase(Ease.OutCubic))
+                    .Join(canvasGroup.DOFade(1f, .16f))
+                    .OnComplete(() => { entranceTween = null; entranceReady = showing; canvasGroup.interactable = showing; });
+            }
         }
     }
 

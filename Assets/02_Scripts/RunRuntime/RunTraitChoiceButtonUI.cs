@@ -1,6 +1,7 @@
 using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class RunTraitChoiceButtonUI : MonoBehaviour
@@ -15,6 +16,7 @@ public class RunTraitChoiceButtonUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI descriptionText;
     [SerializeField] private TextMeshProUGUI levelText;
     [SerializeField] private TextMeshProUGUI effectText;
+    [SerializeField] private ScrollRect detailScrollRect;
 
     private TraitDefinition trait;
     private RunRewardOption rewardOption;
@@ -79,7 +81,7 @@ public class RunTraitChoiceButtonUI : MonoBehaviour
         {
             button.interactable = true;
         }
-
+        ResetDetailScroll();
     }
 
     public void SetupReward(
@@ -144,7 +146,7 @@ public class RunTraitChoiceButtonUI : MonoBehaviour
         {
             button.interactable = true;
         }
-
+        ResetDetailScroll();
     }
 
     public void Clear()
@@ -166,6 +168,10 @@ public class RunTraitChoiceButtonUI : MonoBehaviour
 
     public void HandleButtonClicked()
     {
+        // InputSystemUIInputModule can send a nested scrollbar's click to its
+        // ancestor Button even after dragging. Scrolling is never a selection.
+        GameObject selected = EventSystem.current != null ? EventSystem.current.currentSelectedGameObject : null;
+        if (detailScrollRect != null && selected != null && selected.transform.IsChildOf(detailScrollRect.transform)) return;
         if (lastHandledClickFrame == Time.frameCount)
         {
             return;
@@ -251,11 +257,19 @@ public class RunTraitChoiceButtonUI : MonoBehaviour
 
     private void ConfigureTypography()
     {
-        ConfigureText(titleText, 9f, 6f, false, TextOverflowModes.Ellipsis);
-        ConfigureText(categoryText, 6f, 5f, false, TextOverflowModes.Ellipsis);
-        ConfigureText(descriptionText, 6.5f, 5f, true, TextOverflowModes.Ellipsis);
-        ConfigureText(levelText, 6f, 5f, false, TextOverflowModes.Ellipsis);
-        ConfigureText(effectText, 6f, 5f, true, TextOverflowModes.Ellipsis);
+        ConfigureText(titleText, 9f, 9f, false, TextOverflowModes.Overflow);
+        ConfigureText(categoryText, 8f, 8f, false, TextOverflowModes.Overflow);
+        ConfigureText(descriptionText, 8f, 8f, true, TextOverflowModes.Overflow);
+        ConfigureText(levelText, 8f, 8f, false, TextOverflowModes.Overflow);
+        ConfigureText(effectText, 8f, 8f, true, TextOverflowModes.Overflow);
+    }
+
+    private void ResetDetailScroll()
+    {
+        if (detailScrollRect == null) return;
+        LayoutRebuilder.ForceRebuildLayoutImmediate(detailScrollRect.content);
+        detailScrollRect.StopMovement();
+        detailScrollRect.verticalNormalizedPosition = 1f;
     }
 
     private static void ConfigureText(
@@ -271,7 +285,7 @@ public class RunTraitChoiceButtonUI : MonoBehaviour
         }
 
         text.fontSize = maximumSize;
-        text.enableAutoSizing = true;
+        text.enableAutoSizing = false;
         text.fontSizeMin = minimumSize;
         text.fontSizeMax = maximumSize;
         text.textWrappingMode = wrap ? TextWrappingModes.Normal : TextWrappingModes.NoWrap;

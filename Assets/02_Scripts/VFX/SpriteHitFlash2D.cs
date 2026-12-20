@@ -100,7 +100,7 @@ public sealed class SpriteHitFlash2D : MonoBehaviour
 
     private IEnumerator FlashRoutine(float intensity)
     {
-        RefreshOverlayProperties();
+        RefreshSprites();
 
         float timer = 0f;
         float safeDuration = Mathf.Max(0.01f, duration);
@@ -171,7 +171,7 @@ public sealed class SpriteHitFlash2D : MonoBehaviour
         }
     }
 
-    private void RefreshOverlayProperties()
+    public void RefreshSprites()
     {
         for (int i = entries.Count - 1; i >= 0; i--)
         {
@@ -201,6 +201,8 @@ public sealed class SpriteHitFlash2D : MonoBehaviour
 
     private void SetOverlayAlpha(float alpha, bool enabled)
     {
+        // A body/style change must also reach an already-running flash.
+        if (enabled) RefreshSprites();
         alpha = Mathf.Clamp01(alpha);
 
         for (int i = entries.Count - 1; i >= 0; i--)

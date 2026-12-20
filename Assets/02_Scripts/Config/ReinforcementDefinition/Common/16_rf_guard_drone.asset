@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 16_rf_guard_drone
   m_EditorClassIdentifier: 
-  equipmentId: "rf_guard_drone"
-  displayName: "\ud638\uc704 \ub4dc\ub860"
-  description: "\ud638\uc704 \ub4dc\ub860\uc744 4\ucd08 \ub3d9\uc548 \ud638\ucd9c\ud55c\ub2e4. \ubc30\uce58 \uc21c\uac04 \ubc18\uacbd 4\uc758 \uc801 \ud0c4\ud658\uc744 \uc81c\uac70\ud558\uace0, \uae30\uccb4 \uc8fc\ubcc0\uc744 \uacf5\uc804\ud558\uba70 \uc811\ucd09\ud558\ub294 \uc801 \ud0c4\ud658\uc744 \uc694\uaca9\ud55c\ub2e4."
-  icon: {fileID: 21300000, guid: 53be7cb77ccec8a2259457581aeb009a, type: 3}
+  equipmentId: rf_guard_drone
+  displayName: "\uD638\uC704 \uB4DC\uB860"
+  description: "\uD638\uC704 \uB4DC\uB860\uC744 4\uCD08 \uB3D9\uC548 \uD638\uCD9C\uD55C\uB2E4.
+    \uBC30\uCE58 \uC21C\uAC04 \uBC18\uACBD 4\uC758 \uC801 \uD0C4\uD658\uC744 \uC81C\uAC70\uD558\uACE0,
+    \uAE30\uCCB4 \uC8FC\uBCC0\uC744 \uACF5\uC804\uD558\uBA70 \uC811\uCD09\uD558\uB294
+    \uC801 \uD0C4\uD658\uC744 \uC694\uACA9\uD55C\uB2E4."
+  icon: {fileID: 21300000, guid: c16cde7f0b809ec46a7b07de7eb806af, type: 3}
   rarity: 2
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,20 +36,28 @@ MonoBehaviour:
     value: 1
     radius: 4
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0
   - effectType: 10
     value: 0
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 100000, guid: 593dda0e2b054155b91e7a0da3a02516, type: 3}
     prefabLifetime: 4
+    resourceCost: 0
     spawnedTurretAttackIntervalMultiplier: 1
     spawnedTurretDamageMultiplier: 1
     spawnedTurretTauntDuration: 0

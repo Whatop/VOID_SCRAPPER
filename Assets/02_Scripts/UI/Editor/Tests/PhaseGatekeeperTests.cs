@@ -145,6 +145,61 @@ public sealed class PhaseGatekeeperTests
         Assert.That(s.FindProperty("normalTrackingDuration").floatValue,Is.EqualTo(.65f));Assert.That(s.FindProperty("specialTrackingDuration").floatValue,Is.EqualTo(.55f));
         Assert.That(s.FindProperty("portalWarningDuration").floatValue,Is.GreaterThanOrEqualTo(.56f));
     }
+    [TestCase(false)] [TestCase(true)]
+    public void DisablingPhaseOwnerReturnsItsLiveBeamWithoutReparentingADeactivatingChild(bool afterTransfer)
+    {
+        var c=Fixture();c.gameObject.SetActive(true);
+        var source=Production.GetComponent<PhaseGatekeeperBossController>();
+        Set(c,"laserHazardPrefab",Get(source,"laserHazardPrefab"));Set(c,"laserMaterial",Get(source,"laserMaterial"));
+        Set(c,"routeOrigin",Vector2.zero);Set(c,"routeEntry",Vector2.right*2);Set(c,"routeEnd",Vector2.down*3);
+        var beam=(BossLaserHazard)Call(c,"CreatePhaseRouteBeam",true);objects.Add(beam.gameObject);
+        Assert.That(beam.RuntimeOwner,Is.SameAs(c.transform));
+        Assert.That(beam.transform.IsChildOf(c.transform),Is.False);
+        if(afterTransfer)Assert.That(beam.TryRedirectOnce(Vector2.left,Vector2.up),Is.True);
+        c.gameObject.SetActive(false);
+        Call(c,"OnDisable"); // EditMode does not dispatch this ordinary MonoBehaviour's Play Mode lifecycle.
+        Assert.That(beam.IsDamaging||beam.gameObject.activeSelf,Is.False);
+        Assert.That(beam.RuntimeOwner,Is.Null);Assert.That(beam.HasRedirected,Is.False);
+        Assert.That(c.RouteBeam,Is.Null);
+    }
+    [TestCase(false)] [TestCase(true)]
+    public void OperationSummaryYieldsDuringPhaseEncounterAndRestoresWithoutChangingProgress(bool completed)
+    {
+        var previousRun=RunManager.Instance;
+        var previousPhase=PhaseGatekeeperBossController.ActivePhaseEncounter;
+        try
+        {
+            typeof(PhaseGatekeeperBossController).GetProperty("ActivePhaseEncounter").SetValue(null,null);
+            var manager=New("Run").AddComponent<RunManager>();
+            typeof(RunManager).GetProperty("Instance").SetValue(null,manager);
+            var run=new RunContext(WeaponTreeType.Shotgun,ExpeditionDepth.DeepZone2);
+            run.EstablishRecoveryOperation();if(completed)run.CompleteRecoveryOperation();
+            Set(manager,"currentRun",run);string original=JsonUtility.ToJson(run);
+            var operation=New("Operation").AddComponent<ExpeditionOperationController>();
+            var label=New("RunOperationSummary").AddComponent<TMPro.TextMeshProUGUI>();
+            Set(operation,"enableRunBriefing",true);Set(operation,"runOperationLabel",label);
+            Call(operation,"RefreshRunOperationLabel");Assert.That(label.gameObject.activeSelf,Is.True);
+            string text=label.text;
+            var c=Fixture();var player=New("Player").AddComponent<PlayerHealth>();Set(c,"playerHealth",player);
+            Set(c,"cameraSafeBounds",new Bounds(Vector3.zero,new Vector3(30,20,0)));
+            Call(c,"BeginPhaseRouteArena");
+            objects.Add(((Transform)Get(c,"arenaPresentationRoot")).gameObject);
+            Assert.That(label.gameObject.activeSelf,Is.False,"intro must immediately release the boss HP row");
+            Call(operation,"HandleBriefingLanguageChanged","en");
+            Assert.That(label.gameObject.activeSelf,Is.False,"language refresh must not resurrect overlap");
+            Call(c,"EndPhaseRouteSequence");
+            Assert.That(label.gameObject.activeSelf,Is.True);
+            Assert.That(label.text,Is.EqualTo(text));
+            Assert.That(JsonUtility.ToJson(run),Is.EqualTo(original));
+            Set(manager,"currentRun",null);Call(operation,"RefreshRunOperationLabel");
+            Assert.That(label.gameObject.activeSelf,Is.False,"no stale summary after run end");
+        }
+        finally
+        {
+            typeof(RunManager).GetProperty("Instance").SetValue(null,previousRun);
+            typeof(PhaseGatekeeperBossController).GetProperty("ActivePhaseEncounter").SetValue(null,previousPhase);
+        }
+    }
     [Test] public void ApprovedHullFitsNativeFramingWithoutChangingDamageFootprint()
     {
         var visual=Production.transform.Find("BossVisualRoot").GetComponent<SpriteRenderer>();

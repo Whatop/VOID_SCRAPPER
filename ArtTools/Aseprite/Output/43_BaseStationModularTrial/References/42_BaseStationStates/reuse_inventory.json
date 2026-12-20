@@ -1,0 +1,72 @@
+[
+  {
+    "role": "station neutral / service open",
+    "editableSource": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.png",
+    "productionAsset": "Assets/Art/ApprovedIntegration/World/NeutralShop.png",
+    "decision": "Keep approved original. Source and imported PNG match."
+  },
+  {
+    "role": "station intact shield",
+    "editableSource": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_shield_active.png",
+    "productionAsset": null,
+    "decision": "All 11 source layers copied unchanged into new hostile-intact pose; shield shape not recolored or broken."
+  },
+  {
+    "role": "station broken physical pose",
+    "editableSource": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_hostile_shield_broken.png",
+    "productionAsset": null,
+    "decision": "Retained, not used for remote hostility. Contains actual machinery damage and a barrier."
+  },
+  {
+    "role": "base command / defenses",
+    "editableSource": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_normal.png",
+    "productionAsset": "Assets/Art/ApprovedIntegration/World/RaiderOutpost.png",
+    "decision": "Reuse intact outpost. No new base hull/layout."
+  },
+  {
+    "role": "turret",
+    "editableSource": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_normal.png",
+    "productionAsset": "Assets/Art/ApprovedIntegration/World/RaiderTurret.png",
+    "decision": "Existing normal/active/damaged poses retained; no mobile-guard safe-state artwork."
+  },
+  {
+    "role": "power energized",
+    "editableSource": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_active.png",
+    "productionAsset": "Assets/Art/ApprovedIntegration/World/RaiderPowerNodeActive.png",
+    "decision": "Active = energized. Existing offset child is distinct from owner."
+  },
+  {
+    "role": "power intact offline",
+    "editableSource": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_normal.png",
+    "productionAsset": "Assets/Art/ApprovedIntegration/World/RaiderPowerNode.png",
+    "decision": "Normal pose already supplies closed/unlit machinery. Add open-circuit indicator; do not substitute damaged pose for shutdown."
+  },
+  {
+    "role": "storage sealed / unsealed",
+    "editableSource": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage.aseprite",
+    "approvedExport": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_normal.png;13_RaiderBase/raider_storage_active.png",
+    "productionAsset": "Assets/Art/ApprovedIntegration/World/RaiderStorage.png",
+    "decision": "Active = unsealed, not energized. No new storage asset needed."
+  },
+  {
+    "role": "prison machine",
+    "editableSource": null,
+    "approvedExport": null,
+    "productionAsset": "Assets/Space Kit/Walls/DIx2.png",
+    "decision": "128px PNG is existing source of record. New overlays are layered Aseprite. Original machine remains unchanged; no prison gate is bound."
+  },
+  {
+    "role": "transfer portal",
+    "editableSource": null,
+    "approvedExport": null,
+    "productionAsset": "Assets/Space Kit/UI/portal.png",
+    "decision": "Reuse existing 64px portal at PPU64 / scale1. New badge adds availability only; no VFX redesign."
+  }
+]

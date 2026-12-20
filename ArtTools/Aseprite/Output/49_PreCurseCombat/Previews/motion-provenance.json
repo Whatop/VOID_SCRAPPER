@@ -1,0 +1,156 @@
+{
+  "label": "All new scenes are OFFLINE MOCKUPS, not Play Mode or a physics simulation.",
+  "motion": [
+    {
+      "name": "MachineGun_Fire",
+      "frameCount": 120,
+      "fps": 60,
+      "seconds": 2.0,
+      "mp4": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/MachineGun_Fire_480x270.mp4",
+      "webp": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/MachineGun_Fire_480x270.webp"
+    },
+    {
+      "name": "Shotgun_Fire",
+      "frameCount": 120,
+      "fps": 60,
+      "seconds": 2.0,
+      "mp4": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Shotgun_Fire_480x270.mp4",
+      "webp": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Shotgun_Fire_480x270.webp"
+    },
+    {
+      "name": "Sniper_Fire",
+      "frameCount": 120,
+      "fps": 60,
+      "seconds": 2.0,
+      "mp4": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Sniper_Fire_480x270.mp4",
+      "webp": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Sniper_Fire_480x270.webp"
+    },
+    {
+      "name": "Arrival",
+      "frameCount": 120,
+      "fps": 60,
+      "seconds": 2.0,
+      "mp4": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Arrival_480x270.mp4",
+      "webp": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Arrival_480x270.webp"
+    },
+    {
+      "name": "Dash_Death",
+      "frameCount": 120,
+      "fps": 60,
+      "seconds": 2.0,
+      "mp4": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Dash_Death_480x270.mp4",
+      "webp": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Dash_Death_480x270.webp"
+    }
+  ],
+  "camera": {
+    "worldCenter": [
+      0,
+      0
+    ],
+    "orthographicSize": 4.21875,
+    "native": [
+      480,
+      270
+    ],
+    "nativePixelsPerWorldUnit": 32
+  },
+  "outputComparison": {
+    "configured": [
+      1920,
+      1080
+    ],
+    "liveWindow": "Not measured. User window, quality and camera overrides require developer verification.",
+    "sampling": "Direct high-resolution composition versus nearest 4x enlargement of 480x270. Neither claims the Unity filter pipeline.",
+    "existingSavedUnityEvidence": {
+      "nativeCapture": "Logs/CursePresentationIntegrationQA/Fixtures-2/Rendered/shotgun-smooth-native.png",
+      "outputCapture": "Logs/CursePresentationIntegrationQA/Fixtures-2/Rendered/shotgun-smooth-output-1920.png",
+      "stateLog": "Logs/CursePresentationIntegrationQA/Fixtures-2/shotgun-smooth-output-1920-render-state.txt",
+      "observedInSavedEvidence": "Screen 1920x1080, camera pixelRect 1920x1080, ortho4.21875, URP renderScale1; desktop display2560x1440. Prior fixture evidence only."
+    },
+    "uiSampling": "Native HUD crop is held fixed and enlarged in both sampling mockups. The comparison measures artwork sampling, not TMP font rasterization."
+  },
+  "uiReference": "Logs/CursePresentationIntegrationQA/Fixtures-2/Rendered/shotgun-smooth-native.png",
+  "uiSHA256": "4b55680f1e9637e996317c7bdde45b1e734275d0087c0c2fb06f19ff53a90866",
+  "uiCrops": [
+    [
+      6,
+      0,
+      106,
+      24
+    ],
+    [
+      134,
+      11,
+      347,
+      56
+    ]
+  ],
+  "uiNotice": "Saved Korean HUD/objective pixels retained as context; objective is an illustrative capture reference, not current live state.",
+  "scope": "Smooth pack47 background/meteors and pack48 craft/harvest reused. Player is 24px canvas; Basic enemy 19.2px; never enlarged for native mockups.",
+  "fixtures": {
+    "machineGun": {
+      "interval": 0.1,
+      "first": 0.15,
+      "shots": 18,
+      "speed": 14,
+      "range": 9,
+      "spread": 6,
+      "homing": "unacquired straight sample only"
+    },
+    "shotgun": {
+      "interval": 0.85,
+      "pellets": [
+        [
+          -19.687265093761205,
+          12.08852692130272,
+          8.095172853313164
+        ],
+        [
+          -8.69232797417056,
+          12.0851040659786,
+          8.033592013251987
+        ],
+        [
+          -0.9715924397331055,
+          12.10806686772973,
+          8.220190669070847
+        ],
+        [
+          1.7469414397810168,
+          11.896489522676692,
+          8.142182992731954
+        ],
+        [
+          7.936803329411435,
+          11.997469474906147,
+          7.9821561540795285
+        ],
+        [
+          21.05259863961979,
+          12.01481474092856,
+          8.050260912644282
+        ]
+      ],
+      "seed": 4901,
+      "spread": 40,
+      "centerWeightExponent": 1.55
+    },
+    "sniper": {
+      "stationaryCharge": 1.2,
+      "speed": 22,
+      "range": 16
+    },
+    "enemy": {
+      "interval": 1.2,
+      "speed": 8,
+      "range": 8,
+      "instances": 2,
+      "uniqueTypes": 1
+    },
+    "impactPlane": "4.5 world units: explicit display fixture, not collision, damage or guaranteed hits.",
+    "arrival": "Warning/travel/ready durations are production. Entry paths are staged; runtime camera-relative entry computation is not simulated.",
+    "dash": "2.5 units over .12 s, wakes .035 interval/.18 lifetime. Exhaust procedural material omitted from motion compositor, retained in reuse manifest.",
+    "death": "Illustrative fixed diagonal velocities; Unity randomized physics and interruption not simulated. The .8 s Tutorial reload request and asynchronous scene transition are not simulated."
+  },
+  "timing": "MP4 60 fps. Lossless WebP 16/17 ms timestamps approximate 60 Hz to 1 ms. Exact live key times remain in combat-manifest; never infer animation timing from encoded preview."
+}

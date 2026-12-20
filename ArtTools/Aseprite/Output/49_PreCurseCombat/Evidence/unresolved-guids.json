@@ -1,0 +1,1057 @@
+[
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2",
+    "guid": "0000000000000000e000000000000000"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "53565300",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "81216068",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "81624461",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "88434797",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "89008463",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "93465392",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "120712137",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "128945306",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "130416395",
+    "guid": "e19747de3f5aca642ab2be37e372fb86"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "130416396",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "147546083",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "182768391",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "209348330",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "267003682",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "270583129",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "303086749",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "329924708",
+    "guid": "9085046f02f69544eb97fd06b6048fe2"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "337847298",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "340040469",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "351758323",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "440129982",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "478130801",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "493786823",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "511745484",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "515097226",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "526306961",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "535544338",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "544918988",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "544918990",
+    "guid": "31a19414c41e5ae4aae2af33fee712f6"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "561095054",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "568327496",
+    "guid": "2a4db7a114972834c8e4117be1d82ba3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "568327497",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "573289064",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "614811913",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "622997465",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "626928561",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "629732884",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "630764180",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "631518771",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "633398521",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "636080224",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "661341660",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "683212591",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "709307325",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "728461015",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "767929904",
+    "guid": "dc42784cf147c0c48a680349fa168899"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "767929905",
+    "guid": "0cd44c1031e13a943bb63640046fad76"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "771235682",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "01614664b831546d2ae94a42149d80ac"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467350",
+    "guid": "ca9f5fa95ffab41fb9a615ab714db018"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "796467351",
+    "guid": "76c392e42b5098c458856cdf6ecaaaa1"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "801982360",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "827722798",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "845510834",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "865921895",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "879109191",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "905215247",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "909591300",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300022",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910300032",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "910310002",
+    "guid": "30649d3a9faa99c48a7b1166b86bf2a0"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "914989906",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "914989908",
+    "guid": "9b15af481430d24458b4a876af70b716"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "921595200",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000022",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000032",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "930000042",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "964293403",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200003",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200013",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200033",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "995200043",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "999193811",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1010402090",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1013552758",
+    "guid": "dc42784cf147c0c48a680349fa168899"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1013552759",
+    "guid": "0cd44c1031e13a943bb63640046fad76"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1016925458",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1035014834",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1045315119",
+    "guid": "073797afb82c5a1438f328866b10b3f0"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1059251391",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1084220697",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1084699093",
+    "guid": "0cd44c1031e13a943bb63640046fad76"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1117399914",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1126722748",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1163045272",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1167700939",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1168381707",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1173183947",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1174299715",
+    "guid": "7b743370ac3e4ec2a1668f5455a8ef8a"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1174299716",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1180066724",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1221206873",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1237659564",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1264132800",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1277484240",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1299698830",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1311494684",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1332926230",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1345951879",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1352272470",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1357308271",
+    "guid": "4e29b1a8efbd4b44bb3f3716e73f07ff"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1357308272",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1366862131",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1372073571",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1396964182",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1443394743",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1453488588",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1468006079",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1480533550",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1496346576",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1504274086",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1525160748",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1528254395",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1560430984",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1566262158",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1602665379",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1629962967",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1659742859",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1665832109",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1683281185",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1714223614",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1715740883",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1723097982",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1727252762",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1736659390",
+    "guid": "59f8146938fff824cb5fd77236b75775"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1740556312",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1741000331",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1741000333",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1749258511",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1758768654",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1763803761",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1765169617",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1766959389",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1784134561",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1812320696",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1863008032",
+    "guid": "a79441f348de89743a2939f4d699eac1"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1865614969",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1909714541",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1949141307",
+    "guid": "1aa08ab6e0800fa44ae55d278d1423e3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1949141308",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1950096996",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1961440548",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1966662134",
+    "guid": "30649d3a9faa99c48a7b1166b86bf2a0"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1968101277",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1999836390",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "1999836392",
+    "guid": "9b15af481430d24458b4a876af70b716"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2013671888",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2021836055",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2036095778",
+    "guid": "67db9e8f0e2ae9c40bc1e2b64352a6b4"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2036095780",
+    "guid": "e19747de3f5aca642ab2be37e372fb86"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2036095781",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2071873162",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2075510673",
+    "guid": "9085046f02f69544eb97fd06b6048fe2"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2097450845",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2098330159",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2107523835",
+    "guid": "f4688fdb7df04437aeb418b961361dc5"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2129096668",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2131215224",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/01_Scenes/Tutorial.unity",
+    "fileID": "2138908507",
+    "guid": "fe87c0e1cc204ed48ad3b37840f39efc"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "1461995287578829267",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "1646217402769430381",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "743191785346090253",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "2963155244060544709",
+    "guid": "a7f1f0c9c5ee96c4ea79449c8394d7a9"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "fileID": "8898435797988744819",
+    "guid": "0000000000000000d000000000000000"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_blue.prefab",
+    "fileID": "232425794110538610",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_green.prefab",
+    "fileID": "4970826552277201178",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_orange.prefab",
+    "fileID": "2032415356750278642",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CorePulse_purple_corrupted.prefab",
+    "fileID": "8401163793351346535",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/CurseDash.prefab",
+    "fileID": "5621346747149170452",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/Dash.prefab",
+    "fileID": "2893505536078907241",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/GenericHit.prefab",
+    "fileID": "305329621133077541",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/MachineGunMuzzle.prefab",
+    "fileID": "1259816888138062291",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/PickupSparkle.prefab",
+    "fileID": "2821701300068790260",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/ShieldHit.prefab",
+    "fileID": "3739673169700882224",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/ShotgunMuzzle.prefab",
+    "fileID": "3837210301741488814",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/02_Scripts/Resources/VFX/Approved/SniperMuzzle.prefab",
+    "fileID": "732676781024820042",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/HighValueWreck.prefab",
+    "fileID": "8775469340773344928",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab",
+    "fileID": "7660012157684558576",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/DashShockwave.prefab",
+    "fileID": "3999102889423373773",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab",
+    "fileID": "2893223673590186749",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+    "fileID": "8737682676330266686",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+    "fileID": "770010000000000003",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+    "fileID": "6883782833803540256",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+    "fileID": "4820236070967368671",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab",
+    "fileID": "3881396596618056788",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+    "fileID": "3437600764737537117",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Blue.prefab",
+    "fileID": "3999102889423373773",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+    "fileID": "5290708778530801848",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/ReinforcementPickup.prefab",
+    "fileID": "3280401987376882914",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Purple.prefab",
+    "fileID": "3999102889423373773",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/07_Txt/neodgm_pro.asset",
+    "fileID": "11400000",
+    "guid": "71c1514a6bd24e1e882cebbe1904ce04"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+    "fileID": "1614200067975212505",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+    "fileID": "2254988350893917215",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+    "fileID": "4039176787043260158",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunImpact.prefab",
+    "fileID": "6796733771890192549",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunImpact.prefab",
+    "fileID": "859500095442702764",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperImpact.prefab",
+    "fileID": "7105711942129291862",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab",
+    "fileID": "3881396596618056788",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/TraitPickup.prefab",
+    "fileID": "5520311082016586919",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/TraitPickup.prefab",
+    "fileID": "8447119736772496800",
+    "guid": "a97c105638bdf8b4a8650670310a4cd3"
+  }
+]

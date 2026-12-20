@@ -1,0 +1,18 @@
+{
+  "Sources/base_power_energized_overlay.aseprite": "8a8f49694852ea896f9181f1bff336ffc4500f1e354162c0932de84d12742f0e",
+  "Sources/base_power_offline_overlay.aseprite": "2294ac10572ab9e677ae8c7d8a669d227e42d583291938d8d1b1c3a3a4406521",
+  "Sources/base_prison_protected_overlay.aseprite": "9e745540f2ddc41e2ec9ad6a4c08183bfc30b91d030e4e711953f2e8dcc73f81",
+  "Sources/base_prison_vulnerable_overlay.aseprite": "80a62e05bff5785c74be062e5d3a59d2f66927474f4f76a86b080414f7b7317d",
+  "Sources/portal_route_available.aseprite": "2c1a651a7815a558198e1925507a9ca6a4bc21a058a482fac3a5644568e5136f",
+  "Sources/portal_route_unavailable.aseprite": "eb5cf1689e72b4c35e0b37c9fd2b067c7edfab0d2caa11be2b44af0a88cafcae",
+  "Sources/station_hostile_shield_intact.aseprite": "428ec9e2579e68fbdb2285414b18f6f69fdf139f62009a09e952c969073146e0",
+  "Exports/base_power_energized_overlay.png": "43d14dcf5bf70901261e82f4073a5605542afee6c41a4c8e08593eaa8f753029",
+  "Exports/base_power_offline_overlay.png": "cfcd74bed88f78dde641370e50ff173e935e7cec5f8295b467af37781cd4b37f",
+  "Exports/base_prison_protected_overlay.png": "c261b50514a068c015e7f0140511fed895741299bb35ebdedd7b570bb8a51f3c",
+  "Exports/base_prison_vulnerable_overlay.png": "9c490cd8768f08e0f12af755a0829dab4b94a3652f0a683cef2da9834b2b7d86",
+  "Exports/portal_route_available.png": "2efc350d580d6f5843c4dea71e1d052ca70ebdc90ed0de819cca7ad1f15257ef",
+  "Exports/portal_route_unavailable.png": "fced7614a5285cde01186d07e9103e0cfaec23aa660fe7712dc5fd27fe08707e",
+  "Exports/station_hostile_shield_intact.png": "b55d3b9a6793417dc6fc8efc5698e227e327c9f981980d69c8ac8046098cef4b",
+  "Sources/station_front_service_floor.aseprite": "410e91fac03340415b2f04144ebc6bbe4c2c993abed7877647c9f448a354e1f5",
+  "Exports/station_front_service_floor.png": "df4dd04fbf688a1e08dab464adcfb7791b142bfddebcd8b5cbb54e25b14cd1e0"
+}

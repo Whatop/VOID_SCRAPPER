@@ -1,0 +1,121 @@
+PRE-CURSE OBJECT COVERAGE / VERIFIED CURRENT LOCAL TREE
+
+The authoritative state is possession of 45_pixel_curse, not the sequence labels below.
+Flow: Intro -> movement/aim/dash -> normal salvage radar/map/route -> destroy/collect/cargo ->
+high-value salvage -> Shield Cell equip/use -> combat -> signal relay -> search area -> reveal/travel/
+interact purple core -> CurseTransformation -> settlement communication -> Emergency Return.
+
+TutorialFlowController.EnsureFreshTutorialRun reads LastSelectedWeaponTree and SelectedShipId and starts
+a Normal-depth run. PlayerRuntimeStatApplier.Apply resolves the ShipDefinition and equips the selected
+weapon; PlayerShipVisualController.ApplyVisual obtains the definition's weapon sprite or preview fallback.
+PlayerVisualStateController.ResolveUncursedBaseSprite explicitly overrides the normal MachineGun body.
+The ship animator is disabled by PlayerShipVisualController; the body is a static sprite, not an inferred
+flight animation sheet. PlayerVisualStateController.RefreshCurseState reads actual persistent possession.
+
+Selected ship ID       Weapon MachineGun (2)     Weapon Shotgun (0)       Weapon Sniper (1)
+muchingun_ship         Craft_MachineGun         Craft_MachineGun         Craft_MachineGun
+shotgun_ship           Craft_MachineGun         Craft_Shotgun            Craft_Shotgun
+sniper_ship            Craft_MachineGun         Craft_Sniper             Craft_Sniper
+
+The spelling muchingun_ship is existing serialized identity, not a typo to fix. The Flow's missing-progress
+fallback string basic_ship is also existing behavior. FindShipDefinition can return null; CurrentShipDefinition
+uses the existing default/initial sprite fallback. Do not rename IDs or use this art pass to change selection.
+Fresh first-run availability is not equivalent to all conditional saved selections: the other two ships
+have existing unlock requirements. Their art covers real selection consumers, not a new unlock rule.
+
+Player scene body: Tutorial.unity SpriteRenderer 1059251391 at Body_StaticSprite.
+Player root scale .6 x body local scale 1.25 = .75. Current craft 32/32 x .75 = .75 world units.
+Post-Curse retained CurseBase 16/32 x .75 = .375 world units. Both keep center and forward; the difference
+is the intentional approved transformation. Do not select a pixel normal ship instead of the square.
+Firing/exhaust points are independent transforms. Exact coordinates are in anchor-map.json.
+
+NORMAL HARVEST
+Tutorial HarvestTarget stripped health 459250996 references PF_SupplyContainer.prefab, renderer
+7660012157684558576, container1.png. Tutorial PrefabInstance overrides root scale from .5 to 1.
+TutorialSupplyProgression/Flow controls discovery, damage and death. Sprite remains one intact body;
+destroyed target is released/disabled, not changed to a second art stage.
+RewardDropper's prefab Container.asset is overridden by TutorialCargoTeaching.asset:
+  fixed ScrapParts=1; random Credits=0..2; Heal chance=.25, amount=1.
+  no trait or reinforcement item drop in this override.
+Visible from RadarDiscoverSalvage to CollectResources while alive; destroyed before Curse acquisition.
+
+HIGH-VALUE HARVEST
+CreateHighValueSalvage instantiates bound HighValueWreck.prefab at configured (0,0), replaces reward
+definition with TutorialHighValueTeaching.asset and sets enemy reinforcement spawn chance to zero.
+Body renderer 8775469340773344928 uses high_value_debris3.png, 64x64 PPU100, scale1.
+Active in TravelHighValue/DestroyHighValue while alive. Existing visual motion does not require another pose.
+Teaching reward:
+  fixed Credits=6, ScrapParts=2, StabilizedAlloy=1;
+  random Credits=0..3 and ScrapParts=0..1;
+  Heal chance=.35, amount=1;
+  reinforcement drop enabled, chance1, count1, explicit Shield Cell pool only, no catalog expansion;
+  traits disabled. RewardDropper permits StabilizedAlloy at Normal expedition depth (fresh Tutorial uses it).
+Do not confuse this equipment-item reward with the disabled enemy reinforcement-spawn chance.
+
+RESOURCE BODY MAP
+RewardPickup.prefab GUID 31dd73d4f0b2b9748b2d6213437b8fe9; owner 1684876249657189372;
+body renderer 4039176787043260158; visualRoot 4988858253263396575; bubble renderer 2254988350893917215.
+CurrencyType Credits=1, ScrapParts=2, StabilizedAlloy=5. Heal is RewardPickupKind.Heal, not a currency.
+CoreShards=3, TuningChips=4 and legacy Experience=0 exist on the shared consumer but have no drop in these
+Tutorial reward overrides. They are explicitly excluded. No new resource or reward is invented.
+Root scale .5; body visual multipliers .56/.58/.62/.64 for Credits/Scrap/Alloy/Heal. Current Credit PPU16
+differs from pack 19's general README convention. Actual production import takes precedence.
+PoolManager.Get preserves instance scale; ReturnToPool resets position/rotation but does not assign scale.
+RewardPickup caches/restores visual-root base transform and applies the new type's scale on initialization.
+Old live pickups can persist through acquisition only if not expired/collected; lifetime is 30 seconds.
+Initialize type before deciding appearance, and refresh any live body on actual possession change.
+
+SHIELD CELL WORLD ITEM
+equipmentId rf_shield_cell; definition 03_rf_shield_cell.asset; existing icon GUID
+17fdbaa743495a744b571b809fb32ffc. ReinforcementPickup.ApplyVisual reads definition.Icon into renderer
+5290708778530801848, with independent rarity bubble and prompt anchor. The bound 64x64 PPU100 image
+uses no extra visual scale multiplier. This is a world-only art mapping, not a replacement catalog/UI icon.
+The guaranteed teaching item appears after high-value destruction, before equip/use and combat.
+Emergency Return is granted after Curse and is outside this pass. TraitPickup is not spawned by these rewards.
+
+SIGNAL RELAY
+Scene object World/TutorialContent/SignalRelay, renderer511745484, source Event_UnknownDevice.png.
+Root position(-8.9,15.33); visual scale2.25; PPU100. Current rest tint(.15,.85,.95,1).
+Visible from FindSignalDevice onward; interact enabled only in InteractSignalDevice while relay phase Idle.
+Radar objective availability changes independently. The physical relay stays visible after acquisition.
+CacheSignalDevicePulseState preserves its rest color; PlaySignalDevicePulse creates the existing separate
+tutorial-purple effect. No damaged/operational alternate body state is supported or invented.
+
+PURPLE CORE
+World/TutorialContent/AlienSignalSource/VisualRoot/CoreVisual, renderer910300022.
+Root(16,13); CoreVisual scale1.15; PPU32; current rest tint(.82,.42,1,1). PulseVisual is separate renderer
+910300032. The body is the currently bound PurpleCoreActive.png from approved core pack02.
+Visible in RevealPurpleCore through CurseTransformation only without possessed Curse; interaction enabled
+only when current behavior considers it ready. PurpleCoreDamageReceiver contributes to existing progress;
+it does not select a damaged-body sprite. Reveal, float, pulse, hit feedback, collider state and interaction
+input remain runtime-owned. CurseTransformationRoutine detaches/transfers/fades the existing core body,
+then calls TryAcquirePersistentStoryTrait. Failed acquisition restores readiness when Curse is not owned;
+successful acquisition keeps core hidden/consumed and refreshes the player's approved square.
+RestoreAlienSignalCoreTravelTransform restores parent/local pose/scale. New PPU must not break its cached
+scale or renderer world-center calculations. No new transition timing or post-grant core body is delivered.
+
+PRESERVED PIXEL GAPS — NOT AUTOMATICALLY REDESIGNED
+- Guaranteed pre-Curse combat uses Enemy_Basic.prefab through SpawnGuaranteedCombatGroup. Its body,
+  arrival telegraphs and enemy projectiles remain existing pixel presentation. Flow disables its rewards,
+  so its normal enemy reward definition does not expand this Tutorial resource list.
+- Player MachineGun, Shotgun and Sniper projectile/muzzle presentation remains the existing integrated
+  projectile/readability assets and selected weapon consumers. Prefab fallbacks are PF_Bullet_Player_*.prefab;
+  developer must include effective weapon/config overrides in full visual acceptance. No bullet art changed.
+- PickupSparkle, harvest hit/break/explosion effects, damage feedback, Shield Cell effect, purple tutorial
+  pulse/absorption effects, core PulseVisual, pickup/rarity bubbles, radar/interaction indicators and player
+  accent/legacy layers remain their current art/runtime presentation. Some effects are procedural rather
+  than texture art; this pass does not certify a globally non-pixel pre-Curse screen.
+- Player exhaust Animator components are saved disabled in Tutorial; no pre-Curse animation coverage is
+  inferred from their controller filenames. Developer must verify any runtime activation/other ship path.
+- Fonts are excluded and remain the developer's existing two-font switch. Backgrounds and meteors belong
+  to pack47. Bosses, audio, new resources, new damage states and equipment catalog redesign are excluded.
+
+Evidence references: TutorialFlowController.cs EnsureFreshTutorialRun, CreateHighValueSalvage,
+ApplyCurrentStepWorldState, SpawnGuaranteedCombatGroup, CurseTransformationRoutine,
+CacheSignalDevicePulseState, StopCurseInfiltration; TutorialStep.cs; Tutorial.unity;
+PlayerRuntimeStatApplier.cs Apply/FindShipDefinition; PlayerShipVisualController.cs ApplyVisual/GetSprite;
+PlayerVisualStateController.cs RefreshCurseState/ApplyBaseSpriteState/ResolveUncursedBaseSprite;
+RewardDropper.cs DropCurrency/SpawnPickupObject; RewardPickup.cs OnEnable/Initialize*/ApplyVisual/
+CaptureVisualBaseState/RestoreVisualBaseState; ReinforcementPickup.cs ApplyVisual; PoolManager.cs Get/Release.
+Evidence/owners.json, renderers.json, prefab-instances.json and images.json retain the inspected serialized
+owner/reference/import data; pair-manifest.json is the concise exact map for integration.

@@ -1,0 +1,567 @@
+[
+  {
+    "id": "shared_cargo_bay",
+    "neighbor": "rf_sg_breach_shield",
+    "silhouetteIoU": 0.9375
+  },
+  {
+    "id": "shared_salvage_protocol",
+    "neighbor": "sg_breach_sequencer",
+    "silhouetteIoU": 0.875
+  },
+  {
+    "id": "shared_salvage_magnet",
+    "neighbor": "mg_twin_feed",
+    "silhouetteIoU": 0.7872
+  },
+  {
+    "id": "shared_reinforced_plating",
+    "neighbor": "sn_semi_auto_laser",
+    "silhouetteIoU": 0.8333
+  },
+  {
+    "id": "shared_engine_tuning",
+    "neighbor": "shared_bulkhead_cargo_frame",
+    "silhouetteIoU": 0.8519
+  },
+  {
+    "id": "shared_dash_capacitor",
+    "neighbor": "sg_breach_compensator",
+    "silhouetteIoU": 0.8542
+  },
+  {
+    "id": "shared_vector_thruster",
+    "neighbor": "shared_return_container",
+    "silhouetteIoU": 0.902
+  },
+  {
+    "id": "shared_repair_foam",
+    "neighbor": "rf_armor_foam",
+    "silhouetteIoU": 0.7632
+  },
+  {
+    "id": "shared_targeting_bus",
+    "neighbor": "sg_close_quarters_overpressure",
+    "silhouetteIoU": 0.8235
+  },
+  {
+    "id": "shared_accelerator_coil",
+    "neighbor": "rf_overdrive_injector",
+    "silhouetteIoU": 0.697
+  },
+  {
+    "id": "shared_range_focusing",
+    "neighbor": "rf_overdrive_injector",
+    "silhouetteIoU": 0.8125
+  },
+  {
+    "id": "shared_rapid_feed",
+    "neighbor": "rf_armor_foam",
+    "silhouetteIoU": 0.7674
+  },
+  {
+    "id": "shared_combat_gyro",
+    "neighbor": "boss_matter_reconstructor",
+    "silhouetteIoU": 0.8511
+  },
+  {
+    "id": "shared_scrap_sorter",
+    "neighbor": "shared_lightweight_frame",
+    "silhouetteIoU": 0.6512
+  },
+  {
+    "id": "shared_return_container",
+    "neighbor": "shared_vector_thruster",
+    "silhouetteIoU": 0.902
+  },
+  {
+    "id": "shared_radar_amplifier",
+    "neighbor": "mg_target_distributor",
+    "silhouetteIoU": 0.7568
+  },
+  {
+    "id": "shared_active_cooler",
+    "neighbor": "sn_semi_auto_laser",
+    "silhouetteIoU": 0.8571
+  },
+  {
+    "id": "shared_bulkhead_cargo_frame",
+    "neighbor": "shared_lightweight_cargo",
+    "silhouetteIoU": 0.8929
+  },
+  {
+    "id": "shared_collection_route",
+    "neighbor": "shared_lightweight_cargo",
+    "silhouetteIoU": 0.7593
+  },
+  {
+    "id": "shared_cutting_ammo",
+    "neighbor": "shared_range_focusing",
+    "silhouetteIoU": 0.7419
+  },
+  {
+    "id": "shared_longshot_stabilizer",
+    "neighbor": "shared_active_cooler",
+    "silhouetteIoU": 0.6667
+  },
+  {
+    "id": "shared_survival_protocol",
+    "neighbor": "rf_sn_focus_lens",
+    "silhouetteIoU": 0.9231
+  },
+  {
+    "id": "shared_lightweight_cargo",
+    "neighbor": "shared_bulkhead_cargo_frame",
+    "silhouetteIoU": 0.8929
+  },
+  {
+    "id": "shared_return_protocol",
+    "neighbor": "sn_focus_lens",
+    "silhouetteIoU": 0.7885
+  },
+  {
+    "id": "shared_standard_upgrade",
+    "neighbor": "rf_sn_scan_marker",
+    "silhouetteIoU": 0.8704
+  },
+  {
+    "id": "mg_sustained_harvest_fire",
+    "neighbor": "mg_midrange_pressure",
+    "silhouetteIoU": 0.814
+  },
+  {
+    "id": "mg_guidance_control",
+    "neighbor": "shared_rapid_feed",
+    "silhouetteIoU": 0.725
+  },
+  {
+    "id": "mg_stable_feed",
+    "neighbor": "shared_active_cooler",
+    "silhouetteIoU": 0.814
+  },
+  {
+    "id": "mg_salvage_sweep",
+    "neighbor": "shared_return_container",
+    "silhouetteIoU": 0.8039
+  },
+  {
+    "id": "mg_midrange_pressure",
+    "neighbor": "rf_sg_cone_emp",
+    "silhouetteIoU": 0.8511
+  },
+  {
+    "id": "sg_choke_barrel",
+    "neighbor": "rf_sg_cone_emp",
+    "silhouetteIoU": 0.9167
+  },
+  {
+    "id": "sg_extra_pellet",
+    "neighbor": "sn_semi_auto_laser",
+    "silhouetteIoU": 0.8837
+  },
+  {
+    "id": "sg_breaching_drive",
+    "neighbor": "rf_sn_scan_marker",
+    "silhouetteIoU": 0.8621
+  },
+  {
+    "id": "sg_close_harvest_burst",
+    "neighbor": "rf_sn_scan_marker",
+    "silhouetteIoU": 0.8214
+  },
+  {
+    "id": "sg_taunt_resonator",
+    "neighbor": "sg_close_quarters_overpressure",
+    "silhouetteIoU": 0.8077
+  },
+  {
+    "id": "sn_charge_accelerator",
+    "neighbor": "rf_burst_barrier",
+    "silhouetteIoU": 0.7273
+  },
+  {
+    "id": "sn_piercing_amplifier",
+    "neighbor": "shared_range_focusing",
+    "silhouetteIoU": 0.7647
+  },
+  {
+    "id": "sn_focus_lens",
+    "neighbor": "sn_charge_aperture",
+    "silhouetteIoU": 0.8571
+  },
+  {
+    "id": "sn_high_output_core",
+    "neighbor": "boss_sector_barrier",
+    "silhouetteIoU": 0.6875
+  },
+  {
+    "id": "sn_stealth_scan",
+    "neighbor": "sn_charge_aperture",
+    "silhouetteIoU": 0.8889
+  },
+  {
+    "id": "boss_sector_barrier",
+    "neighbor": "rf_projectile_cleaner",
+    "silhouetteIoU": 0.8039
+  },
+  {
+    "id": "boss_matter_reconstructor",
+    "neighbor": "rf_guard_drone",
+    "silhouetteIoU": 0.9375
+  },
+  {
+    "id": "boss_phase_afterimage",
+    "neighbor": "rf_credit_converter",
+    "silhouetteIoU": 0.7442
+  },
+  {
+    "id": "sn_semi_auto_laser",
+    "neighbor": "sg_extra_pellet",
+    "silhouetteIoU": 0.8837
+  },
+  {
+    "id": "pixel_curse",
+    "neighbor": "shared_active_cooler",
+    "silhouetteIoU": 0.7907
+  },
+  {
+    "id": "sg_close_quarters_overpressure",
+    "neighbor": "sn_charge_aperture",
+    "silhouetteIoU": 0.9259
+  },
+  {
+    "id": "mg_terminal_guidance",
+    "neighbor": "rf_magnetic_burst",
+    "silhouetteIoU": 0.8462
+  },
+  {
+    "id": "shared_periodic_reflector",
+    "neighbor": "shared_salvage_protocol",
+    "silhouetteIoU": 0.7778
+  },
+  {
+    "id": "mg_dash_missile_salvo",
+    "neighbor": "rf_coolant_canister",
+    "silhouetteIoU": 0.7755
+  },
+  {
+    "id": "sn_dash_echo_shot",
+    "neighbor": "shared_lightweight_cargo",
+    "silhouetteIoU": 0.6731
+  },
+  {
+    "id": "mg_traverse_servo",
+    "neighbor": "rf_sn_stasis_anchor",
+    "silhouetteIoU": 0.6977
+  },
+  {
+    "id": "mg_heat_exchanger",
+    "neighbor": "shared_salvage_protocol",
+    "silhouetteIoU": 0.7843
+  },
+  {
+    "id": "mg_line_penetrator",
+    "neighbor": "rf_scanner_pulse",
+    "silhouetteIoU": 0.7
+  },
+  {
+    "id": "mg_target_distributor",
+    "neighbor": "shared_radar_amplifier",
+    "silhouetteIoU": 0.7568
+  },
+  {
+    "id": "mg_twin_feed",
+    "neighbor": "shared_salvage_magnet",
+    "silhouetteIoU": 0.7872
+  },
+  {
+    "id": "sg_cycle_actuator",
+    "neighbor": "shared_rapid_feed",
+    "silhouetteIoU": 0.7391
+  },
+  {
+    "id": "sg_pellet_penetrator",
+    "neighbor": "rf_gravity_mine",
+    "silhouetteIoU": 0.8718
+  },
+  {
+    "id": "sg_impact_ejector",
+    "neighbor": "shared_lightweight_frame",
+    "silhouetteIoU": 0.6667
+  },
+  {
+    "id": "sg_breach_compensator",
+    "neighbor": "rf_large_repair_pack",
+    "silhouetteIoU": 0.8846
+  },
+  {
+    "id": "sg_slug_coupler",
+    "neighbor": "sg_choke_barrel",
+    "silhouetteIoU": 0.74
+  },
+  {
+    "id": "sg_breach_sequencer",
+    "neighbor": "shared_salvage_protocol",
+    "silhouetteIoU": 0.875
+  },
+  {
+    "id": "sn_ballistic_alignment",
+    "neighbor": "mg_stable_feed",
+    "silhouetteIoU": 0.6667
+  },
+  {
+    "id": "sn_mobile_charge_coupler",
+    "neighbor": "shared_return_container",
+    "silhouetteIoU": 0.72
+  },
+  {
+    "id": "sn_charge_aperture",
+    "neighbor": "sg_close_quarters_overpressure",
+    "silhouetteIoU": 0.9259
+  },
+  {
+    "id": "sn_anchor_optics",
+    "neighbor": "shared_bulkhead_cargo_frame",
+    "silhouetteIoU": 0.7593
+  },
+  {
+    "id": "sn_reserve_capacitor",
+    "neighbor": "rf_shield_cell",
+    "silhouetteIoU": 0.8636
+  },
+  {
+    "id": "shared_lightweight_frame",
+    "neighbor": "rf_emp_bomb",
+    "silhouetteIoU": 0.7333
+  },
+  {
+    "id": "shared_standard_frame",
+    "neighbor": "shared_heavy_frame",
+    "silhouetteIoU": 0.7037
+  },
+  {
+    "id": "shared_heavy_frame",
+    "neighbor": "shared_standard_frame",
+    "silhouetteIoU": 0.7037
+  },
+  {
+    "id": "special_sector_stabilization",
+    "neighbor": "rf_magnetic_burst",
+    "silhouetteIoU": 0.8519
+  },
+  {
+    "id": "special_matter_compression",
+    "neighbor": "rf_sn_stasis_anchor",
+    "silhouetteIoU": 0.7692
+  },
+  {
+    "id": "special_phase_navigation",
+    "neighbor": "rf_sg_impact_booster",
+    "silhouetteIoU": 0.7556
+  },
+  {
+    "id": "rf_emergency_return_anchor",
+    "neighbor": "rf_magnetic_burst",
+    "silhouetteIoU": 0.7308
+  },
+  {
+    "id": "rf_emergency_repair_kit",
+    "neighbor": "rf_mg_guidance_drone",
+    "silhouetteIoU": 0.878
+  },
+  {
+    "id": "rf_large_repair_pack",
+    "neighbor": "rf_phase_cloak",
+    "silhouetteIoU": 0.9091
+  },
+  {
+    "id": "rf_shield_cell",
+    "neighbor": "sn_stealth_scan",
+    "silhouetteIoU": 0.875
+  },
+  {
+    "id": "rf_burst_barrier",
+    "neighbor": "shared_radar_amplifier",
+    "silhouetteIoU": 0.7561
+  },
+  {
+    "id": "rf_emp_bomb",
+    "neighbor": "sn_reserve_capacitor",
+    "silhouetteIoU": 0.8605
+  },
+  {
+    "id": "rf_projectile_cleaner",
+    "neighbor": "shared_vector_thruster",
+    "silhouetteIoU": 0.8654
+  },
+  {
+    "id": "rf_magnetic_burst",
+    "neighbor": "rf_large_repair_pack",
+    "silhouetteIoU": 0.8571
+  },
+  {
+    "id": "rf_overdrive_injector",
+    "neighbor": "shared_range_focusing",
+    "silhouetteIoU": 0.8125
+  },
+  {
+    "id": "rf_coolant_canister",
+    "neighbor": "rf_large_repair_pack",
+    "silhouetteIoU": 0.8654
+  },
+  {
+    "id": "rf_thruster_ampoule",
+    "neighbor": "rf_emp_bomb",
+    "silhouetteIoU": 0.7561
+  },
+  {
+    "id": "rf_dash_coolant",
+    "neighbor": "rf_coolant_canister",
+    "silhouetteIoU": 0.8085
+  },
+  {
+    "id": "rf_decoy_beacon",
+    "neighbor": "rf_thruster_ampoule",
+    "silhouetteIoU": 0.7436
+  },
+  {
+    "id": "rf_gravity_mine",
+    "neighbor": "sg_pellet_penetrator",
+    "silhouetteIoU": 0.8718
+  },
+  {
+    "id": "rf_auto_turret_pod",
+    "neighbor": "rf_emp_bomb",
+    "silhouetteIoU": 0.814
+  },
+  {
+    "id": "rf_repair_drone",
+    "neighbor": "sg_extra_pellet",
+    "silhouetteIoU": 0.7174
+  },
+  {
+    "id": "rf_guard_drone",
+    "neighbor": "boss_matter_reconstructor",
+    "silhouetteIoU": 0.9375
+  },
+  {
+    "id": "rf_phase_cloak",
+    "neighbor": "rf_large_repair_pack",
+    "silhouetteIoU": 0.9091
+  },
+  {
+    "id": "rf_armor_foam",
+    "neighbor": "shared_rapid_feed",
+    "silhouetteIoU": 0.7674
+  },
+  {
+    "id": "rf_core_stabilizer",
+    "neighbor": "rf_projectile_cleaner",
+    "silhouetteIoU": 0.78
+  },
+  {
+    "id": "rf_scanner_pulse",
+    "neighbor": "rf_projectile_cleaner",
+    "silhouetteIoU": 0.766
+  },
+  {
+    "id": "rf_hunter_jammer",
+    "neighbor": "sg_slug_coupler",
+    "silhouetteIoU": 0.6739
+  },
+  {
+    "id": "rf_warp_flare",
+    "neighbor": "shared_bulkhead_cargo_frame",
+    "silhouetteIoU": 0.8148
+  },
+  {
+    "id": "rf_scrap_compressor",
+    "neighbor": "shared_bulkhead_cargo_frame",
+    "silhouetteIoU": 0.8448
+  },
+  {
+    "id": "rf_credit_converter",
+    "neighbor": "shared_survival_protocol",
+    "silhouetteIoU": 0.8
+  },
+  {
+    "id": "rf_return_marker",
+    "neighbor": "rf_thruster_ampoule",
+    "silhouetteIoU": 0.6905
+  },
+  {
+    "id": "rf_mg_cooling_core",
+    "neighbor": "sg_breach_compensator",
+    "silhouetteIoU": 0.8298
+  },
+  {
+    "id": "rf_mg_guidance_drone",
+    "neighbor": "rf_emergency_repair_kit",
+    "silhouetteIoU": 0.878
+  },
+  {
+    "id": "rf_mg_suppression_turret",
+    "neighbor": "mg_heat_exchanger",
+    "silhouetteIoU": 0.7755
+  },
+  {
+    "id": "rf_mg_ammo_capacitor",
+    "neighbor": "shared_return_container",
+    "silhouetteIoU": 0.8571
+  },
+  {
+    "id": "rf_mg_lockon_array",
+    "neighbor": "sg_slug_coupler",
+    "silhouetteIoU": 0.5918
+  },
+  {
+    "id": "rf_sg_breach_shield",
+    "neighbor": "shared_cargo_bay",
+    "silhouetteIoU": 0.9375
+  },
+  {
+    "id": "rf_sg_cone_emp",
+    "neighbor": "sg_choke_barrel",
+    "silhouetteIoU": 0.9167
+  },
+  {
+    "id": "rf_sg_taunt_beacon",
+    "neighbor": "sg_extra_pellet",
+    "silhouetteIoU": 0.8222
+  },
+  {
+    "id": "rf_sg_impact_booster",
+    "neighbor": "shared_survival_protocol",
+    "silhouetteIoU": 0.8039
+  },
+  {
+    "id": "rf_sg_escape_thruster",
+    "neighbor": "sn_focus_lens",
+    "silhouetteIoU": 0.8182
+  },
+  {
+    "id": "rf_sn_focus_lens",
+    "neighbor": "shared_survival_protocol",
+    "silhouetteIoU": 0.9231
+  },
+  {
+    "id": "rf_sn_rail_overcharge",
+    "neighbor": "sg_breach_compensator",
+    "silhouetteIoU": 0.6522
+  },
+  {
+    "id": "rf_sn_scan_marker",
+    "neighbor": "shared_standard_upgrade",
+    "silhouetteIoU": 0.8704
+  },
+  {
+    "id": "rf_sn_stasis_anchor",
+    "neighbor": "shared_active_cooler",
+    "silhouetteIoU": 0.8095
+  },
+  {
+    "id": "rf_sn_pierce_compressor",
+    "neighbor": "rf_emp_bomb",
+    "silhouetteIoU": 0.85
+  }
+]

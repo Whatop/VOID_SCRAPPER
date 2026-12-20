@@ -1,0 +1,128 @@
+{
+  "count": 378,
+  "closest_color_pairs": [
+    {
+      "a": "mg_target_distributor",
+      "b": "special_matter_compression",
+      "different_pixels_at_18px": 101,
+      "silhouette_difference_pixels": 60
+    },
+    {
+      "a": "mg_twin_feed",
+      "b": "sg_breach_sequencer",
+      "different_pixels_at_18px": 101,
+      "silhouette_difference_pixels": 23
+    },
+    {
+      "a": "sg_breach_sequencer",
+      "b": "shared_standard_frame",
+      "different_pixels_at_18px": 102,
+      "silhouette_difference_pixels": 22
+    },
+    {
+      "a": "mg_traverse_servo",
+      "b": "special_matter_compression",
+      "different_pixels_at_18px": 103,
+      "silhouette_difference_pixels": 61
+    },
+    {
+      "a": "mg_traverse_servo",
+      "b": "sn_ballistic_alignment",
+      "different_pixels_at_18px": 104,
+      "silhouette_difference_pixels": 43
+    },
+    {
+      "a": "mg_line_penetrator",
+      "b": "sn_reserve_capacitor",
+      "different_pixels_at_18px": 105,
+      "silhouette_difference_pixels": 26
+    },
+    {
+      "a": "mg_traverse_servo",
+      "b": "sg_impact_ejector",
+      "different_pixels_at_18px": 106,
+      "silhouette_difference_pixels": 39
+    },
+    {
+      "a": "sg_impact_ejector",
+      "b": "sg_breach_sequencer",
+      "different_pixels_at_18px": 106,
+      "silhouette_difference_pixels": 33
+    },
+    {
+      "a": "sn_ballistic_alignment",
+      "b": "sn_reserve_capacitor",
+      "different_pixels_at_18px": 106,
+      "silhouette_difference_pixels": 24
+    },
+    {
+      "a": "sn_mobile_charge_coupler",
+      "b": "shared_lightweight_frame",
+      "different_pixels_at_18px": 106,
+      "silhouette_difference_pixels": 42
+    }
+  ],
+  "closest_silhouette_pairs": [
+    {
+      "a": "mg_twin_feed",
+      "b": "shared_heavy_frame",
+      "different_pixels_at_18px": 111,
+      "silhouette_difference_pixels": 8
+    },
+    {
+      "a": "mg_heat_exchanger",
+      "b": "sg_breach_sequencer",
+      "different_pixels_at_18px": 134,
+      "silhouette_difference_pixels": 11
+    },
+    {
+      "a": "sn_charge_aperture",
+      "b": "shared_heavy_frame",
+      "different_pixels_at_18px": 140,
+      "silhouette_difference_pixels": 12
+    },
+    {
+      "a": "sg_breach_compensator",
+      "b": "special_phase_navigation",
+      "different_pixels_at_18px": 113,
+      "silhouette_difference_pixels": 17
+    },
+    {
+      "a": "mg_twin_feed",
+      "b": "sn_charge_aperture",
+      "different_pixels_at_18px": 157,
+      "silhouette_difference_pixels": 20
+    },
+    {
+      "a": "mg_heat_exchanger",
+      "b": "shared_standard_frame",
+      "different_pixels_at_18px": 112,
+      "silhouette_difference_pixels": 21
+    },
+    {
+      "a": "mg_twin_feed",
+      "b": "sg_breach_compensator",
+      "different_pixels_at_18px": 115,
+      "silhouette_difference_pixels": 21
+    },
+    {
+      "a": "mg_terminal_guidance",
+      "b": "mg_twin_feed",
+      "different_pixels_at_18px": 123,
+      "silhouette_difference_pixels": 22
+    },
+    {
+      "a": "sg_breach_compensator",
+      "b": "sg_breach_sequencer",
+      "different_pixels_at_18px": 121,
+      "silhouette_difference_pixels": 22
+    },
+    {
+      "a": "sg_breach_sequencer",
+      "b": "shared_standard_frame",
+      "different_pixels_at_18px": 102,
+      "silhouette_difference_pixels": 22
+    }
+  ],
+  "note": "Pairwise difference is a mechanical aid, not perceptual or Play Mode acceptance."
+}

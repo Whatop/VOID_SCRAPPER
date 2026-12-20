@@ -1,0 +1,577 @@
+{
+  "Assets/03_Prefabs/NPC/FieldNPC_Base.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 46318,
+      "binding": "m_CorrespondingSourceObject: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53132,
+      "binding": "- {fileID: 2193728957727496535, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54909,
+      "binding": "- target: {fileID: 2193728957727496535, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54913,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54917,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54921,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54925,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54929,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54933,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54937,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54941,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54945,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54949,
+      "binding": "- target: {fileID: 3468754226897308533, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 54957,
+      "binding": "m_SourcePrefab: {fileID: 100100000, guid: c4bd1a0e76f84b643b44cdd33f29c0e1, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/NPC/NPC_BlackMarket.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53119,
+      "binding": "miniTraderPrefab: {fileID: 7150116412059882987, guid: 804683bd17adeb54bb5d622ab41c75f9, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53134,
+      "binding": "- {fileID: 7150116412059882987, guid: 804683bd17adeb54bb5d622ab41c75f9, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/NPC/NPC_Converter.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53133,
+      "binding": "- {fileID: 2332202150602687899, guid: 68caf1d1080467447b65821b029a2905, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/NPC/NPC_RescueContact.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53135,
+      "binding": "- {fileID: 7681748662450583813, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19732,
+      "binding": "- target: {fileID: 4135200039866423308, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19736,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19740,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19744,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19748,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19752,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19756,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19760,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19764,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19768,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19772,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19776,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19780,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19784,
+      "binding": "- target: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19788,
+      "binding": "- target: {fileID: 7681748662450583813, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19796,
+      "binding": "m_SourcePrefab: {fileID: 100100000, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19799,
+      "binding": "m_CorrespondingSourceObject: {fileID: 4700009398335361949, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19804,
+      "binding": "m_CorrespondingSourceObject: {fileID: 4135200039866423308, guid: c08256a8bc183934294388071e49c07b, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/HighValueWreck 1.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53151,
+      "binding": "- {fileID: 9130793367736434943, guid: 8a5bdf731dc606d4dbf527aff2318da8, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/HighValueWreck 2.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53152,
+      "binding": "- {fileID: 9130793367736434943, guid: 84c56181cb2ad1f4db6ba5ab159e4def, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/HighValueWreck 3.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53153,
+      "binding": "- {fileID: 9130793367736434943, guid: 158789fc3591ee64085622d09de7d9a8, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/HighValueWreck.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53150,
+      "binding": "- {fileID: 9130793367736434943, guid: a3314154cb0202b429bedfd706166d8f, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53171,
+      "binding": "highValueWreckPrefab: {fileID: 9130793367736434943, guid: a3314154cb0202b429bedfd706166d8f, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 10949,
+      "binding": "highValueSalvagePrefab: {fileID: 9130793367736434943, guid: a3314154cb0202b429bedfd706166d8f, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_DestroyedHull 1.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53160,
+      "binding": "- {fileID: 9130793367736434943, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19650,
+      "binding": "- target: {fileID: 2841179533695697824, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19654,
+      "binding": "- target: {fileID: 2841179533695697824, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19658,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19662,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19666,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19670,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19674,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19678,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19682,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19686,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19690,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19694,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19698,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19702,
+      "binding": "- target: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19706,
+      "binding": "- target: {fileID: 9130793367736434943, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19710,
+      "binding": "- target: {fileID: 9130793367736434943, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19718,
+      "binding": "m_SourcePrefab: {fileID: 100100000, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19721,
+      "binding": "m_CorrespondingSourceObject: {fileID: 5129401523389354889, guid: b17e2dd6c93d21246a9515c1ecce35d9, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_DestroyedHull 2.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53161,
+      "binding": "- {fileID: 9130793367736434943, guid: 94e894d6f73008846b5a180d8527dfce, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_DestroyedHull 3.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53162,
+      "binding": "- {fileID: 9130793367736434943, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19821,
+      "binding": "- target: {fileID: 2841179533695697824, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19825,
+      "binding": "- target: {fileID: 2841179533695697824, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19829,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19833,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19837,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19841,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19845,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19849,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19853,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19857,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19861,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19865,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19869,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19873,
+      "binding": "- target: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19877,
+      "binding": "- target: {fileID: 9130793367736434943, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19881,
+      "binding": "- target: {fileID: 9130793367736434943, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19889,
+      "binding": "m_SourcePrefab: {fileID: 100100000, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "line": 19892,
+      "binding": "m_CorrespondingSourceObject: {fileID: 5129401523389354889, guid: 8fc4bef964d464a45822067f816eddeb, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_DestroyedHull.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53159,
+      "binding": "- {fileID: 9130793367736434943, guid: b582bc32402d25b4794170236fcbfaeb, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53173,
+      "binding": "destroyedHullPrefab: {fileID: 9130793367736434943, guid: b582bc32402d25b4794170236fcbfaeb, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_SupplyContainer 1.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53156,
+      "binding": "- {fileID: 7619617139882337849, guid: cd5ead92044487c4482ceb0de4aea850, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_SupplyContainer 2.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53157,
+      "binding": "- {fileID: 7619617139882337849, guid: f598c63f12471fe4eba7727991f75fbd, type: 3}"
+    }
+  ],
+  "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab": [
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53155,
+      "binding": "- {fileID: 7619617139882337849, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Expedition.unity",
+      "line": 53172,
+      "binding": "supplyContainerPrefab: {fileID: 7619617139882337849, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3420,
+      "binding": "- target: {fileID: 4383906232154962347, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3424,
+      "binding": "- target: {fileID: 4383906232154962347, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3428,
+      "binding": "- target: {fileID: 4388858946567227081, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3432,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3436,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3440,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3444,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3448,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3452,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3456,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3460,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3464,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3468,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3472,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3476,
+      "binding": "- target: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3480,
+      "binding": "- target: {fileID: 7619617139882337849, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3484,
+      "binding": "- target: {fileID: 7619617139882337849, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3492,
+      "binding": "m_SourcePrefab: {fileID: 100100000, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3495,
+      "binding": "m_CorrespondingSourceObject: {fileID: 5185779299026906184, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3500,
+      "binding": "m_CorrespondingSourceObject: {fileID: 4383906232154962347, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/01_Scenes/Tutorial.unity",
+      "line": 3511,
+      "binding": "m_CorrespondingSourceObject: {fileID: 7619617139882337849, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    },
+    {
+      "path": "Assets/03_Prefabs/Enemy_Shooter.prefab",
+      "line": 299,
+      "binding": "dropContainerPrefab: {fileID: 7619617139882337849, guid: 00c6e15f8babd5b4ca6e2f8c71601408, type: 3}"
+    }
+  ]
+}

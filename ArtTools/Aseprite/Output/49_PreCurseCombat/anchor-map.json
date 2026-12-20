@@ -1,0 +1,126 @@
+{
+  "units": "Local Unity units; source pivot is Unity bottom-left normalized. Native camera 32 px/world unit. Do not move transforms to fit art.",
+  "player": {
+    "scene": "Assets/01_Scenes/Tutorial.unity",
+    "rootScale": 0.6,
+    "bodyLocalScale": 1.25,
+    "visualCanvasNative": 24,
+    "centerFirePoint": {
+      "fileID": "209348331",
+      "local": [
+        0,
+        0.542
+      ]
+    },
+    "machineGunLeft": {
+      "fileID": "964293404",
+      "localToCenter": [
+        -0.358,
+        -0.218
+      ]
+    },
+    "machineGunRight": {
+      "fileID": "630764181",
+      "localToCenter": [
+        0.362,
+        -0.212
+      ]
+    },
+    "exhaustLeft": {
+      "fileID": "914989907",
+      "local": [
+        -0.245,
+        -0.458
+      ]
+    },
+    "exhaustRight": {
+      "fileID": "1999836391",
+      "local": [
+        0.231,
+        -0.465
+      ]
+    },
+    "muzzlePivot": [
+      0.5,
+      0.1875
+    ],
+    "muzzleCanvas": [
+      128,
+      128
+    ],
+    "muzzleAnchorPixelsTopLeft": [
+      64,
+      104
+    ],
+    "muzzleRotationCorrection": -90,
+    "projectileCorrection": -90,
+    "bodySource": "pack48 anchor-map.json retained"
+  },
+  "enemyBasic": {
+    "prefab": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+    "rootScale": 0.6,
+    "spriteRendererFileID": "743191785346090253",
+    "firepoint": {
+      "fileID": "274234201926276759",
+      "local": [
+        0,
+        0.45
+      ]
+    },
+    "exhaust1": {
+      "fileID": "4067529883599593599",
+      "local": [
+        -0.071,
+        -0.36
+      ]
+    },
+    "exhaust2": {
+      "fileID": "3077860321395333832",
+      "local": [
+        0.079,
+        -0.474
+      ]
+    },
+    "bodyPivot": [
+      0.5,
+      0.5
+    ],
+    "bodyCanvas": [
+      512,
+      512
+    ],
+    "ppu": 512,
+    "muzzlePivot": [
+      0.125,
+      0.5
+    ],
+    "muzzleRootScale": 0.18,
+    "muzzleRotationCorrection": 0,
+    "muzzleAxis": "+X",
+    "projectileRootScale": 0.5,
+    "projectileAxis": "+Y",
+    "projectileRotationCorrection": -90
+  },
+  "deathPanels": {
+    "rootInheritedScale": 0.6,
+    "localCenters": {
+      "UpperLeft": [
+        -0.25,
+        0.25
+      ],
+      "UpperRight": [
+        0.25,
+        0.25
+      ],
+      "LowerLeft": [
+        -0.25,
+        -0.25
+      ],
+      "LowerRight": [
+        0.25,
+        -0.25
+      ]
+    },
+    "bodyIdentityMismatch": "Current square panels do not match every ship. Not redesigned by this art pass."
+  }
+}

@@ -79,6 +79,7 @@ public class ShopTradeUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI itemNameText;
     [SerializeField] private TextMeshProUGUI conditionText;
     [SerializeField] private TextMeshProUGUI bodyText;
+    [SerializeField] private ScrollRect detailScrollRect;
     [SerializeField] private TextMeshProUGUI priceText;
 
     [Header("거래 탭 - 수리 1개")]
@@ -134,6 +135,7 @@ public class ShopTradeUI : MonoBehaviour
     private ShopOption selectedOption;
     private Button selectedOptionButton;
     private bool isOpen;
+    private GameplayPauseManager servicePauseOwner;
     private bool missingPresentationReported;
     private bool pauseRequested;
     private bool shopAudioModeRequested;
@@ -175,9 +177,31 @@ public class ShopTradeUI : MonoBehaviour
 
     private void OnDisable()
     {
+        if (isOpen) CloseSession(false);
         isOpen = false;
         ReleaseShopAudioMode();
         ReleasePause();
+    }
+
+    private void Update()
+    {
+        if (isOpen) ValidateStationSession();
+    }
+
+    private void HandleStationStateChanged(ShopStructure station)
+    {
+        if (ValidateStationSession()) ApplyTopStateVisual();
+    }
+
+    private bool ValidateStationSession()
+    {
+        if (currentShop is ShopStructure station &&
+            (station == null || !station.CanUseService(currentPlayer)))
+        {
+            Close();
+            return false;
+        }
+        return true;
     }
 
     private void OnDestroy()
@@ -189,6 +213,7 @@ public class ShopTradeUI : MonoBehaviour
 
     public void Open(IShopTradeSession shop, GameObject playerObject)
     {
+        if (shop is ShopStructure station && (station == null || !station.CanUseService(playerObject))) return;
         if (root == null || buyButton == null || exitButton == null)
         {
             if (!missingPresentationReported)
@@ -206,7 +231,11 @@ public class ShopTradeUI : MonoBehaviour
             RequestShopAudioMode();
         }
 
+        if (currentShop is ShopStructure previousStation && previousStation != null)
+            previousStation.StateChanged -= HandleStationStateChanged;
         currentShop = shop;
+        if (shop is ShopStructure fullStation)
+            fullStation.StateChanged += HandleStationStateChanged;
         currentPlayer = playerObject;
 
         currentStock = shop != null ? shop.StockController : null;
@@ -253,12 +282,17 @@ public class ShopTradeUI : MonoBehaviour
 
     public void Close()
     {
+        CloseSession(true);
+    }
+
+    private void CloseSession(bool playSound)
+    {
         if (!isOpen)
         {
             return;
         }
 
-        AudioManager.Play(SoundEventIds.UiPanelClose);
+        if (playSound && AudioManager.Instance != null) AudioManager.Play(SoundEventIds.UiPanelClose);
         isOpen = false;
         ReleaseShopAudioMode();
 
@@ -267,6 +301,8 @@ public class ShopTradeUI : MonoBehaviour
             maintenanceBayUI.Close();
         }
 
+        if (currentShop is ShopStructure station && station != null)
+            station.StateChanged -= HandleStationStateChanged;
         currentShop = null;
         currentStock = null;
         currentMaintenanceBay = null;
@@ -403,6 +439,7 @@ public class ShopTradeUI : MonoBehaviour
 
     private void ShowMaintenancePage()
     {
+        if (!ValidateStationSession()) return;
         if (!isOpen ||
             currentShop == null ||
             currentShop.MaintenanceOwner == null ||
@@ -733,6 +770,7 @@ public class ShopTradeUI : MonoBehaviour
         SetText(itemNameText, option.Title);
         ApplySelectedOptionRarity(option);
         SetText(bodyText, option.DescriptionText);
+        ResetDetailScroll();
         SetText(priceText, option.Cost > 0 ? $"{option.Cost}C" : "무료");
 
         RefreshBuyButtonState();
@@ -788,9 +826,18 @@ public class ShopTradeUI : MonoBehaviour
         }
 
         SetText(bodyText, "구매 가능한 상품이 없습니다.");
+        ResetDetailScroll();
         SetText(priceText, string.Empty);
 
         RefreshBuyButtonState();
+    }
+
+    private void ResetDetailScroll()
+    {
+        if (detailScrollRect == null) return;
+        LayoutRebuilder.ForceRebuildLayoutImmediate(detailScrollRect.content);
+        detailScrollRect.StopMovement();
+        detailScrollRect.verticalNormalizedPosition = 1f;
     }
 
     private void RefreshBuyButtonState()
@@ -835,6 +882,7 @@ public class ShopTradeUI : MonoBehaviour
 
     private bool CanBuySelectedOption()
     {
+        if (!isOpen || !ValidateStationSession()) return false;
         switch (selectedOption.Kind)
         {
             case ShopOptionKind.Repair:
@@ -1255,8 +1303,9 @@ public class ShopTradeUI : MonoBehaviour
         }
 
         pauseRequested = true;
-        GameplayPauseManager.Instance.PushPause(this, "ShopTradeUI");
-        GameplayPauseManager.Instance.RegisterCancelHandler(this, Close);
+        servicePauseOwner = GameplayPauseManager.Instance;
+        servicePauseOwner.PushPause(this, "ShopTradeUI");
+        servicePauseOwner.RegisterCancelHandler(this, Close);
     }
 
     private void ReleasePause()
@@ -1268,15 +1317,19 @@ public class ShopTradeUI : MonoBehaviour
 
         pauseRequested = false;
 
-        if (GameplayPauseManager.Instance != null)
+        if (servicePauseOwner != null)
         {
-            GameplayPauseManager.Instance.UnregisterCancelHandler(this);
-            GameplayPauseManager.Instance.PopPause(this);
+            servicePauseOwner.UnregisterCancelHandler(this);
+            servicePauseOwner.PopPause(this);
         }
+        servicePauseOwner = null;
     }
 
     private void ApplyTopStateVisual()
     {
+        if (currentShop is ShopStructure station)
+            visualState = station.CurrentState == ShopStructureState.Warning
+                ? ShopVisualState.Warning : ShopVisualState.Neutral;
         string stateLabel;
         Color stateColor;
 

@@ -1,0 +1,290 @@
+{
+  "manager": "Assets/01_Scenes/Settlement.unity",
+  "presets": [
+    {
+      "enum": 0,
+      "state": "Default",
+      "texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        0.0,
+        0.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}\n    hotspot: {x: 0, y: 0}\n    cursorMode: 0\n    animationFrames:\n    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}\n    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}\n    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}\n    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}\n    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}\n    animationFrameRate: 5\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 1,
+      "state": "Hover",
+      "texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        3.0,
+        3.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}\n    hotspot: {x: 3, y: 3}\n    cursorMode: 0\n    animationFrames:\n    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}\n    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}\n    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}\n    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}\n    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}\n    animationFrameRate: 5\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 2,
+      "state": "Pressed",
+      "texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        0.0,
+        0.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}\n    hotspot: {x: 0, y: 0}\n    cursorMode: 0\n    animationFrames:\n    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}\n    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}\n    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}\n    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}\n    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}\n    animationFrameRate: 5\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 3,
+      "state": "Disabled",
+      "texture": "Assets/Space Kit/Mouse/Disabled_Mouse.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        0.0,
+        0.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: 815f16fb15e1f73478a071a87abcc371, type: 3}\n    hotspot: {x: 0, y: 0}\n    cursorMode: 0\n    animationFrames: []\n    animationFrameRate: 10\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 4,
+      "state": "Upgrade",
+      "texture": "Assets/Space Kit/Mouse/Upgrade_Mouse.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        0.0,
+        0.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: 0d230380b0879544e85b6509b579d405, type: 3}\n    hotspot: {x: 0, y: 0}\n    cursorMode: 0\n    animationFrames: []\n    animationFrameRate: 10\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 5,
+      "state": "Select",
+      "texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        0.0,
+        0.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: e9a7c59e17b415e4ea4fcef37b2e0564, type: 3}\n    hotspot: {x: 0, y: 0}\n    cursorMode: 0\n    animationFrames:\n    - {fileID: 2800000, guid: 2571cbe8940331c41bbe9e668c894949, type: 3}\n    - {fileID: 2800000, guid: 61c90057eb4d36c469b256f082092f65, type: 3}\n    - {fileID: 2800000, guid: 6da016dd3f7812047b33e8f9d75d3ea9, type: 3}\n    - {fileID: 2800000, guid: 90f4caa5cc893ee499023de54d41d5d2, type: 3}\n    - {fileID: 2800000, guid: 57ba3f32575db724495889655b353248, type: 3}\n    animationFrameRate: 5\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 6,
+      "state": "Launch",
+      "texture": "Assets/Space Kit/Mouse/mouse_animation_2/mouse_0.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        0.0,
+        0.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: d335a34cc63847541a851e84140efa09, type: 3}\n    hotspot: {x: 0, y: 0}\n    cursorMode: 0\n    animationFrames:\n    - {fileID: 2800000, guid: d335a34cc63847541a851e84140efa09, type: 3}\n    - {fileID: 2800000, guid: 186df1de54cdf8c498e47a4421273c12, type: 3}\n    - {fileID: 2800000, guid: f94afebdeb9819541aa6d9d9d028083c, type: 3}\n    - {fileID: 2800000, guid: f5f5b62706524f6489e25b4e6198333a, type: 3}\n    - {fileID: 2800000, guid: eb44469dc953fdc419ea4d09a98ebb4c, type: 3}\n    - {fileID: 2800000, guid: 672d789817192ee449cb2654591bbcaa, type: 3}\n    - {fileID: 2800000, guid: 3220a0d4fb5594246b0034ccbbecee24, type: 3}\n    - {fileID: 2800000, guid: 68350bfbb4b1ad2408380dc9ad2071c2, type: 3}\n    animationFrameRate: 8\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    },
+    {
+      "enum": 7,
+      "state": "Crosshair",
+      "texture": "Assets/Space Kit/Mouse/Crosshair.png",
+      "size": [
+        64,
+        64
+      ],
+      "hotspot": [
+        32.0,
+        32.0
+      ],
+      "serialized": "texture: {fileID: 2800000, guid: eb8a9b6256d0a7944a9486b928f735c0, type: 3}\n    hotspot: {x: 32, y: 32}\n    cursorMode: 0\n    animationFrames: []\n    animationFrameRate: 10\n    loopAnimation: 1\n    animateOnlyInSettlement: 1"
+    }
+  ],
+  "targets": [
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "UnlockButton",
+      "fileID": "336757940",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "336757941"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "LaunchButton",
+      "fileID": "380252206",
+      "hover": "6",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "380252203"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "backButton",
+      "fileID": "406454783",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "406454784"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "Temp_ClearButton (1)",
+      "fileID": "781565686",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "781565687"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "Arrow_Right",
+      "fileID": "833213528",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "833213529"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "Arrow_Right (1)",
+      "fileID": "863974410",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "863974411"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "ShareButton",
+      "fileID": "946629559",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "946629560"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "UpgradeButton",
+      "fileID": "1023135171",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1023135172"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "UnButton",
+      "fileID": "1149244705",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1149244708"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "AddButton",
+      "fileID": "1175611327",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1175611324"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "BackButton",
+      "fileID": "1234914997",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1234914998"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "SettlementButton",
+      "fileID": "1301475122",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1301475119"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "MucinButton",
+      "fileID": "1474178178",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1474178179"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "UpgradeButton",
+      "fileID": "1630991578",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1630991579"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "ShotgunButton",
+      "fileID": "1833434695",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1833434696"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "Arrow_Left",
+      "fileID": "1839605751",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1839605752"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "Arrow_Left (1)",
+      "fileID": "1964436802",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "1964436803"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "ship_choiceButton",
+      "fileID": "2018370911",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "2018370912"
+    },
+    {
+      "asset": "Assets/01_Scenes/Settlement.unity",
+      "object": "SniperButton",
+      "fileID": "2125362395",
+      "hover": "1",
+      "pressed": "2",
+      "disabled": "3",
+      "selectable": "2125362396"
+    }
+  ]
+}

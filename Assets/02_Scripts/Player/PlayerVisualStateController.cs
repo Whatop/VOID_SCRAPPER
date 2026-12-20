@@ -3,7 +3,7 @@ using DG.Tweening;
 using UnityEngine;
 
 [DisallowMultipleComponent]
-public class PlayerVisualStateController : MonoBehaviour
+public partial class PlayerVisualStateController : MonoBehaviour
 {
     [Header("Existing Player References")]
     [SerializeField] private PlayerShipVisualController shipVisualController;
@@ -13,7 +13,6 @@ public class PlayerVisualStateController : MonoBehaviour
 
     [Header("Base Sprite State")]
     [SerializeField] private Sprite normalMachineGunSprite;
-    [SerializeField] private Sprite cursedBaseSprite;
 
     [Header("Layered Visuals")]
     [SerializeField] private SpriteRenderer weaponAccentRenderer;
@@ -44,7 +43,7 @@ public class PlayerVisualStateController : MonoBehaviour
     [Min(0f)]
     [SerializeField] private float machineGunCameraAmplitude = 0.018f;
     [Min(0f)]
-    [SerializeField] private float shotgunCameraAmplitude = 0.07f;
+    [SerializeField] private float shotgunCameraAmplitude = 0f;
     [Min(0f)]
     [SerializeField] private float sniperCameraAmplitude = 0.06f;
     [Min(0f)]
@@ -80,6 +79,7 @@ public class PlayerVisualStateController : MonoBehaviour
 
     public bool IsCursed => isCursed;
     public WeaponTreeType CurrentWeaponTree => currentWeaponTree;
+    public Sprite CanonicalBodySprite => ResolveCanonicalBodySprite();
     public Color CurrentWeaponAccentColor => ResolveWeaponAccentColor(currentWeaponTree);
 
     public event Action<bool> CurseStateChanged;
@@ -100,9 +100,11 @@ public class PlayerVisualStateController : MonoBehaviour
 
     private void OnEnable()
     {
+        playerPresentationEnded = false;
         CacheReferences();
         Subscribe();
         RefreshVisualState();
+        BeginRectTrace();
     }
 
     private void Start()
@@ -114,10 +116,12 @@ public class PlayerVisualStateController : MonoBehaviour
 
     private void OnDisable()
     {
+        StopRectTrace();
         Unsubscribe();
         StopGlitchTweens();
         ResetFireFeedback();
         SetCurseVisualsActive(false);
+        ClearCurseStatusPresentation();
     }
 
     private void OnDestroy()
@@ -139,6 +143,7 @@ public class PlayerVisualStateController : MonoBehaviour
 
     public void PlayHitGlitch()
     {
+        if (HasCurseStatusPresentation) return; // Authored status has its own real state events; hit flash stays with PlayerHealth.
         if (!isCursed || !isActiveAndEnabled)
         {
             return;
@@ -149,6 +154,7 @@ public class PlayerVisualStateController : MonoBehaviour
 
     public void PlayCurseAcquiredGlitch()
     {
+        if (HasCurseStatusPresentation) return; // RefreshCurseState already started exactly one activation.
         if (!isCursed || !isActiveAndEnabled)
         {
             return;
@@ -284,6 +290,7 @@ public class PlayerVisualStateController : MonoBehaviour
         if (subscribedProgress != null)
         {
             subscribedProgress.Changed -= HandleProgressChanged;
+            subscribedProgress.PixelCurseLevelChanged -= HandleCurseLevelPresentation;
         }
 
         subscribedProgress = progress;
@@ -291,6 +298,7 @@ public class PlayerVisualStateController : MonoBehaviour
         if (subscribedProgress != null)
         {
             subscribedProgress.Changed += HandleProgressChanged;
+            subscribedProgress.PixelCurseLevelChanged += HandleCurseLevelPresentation;
         }
     }
 
@@ -315,6 +323,7 @@ public class PlayerVisualStateController : MonoBehaviour
         if (subscribedProgress != null)
         {
             subscribedProgress.Changed -= HandleProgressChanged;
+            subscribedProgress.PixelCurseLevelChanged -= HandleCurseLevelPresentation;
             subscribedProgress = null;
         }
 
@@ -363,11 +372,16 @@ public class PlayerVisualStateController : MonoBehaviour
 
     private void HandlePlayerDamaged(float currentHp, float maxHp)
     {
+        PlayRectTrace(10);
         PlayHitGlitch();
     }
 
     private void HandlePlayerDied()
     {
+        playerPresentationEnded = true;
+        StopRectTrace();
+        ClearCurseStatusPresentation();
+        StopGlitchTweens();
         ResetFireFeedback();
     }
 
@@ -421,6 +435,8 @@ public class PlayerVisualStateController : MonoBehaviour
     {
         SubscribeToProgress();
 
+        if (subscribedProgress == null || (GameBootstrap.Instance != null && !GameBootstrap.Instance.IsProgressLoaded)) return;
+
         bool nextState = subscribedProgress != null &&
                          curseTraitDefinition != null &&
                          curseTraitDefinition.IsPersistentStoryTrait &&
@@ -441,6 +457,17 @@ public class PlayerVisualStateController : MonoBehaviour
 
     private void SetCurseVisualsActive(bool active)
     {
+        if (HasCurseStatusPresentation)
+        {
+            // Replace the legacy silhouette-copy aura, not the body or gameplay state.
+            if (curseVisualRoot != null) curseVisualRoot.SetActive(false);
+            if (curseEdgeRenderer != null) curseEdgeRenderer.enabled = false;
+            if (curseAfterimageRenderer != null) curseAfterimageRenderer.enabled = false;
+            if (curseFragmentParticles != null) curseFragmentParticles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            StopGlitchTweens();
+            SetCurseStatusPresentation(active);
+            return;
+        }
         if (curseVisualRoot != null)
         {
             curseVisualRoot.SetActive(active);
@@ -483,17 +510,16 @@ public class PlayerVisualStateController : MonoBehaviour
 
     private void ApplyBaseSpriteState()
     {
-        if (baseSpriteRenderer == null)
+        if (baseSpriteRenderer == null || !CursePresentation.TryGetState(out bool cursed))
         {
             return;
         }
 
-        Sprite targetSprite = isCursed && cursedBaseSprite != null
-            ? cursedBaseSprite
-            : ResolveUncursedBaseSprite();
+        Sprite canonical = ResolveCanonicalBodySprite();
+        Sprite targetSprite = CursePresentation.ResolveBody(canonical);
 
         shipVisualController?.SetFinalBaseSpriteOverride(
-            isCursed ? cursedBaseSprite : null,
+            targetSprite,
             false
         );
 
@@ -501,6 +527,7 @@ public class PlayerVisualStateController : MonoBehaviour
         {
             baseSpriteRenderer.sprite = targetSprite;
         }
+        GetComponent<ShipDeathBreakup>()?.RefreshSprites(canonical, cursed);
     }
 
     private void SubscribeToBootstrap()
@@ -525,7 +552,7 @@ public class PlayerVisualStateController : MonoBehaviour
         }
     }
 
-    private Sprite ResolveUncursedBaseSprite()
+    private Sprite ResolveCanonicalBodySprite()
     {
         if (currentWeaponTree == WeaponTreeType.MachineGun && normalMachineGunSprite != null)
         {
@@ -548,22 +575,13 @@ public class PlayerVisualStateController : MonoBehaviour
             }
         }
 
-        return baseSpriteRenderer != null ? baseSpriteRenderer.sprite : null;
+        return normalMachineGunSprite;
     }
 
     private void SynchronizeLayerSprites()
     {
-        Sprite activeSilhouette = isCursed && cursedBaseSprite != null
-            ? cursedBaseSprite
-            : baseSpriteRenderer != null
-                ? baseSpriteRenderer.sprite
-                : ResolveUncursedBaseSprite();
-
-        // The cursed player remains a compact pixel body. Weapon identity is
-        // expressed by tint/projectiles/VFX instead of restoring a full ship.
-        Sprite weaponSprite = isCursed && cursedBaseSprite != null
-            ? cursedBaseSprite
-            : ResolveUncursedBaseSprite();
+        Sprite activeSilhouette = baseSpriteRenderer != null ? baseSpriteRenderer.sprite : null;
+        Sprite weaponSprite = activeSilhouette;
 
         if (weaponAccentRenderer != null && weaponSprite != null)
         {
@@ -579,6 +597,7 @@ public class PlayerVisualStateController : MonoBehaviour
         {
             curseAfterimageRenderer.sprite = activeSilhouette;
         }
+        GetComponent<SpriteHitFlash2D>()?.RefreshSprites();
     }
 
     private void ScheduleAmbientGlitch()

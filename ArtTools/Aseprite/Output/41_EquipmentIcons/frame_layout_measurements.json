@@ -1,0 +1,373 @@
+{
+  "evidence": "Art mockup, integer-rounded sampling, not Unity rendering",
+  "card": [
+    44,
+    44
+  ],
+  "icon_rect": [
+    13,
+    5,
+    18,
+    18
+  ],
+  "kind_rect": [
+    4,
+    24.5,
+    36,
+    9
+  ],
+  "amount_rect": [
+    2,
+    33.5,
+    40,
+    9
+  ],
+  "marker_rect": [
+    16.5,
+    0,
+    11,
+    8.25
+  ],
+  "detail_and_current_frames": [
+    32,
+    32
+  ],
+  "layout": [
+    {
+      "id": "sn_semi_auto_laser",
+      "native_icon_bounds": [
+        2,
+        3,
+        16,
+        15
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 11,
+      "locked_badge_only_overlap_pixels": 11
+    },
+    {
+      "id": "sg_close_quarters_overpressure",
+      "native_icon_bounds": [
+        3,
+        2,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 12,
+      "locked_badge_only_overlap_pixels": 12
+    },
+    {
+      "id": "mg_terminal_guidance",
+      "native_icon_bounds": [
+        3,
+        3,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 20,
+      "locked_badge_only_overlap_pixels": 20
+    },
+    {
+      "id": "shared_periodic_reflector",
+      "native_icon_bounds": [
+        3,
+        3,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 19,
+      "locked_badge_only_overlap_pixels": 19
+    },
+    {
+      "id": "mg_dash_missile_salvo",
+      "native_icon_bounds": [
+        3,
+        2,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 11,
+      "locked_badge_only_overlap_pixels": 11
+    },
+    {
+      "id": "sn_dash_echo_shot",
+      "native_icon_bounds": [
+        2,
+        3,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 8,
+      "locked_badge_only_overlap_pixels": 8
+    },
+    {
+      "id": "mg_traverse_servo",
+      "native_icon_bounds": [
+        2,
+        3,
+        16,
+        15
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 14,
+      "locked_badge_only_overlap_pixels": 14
+    },
+    {
+      "id": "mg_heat_exchanger",
+      "native_icon_bounds": [
+        3,
+        2,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 25,
+      "locked_badge_only_overlap_pixels": 25
+    },
+    {
+      "id": "mg_line_penetrator",
+      "native_icon_bounds": [
+        4,
+        2,
+        14,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 18,
+      "locked_badge_only_overlap_pixels": 18
+    },
+    {
+      "id": "mg_target_distributor",
+      "native_icon_bounds": [
+        2,
+        2,
+        16,
+        17
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 2,
+      "locked_badge_only_overlap_pixels": 2
+    },
+    {
+      "id": "mg_twin_feed",
+      "native_icon_bounds": [
+        2,
+        3,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 20,
+      "locked_badge_only_overlap_pixels": 20
+    },
+    {
+      "id": "sg_cycle_actuator",
+      "native_icon_bounds": [
+        2,
+        2,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 10,
+      "locked_badge_only_overlap_pixels": 10
+    },
+    {
+      "id": "sg_pellet_penetrator",
+      "native_icon_bounds": [
+        2,
+        2,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 10,
+      "locked_badge_only_overlap_pixels": 10
+    },
+    {
+      "id": "sg_impact_ejector",
+      "native_icon_bounds": [
+        3,
+        3,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 20,
+      "locked_badge_only_overlap_pixels": 20
+    },
+    {
+      "id": "sg_breach_compensator",
+      "native_icon_bounds": [
+        3,
+        3,
+        16,
+        15
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 20,
+      "locked_badge_only_overlap_pixels": 20
+    },
+    {
+      "id": "sg_slug_coupler",
+      "native_icon_bounds": [
+        3,
+        3,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 1,
+      "locked_badge_only_overlap_pixels": 1
+    },
+    {
+      "id": "sg_breach_sequencer",
+      "native_icon_bounds": [
+        3,
+        3,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 20,
+      "locked_badge_only_overlap_pixels": 20
+    },
+    {
+      "id": "sn_ballistic_alignment",
+      "native_icon_bounds": [
+        4,
+        2,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 24,
+      "locked_badge_only_overlap_pixels": 24
+    },
+    {
+      "id": "sn_mobile_charge_coupler",
+      "native_icon_bounds": [
+        2,
+        2,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 11,
+      "locked_badge_only_overlap_pixels": 11
+    },
+    {
+      "id": "sn_charge_aperture",
+      "native_icon_bounds": [
+        2,
+        2,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 27,
+      "locked_badge_only_overlap_pixels": 27
+    },
+    {
+      "id": "sn_anchor_optics",
+      "native_icon_bounds": [
+        3,
+        3,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 14,
+      "locked_badge_only_overlap_pixels": 14
+    },
+    {
+      "id": "sn_reserve_capacitor",
+      "native_icon_bounds": [
+        4,
+        2,
+        14,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 23,
+      "locked_badge_only_overlap_pixels": 23
+    },
+    {
+      "id": "shared_lightweight_frame",
+      "native_icon_bounds": [
+        3,
+        2,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 11,
+      "locked_badge_only_overlap_pixels": 11
+    },
+    {
+      "id": "shared_standard_frame",
+      "native_icon_bounds": [
+        3,
+        3,
+        15,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 16,
+      "locked_badge_only_overlap_pixels": 16
+    },
+    {
+      "id": "shared_heavy_frame",
+      "native_icon_bounds": [
+        2,
+        2,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 24,
+      "locked_badge_only_overlap_pixels": 24
+    },
+    {
+      "id": "special_sector_stabilization",
+      "native_icon_bounds": [
+        2,
+        2,
+        15,
+        15
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 21,
+      "locked_badge_only_overlap_pixels": 21
+    },
+    {
+      "id": "special_matter_compression",
+      "native_icon_bounds": [
+        2,
+        3,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 4,
+      "locked_badge_only_overlap_pixels": 4
+    },
+    {
+      "id": "special_phase_navigation",
+      "native_icon_bounds": [
+        3,
+        3,
+        16,
+        16
+      ],
+      "selected_equipped_marker_overlap_pixels": 0,
+      "locked_top_frame_overlap_pixels": 20,
+      "locked_badge_only_overlap_pixels": 20
+    }
+  ]
+}

@@ -7,7 +7,8 @@ public class FieldBasePortalConsole : MonoBehaviour, IInteractable
     [SerializeField] private string activateText = "포탈 제어기 가동";
     [SerializeField] private string activeText = "포탈 재동기화";
 
-    public string InteractionText => baseController != null && baseController.IsPortalSpawned ? activeText : activateText;
+    public string InteractionText => baseController == null ? activateText :
+        (baseController.IsPortalSpawned ? activeText : activateText) + "\n" + baseController.PortalStatusText;
 
     private void Awake()
     {

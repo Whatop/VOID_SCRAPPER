@@ -1,0 +1,760 @@
+{
+  "status": "PASS - offline art trial only",
+  "assets": [
+    {
+      "id": "civilian_deck_fill",
+      "source": "Sources/civilian_deck_fill.aseprite",
+      "export": "Exports/civilian_deck_fill.png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 4096
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 0
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 48
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        255
+      ],
+      "opaquePixels": 4096,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 4096,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "264C52",
+        "303941"
+      ],
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "sourceSha256": "d8c87520ea00be8e301fd5009ba89b4fd8da81ab35a5de6e542530133dddcf14",
+      "exportSha256": "7b7e251c313edc0296e0b4b6b1590c0078baae2af98cc778b077003739db02de"
+    },
+    {
+      "id": "civilian_deck_edge",
+      "source": "Sources/civilian_deck_edge.aseprite",
+      "export": "Exports/civilian_deck_edge.png",
+      "dimensions": [
+        64,
+        16
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 1024
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 128
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 0
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 16
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        255
+      ],
+      "opaquePixels": 1024,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "264C52",
+        "303941"
+      ],
+      "bounds": [
+        0,
+        0,
+        64,
+        16
+      ],
+      "sourceSha256": "2364d062e3937fcf2ac252907228b1b7fa894ebf1101ab867d4e0aada2132ef1",
+      "exportSha256": "f4e201ce4697bcb229ffca5276ef10585007850992603fcb9ed8b7ea5384ad90"
+    },
+    {
+      "id": "civilian_deck_corner",
+      "source": "Sources/civilian_deck_corner.aseprite",
+      "export": "Exports/civilian_deck_corner.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 480
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 60
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 0
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "opaquePixels": 480,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "264C52",
+        "303941"
+      ],
+      "bounds": [
+        2,
+        2,
+        32,
+        32
+      ],
+      "sourceSha256": "7ccd4883a5a4953a8887db69e384ddcf901621760f1ef4bc468aa6c0517e672a",
+      "exportSha256": "ff7fd0bc789b522cddb50329122df38ebca9e59e531855d0c800f8b8500ef2cd"
+    },
+    {
+      "id": "civilian_wall_strip",
+      "source": "Sources/civilian_wall_strip.aseprite",
+      "export": "Exports/civilian_wall_strip.png",
+      "dimensions": [
+        64,
+        16
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 768
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 256
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 32
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 16
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "opaquePixels": 768,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "264C52",
+        "303941",
+        "515F67"
+      ],
+      "bounds": [
+        0,
+        2,
+        64,
+        14
+      ],
+      "sourceSha256": "2b15187bfd1289f4ad12887788c7fe157b778f76919b8afefd254e2d8386632d",
+      "exportSha256": "f73a1c6e75fa769222f0a78bc2bf1fc0918bea4cfd02553862cdeb381fac09a0"
+    },
+    {
+      "id": "civilian_wall_endcap",
+      "source": "Sources/civilian_wall_endcap.aseprite",
+      "export": "Exports/civilian_wall_endcap.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 384
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 144
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 8
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "opaquePixels": 384,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "264C52",
+        "303941",
+        "515F67"
+      ],
+      "bounds": [
+        0,
+        10,
+        32,
+        22
+      ],
+      "sourceSha256": "fd98d33402da5813c78575d2fa3c4a93af65bdea84d3e8b872b5e8e56475effd",
+      "exportSha256": "03d9bd8e35845933e37e5af644440cc76645fb0f79e1640652ab766d004a977d"
+    },
+    {
+      "id": "raider_deck_fill",
+      "source": "Sources/raider_deck_fill.aseprite",
+      "export": "Exports/raider_deck_fill.png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 4096
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 0
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 68
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        255
+      ],
+      "opaquePixels": 4096,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 4096,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "303941",
+        "662C32"
+      ],
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "sourceSha256": "bf15028158c744d87eb6c9f587358774dadde7fce4b0c20cd0a7c9c5ccf606a8",
+      "exportSha256": "e8536d0e8efe166c6f6e0e382151685cda7b307cc2ff9c7dc8802a172f579a5a"
+    },
+    {
+      "id": "raider_deck_edge",
+      "source": "Sources/raider_deck_edge.aseprite",
+      "export": "Exports/raider_deck_edge.png",
+      "dimensions": [
+        64,
+        16
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 1024
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 128
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 24
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 16
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        255
+      ],
+      "opaquePixels": 1024,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "303941",
+        "662C32"
+      ],
+      "bounds": [
+        0,
+        0,
+        64,
+        16
+      ],
+      "sourceSha256": "605cfb1df54a4873efe7a07ed5fd57e27e9e81075bdc1816e250176e1befb9c4",
+      "exportSha256": "e385bdacb7d6f12e09c77f6962e778910bc41f97f68eb6caca71bf86cae7138e"
+    },
+    {
+      "id": "raider_deck_corner",
+      "source": "Sources/raider_deck_corner.aseprite",
+      "export": "Exports/raider_deck_corner.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 480
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 60
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 0
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "opaquePixels": 480,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "303941",
+        "662C32"
+      ],
+      "bounds": [
+        2,
+        2,
+        32,
+        32
+      ],
+      "sourceSha256": "b8f9e6014cd62c4dd412e4cbf58448fc73067b526f436ad87ab3696607aac1bb",
+      "exportSha256": "6a961fcf3e1d4f18313aaf580610305d34f58759c0d35c48a64e5fcc8e243840"
+    },
+    {
+      "id": "raider_wall_strip",
+      "source": "Sources/raider_wall_strip.aseprite",
+      "export": "Exports/raider_wall_strip.png",
+      "dimensions": [
+        64,
+        16
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 1024
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 256
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 48
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 16
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        255
+      ],
+      "opaquePixels": 1024,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "303941",
+        "515F67",
+        "662C32"
+      ],
+      "bounds": [
+        0,
+        0,
+        64,
+        16
+      ],
+      "sourceSha256": "cd6ee3a76147408505f973ccff3f016844b9fe692f344b3dee3c848781d88890",
+      "exportSha256": "1f76451e2fc2c8b69fab67d9429cf124122e9e009832a06a8588214da3cf3f15"
+    },
+    {
+      "id": "raider_wall_endcap",
+      "source": "Sources/raider_wall_endcap.aseprite",
+      "export": "Exports/raider_wall_endcap.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 512
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 152
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 16
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "opaquePixels": 512,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "303941",
+        "515F67",
+        "662C32"
+      ],
+      "bounds": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "sourceSha256": "32931ea5a6835481c1afbda306ba7ff7eabca38b0333eb4352b3e903b596e1ec",
+      "exportSha256": "f9b0ceab2191217a00c6235c918552e8977224a69f04e699d61c8168c4c03be1"
+    },
+    {
+      "id": "raider_wall_corner",
+      "source": "Sources/raider_wall_corner.aseprite",
+      "export": "Exports/raider_wall_corner.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "layers": [
+        "Structural fill",
+        "Edge metal - inside footprint",
+        "Quiet plate joints",
+        "Faction cladding accents"
+      ],
+      "cels": [
+        {
+          "index": 0,
+          "nonTransparentPixels": 768
+        },
+        {
+          "index": 1,
+          "nonTransparentPixels": 188
+        },
+        {
+          "index": 2,
+          "nonTransparentPixels": 8
+        },
+        {
+          "index": 3,
+          "nonTransparentPixels": 8
+        }
+      ],
+      "frameCount": 1,
+      "tags": 0,
+      "storedDurationMs": 100,
+      "animationProduced": false,
+      "alphaValues": [
+        0,
+        255
+      ],
+      "opaquePixels": 768,
+      "rgbaPixelEqual": true,
+      "comparedPixels": 1024,
+      "motifGrid2": true,
+      "colors": [
+        "171E25",
+        "303941",
+        "515F67",
+        "662C32"
+      ],
+      "bounds": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "sourceSha256": "fe24e5ffaca2c3f17a48dae5742818c162923ac6ca894ec383f59f3cf3ec4976",
+      "exportSha256": "28bdcb2f5ccb3a57493bc571c0ab5a49b79e751f29185a2ad6157f0ce2b40c3d"
+    }
+  ],
+  "totalSources": 11,
+  "totalComparedPixels": 17408,
+  "raiderLConnectionsEqual": true,
+  "geometry": {
+    "allVerticesOn4pxGrid": true,
+    "wallLengths": [
+      32,
+      40,
+      56,
+      64,
+      72,
+      80,
+      88,
+      104,
+      120,
+      144,
+      160
+    ],
+    "nonCardinalRatios": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "nativeUVMaskingRequired": true
+  },
+  "previews": [
+    {
+      "file": "Previews/Station_Arrival_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "98d8e1c24be6116cb02fceb43e3c7b473efb83bc40394eea56984d363f6f2428",
+      "registrationMatch": 1.0
+    },
+    {
+      "file": "Previews/Station_Service_HUD_Retained_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "90b088ebc47394cc351697ba98345c511f2b7e6261b1ee84daf45838ff43ec52",
+      "registrationMatch": 0.9991077735231793
+    },
+    {
+      "file": "Previews/Station_Pickup_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "fb4af0e0218b7027e86cea2080dfc28104b7ba88e42609662f58c7888a27f73b",
+      "registrationMatch": 0.9992414498202565
+    },
+    {
+      "file": "Previews/Station_Warning_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "b5de974638fbbb63cf7ba376591aa2fe238362a05710de693b72a342b223852f",
+      "registrationMatch": 1.0
+    },
+    {
+      "file": "Previews/Base_A_Security_HUD_Retained_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "49245617ae94fd356868b13064a6d3e73229116585c51884a200602e1fee7df0",
+      "registrationMatch": 1.0
+    },
+    {
+      "file": "Previews/Base_A_Cargo_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "8ddda363e469e06ddf40df1832fb6dab6f46bf35e747d022441ae76d8ff75503",
+      "registrationMatch": 0.9995945877464146
+    },
+    {
+      "file": "Previews/Base_B_Storage_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "639b80674d998e9705b733377bb5f9e0f6a683049349554ffbf9ad8140ffd35f",
+      "registrationMatch": 0.999144296122439
+    },
+    {
+      "file": "Previews/Base_B_Prison_480x270.png",
+      "native": true,
+      "nonFlatPixelChangesOutsideLabel": 0,
+      "sha256": "dfed6c8563a1dd5d1b135f577d895845492d9a65d19cd33271466eba8ab771ed",
+      "registrationMatch": 0.9997663473413665
+    }
+  ],
+  "preservation": {
+    "protectedFiles": 14611,
+    "changed": [],
+    "approvedReferenceCopies": 65
+  },
+  "toolWarning": "Existing PixelLab handle-pose nil-dialog warning; Aseprite processes exited 0 and reopened pixel checks passed.",
+  "notExecuted": [
+    "Unity import or asset wiring",
+    "Unity Test Runner for this art",
+    "New Play Mode captures",
+    "Full-speed movement/collision/targeting/cargo/service/portal validation",
+    "Final layout or human gameplay acceptance"
+  ]
+}

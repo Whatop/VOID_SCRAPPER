@@ -19,6 +19,8 @@ public class MouseCursorTarget : MonoBehaviour,
 
     private bool isHovering;
     private bool isPressed;
+    internal bool HasPointer => isActiveAndEnabled && isHovering;
+    internal GameCursorType RequestedCursor => !IsUsable() ? disabledCursor : isPressed ? pressedCursor : hoverCursor;
 
     private void Reset()
     {
@@ -39,17 +41,12 @@ public class MouseCursorTarget : MonoBehaviour,
 
         if (MouseCursorManager.Instance != null)
         {
-            MouseCursorManager.Instance.ResetToSceneDefault();
+            MouseCursorManager.Instance.ReleasePointerCursor(this);
         }
     }
     private void Update()
     {
         if (!isHovering)
-        {
-            return;
-        }
-
-        if (isPressed)
         {
             return;
         }
@@ -71,7 +68,7 @@ public class MouseCursorTarget : MonoBehaviour,
 
         if (MouseCursorManager.Instance != null)
         {
-            MouseCursorManager.Instance.ResetToSceneDefault();
+            MouseCursorManager.Instance.ReleasePointerCursor(this);
         }
     }
 
@@ -84,7 +81,7 @@ public class MouseCursorTarget : MonoBehaviour,
             return;
         }
 
-        MouseCursorManager.Instance.SetCursor(IsUsable() ? pressedCursor : disabledCursor);
+        MouseCursorManager.Instance.SetPointerCursor(this);
     }
 
     public void OnPointerUp(PointerEventData eventData)
@@ -99,7 +96,7 @@ public class MouseCursorTarget : MonoBehaviour,
 
         if (MouseCursorManager.Instance != null)
         {
-            MouseCursorManager.Instance.ResetToSceneDefault();
+            MouseCursorManager.Instance.ReleasePointerCursor(this);
         }
     }
 
@@ -110,7 +107,7 @@ public class MouseCursorTarget : MonoBehaviour,
             return;
         }
 
-        MouseCursorManager.Instance.SetCursor(IsUsable() ? hoverCursor : disabledCursor);
+        MouseCursorManager.Instance.SetPointerCursor(this);
     }
 
     private bool IsUsable()

@@ -1,0 +1,17 @@
+{
+  "galleryArticles": 113,
+  "localLinksValidated": 934,
+  "allFiveLayersContributeVisibly": true,
+  "nativePagesInspected": [
+    "Native_Board_01",
+    "Native_Board_02",
+    "Native_Board_03",
+    "Native_Legacy_01",
+    "Native_Reinforcements_01",
+    "Native_Reinforcements_02",
+    "Native_HiddenStory_01"
+  ],
+  "nativeFrameSheetsInspected": 10,
+  "humanGameplayAcceptance": false,
+  "scope": "offline art visual inspection and local link checks"
+}

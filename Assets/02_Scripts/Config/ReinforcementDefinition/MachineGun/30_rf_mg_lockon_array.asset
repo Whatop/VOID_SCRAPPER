@@ -12,10 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 30_rf_mg_lockon_array
   m_EditorClassIdentifier: 
-  equipmentId: "rf_mg_lockon_array"
-  displayName: "\ub77d\uc628 \ubc30\uc5f4\uae30"
-  description: "\uae30\uad00\ucd1d \uae30\uccb4 \uc804\uc6a9. 8\ucd08 \ub3d9\uc548 \ud0c4\ud658 \uc720\ub3c4 \ud68c\uc804\uac01 +30\ub3c4, \ud0d0\uc0c9 \uac70\ub9ac +4\ub85c \uac15\ud654\ud55c\ub2e4."
-  icon: {fileID: 21300000, guid: f70b0769b71645ac0e8fa787b1aae8c1, type: 3}
+  equipmentId: rf_mg_lockon_array
+  displayName: "\uB77D\uC628 \uBC30\uC5F4\uAE30"
+  description: "\uAE30\uAD00\uCD1D \uAE30\uCCB4 \uC804\uC6A9. 8\uCD08 \uB3D9\uC548
+    \uD0C4\uD658 \uC720\uB3C4 \uD68C\uC804\uAC01 +30\uB3C4, \uD0D0\uC0C9 \uAC70\uB9AC
+    +4\uB85C \uAC15\uD654\uD55C\uB2E4."
+  icon: {fileID: 21300000, guid: 5e554be6683840443861addcb4f716a8, type: 3}
   rarity: 2
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -39,6 +41,11 @@ MonoBehaviour:
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0
   - effectType: 19
     value: 4
     radius: 0
@@ -49,3 +56,8 @@ MonoBehaviour:
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

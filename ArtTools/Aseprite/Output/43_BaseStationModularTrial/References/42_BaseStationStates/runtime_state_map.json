@@ -1,0 +1,432 @@
+{
+  "status": "Eight static art assets delivered; Unity integration/validation owned by developer",
+  "commonImport": {
+    "textureType": "Sprite (2D and UI)",
+    "spriteMode": "Single",
+    "filterMode": "Point",
+    "compression": "None",
+    "mipmaps": false,
+    "wrap": "Clamp",
+    "alphaIsTransparency": true,
+    "meshType": "Full Rect",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "trim": false,
+    "extrude": 0,
+    "maxTextureSize": 128,
+    "automaticPhysicsShape": false,
+    "note": "Create additive runtime assets through Unity; do not replace approved originals or their .meta/GUIDs. Camera reference is 32 screen pixels per world unit; fitted sprite import PPUs below are separate."
+  },
+  "assets": [
+    {
+      "id": "station_hostile_shield_intact",
+      "source": "Sources/station_hostile_shield_intact.aseprite",
+      "export": "Exports/station_hostile_shield_intact.png",
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        64,
+        64
+      ],
+      "description": "Remote hostility / unavailable service; unchanged intact hull, emitters and cyan shield. No gate is added.",
+      "owner": "ShopStructure",
+      "predicate": "!IsDead && IsHostile && CurrentShield > 0",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_ShopStructure.prefab",
+      "anchorPath": "Visual",
+      "rootRelativeWorld": [
+        0,
+        0
+      ],
+      "sourceKind": "Revised intact-shield copy; 11 original layers preserved, two additive indicator layers",
+      "expectedImportPPU": 40.25157,
+      "localScale": [
+        1,
+        1
+      ],
+      "effectiveWorldScale": [
+        0.7,
+        0.7
+      ],
+      "nativeCanvasPixels": [
+        71.232,
+        71.232
+      ],
+      "placement": "Same sprite pivot/renderer footprint as existing NeutralShop; no hull motion changes",
+      "ppu32Alternative": "If using a separate renderer imported at PPU32, local scale 0.795 under the 0.7 station root gives identical footprint. Do not change original importer.",
+      "stateNotes": "Warning is still service-available. Hostility alone must not select shield-broken art. Dead clears service indicators. No new gate/collider."
+    },
+    {
+      "id": "base_power_energized_overlay",
+      "source": "Sources/base_power_energized_overlay.aseprite",
+      "export": "Exports/base_power_energized_overlay.png",
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        32,
+        32
+      ],
+      "description": "Bolt: energized security node. Pair with approved active power-node pose.",
+      "owner": "FieldBaseSecurityNode",
+      "predicate": "!IsDisabled",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "anchorPath": "Visual/Object/FIXED_MUCHINE",
+      "rootRelativeWorld": [
+        4.59,
+        -7.158
+      ],
+      "sourceKind": "State overlay; reuse existing 64px power body sources",
+      "expectedImportPPU": 32,
+      "childLocalPosition": [
+        0,
+        0,
+        0
+      ],
+      "childLocalScale": [
+        0.32,
+        0.32,
+        1
+      ],
+      "effectiveWorldScale": [
+        0.96,
+        0.96
+      ],
+      "nativeCanvasPixels": [
+        61.44,
+        61.44
+      ],
+      "worldRotationDegrees": 90,
+      "placement": "Overlay on the security owner canvas, not on its differently placed VisualRoot child",
+      "stateNotes": "Bind activeVisuals/disabledVisuals through existing owner. Keep the normal body intact. Existing energized VisualRoot is offset at (+6.064001,-7.139999), 81.92px canvas, +90deg. Offline mockup hides that energized child; developer must validate this binding without merging/moving anchors. Surviving guards remain dangerous."
+    },
+    {
+      "id": "base_power_offline_overlay",
+      "source": "Sources/base_power_offline_overlay.aseprite",
+      "export": "Exports/base_power_offline_overlay.png",
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        32,
+        32
+      ],
+      "description": "Open circuit: intact but offline security node. Pair with approved normal pose; surviving guards remain dangerous.",
+      "owner": "FieldBaseSecurityNode",
+      "predicate": "IsDisabled",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "anchorPath": "Visual/Object/FIXED_MUCHINE",
+      "rootRelativeWorld": [
+        4.59,
+        -7.158
+      ],
+      "sourceKind": "State overlay; reuse existing 64px power body sources",
+      "expectedImportPPU": 32,
+      "childLocalPosition": [
+        0,
+        0,
+        0
+      ],
+      "childLocalScale": [
+        0.32,
+        0.32,
+        1
+      ],
+      "effectiveWorldScale": [
+        0.96,
+        0.96
+      ],
+      "nativeCanvasPixels": [
+        61.44,
+        61.44
+      ],
+      "worldRotationDegrees": 90,
+      "placement": "Overlay on the security owner canvas, not on its differently placed VisualRoot child",
+      "stateNotes": "Bind activeVisuals/disabledVisuals through existing owner. Keep the normal body intact. Existing energized VisualRoot is offset at (+6.064001,-7.139999), 81.92px canvas, +90deg. Offline mockup hides that energized child; developer must validate this binding without merging/moving anchors. Surviving guards remain dangerous."
+    },
+    {
+      "id": "base_prison_protected_overlay",
+      "source": "Sources/base_prison_protected_overlay.aseprite",
+      "export": "Exports/base_prison_protected_overlay.png",
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        64,
+        64
+      ],
+      "description": "Closed shield / connected brackets. Protected machine remains physically intact.",
+      "owner": "FieldBaseController.ApplyPowerDependentDamageState",
+      "predicate": "Prison alive && protectNpcPrisonMachineWhilePowerOnline && !IsSecurityOffline",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "anchorPath": "Visual/Walls_Trigger/NPC Prison Machine",
+      "rootRelativeWorld": [
+        -0.758001,
+        6.774002
+      ],
+      "sourceKind": "Transparent protection-symbol overlay; original DIx2.png machine remains unchanged",
+      "expectedImportPPU": 32,
+      "childLocalPosition": [
+        0,
+        0,
+        0
+      ],
+      "childLocalScale": [
+        0.32,
+        0.32,
+        1
+      ],
+      "effectiveWorldScale": [
+        0.768,
+        0.768
+      ],
+      "nativeCanvasPixels": [
+        98.304,
+        98.304
+      ],
+      "placement": "Centered on current 128px prison-machine canvas at effective scale2.4 / existing PPU100",
+      "stateNotes": "Use existing npcProtectionOnlineVisuals/npcProtectionOfflineVisuals. Hide after machine destruction/rescue. Vulnerable is not rescued/open. prisonGates is empty: no gate artwork or binding is supplied. Existing cyan machine core remains structural art; the protection badge and brackets carry the protection state."
+    },
+    {
+      "id": "base_prison_vulnerable_overlay",
+      "source": "Sources/base_prison_vulnerable_overlay.aseprite",
+      "export": "Exports/base_prison_vulnerable_overlay.png",
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        64,
+        64
+      ],
+      "description": "Split shield / withdrawn ticks. Machine can be attacked; NPC is not yet rescued.",
+      "owner": "FieldBaseController.ApplyPowerDependentDamageState",
+      "predicate": "Prison alive && (!protectNpcPrisonMachineWhilePowerOnline || IsSecurityOffline)",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+      "anchorPath": "Visual/Walls_Trigger/NPC Prison Machine",
+      "rootRelativeWorld": [
+        -0.758001,
+        6.774002
+      ],
+      "sourceKind": "Transparent protection-symbol overlay; original DIx2.png machine remains unchanged",
+      "expectedImportPPU": 32,
+      "childLocalPosition": [
+        0,
+        0,
+        0
+      ],
+      "childLocalScale": [
+        0.32,
+        0.32,
+        1
+      ],
+      "effectiveWorldScale": [
+        0.768,
+        0.768
+      ],
+      "nativeCanvasPixels": [
+        98.304,
+        98.304
+      ],
+      "placement": "Centered on current 128px prison-machine canvas at effective scale2.4 / existing PPU100",
+      "stateNotes": "Use existing npcProtectionOnlineVisuals/npcProtectionOfflineVisuals. Hide after machine destruction/rescue. Vulnerable is not rescued/open. prisonGates is empty: no gate artwork or binding is supplied. Existing cyan machine core remains structural art; the protection badge and brackets carry the protection state."
+    },
+    {
+      "id": "portal_route_available",
+      "source": "Sources/portal_route_available.aseprite",
+      "export": "Exports/portal_route_available.png",
+      "width": 32,
+      "height": 32,
+      "anchor": [
+        16,
+        16
+      ],
+      "description": "Connected route: developer-confirmed living non-hostile destination. Before rescue this is route viability, not permission to enter.",
+      "owner": "Developer-provided read-only projection of validated destination eligibility",
+      "predicate": "Living non-hostile shop destination is valid now",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab + PF_FieldBasePortal.prefab",
+      "anchorPath": "Pre-rescue: proposed sidecar of NPC Prison Machine. After rescue: sidecar of bound PortalSpawnPoint / spawned portal.",
+      "expectedImportPPU": 32,
+      "effectiveWorldScale": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16,
+        16
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "preRescuePlacement": {
+        "rootRelativeWorld": [
+          1.116999,
+          7.649002
+        ],
+        "offsetFromPrisonWorld": [
+          1.875,
+          0.875
+        ],
+        "childLocalOffsetIfUnderPrison": [
+          0.78125,
+          0.364583
+        ],
+        "childLocalScaleIfUnderPrison": [
+          0.208333,
+          0.208333
+        ]
+      },
+      "portalPlacement": {
+        "rootRelativeWorld": [
+          0.107,
+          0.4405
+        ],
+        "offsetFromPortalWorld": [
+          0.875,
+          0.5625
+        ],
+        "localScaleUnderUnparentedPortal": [
+          0.5,
+          0.5
+        ]
+      },
+      "placementStatus": "Presentation-only suggested sidecars, not currently bound. Developer confirms against moving actors/prompts before integration.",
+      "stateNotes": "Before rescue this badge reports route viability only; it does not open/spawn a portal or promise immediate travel. After rescue, ready-travel art and interaction also require existing rescue/charge readiness. Keep detailed failure reason in localized UI. Do not derive availability solely from non-null destination, current cached transform, shield health, or base power. Current runtime eligibility is incomplete; do not wire optimistically."
+    },
+    {
+      "id": "portal_route_unavailable",
+      "source": "Sources/portal_route_unavailable.aseprite",
+      "export": "Exports/portal_route_unavailable.png",
+      "width": 32,
+      "height": 32,
+      "anchor": [
+        16,
+        16
+      ],
+      "description": "Broken route: destination unavailable. Detailed reason belongs to localized UI. Do not show a ready travel effect.",
+      "owner": "Developer-provided read-only projection of validated destination eligibility",
+      "predicate": "No currently valid living non-hostile shop destination",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab + PF_FieldBasePortal.prefab",
+      "anchorPath": "Pre-rescue: proposed sidecar of NPC Prison Machine. After rescue: sidecar of bound PortalSpawnPoint / spawned portal.",
+      "expectedImportPPU": 32,
+      "effectiveWorldScale": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16,
+        16
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "preRescuePlacement": {
+        "rootRelativeWorld": [
+          1.116999,
+          7.649002
+        ],
+        "offsetFromPrisonWorld": [
+          1.875,
+          0.875
+        ],
+        "childLocalOffsetIfUnderPrison": [
+          0.78125,
+          0.364583
+        ],
+        "childLocalScaleIfUnderPrison": [
+          0.208333,
+          0.208333
+        ]
+      },
+      "portalPlacement": {
+        "rootRelativeWorld": [
+          0.107,
+          0.4405
+        ],
+        "offsetFromPortalWorld": [
+          0.875,
+          0.5625
+        ],
+        "localScaleUnderUnparentedPortal": [
+          0.5,
+          0.5
+        ]
+      },
+      "placementStatus": "Presentation-only suggested sidecars, not currently bound. Developer confirms against moving actors/prompts before integration.",
+      "stateNotes": "Before rescue this badge reports route viability only; it does not open/spawn a portal or promise immediate travel. After rescue, ready-travel art and interaction also require existing rescue/charge readiness. Keep detailed failure reason in localized UI. Do not derive availability solely from non-null destination, current cached transform, shield health, or base power. Current runtime eligibility is incomplete; do not wire optimistically."
+    },
+    {
+      "id": "station_front_service_floor",
+      "source": "Sources/station_front_service_floor.aseprite",
+      "export": "Exports/station_front_service_floor.png",
+      "width": 96,
+      "height": 64,
+      "anchor": [
+        48,
+        32
+      ],
+      "owner": "ShopStructure / developer service-area presentation",
+      "state": "Front service area; developer maps visibility to service availability independently of shield health",
+      "prefab": "Assets/03_Prefabs/Enemy/PF_ShopStructure.prefab",
+      "parent": "Direct station-root child, not bobbing Visual",
+      "localPosition": [
+        0.045714423,
+        -3.8314352,
+        0
+      ],
+      "localScale": [
+        1.42857143,
+        1.42857143,
+        1
+      ],
+      "expectedImportPPU": 32,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "worldCenterRelativeToStation": [
+        0.032,
+        -2.682005
+      ],
+      "worldSize": [
+        3,
+        2
+      ],
+      "nativeCanvasPixels": [
+        96,
+        64
+      ],
+      "outerExtentMeaning": "Usable player-center boundary, no collider authored",
+      "sorting": "Floor below actors, projectiles, pickups/cargo and prompts. Developer chooses/validates existing floor layer and order.",
+      "quietCenterPixels": [
+        20,
+        20,
+        76,
+        52
+      ],
+      "openSouthPixels": [
+        12,
+        52,
+        84,
+        64
+      ],
+      "animation": false,
+      "placementStatus": "Developer contract supplied after initial handoff; art prepared against that contract"
+    }
+  ],
+  "animation": {
+    "produced": false,
+    "tags": [],
+    "timing": "None approved. New one-frame containers are not loops; original 200ms inspection poses remain unchanged."
+  },
+  "serviceArea": {
+    "status": "ART DELIVERED against developer-supplied dimensions",
+    "developerThread": "01a11004-2a89-79d0-b86d-a8d81a8d41ac",
+    "worldSize": [
+      3,
+      2
+    ],
+    "centerAnchor": "Saved PortalArrivalPoint",
+    "noColliders": true,
+    "remaining": "Developer confirms runtime reachability, availability visibility and sorting in Play Mode"
+  },
+  "sorting": "Composite state overlays above their own machine/hull body and below player, projectiles, cargo/pickups and prompts. Actual sorting layer/order/material and depth must be verified by developer; the preview draws this ordering explicitly."
+}

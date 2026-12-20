@@ -1,0 +1,184 @@
+VOID SCRAPPER — Cursor, equipment and remaining UI art handoff
+2026-10-10 | Current local working tree | ART/DESIGN ONLY
+
+Delivery
+
+Eight new static cursor designs cover the existing enum identities 0–7. Two
+additional world-state glyphs are REVIEW-ONLY proposals. All ten have layered
+64x64 Aseprite sources and transparent PNGs. No production import or binding was
+made. No gameplay, scene, prefab, catalog, camera, player scale, or save change.
+
+All 28 dedicated equipment icons from pack 41 are reused unchanged. During this
+art pass, concurrent developer work integrated all 28 into the current catalog.
+The refreshed audit verifies 28/28 pixel-identical runtime copies and bindings.
+This art pass did not perform that integration. The map records both audit-start
+borrowed icons and current integrated assets; no duplicate imports are needed.
+
+Open REVIEW.html for native 480x270 mockups and nearest-neighbor 4x views.
+Read CURSOR_PROPOSALS.md for unapproved world/shotgun behavior, UI_REVIEW.md for
+saved geometry and remaining presentation issues, and EQUIPMENT_VALUES.md for
+all 72 traits' current level/cost/effect rows.
+
+Files and integration map
+
+- Sources/00_Default.aseprite through Sources/07_Crosshair.aseprite: 3 editable
+  layers, one static frame each. Matching Exports/*.png are the proposed hardware
+  cursor imports. No animation tags. Aseprite frame-duration metadata is not an
+  approved animation schedule.
+- Proposals/Sources/{EnemyCandidate,InteractionEligible}.aseprite: 2 editable
+  layers each. Matching Proposals/Exports/*.png are NOT production-approved.
+- cursor-current.json: actual saved presets, textures, hotspots, animation arrays
+  and 19 MouseCursorTarget components found in Settlement. Only LaunchButton uses
+  hover state 6; the others use hover 1. All use pressed 2 and disabled 3. Upgrade
+  and Select have presets but no dedicated saved target consumer was found.
+- cursor-delivery.json: exact old/new texture map, numeric enum identities,
+  hotspots, dimensions, symbols and import settings for the eight existing states.
+- equipment-asset-map.csv: all 113 IDs, initial and current icon paths/GUIDs, retained
+  editable or original source paths, exact reusable export, status and decision. For the
+  28 prepared icons, paths point to ../41_EquipmentIcons/Sources and Exports.
+- equipment-live-inventory.json: live catalog membership, raw serialized fields,
+  decoded effect rows, current bindings and prepared-art comparison.
+- ui-live-layout.json: saved owner/component references and RectTransforms;
+  Evidence/saved-ui-components.json retains additional saved UI evidence.
+- preview-provenance.json: prior capture paths and hashes for contextual cursor
+  composites. They preserve the photographed player/HUD/world framing.
+
+Cursor setup for the developer
+
+Keep Default=0, Hover=1, Pressed=2, Disabled=3, Upgrade=4, Select=5, Launch=6,
+Crosshair=7. Import the new files into a separate reviewed cursor folder under
+Assets/Art/ApprovedIntegration, preserving all old assets and .meta/GUIDs.
+
+Use Texture Type Cursor (existing textureType 7), Read/Write on, Point filtering,
+Clamp, no mipmaps, uncompressed RGBA, no NPOT rescale, alpha transparency, max
+size at least 64 without platform downscaling. Retain CursorMode.Auto. These are
+Texture2D hardware cursors: Sprite PPU and Sprite pivot do NOT control them.
+
+Pointer states 0–6 use top-left texture hotspot (0,0). This deliberately corrects
+the current Hover-only (3,3) offset; all seven pointers share the same top tip.
+Crosshair keeps hotspot (32,32); its silhouette mirrors exactly about the canvas
+centre and leaves a clear 16x16 physical-pixel centre. Do not auto-trim canvases.
+
+Current Default/Hover/Pressed/Select have five 5fps Settlement frames; Launch has
+eight 8fps frames. For this proposed static set, clear those animationFrames in
+the corresponding saved presets during integration. Replacing texture alone
+will still show the old animations in Settlement. Do not change state ownership.
+
+At saved 1920x1080, 64 hardware pixels correspond to 16 logical pixels at 4x.
+Previews/*_logical16.png are reference samples, not replacement production
+textures. The manager has no game-canvas scaling policy. Actual hardware cursor
+size at other window sizes, OS DPI settings, and hardware/software fallbacks must
+be tested; these art previews cannot prove it. Do not import the 16px samples at
+1920x1080. A future automatic size-selection policy is separate developer work.
+
+Existing behavior retained
+
+MouseCursorManager is saved in Settlement and persists across scenes. Game state
+uses Default in Settlement, Crosshair in Expedition/BossBattle, Disabled with a
+game-state lock in ExpeditionLoading. Missing textures fall back to the OS cursor.
+MouseCursorTarget uses Selectable.IsInteractable for UI hover/down/up/exit. The
+concurrent update adds manager-owned pointer acquisition/release and reevaluates
+usability while pressed; unrelated targets no longer unconditionally reset it.
+There is still no world CanInteract, hostile eligibility or weapon range cursor
+query. UI close calls ResetToSceneDefault, now restoring a live pointer owner if
+present. Unforced loading-lock behavior remains authoritative.
+Upgrade/Select art does not authorize adding new consumers or remapping buttons.
+
+Equipment decisions and progression boundary
+
+Current catalog: 72 traits = 48 development-roster + 3 research Specials + 17
+compatibility legacy + 3 hidden boss + 1 story Curse. Reinforcement catalog: 41 =
+23 ActiveEquipment + 18 RechargeableConsumable; these are not levelled traits.
+All 113 are present in their catalogs. Never delete the compatibility entries.
+
+The 28 dedicated icons retain silhouette distinctions at 18px; at 10px, internal
+mechanical details become shorthand. Especially compare the purple Sniper optics
+and charge aperture, and the MG/Shotgun penetrators. Retain adjacent names and
+inspection effects rather than treating the tiny icon as an exhaustive effect
+description. No icon promises a pellet count, guaranteed target, cooldown state,
+free level or a permanent upgrade. Frames/labels own those facts. Prepared art
+removes audit-start misleading shared silhouettes (shotgun choke art previously
+also represented the slug coupler). No item pixels were revised this pass.
+
+67 traits have MaxLevel=3; legacy sn_piercing_amplifier has 2; three structural
+frame modules and pixel_curse have 1. EQUIPMENT_VALUES.md lists each ID, exact
+costs and per-level fields, not a generic recommended cap. Development recipes
+currently span 10–54 Scrap Parts; research Specials cost 24/1, 32/2 and 40/3
+Scrap/Core. Use the per-entry map, not these ranges, for UI text.
+
+PermanentProgress.Equipment owns research, manufacturing and fitting. The
+manufacture transaction checks the catalog/metadata, research, positive valid
+recipe, resources and safe Settlement state, then writes a save snapshot before
+changing in-memory resources/ownership. It does not buy additional trait levels.
+RunRuntimeTraitStore.AddOrUpgrade owns capped runtime levels; acquisition applies
+the newly added level. RunTraitEffectApplier replays levels 1..N on rebuild.
+Most rows are increments; source settings such as PeriodicReflectiveShield use
+20 -> 17 -> 14 seconds, not a sum. PlayerWeaponModifiers.Equipment accumulates
+equipment increments into level-specific behavior. StructuralFrameProfile uses
+one combined deployment profile; do not add its module descriptions together.
+Story Curse persistence and legacy compatibility remain existing owners' work.
+
+Reinforcement Definition.Cost is not a manufacturing recipe: ShopStockController
+GetReinforcementCost applies the current rarity and depth multipliers and rounds
+the result. The runtime shop owns the shown credit price. ResourceCost in an
+effect is another distinct activation cost. No new price, currency, cap,
+permanent-upgrade design or runs-to-afford estimate is proposed here.
+
+Equipment import and safe wiring
+
+Keep prepared icon exports at 64x64, Sprite Single, PPU32, centre pivot (0.5,0.5),
+Full Rect, Point, Clamp, no mipmaps, uncompressed RGBA, alpha transparency, no
+border. Preserve the full transparent canvas; no crop/resample or baked markers.
+Current dedicated runtime copies already exist under Assets/Art/ApprovedIntegration/
+EquipmentIcons and all 28 mapped TraitDefinition.icon fields match the pack.
+Retain those new bindings. Do not overwrite the shared borrowed PNGs: other items
+still use those original GUIDs. Do not run another wholesale import from this report.
+
+The concurrent update removed the 21 prepared-icon reset mappings from
+ApprovedVisualIntegration.AuthorTraits; the three hidden-boss mappings remain.
+Preserve that correction. No broad authoring pass was run here. Leave boss art
+and hidden-boss behavior untouched.
+
+Validation performed and preserved work
+
+- Read current AGENTS.md, source artwork, manifests, current scripts and serialized
+  scenes/prefab/catalog/import data. Inspected prior native captures separately
+  from current saved evidence; none is represented as a newly executed Play run.
+- Reopened Aseprite sources in the installed CLI and compared every flattened
+  pixel with each PNG: ten new/proposal sources plus all 28 reused equipment
+  sources. See Evidence/source-export-validation.json for exact final counts,
+  layer names, tags and duration metadata. No animations produced.
+- Checked dimensions, alpha, sampled approved palette, 4px cursor construction
+  blocks (also 2px compatible), 2px equipment blocks, transparent bounds, pointer
+  alignment and symmetric crosshair. Native/magnified mockups inspected.
+- Checked exact icon duplicates at 10/18px and calculated frame intersections.
+  Nearest-neighbor approximations are not Unity subpixel rasterization or human
+  discrimination tests. See Evidence/art-checks.json and frame-overlap.json.
+- SHA-256 baseline covers 14,929 existing files under Assets, ProjectSettings,
+  Packages and ArtTools/Aseprite. Concurrent code/catalog/prefab changes are
+  recorded separately in Evidence/preservation.json and were neither reverted
+  nor attributed to this art pass. Approved original artwork hashes are checked
+  separately. All writes by this task are confined to the new folder 44.
+- Preserved approved player/projectile art, +25% presentation, boss VFX, background
+  layers, equipment originals, completed HUD/shop/scrolling, BaseStation work,
+  all .meta/GUIDs and unrelated tracked/untracked changes. No commit or push.
+
+Remaining acceptance / developer work
+
+1. Review cursor art and integrate only existing-state assets using the map.
+   Keep the two proposal glyphs and all shotgun diagrams out of production until
+   their acquisition/display priorities are approved (CURSOR_PROPOSALS.md).
+2. Validate the 28 concurrently integrated icons, current imports/catalog
+   references and separate UI lock/equipped markers. This art pass's static audit
+   is not acceptance of the other development pass's Unity execution.
+3. Preserve the concurrent Reward scroll/typography and marker fixes. Validate
+   their native behavior rather than rebuild them. The still-observed research-
+   special manufacturing cost visibility mismatch is in UI_REVIEW.md.
+4. Run relevant Unity import/compile/reference validation and focused EditMode/
+   PlayMode tests. Exercise actual pointer hit alignment, UI down/up/exit,
+   disabled/loading transitions, scene transitions, and supported DPI/resolutions.
+5. Run actual native 480x270 full-speed gameplay with normal movement, firing,
+   warnings, pickups, prompts, shotgun modifiers/slug/overpressure, long localized
+   Reward/Reinforcement text and equipment states. Inspect visual overlap, not
+   only TMP overflow. Preserve completed HUD/shop behavior. Human readability
+   acceptance is still required. No Unity tests or Play Mode were run this pass.

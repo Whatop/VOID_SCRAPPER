@@ -1,0 +1,11 @@
+{
+  "relevantSavedUiEvidenceUnchanged": true,
+  "layoutHashes": {
+    "ui-live-layout.json": "5f34ef7f493d386716789b38e667abe98545111ceaa97efb905b3e1aedf571bb",
+    "Evidence/ui-rectangles.json": "67ada613b4682cc6ef5ca1e6c94ebfbfc0d95e891eb13af53df0686496b92d73"
+  },
+  "catalogDefinitionsUnchanged": true,
+  "relevantLocalizedFieldsUnchanged": true,
+  "localizationCSVCurrentSHA256": "8aa8952adf6bd22e1908956d5b5270350739a1f4229bbd7627acdedf77a63438",
+  "note": "Concurrent recovery-mission changes observed outside this art pack; no edits or rollback performed. UI node geometry re-read at handoff."
+}

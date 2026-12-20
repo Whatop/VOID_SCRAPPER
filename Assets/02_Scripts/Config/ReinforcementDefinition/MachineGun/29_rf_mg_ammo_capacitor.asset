@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 29_rf_mg_ammo_capacitor
   m_EditorClassIdentifier: 
-  equipmentId: "rf_mg_ammo_capacitor"
-  displayName: "\ud0c4\uc57d \uce90\ud328\uc2dc\ud130"
-  description: "\uae30\uad00\ucd1d \uae30\uccb4 \uc804\uc6a9. \uc9e7\uc740 \uc2dc\uac04 \uacf5\uaca9\ub825\uacfc \uc5f0\uc0ac\ub825\uc744 \ud568\uaed8 \uc62c\ub9b0\ub2e4."
-  icon: {fileID: 21300000, guid: c8968f1d902877e098d8ddcbc13a86c1, type: 3}
+  equipmentId: rf_mg_ammo_capacitor
+  displayName: "\uD0C4\uC57D \uCE90\uD328\uC2DC\uD130"
+  description: "\uAE30\uAD00\uCD1D \uAE30\uCCB4 \uC804\uC6A9. \uC9E7\uC740 \uC2DC\uAC04
+    \uACF5\uACA9\uB825\uACFC \uC5F0\uC0AC\uB825\uC744 \uD568\uAED8 \uC62C\uB9B0\uB2E4."
+  icon: {fileID: 21300000, guid: 70613c95207909a42b4863353bb93200, type: 3}
   rarity: 1
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,17 +34,29 @@ MonoBehaviour:
     value: 15
     radius: 0
     duration: 6
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0
   - effectType: 7
     value: 20
     radius: 0
     duration: 6
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

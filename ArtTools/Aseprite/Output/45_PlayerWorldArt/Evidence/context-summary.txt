@@ -1,0 +1,36 @@
+Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab
+  Assets/Space Kit/EnemyBullet.png [16.0, 16.0] 1 PF_Bullet_Enemy_Basic
+Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab
+  Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_MachineGun_Flying.png [16.0, 16.0] 1 PF_Bullet_Player_MachineGun/ApprovedProjectileVisual
+Assets/03_Prefabs/Object/RewardPickup.prefab
+  Assets/Space Kit/UI/bubble.png [20.48, 20.48] 1 RewardPickup/bubble
+  Assets/Art/ApprovedIntegration/World/Pickup_Credit.png [16.0, 16.0] 1 RewardPickup/VisualRoot
+Assets/03_Prefabs/Object/RewardPickup_Scrab.prefab
+  Assets/Space Kit/UI/uis (21).png [8.0, 8.0] 1 RewardPickup_Scrab/VisualRoot
+Assets/03_Prefabs/Enemy/PF_Enemy_DefenderBasic.prefab
+  Assets/Art/ApprovedIntegration/World/PF_Enemy_DefenderBasic.png [22.4, 22.4] 1 PF_Enemy_DefenderBasic
+Base A root Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5525987179035081475}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 23.15, y: 17.06, z: 0}
+  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4629865938668072809}
+  - {fileID: 236056352791209090}
+  - {fileID: 551248177249474435}
+  - {fileID: 8674986371360760024}
+  - {fileID: 2734358034999904892}
+  - {fileID: 7897742660976171492}
+  - {fileID: 1740871586758390280}
+  - {fileID: 8126590757050792419}
+  - {fileID: 647345102542054107}
+  - {fileID: 4563572374604790758}
+  - {fileID: 3704478765721629237}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

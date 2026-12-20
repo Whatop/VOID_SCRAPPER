@@ -1,0 +1,340 @@
+{
+  "mockups": [
+    {
+      "file": "Previews/Station_Arrival_480x270.png",
+      "id": "Station_Arrival",
+      "layout": "station",
+      "player": [
+        -3.5,
+        -1.5
+      ],
+      "camera": [
+        -3.5,
+        -1.5
+      ],
+      "state": "online",
+      "prompt": null,
+      "caption": "Southwest arrival; front service is one open area.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Station_Service_480x270.png",
+      "id": "Station_Service",
+      "layout": "station",
+      "player": [
+        0,
+        -1.75
+      ],
+      "camera": [
+        0,
+        -1.0
+      ],
+      "state": "online",
+      "prompt": "[LOCALIZED TRADE / REPAIR / MAINTENANCE UI]",
+      "caption": "Inside unchanged 3x2 service footprint; 0.75u north aim lead.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Station_Hostile_Intact_480x270.png",
+      "id": "Station_Hostile_Intact",
+      "layout": "station",
+      "player": [
+        0,
+        -1.75
+      ],
+      "camera": [
+        0,
+        -1.0
+      ],
+      "state": "hostile",
+      "prompt": "[LOCALIZED SERVICE UNAVAILABLE UI]",
+      "caption": "Hostility closes service; structure and shield remain intact.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Base_Arrival_A_480x270.png",
+      "id": "Base_Arrival_A",
+      "layout": "base",
+      "player": [
+        0,
+        -6.25
+      ],
+      "camera": [
+        0,
+        -5.5
+      ],
+      "state": "online",
+      "variant": "A",
+      "prompt": null,
+      "caption": "A entry: security ahead; fixed 480x270 camera, no zoom.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Base_Security_A_480x270.png",
+      "id": "Base_Security_A",
+      "layout": "base",
+      "player": [
+        0,
+        -4.375
+      ],
+      "camera": [
+        0,
+        -3.625
+      ],
+      "state": "online",
+      "variant": "A",
+      "prompt": null,
+      "caption": "Security is the first objective. Cargo lanes pass behind it.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Base_Shutdown_B_480x270.png",
+      "id": "Base_Shutdown_B",
+      "layout": "base",
+      "player": [
+        0,
+        -1.75
+      ],
+      "camera": [
+        0,
+        -1
+      ],
+      "state": "offline",
+      "variant": "B",
+      "prompt": null,
+      "caption": "B after shutdown: optional branches; surviving guards remain.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Base_Cargo_Storage_480x270.png",
+      "id": "Base_Cargo_Storage",
+      "layout": "base",
+      "player": [
+        -3.5,
+        0
+      ],
+      "camera": [
+        -3.5,
+        0.75
+      ],
+      "state": "offline",
+      "variant": "A",
+      "prompt": "[LOCALIZED STORAGE UI WHEN IN RANGE]",
+      "caption": "Deposit apron outside storage gates; both routes converge.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Base_PreRescue_Unavailable_480x270.png",
+      "id": "Base_PreRescue_Unavailable",
+      "layout": "base",
+      "player": [
+        3.5,
+        1.25
+      ],
+      "camera": [
+        3.5,
+        2
+      ],
+      "state": "offline_unavailable",
+      "variant": "B",
+      "prompt": "[LOCALIZED DESTINATION REASON UI]",
+      "caption": "Vulnerable prison + unavailable route; no operational gate.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    },
+    {
+      "file": "Previews/Base_Portal_Available_480x270.png",
+      "id": "Base_Portal_Available",
+      "layout": "base",
+      "player": [
+        3.5,
+        -1.125
+      ],
+      "camera": [
+        3.5,
+        -0.375
+      ],
+      "state": "rescued",
+      "variant": "A",
+      "prompt": "[LOCALIZED PORTAL UI WHEN ELIGIBLE]",
+      "caption": "Conditional ready portal; destination must still be valid.",
+      "dimensions": [
+        480,
+        270
+      ],
+      "ui": "Localized UI placeholders, not rendered TMP; preview title/footer occupy 41px; HUD not reconstructed",
+      "actors": "Existing player and projectile; guard silhouette uses current Basic art for both roles, not a role-art redesign",
+      "backgroundSources": [
+        "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png"
+      ],
+      "background": "Approved layers reused at 1:1; representative static composite, not runtime parallax/tint reconstruction"
+    }
+  ],
+  "overviews": [
+    {
+      "file": "Overviews/station_composition_960x720.png",
+      "diagram": false,
+      "layout": "station",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    },
+    {
+      "file": "Overviews/station_functional_960x720.png",
+      "diagram": true,
+      "layout": "station",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    },
+    {
+      "file": "Overviews/base_composition_960x720.png",
+      "diagram": false,
+      "layout": "base",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    },
+    {
+      "file": "Overviews/base_functional_960x720.png",
+      "diagram": true,
+      "layout": "base",
+      "size": [
+        960,
+        720
+      ],
+      "scale": 32
+    }
+  ],
+  "references": [
+    {
+      "copy": "References/Station_current.png",
+      "original": "Logs/BaseStationPass/CorrectedApproach/Rendered/01-station-approach.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA"
+    },
+    {
+      "copy": "References/Base_security_current.png",
+      "original": "Logs/BaseStationPass/CorrectedApproach/Rendered/FieldBase_00-power-online.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA"
+    },
+    {
+      "copy": "References/Base_rescue_current.png",
+      "original": "Logs/BaseStationPass/CorrectedApproach/Rendered/FieldBase_01-pre-rescue-available.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA"
+    },
+    {
+      "copy": "References/Base_cargo_current.png",
+      "original": "Logs/BaseStationPass/EdgesFinal/Rendered/cargo-FieldBase_01-CargoRouteRight-deposit.png",
+      "meaning": "Unmodified prior BaseStationPass capture, not new QA"
+    }
+  ],
+  "coverage": {
+    "station": {
+      "visibleEnvelopeWorldArea": 130.0,
+      "proposedDeckAreaWorld": 57.580078125,
+      "proposedDeckCoverage": 0.4429,
+      "method": "Raster union of proposed deck only at 32px/u; walls excluded. No claim of measured current floor area."
+    },
+    "base": {
+      "visibleEnvelopeWorldArea": 208.0,
+      "proposedDeckAreaWorld": 86.9140625,
+      "proposedDeckCoverage": 0.4179,
+      "method": "Raster union of proposed deck only at 32px/u; walls excluded. No claim of measured current floor area."
+    }
+  }
+}

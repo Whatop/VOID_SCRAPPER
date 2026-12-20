@@ -16,9 +16,10 @@ using Object = UnityEngine.Object;
 // Opt-in, disposable QA: saved scenes, real progression owners, isolated save.
 // Teleports, invulnerability and scripted damage are recorded, never saved to assets.
 [InitializeOnLoad]
-public static class PlayAcceptanceResultCheck
+public static partial class PlayAcceptanceResultCheck
 {
-    const string Key = "PlayAcceptance.ResultCheck", Dir = "Logs/PlayAcceptance/ResultCheck/";
+    const string Key = "PlayAcceptance.ResultCheck";
+    static string Dir => SessionState.GetString(Key + ".SecondaryDir", "Logs/PlayAcceptance/ResultCheck/");
     static readonly List<string> evidence = new List<string>(), errors = new List<string>();
     static IEnumerator<float> sequence;
     static double next, deadline;
@@ -55,13 +56,14 @@ public static class PlayAcceptanceResultCheck
         if (!SessionState.GetBool(Key, false)) return;
         if (state == PlayModeStateChange.EnteredPlayMode)
         {
+            if (SecondaryUi) SuspendSecondaryUiInput();
             Application.runInBackground = true; sequence = Check().GetEnumerator();
             next = 0; deadline = EditorApplication.timeSinceStartup + 1800; EditorApplication.update += Tick;
         }
         if (state == PlayModeStateChange.EnteredEditMode)
         {
             evidence.Add("Console errors/exceptions/assertions including teardown: " + errors.Count);
-            Flush(); SessionState.SetBool(Key, false); EditorApplication.Exit(errors.Count == 0 ? 0 : 1);
+            Flush(); SessionState.SetBool(Key, false); SessionState.EraseString(Key + ".SecondaryDir"); SessionState.EraseBool(Key + ".AudioShutdown"); SessionState.EraseBool(Key + ".LegacyReferences"); SessionState.EraseBool(Key + ".BossIdentity"); SessionState.EraseBool(Key + ".SectorIdentity"); EditorApplication.Exit(errors.Count == 0 ? 0 : 1);
         }
     }
     static void Tick()
@@ -76,7 +78,7 @@ public static class PlayAcceptanceResultCheck
         }
         catch (Exception e) { errors.Add(e.ToString()); Finish(); }
     }
-    static void Finish() { finishing = true; Flush(); EditorApplication.update -= Tick; EditorApplication.ExitPlaymode(); }
+    static void Finish() { finishing = true; Flush(); EditorApplication.update -= Tick; if (SecondaryUi) RestoreSecondaryUiInput(); EditorApplication.ExitPlaymode(); }
     static void Flush() { File.WriteAllLines(Dir + "campaign.txt", evidence); File.WriteAllLines(Dir + "campaign-errors.txt", errors); }
     static void Note(string s) { evidence.Add(DateTime.UtcNow.ToString("HH:mm:ss") + " " + s); Flush(); }
     static void Require(bool b, string s) { if (!b) throw new Exception(s); Note("PASS " + s); }
@@ -157,6 +159,11 @@ public static class PlayAcceptanceResultCheck
     }
     static IEnumerable<float> Check()
     {
+        if (SectorIdentity) { foreach (var d in CheckSectorIdentity()) yield return d; yield break; }
+        if (BossIdentity) { foreach (var d in CheckBossIdentity()) yield return d; yield break; }
+        if (LegacyReferences) { foreach (var d in CheckLegacyReferences()) yield return d; yield break; }
+        if (AudioShutdown) { foreach (var d in CheckAudioShutdown()) yield return d; yield break; }
+        if (SecondaryUi) { foreach (var d in CheckSecondaryUi()) yield return d; yield break; }
         Note("Separate result-screen diagnostic: isolated save; scripted lethal player damage only to reach result. Unmodified native GameView rendering; not a normal fight.");
         foreach(var d in Until(()=>PermanentProgress.Instance!=null&&SceneFlowManager.Instance!=null,"Boot owners"))yield return d;
         yield return 4;Capture("boot-native");yield return 1;

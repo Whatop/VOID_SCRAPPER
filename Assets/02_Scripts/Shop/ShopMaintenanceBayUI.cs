@@ -13,6 +13,7 @@ public class ShopMaintenanceBayUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI selectedNameText;
     [SerializeField] private TextMeshProUGUI selectedTypeText;
     [SerializeField] private TextMeshProUGUI selectedDescriptionText;
+    [SerializeField] private ScrollRect detailScrollRect;
 
     [Header("현재 액티브 슬롯")]
     [SerializeField] private Button currentEquippedButton;
@@ -116,6 +117,8 @@ public class ShopMaintenanceBayUI : MonoBehaviour
 
     public void Open(ShopStructure shop, GameObject playerObject, ShopActiveMaintenanceBay bay)
     {
+        if (shop == null || !shop.CanUseService(playerObject) ||
+            (bay != null && bay != shop.ActiveMaintenanceBay)) return;
         currentShop = shop;
         currentPlayer = playerObject;
         currentBay = bay != null ? bay : (shop != null ? shop.ActiveMaintenanceBay : null);
@@ -150,6 +153,17 @@ public class ShopMaintenanceBayUI : MonoBehaviour
         SetVisible(false);
     }
 
+    private void Update()
+    {
+        if (IsOpen && !HasValidServiceSession()) Close();
+    }
+
+    private bool HasValidServiceSession()
+    {
+        return IsOpen && currentShop != null && currentShop.CanUseService(currentPlayer) &&
+               currentBay == currentShop.ActiveMaintenanceBay;
+    }
+
     public void RefreshView()
     {
         RefreshCurrentEquipped();
@@ -173,6 +187,7 @@ public class ShopMaintenanceBayUI : MonoBehaviour
 
     public bool CanDragSlot(ShopMaintenanceBaySlotKind kind, int index)
     {
+        if (!HasValidServiceSession()) return false;
         switch (kind)
         {
             case ShopMaintenanceBaySlotKind.CurrentEquipped:
@@ -229,7 +244,7 @@ public class ShopMaintenanceBayUI : MonoBehaviour
         ShopMaintenanceBaySlotKind toKind,
         int toIndex)
     {
-        if (currentBay == null)
+        if (!HasValidServiceSession() || currentBay == null)
         {
             return false;
         }
@@ -706,6 +721,12 @@ public class ShopMaintenanceBayUI : MonoBehaviour
                 ? $"{definition.Description}\n\n효과\n{definition.BuildEffectSummary()}"
                 : fallbackDescription;
         }
+        if (detailScrollRect != null)
+        {
+            LayoutRebuilder.ForceRebuildLayoutImmediate(detailScrollRect.content);
+            detailScrollRect.StopMovement();
+            detailScrollRect.verticalNormalizedPosition = 1f;
+        }
     }
 
     private void ApplySelectedPreview(ReinforcementDefinition definition)
@@ -725,6 +746,7 @@ public class ShopMaintenanceBayUI : MonoBehaviour
 
     private void OnClickSwap()
     {
+        if (!HasValidServiceSession()) return;
         if (currentBay == null || currentController == null || selectedStoredIndex < 0)
         {
             return;
@@ -743,6 +765,7 @@ public class ShopMaintenanceBayUI : MonoBehaviour
 
     private void OnClickDrop()
     {
+        if (!HasValidServiceSession()) return;
         if (currentBay == null || currentShop == null || selectedStoredIndex < 0)
         {
             return;

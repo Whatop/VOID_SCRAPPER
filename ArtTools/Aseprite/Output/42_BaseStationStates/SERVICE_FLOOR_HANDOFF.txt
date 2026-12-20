@@ -1,0 +1,126 @@
+VOID SCRAPPER - FRONT SERVICE FLOOR ADDENDUM
+2026-10-07 | Art only | Developer dimensions received after initial pack delivery
+
+DELIVERED
+
+Source: Sources/station_front_service_floor.aseprite
+Export: Exports/station_front_service_floor.png
+Canvas96x64, centered anchor(48,32), exact2px construction grid, RGBA transparent.
+Four editable layers: boundary underpaint, edge paint, wrench underpaint, wrench
+paint. One static frame, no animation tags or approved animation durations.
+
+This adds only the missing service marking. The seven earlier editable assets,
+seven exports, fourteen earlier native mockups and approved packs12/13 are unchanged.
+No complete station hull, layout, collider, gameplay code or Unity binding was edited.
+
+DEVELOPER CONTRACT
+
+Received from implementation chat01a11004-2a89-79d0-b86d-a8d81a8d41ac under the
+user-authorized service-dimension coordination workflow:
+
+- Center on the saved PortalArrivalPoint.
+- Station-root local position(0.045714423,-3.8314352,0).
+- World offset from root(+0.032,-2.682005).
+- Rectangle3.0 world units wide x2.0 deep. Outer extent is usable PLAYER-CENTER
+  boundary, not a parking tolerance, collider or hull-clearance guarantee.
+- Direct child of the station root, NOT the bobbing/swaying Visual.
+- Local scale(1.42857143,1.42857143,1) cancels the saved root's0.7 XY scale.
+- PPU32 ->96x64 native screen pixels at the project's32screen-px/world-unit reference.
+- Front remains south/world-Y; preserve open arrival and departure.
+- Floor below actors, projectiles, pickups/cargo and localized prompts. Developer
+  selects and verifies the current floor sorting layer/order in Unity.
+
+The developer chose3x2 from the existing interaction-radius/clearance constraints;
+art does not independently establish interaction eligibility or physical access.
+The current saved arrival anchor was rechecked and matches the supplied contract.
+Runtime reachability and boundary behavior require implementation validation.
+
+VISUAL DECISIONS / REUSE
+
+No existing source supplied this dimensioned floor marker. The approved station
+hall/body, SHOP sign, repair utility and palette remain the visual reference.
+The new mark uses only171E25, A77539 andE3B260 from pack12's established palette.
+No original hull pixels or gameplay asset references were changed.
+
+Sparse corner/side paint identifies the rectangle without a continuous enclosing
+border. A small north-edge wrench associates it with the existing service station.
+There is no center reticle, alignment arrow, docking cradle, parking label, input
+key or localized text. UI continues to identify trade, repair and maintenance.
+
+Outer nontransparent bounds are exactly[0,0,96,64], intentionally touching canvas
+edges to match the developer's usable rectangle. Do not trim, extrude, pad, crop or
+stretch the export. This is the intentional exception to other pack42 overlays'
+transparent outer margins. Point filtering and Clamp prevent edge interpolation.
+
+Only636 of6144 pixels are opaque (10.3516%); 89.6484% remain transparent.
+The56x32 center at pixel rectangle[20,20,76,52] is entirely transparent. The72px
+southern opening at[12,52,84,64] is also entirely transparent. These are artwork
+clearances, not new collision/mechanics specifications.
+
+STATE / IMPORT MAP
+
+runtime_state_map.json now contains the exact station_front_service_floor entry.
+Use Sprite/Single, PPU32, centered pivot, Full Rect, Point, no compression, no
+mipmaps, Clamp, alpha transparency, no trimming and no generated physics shape.
+Set max texture size>=128 and check platform overrides. Keep the source/editor
+layers editable; import only the full-canvas PNG for the runtime sprite.
+
+This marker identifies the front service area. The implementation owner controls
+its service-available/unavailable visibility independently of shield damage. Reuse
+the earlier hostile-intact sign asset where appropriate; do not recolor/break the
+station hull merely to disable service. No new hostile floor variant was requested
+or created. No animation or flashing rhythm is specified.
+
+CONTEXTUAL PREVIEWS (native480x270, all labeled MOCKUP)
+
+- Previews/Service_Floor_Dark_480x270.png
+  Saved station proportions, actual arrival-relative placement and unchanged
+  station art; the marker is96x64 on screen while the hull canvas remains71.232px.
+- Previews/Service_Floor_Bright_480x270.png
+  Same layout proportions against a bright native floor-tile reference for contrast.
+  That tile is a preview background only, not a new floor export or a saved layout.
+- Previews/Service_Floor_Overlap_480x270.png
+  Existing player/projectile/cargo silhouette samples deliberately overlap paint.
+  They are drawn above it, illustrating the required foreground ordering.
+
+At native size the amber edges and dark underpaint distinguish the area on both
+backgrounds. The south remains open; the service glyph is at the north edge and
+does not occupy the arrival center. Player sample preserves the current+25% body
+presentation (14px canvas from the saved transform); MG projectile art is reused.
+The cargo sample is the same conservative16px storage-art probe from the initial
+pass, not a validated runtime pickup. Localized prompt boxes are preview-only UI.
+
+These are offline compositions of saved renderer transforms. No actual Unity
+sorting, player movement, service query, collision or full-speed capture was run.
+service_preview_manifest.json and Evidence/service_saved_layout.json record inputs
+and current saved proportions. REVIEW.html includes these three new previews;
+earlier state previews are retained, including their historical pending captions.
+
+VALIDATION ACTUALLY EXECUTED
+
+- Re-read AGENTS.md, current art status and relevant station source conventions.
+- Snapshot110 existing art-pack files before this addendum.
+- Aseprite create-only generation: only the new96x64 source/export created.
+- Reopen source/export pixel comparison, binary alpha, transparent RGB zero,
+  full bounds, three-color palette, exact2px cells, four layers, one frame, no tags.
+- Explicit quiet-center and southern-opening transparency checks passed.
+- Full pack validation now passes eight assets /65536 pixel comparisons. All11
+  copied station layers and15 approved original pose comparisons still pass.
+- Inspected all three additional480x270 mockups at native size.
+- Preservation details are in service_preservation_validation.json. Existing art
+  pixels/sources/previews stay unchanged; only pack documentation/metadata is updated.
+- Aseprite's existing PixelLab nil-dlg startup warning still appears; CLI exits and
+  source/export validation passed. No Unity Console validation is implied.
+
+DEVELOPER HANDOFF / REMAINING CHECKS
+
+Import additively and preserve original GUIDs. Wire the direct-root child with the
+specified scale/anchor, then verify imported reference/settings and existing tests.
+Run real native480x270 full-speed Play Mode for comfortable front approach and
+departure, service availability, portal arrival, boundary behavior and UI prompts.
+Check the paint remains below moving players, projectiles, cargo and pickups and
+does not inherit hull bobbing. Inspect overlap and pixel sampling during movement.
+The developer owns service geometry/interaction and final gameplay acceptance.
+
+No Unity files, approved originals, boss artwork, audio or B/C content were changed
+by this art addendum. No commit or push.

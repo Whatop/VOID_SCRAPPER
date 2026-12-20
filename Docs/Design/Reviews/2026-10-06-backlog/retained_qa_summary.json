@@ -1,0 +1,291 @@
+[
+  {
+    "path": "Logs/RegionPresentation/editmode.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "153",
+      "result": "Passed",
+      "total": "153",
+      "passed": "153",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-10-05 10:29:40Z",
+      "end-time": "2026-10-05 10:29:42Z",
+      "duration": "1.9144774"
+    },
+    "failures": []
+  },
+  {
+    "path": "Logs/EnemyRoster/focused.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "213",
+      "result": "Passed",
+      "total": "213",
+      "passed": "213",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 04:42:26Z",
+      "end-time": "2026-09-28 04:42:28Z",
+      "duration": "2.0118311"
+    },
+    "failures": []
+  },
+  {
+    "path": "Logs/EnemyRoster/full.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "883",
+      "result": "Failed(Child)",
+      "total": "883",
+      "passed": "880",
+      "failed": "3",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 04:50:51Z",
+      "end-time": "2026-09-28 04:52:30Z",
+      "duration": "98.5965521"
+    },
+    "failures": [
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(3)",
+        "message": "  Expected string length 1225 but was 1501. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(5)",
+        "message": "  Expected string length 1257 but was 1533. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(7)",
+        "message": "  Expected string length 1303 but was 1579. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      }
+    ]
+  },
+  {
+    "path": "Logs/Region3Repeat/focused.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "220",
+      "result": "Passed",
+      "total": "220",
+      "passed": "220",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 05:46:55Z",
+      "end-time": "2026-09-28 05:46:57Z",
+      "duration": "1.7048375"
+    },
+    "failures": []
+  },
+  {
+    "path": "Logs/Region3Repeat/full.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "902",
+      "result": "Failed(Child)",
+      "total": "902",
+      "passed": "899",
+      "failed": "3",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 05:53:30Z",
+      "end-time": "2026-09-28 05:55:45Z",
+      "duration": "134.5220245"
+    },
+    "failures": [
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(3)",
+        "message": "  Expected string length 1225 but was 1501. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(5)",
+        "message": "  Expected string length 1257 but was 1533. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(7)",
+        "message": "  Expected string length 1303 but was 1579. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      }
+    ]
+  },
+  {
+    "path": "Logs/RouteCoreCombat/focused.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "77",
+      "result": "Passed",
+      "total": "77",
+      "passed": "77",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 10:22:34Z",
+      "end-time": "2026-09-28 10:22:42Z",
+      "duration": "8.1066419"
+    },
+    "failures": []
+  },
+  {
+    "path": "Logs/RouteCoreCombat/full.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "966",
+      "result": "Failed(Child)",
+      "total": "966",
+      "passed": "963",
+      "failed": "3",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 10:40:50Z",
+      "end-time": "2026-09-28 10:43:12Z",
+      "duration": "141.9654633"
+    },
+    "failures": [
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(3)",
+        "message": "  Expected string length 1225 but was 1501. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(5)",
+        "message": "  Expected string length 1257 but was 1533. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(7)",
+        "message": "  Expected string length 1303 but was 1579. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      }
+    ]
+  },
+  {
+    "path": "Logs/HudHangar/focused.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "154",
+      "result": "Failed(Child)",
+      "total": "154",
+      "passed": "153",
+      "failed": "1",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 14:25:11Z",
+      "end-time": "2026-09-28 14:25:21Z",
+      "duration": "10.7300986"
+    },
+    "failures": [
+      {
+        "name": "DarkUISettlementTests.ProductionRolesPreserveBindingsAndReauthorWithoutHierarchyOrStateDrift",
+        "message": "System.InvalidOperationException : Missing curse preview content sprite for 'SettlementHUD.cursedPreviewSprite'. Actual: <null>. Expected container: 'Canvas/SettlementHUD/MainPanel/PreViewImage' in scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-1522, valid=True, loaded=True); expected scene: scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-1522, valid=True, loaded=True). Resolve the specific binding manually if necessary; no object should be reparented or valid reference cleared to bypass this check."
+      }
+    ]
+  },
+  {
+    "path": "Logs/HudHangar/full.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "999",
+      "result": "Failed(Child)",
+      "total": "999",
+      "passed": "993",
+      "failed": "6",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-09-28 14:17:48Z",
+      "end-time": "2026-09-28 14:20:07Z",
+      "duration": "139.8510891"
+    },
+    "failures": [
+      {
+        "name": "DarkUISettlementTests.ProductionRolesPreserveBindingsAndReauthorWithoutHierarchyOrStateDrift",
+        "message": "System.InvalidOperationException : Missing curse preview content sprite for 'SettlementHUD.cursedPreviewSprite'. Actual: <null>. Expected container: 'Canvas/SettlementHUD/MainPanel/PreViewImage' in scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-3642, valid=True, loaded=True); expected scene: scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-3642, valid=True, loaded=True). Resolve the specific binding manually if necessary; no object should be reparented or valid reference cleared to bypass this check."
+      },
+      {
+        "name": "PlayerChargeGaugePresentationTests.SavedFixedUiBindings_ValidateWithoutChangingPresentationOrProgress(\"Settlement\")",
+        "message": "  Missing curse preview content sprite for 'SettlementHUD.cursedPreviewSprite'. Actual: <null>. Expected container: 'Canvas/SettlementHUD/MainPanel/PreViewImage' in scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-53366, valid=True, loaded=True); expected scene: scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-53366, valid=True, loaded=True). Resolve the specific binding manually if necessary; no object should be reparented or valid reference cleared to bypass this check.\n  Expected: <empty>\n  But was:  < \"Missing curse preview content sprite for 'SettlementHUD.cursedPreviewSprite'. Actual: <null>. Expected container: 'Canvas/SettlementHUD/MainPanel/PreViewImage' in scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-53366, valid=True, loaded=True); expected scene: scene 'Assets/01_Scenes/Settlement.unity' (name='Settlement', handle=-53366, valid=True, loaded=True). Resolve the specific binding manually if necessary; no object should be reparented or valid reference cleared to bypass this check.\" >\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(3)",
+        "message": "  Expected string length 1225 but was 1501. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(5)",
+        "message": "  Expected string length 1257 but was 1533. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementAdditionalTraitsUIAuthoringTests.AnalyzedOldSavesDeriveUnlocksWithoutGrantReceiptOrCurrencyMutation(7)",
+        "message": "  Expected string length 1303 but was 1579. Strings differ at index 847.\n  Expected: \"...:[],\"sectorTechnologyLevels\":[],\"disabledPermanentTraitIds...\"\n  But was:  \"...:[],\"sectorTechnologyLevels\":[{\"technologyId\":\"sector1_sta...\"\n  --------------------------------------------^\n"
+      },
+      {
+        "name": "SettlementStaticUIAuthoringTests.HangarIndicatorSelectionAndTweenCleanup_PreserveAuthoredBaselines",
+        "message": "  Expected: (-3.00, 2.00)\n  But was:  (30.00, 20.00)\n"
+      }
+    ]
+  },
+  {
+    "path": "Logs/PlayerReadability/editmode.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "111",
+      "result": "Passed",
+      "total": "111",
+      "passed": "111",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-10-05 23:47:48Z",
+      "end-time": "2026-10-05 23:47:52Z",
+      "duration": "3.9675631"
+    },
+    "failures": []
+  },
+  {
+    "path": "Logs/PlayAcceptance/focused.xml",
+    "summary": {
+      "id": "2",
+      "testcasecount": "116",
+      "result": "Passed",
+      "total": "116",
+      "passed": "116",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-10-03 19:27:07Z",
+      "end-time": "2026-10-03 19:27:11Z",
+      "duration": "4.2534829"
+    },
+    "failures": []
+  }
+]

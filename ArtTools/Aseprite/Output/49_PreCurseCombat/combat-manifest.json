@@ -1,0 +1,4107 @@
+{
+  "status": "ART ONLY. No Unity integration or acceptance.",
+  "units": "Top-left normalized alpha bounds; Unity bottom-left pivot. At rest ortho 4.21875, 32 native pixels/world unit. New canvas and PPU both x8.",
+  "authority": "Actual Curse possession, never scene name or Tutorial checkpoint. Preserve intentional player body -> CurseBase square.",
+  "new": [
+    {
+      "pairID": "PC49_Enemy_Basic",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Enemy_Basic_Smooth.aseprite",
+      "sourceSha256": "66c98438b4bfaae8f370963eb1ad0164ea4ad1bee3cd7b7fcc9a5a97f5c9927b",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 512.0,
+      "pixelPPU": 64.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        19.2,
+        19.2
+      ],
+      "ownerScale": [
+        0.6,
+        0.6
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+          "fileID": "743191785346090253",
+          "path": "Enemy_Basic",
+          "scale": [
+            0.6,
+            0.6
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 3.778, y: 2.608, z: 0}\n  m_LocalScale: {x: 0.6, y: 0.6, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children:\n  - {fileID: 274234201926276759}\n  - {fileID: 3077860321395333832}\n  - {fileID: 4067529883599593599}\n  - {fileID: 696228067925897586}\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Enemy/Enemy_Basic.prefab",
+          "fileID": "743191785346090253",
+          "path": "Enemy_Basic",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/World/Enemy_Basic.png",
+            "guid": "b547449570c4fc047b26e72fbe0a305a",
+            "fileID": "21300000",
+            "rectBottomLeft": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "normalizedBounds": [
+              0.15625,
+              0.09375,
+              0.9375,
+              0.90625
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Enemy_Basic_Smooth.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "normalizedBounds": [
+            0.15625,
+            0.09375,
+            0.9375,
+            0.90625
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": null,
+          "aseDurationMs": null,
+          "blank": false
+        }
+      ],
+      "sheet": null,
+      "tag": null,
+      "loop": false,
+      "clip": null,
+      "phaseOwner": null,
+      "clipStopSeconds": null,
+      "ownerLifetimeSeconds": null,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Projectile_EnemyBasic",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Projectile_EnemyBasic_Smooth.aseprite",
+      "sourceSha256": "2ea882f329c5a69dba526a4fc182409b78cc239214d325006210da450164657d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        0.5,
+        0.5
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab",
+          "fileID": "3881396596618056788",
+          "path": "PF_Bullet_Enemy_Basic",
+          "scale": [
+            0.5,
+            0.5
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.012, y: 0.921, z: 0}\n  m_LocalScale: {x: 0.5, y: 0.5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab",
+          "fileID": "3881396596618056788",
+          "path": "PF_Bullet_Enemy_Basic",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Space Kit/EnemyBullet.png",
+            "guid": "bd88a430be5aadb459c36e304bcf413e",
+            "fileID": "21300000",
+            "rectBottomLeft": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.125,
+              0.125,
+              0.875,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_EnemyBasic_Smooth.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.125,
+            0.125,
+            0.875,
+            0.875
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": null,
+          "aseDurationMs": null,
+          "blank": false
+        }
+      ],
+      "sheet": null,
+      "tag": null,
+      "loop": false,
+      "clip": null,
+      "phaseOwner": null,
+      "clipStopSeconds": null,
+      "ownerLifetimeSeconds": 2,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 256
+      }
+    },
+    {
+      "pairID": "PC49_Projectile_MachineGun",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Projectile_MachineGun_Smooth.aseprite",
+      "sourceSha256": "9d02a7c0c304447156210d1ddbb48b95ec5f8842a0b6784330a386b10d86d570",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab",
+          "fileID": "2893223673590186749",
+          "path": "PF_Bullet_Player_MachineGun/ApprovedProjectileVisual",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 315274084205095425}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab",
+          "fileID": "2893223673590186749",
+          "path": "PF_Bullet_Player_MachineGun/ApprovedProjectileVisual",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_MachineGun_Flying.png",
+            "guid": "2973abf20faf0934384f03b8e5fbbcf6",
+            "fileID": "-1461676572",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.4375,
+              0.3125,
+              0.625,
+              0.6875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_MachineGun_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.4375,
+            0.3125,
+            0.625,
+            0.6875
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.08,
+          "aseDurationMs": 80,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_MachineGun_Flying.png",
+            "guid": "2973abf20faf0934384f03b8e5fbbcf6",
+            "fileID": "-2030459222",
+            "rectBottomLeft": [
+              16,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.4375,
+              0.3125,
+              0.625,
+              0.6875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_MachineGun_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.4375,
+            0.3125,
+            0.625,
+            0.6875
+          ],
+          "startSeconds": 0.08,
+          "durationExactSeconds": 0.08,
+          "aseDurationMs": 80,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_MachineGun_Flying.png",
+            "guid": "2973abf20faf0934384f03b8e5fbbcf6",
+            "fileID": "-1461676572",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.4375,
+              0.3125,
+              0.625,
+              0.6875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_MachineGun_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.4375,
+            0.3125,
+            0.625,
+            0.6875
+          ],
+          "startSeconds": 0.16,
+          "durationExactSeconds": 0.00499999000000001,
+          "aseDurationMs": 5,
+          "blank": false
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_MachineGun_Smooth_sheet.png",
+      "tag": "Flying",
+      "loop": true,
+      "clip": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.16499999,
+      "ownerLifetimeSeconds": 1,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Impact_MachineGun",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Impact_MachineGun_Smooth.aseprite",
+      "sourceSha256": "49958699cb10762c76db4ad0517d502102aaf53c03c19da3510d10e22183031d",
+      "dimensions": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        32.0,
+        32.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunImpact.prefab",
+          "fileID": "6796733771890192549",
+          "path": "MachineGunImpact",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 5875311663615923899}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunImpact.prefab",
+          "fileID": "6796733771890192549",
+          "path": "MachineGunImpact",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Light.png",
+            "guid": "fe97da4629a543e48810e0c318405fc5",
+            "fileID": "13506053",
+            "rectBottomLeft": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.40625,
+              0.40625,
+              0.625,
+              0.625
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_MachineGun_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.40625,
+            0.40625,
+            0.625,
+            0.625
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.03,
+          "aseDurationMs": 30,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Light.png",
+            "guid": "fe97da4629a543e48810e0c318405fc5",
+            "fileID": "386854607",
+            "rectBottomLeft": [
+              32,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.375,
+              0.65625,
+              0.65625
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_MachineGun_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.375,
+            0.65625,
+            0.65625
+          ],
+          "startSeconds": 0.03,
+          "durationExactSeconds": 0.045,
+          "aseDurationMs": 45,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Light.png",
+            "guid": "fe97da4629a543e48810e0c318405fc5",
+            "fileID": "-1139670134",
+            "rectBottomLeft": [
+              64,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.34375,
+              0.34375,
+              0.6875,
+              0.6875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_MachineGun_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.34375,
+            0.34375,
+            0.6875,
+            0.6875
+          ],
+          "startSeconds": 0.075,
+          "durationExactSeconds": 0.05500000000000001,
+          "aseDurationMs": 55,
+          "blank": false
+        },
+        {
+          "index": 3,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Light.png",
+            "guid": "fe97da4629a543e48810e0c318405fc5",
+            "fileID": "24350963",
+            "rectBottomLeft": [
+              96,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_MachineGun_Smooth_f03.png",
+          "sheetRectBottomLeft": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.13,
+          "durationExactSeconds": 0.03499999000000001,
+          "aseDurationMs": 35,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_MachineGun_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": "Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.16499999,
+      "ownerLifetimeSeconds": 0.16,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 1024
+      }
+    },
+    {
+      "pairID": "PC49_Muzzle_MachineGun",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Muzzle_MachineGun_Smooth.aseprite",
+      "sourceSha256": "f7ad8c81cf5fb1cf25b9d14d6710d55f7fd6607d3c91bd3db29506a6bf83e900",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        0.5,
+        0.1875
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+          "fileID": "8737682676330266686",
+          "path": "MachineGunMuzzle",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6667513451687813765}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+          "fileID": "8737682676330266686",
+          "path": "MachineGunMuzzle",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+          "fileID": "4206394133543229377",
+          "path": "MachineGunMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+          "fileID": "4206394133543229377",
+          "path": "MachineGunMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+          "fileID": "4206394133543229377",
+          "path": "MachineGunMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_MachineGun.png",
+            "guid": "dbeb682afae8b484ab97d95a2d3ea808",
+            "fileID": "986007689",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.4375,
+              0.6875,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_MachineGun_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.4375,
+            0.6875,
+            0.875
+          ],
+          "startSeconds": 0,
+          "durationExactSeconds": 0.03,
+          "aseDurationMs": 30,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_MachineGun.png",
+            "guid": "dbeb682afae8b484ab97d95a2d3ea808",
+            "fileID": "-60581663",
+            "rectBottomLeft": [
+              16,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.5,
+              0.6875,
+              0.8125
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_MachineGun_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.5,
+            0.6875,
+            0.8125
+          ],
+          "startSeconds": 0.03,
+          "durationExactSeconds": 0.04000000000000001,
+          "aseDurationMs": 40,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_MachineGun.png",
+            "guid": "dbeb682afae8b484ab97d95a2d3ea808",
+            "fileID": "1529013448",
+            "rectBottomLeft": [
+              32,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_MachineGun_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.07,
+          "durationExactSeconds": 0.03,
+          "aseDurationMs": 30,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_MachineGun_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": null,
+      "phaseOwner": "Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab",
+      "clipStopSeconds": 0.1,
+      "ownerLifetimeSeconds": 0.1,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Projectile_Shotgun",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Projectile_Shotgun_Smooth.aseprite",
+      "sourceSha256": "958e7b8d62a278681bb181f82d39f3b6c3dba705d161ca821b7eb653a45335a1",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab",
+          "fileID": "3881396596618056788",
+          "path": "PF_Bullet_Player_Shotgun/VisualRoot",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 700000000000000001}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab",
+          "fileID": "3881396596618056788",
+          "path": "PF_Bullet_Player_Shotgun/VisualRoot",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_Shotgun_Flying.png",
+            "guid": "f695b8efffd87ba45bcb67ca5f569475",
+            "fileID": "-950921555",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.3125,
+              0.6875,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Shotgun_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.3125,
+            0.6875,
+            0.75
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.1,
+          "aseDurationMs": 100,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_Shotgun_Flying.png",
+            "guid": "f695b8efffd87ba45bcb67ca5f569475",
+            "fileID": "-542019619",
+            "rectBottomLeft": [
+              16,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.3125,
+              0.6875,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Shotgun_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.3125,
+            0.6875,
+            0.75
+          ],
+          "startSeconds": 0.1,
+          "durationExactSeconds": 0.1,
+          "aseDurationMs": 100,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_Shotgun_Flying.png",
+            "guid": "f695b8efffd87ba45bcb67ca5f569475",
+            "fileID": "-950921555",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.3125,
+              0.6875,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Shotgun_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.3125,
+            0.6875,
+            0.75
+          ],
+          "startSeconds": 0.2,
+          "durationExactSeconds": 0.004999999999999977,
+          "aseDurationMs": 5,
+          "blank": false
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Shotgun_Smooth_sheet.png",
+      "tag": "Flying",
+      "loop": true,
+      "clip": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.205,
+      "ownerLifetimeSeconds": 2,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Impact_Shotgun",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Impact_Shotgun_Smooth.aseprite",
+      "sourceSha256": "f3a5c335a2f90456d9d6c539e6bb2b38796987e84cabea83a23408c2f4ef7a31",
+      "dimensions": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        32.0,
+        32.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunImpact.prefab",
+          "fileID": "859500095442702764",
+          "path": "ShotgunImpact",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7694117228671217414}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunImpact.prefab",
+          "fileID": "859500095442702764",
+          "path": "ShotgunImpact",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Heavy.png",
+            "guid": "b3f46e4ca0d121b429c7d1fdb1247b21",
+            "fileID": "1218805780",
+            "rectBottomLeft": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.3125,
+              0.3125,
+              0.71875,
+              0.65625
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Shotgun_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.3125,
+            0.3125,
+            0.71875,
+            0.65625
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.035,
+          "aseDurationMs": 35,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Heavy.png",
+            "guid": "b3f46e4ca0d121b429c7d1fdb1247b21",
+            "fileID": "-1667069127",
+            "rectBottomLeft": [
+              32,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.25,
+              0.25,
+              0.78125,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Shotgun_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.25,
+            0.25,
+            0.78125,
+            0.75
+          ],
+          "startSeconds": 0.035,
+          "durationExactSeconds": 0.05499999999999999,
+          "aseDurationMs": 55,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Heavy.png",
+            "guid": "b3f46e4ca0d121b429c7d1fdb1247b21",
+            "fileID": "1910895390",
+            "rectBottomLeft": [
+              64,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.21875,
+              0.21875,
+              0.8125,
+              0.8125
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Shotgun_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.21875,
+            0.21875,
+            0.8125,
+            0.8125
+          ],
+          "startSeconds": 0.09,
+          "durationExactSeconds": 0.07,
+          "aseDurationMs": 70,
+          "blank": false
+        },
+        {
+          "index": 3,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Heavy.png",
+            "guid": "b3f46e4ca0d121b429c7d1fdb1247b21",
+            "fileID": "2128783621",
+            "rectBottomLeft": [
+              96,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Shotgun_Smooth_f03.png",
+          "sheetRectBottomLeft": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.16,
+          "durationExactSeconds": 0.044999979999999995,
+          "aseDurationMs": 45,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Shotgun_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": "Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.20499998,
+      "ownerLifetimeSeconds": 0.2,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 1024
+      }
+    },
+    {
+      "pairID": "PC49_Muzzle_Shotgun",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Muzzle_Shotgun_Smooth.aseprite",
+      "sourceSha256": "ec4ee048a7cffdcb0a9480887fa55716068fde16939c917b8a9e1b8152818cde",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        0.5,
+        0.1875
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+          "fileID": "3437600764737537117",
+          "path": "ShotgunMuzzle",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8199352480034675303}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+          "fileID": "3437600764737537117",
+          "path": "ShotgunMuzzle",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+          "fileID": "1715671625915275886",
+          "path": "ShotgunMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+          "fileID": "1715671625915275886",
+          "path": "ShotgunMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+          "fileID": "1715671625915275886",
+          "path": "ShotgunMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_Shotgun.png",
+            "guid": "e91122ad776eb384da103628d22df9db",
+            "fileID": "-770709991",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.25,
+              0.375,
+              0.8125,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Shotgun_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.25,
+            0.375,
+            0.8125,
+            0.875
+          ],
+          "startSeconds": 0,
+          "durationExactSeconds": 0.035,
+          "aseDurationMs": 35,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_Shotgun.png",
+            "guid": "e91122ad776eb384da103628d22df9db",
+            "fileID": "-113474614",
+            "rectBottomLeft": [
+              16,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.25,
+              0.3125,
+              0.8125,
+              0.8125
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Shotgun_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.25,
+            0.3125,
+            0.8125,
+            0.8125
+          ],
+          "startSeconds": 0.035,
+          "durationExactSeconds": 0.05499999999999999,
+          "aseDurationMs": 55,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_Shotgun.png",
+            "guid": "e91122ad776eb384da103628d22df9db",
+            "fileID": "230083102",
+            "rectBottomLeft": [
+              32,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Shotgun_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.09,
+          "durationExactSeconds": 0.03,
+          "aseDurationMs": 30,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Shotgun_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": null,
+      "phaseOwner": "Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab",
+      "clipStopSeconds": 0.12,
+      "ownerLifetimeSeconds": 0.12,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Projectile_Sniper",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Projectile_Sniper_Smooth.aseprite",
+      "sourceSha256": "60c1ec10c914e434df8db0df21a11da8c81a8dac68c2bf762d249f6669d7c17d",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+          "fileID": "6883782833803540256",
+          "path": "PF_Bullet_Player_Sniper/ApprovedProjectileVisual",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 9215873970404756120}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 5, y: 5, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 4365855804678051678}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab",
+          "fileID": "6883782833803540256",
+          "path": "PF_Bullet_Player_Sniper/ApprovedProjectileVisual",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_Sniper_Flying.png",
+            "guid": "0ff7b45cfefd2a147a4d30f6b9755d0a",
+            "fileID": "-890724903",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.125,
+              0.6875,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Sniper_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.125,
+            0.6875,
+            0.875
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.06,
+          "aseDurationMs": 60,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_Sniper_Flying.png",
+            "guid": "0ff7b45cfefd2a147a4d30f6b9755d0a",
+            "fileID": "-2081482829",
+            "rectBottomLeft": [
+              16,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.125,
+              0.6875,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Sniper_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.125,
+            0.6875,
+            0.875
+          ],
+          "startSeconds": 0.06,
+          "durationExactSeconds": 0.06,
+          "aseDurationMs": 60,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_Sniper_Flying.png",
+            "guid": "0ff7b45cfefd2a147a4d30f6b9755d0a",
+            "fileID": "-890724903",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.125,
+              0.6875,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Sniper_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.125,
+            0.6875,
+            0.875
+          ],
+          "startSeconds": 0.12,
+          "durationExactSeconds": 0.0050000000000000044,
+          "aseDurationMs": 5,
+          "blank": false
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Projectile_Sniper_Smooth_sheet.png",
+      "tag": "Flying",
+      "loop": true,
+      "clip": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.125,
+      "ownerLifetimeSeconds": 1,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Impact_Sniper",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Impact_Sniper_Smooth.aseprite",
+      "sourceSha256": "9e091c31806c68732d123bc2a9dd8998f8c17e1c47b395ddc261290004f1b4fc",
+      "dimensions": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        32.0,
+        32.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperImpact.prefab",
+          "fileID": "7105711942129291862",
+          "path": "SniperImpact",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 7537399668609987571}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperImpact.prefab",
+          "fileID": "7105711942129291862",
+          "path": "SniperImpact",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Precision.png",
+            "guid": "e3fb4f0597ded3a4b8c99a94a18e645e",
+            "fileID": "1159522149",
+            "rectBottomLeft": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.3125,
+              0.25,
+              0.71875,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Sniper_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.3125,
+            0.25,
+            0.71875,
+            0.75
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.03,
+          "aseDurationMs": 30,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Precision.png",
+            "guid": "e3fb4f0597ded3a4b8c99a94a18e645e",
+            "fileID": "-738860482",
+            "rectBottomLeft": [
+              32,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.21875,
+              0.1875,
+              0.8125,
+              0.8125
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Sniper_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.21875,
+            0.1875,
+            0.8125,
+            0.8125
+          ],
+          "startSeconds": 0.03,
+          "durationExactSeconds": 0.05,
+          "aseDurationMs": 50,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Precision.png",
+            "guid": "e3fb4f0597ded3a4b8c99a94a18e645e",
+            "fileID": "-264989938",
+            "rectBottomLeft": [
+              64,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.1875,
+              0.15625,
+              0.84375,
+              0.84375
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Sniper_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.1875,
+            0.15625,
+            0.84375,
+            0.84375
+          ],
+          "startSeconds": 0.08,
+          "durationExactSeconds": 0.06000000000000001,
+          "aseDurationMs": 60,
+          "blank": false
+        },
+        {
+          "index": 3,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_ShotImpact_Precision.png",
+            "guid": "e3fb4f0597ded3a4b8c99a94a18e645e",
+            "fileID": "22327057",
+            "rectBottomLeft": [
+              96,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Sniper_Smooth_f03.png",
+          "sheetRectBottomLeft": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.14,
+          "durationExactSeconds": 0.044999999999999984,
+          "aseDurationMs": 45,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Impact_Sniper_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": "Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.185,
+      "ownerLifetimeSeconds": 0.17999999,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 1024
+      }
+    },
+    {
+      "pairID": "PC49_Muzzle_Sniper",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Muzzle_Sniper_Smooth.aseprite",
+      "sourceSha256": "181241cd9ad35dd82661165696e751fd42103e4f3b4b2e50e6657d011bad8c87",
+      "dimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        0.5,
+        0.1875
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.5,
+        0.5
+      ],
+      "nativeCanvasPixels": [
+        16.0,
+        16.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+          "fileID": "4820236070967368671",
+          "path": "SniperMuzzle",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 8025369173214601544}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+          "fileID": "4820236070967368671",
+          "path": "SniperMuzzle",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+          "fileID": "6850756680591444465",
+          "path": "SniperMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+          "fileID": "6850756680591444465",
+          "path": "SniperMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+          "fileID": "6850756680591444465",
+          "path": "SniperMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_Sniper.png",
+            "guid": "ce81a271c81bb8a45ab143dfc66b0b25",
+            "fileID": "465070950",
+            "rectBottomLeft": [
+              0,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.3125,
+              0.1875,
+              0.75,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Sniper_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.3125,
+            0.1875,
+            0.75,
+            0.875
+          ],
+          "startSeconds": 0,
+          "durationExactSeconds": 0.03,
+          "aseDurationMs": 30,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_Sniper.png",
+            "guid": "ce81a271c81bb8a45ab143dfc66b0b25",
+            "fileID": "-1889390831",
+            "rectBottomLeft": [
+              16,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": [
+              0.375,
+              0.3125,
+              0.6875,
+              0.6875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Sniper_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": [
+            0.375,
+            0.3125,
+            0.6875,
+            0.6875
+          ],
+          "startSeconds": 0.03,
+          "durationExactSeconds": 0.05,
+          "aseDurationMs": 50,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/PlayerReadability/VFX_Player_CompactMuzzle_Sniper.png",
+            "guid": "ce81a271c81bb8a45ab143dfc66b0b25",
+            "fileID": "-492411331",
+            "rectBottomLeft": [
+              32,
+              0,
+              16,
+              16
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Sniper_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.08,
+          "durationExactSeconds": 0.039999999999999994,
+          "aseDurationMs": 40,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_Sniper_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": null,
+      "phaseOwner": "Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab",
+      "clipStopSeconds": 0.12,
+      "ownerLifetimeSeconds": 0.12,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 512
+      }
+    },
+    {
+      "pairID": "PC49_Muzzle_EnemyLight",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Muzzle_EnemyLight_Smooth.aseprite",
+      "sourceSha256": "f7d862a1291ffe0bbd007b9fe948460288e95d193061d9297b466bd874ec0880",
+      "dimensions": [
+        512,
+        512
+      ],
+      "pivot": [
+        0.125,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+X",
+      "worldCanvas": [
+        2.0,
+        2.0
+      ],
+      "nativeCanvasPixels": [
+        11.52,
+        11.52
+      ],
+      "ownerScale": [
+        0.18,
+        0.18
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+          "fileID": "1614200067975212505",
+          "path": "EnemyLightMuzzle",
+          "scale": [
+            0.18,
+            0.18
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 3464607110985009130}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 0.18, y: 0.18, z: 0.18}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+          "fileID": "1614200067975212505",
+          "path": "EnemyLightMuzzle",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+          "fileID": "6709596080397131351",
+          "path": "EnemyLightMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+          "fileID": "6709596080397131351",
+          "path": "EnemyLightMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+          "fileID": "6709596080397131351",
+          "path": "EnemyLightMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        },
+        {
+          "asset": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+          "fileID": "6709596080397131351",
+          "path": "EnemyLightMuzzle",
+          "field": "frames",
+          "script": "Assets/02_Scripts/Boss/PhaseCombatVfx.cs"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/RaiderAssault/VFX_Raider_HeavyMuzzle.png",
+            "guid": "7f6f73d057e736c458cd28ee19d28376",
+            "fileID": "1821361018",
+            "rectBottomLeft": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "normalizedBounds": [
+              0.125,
+              0.125,
+              0.9375,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_EnemyLight_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "normalizedBounds": [
+            0.125,
+            0.125,
+            0.9375,
+            0.875
+          ],
+          "startSeconds": 0,
+          "durationExactSeconds": 0.045,
+          "aseDurationMs": 45,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/RaiderAssault/VFX_Raider_HeavyMuzzle.png",
+            "guid": "7f6f73d057e736c458cd28ee19d28376",
+            "fileID": "1807989993",
+            "rectBottomLeft": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "normalizedBounds": [
+              0.125,
+              0.15625,
+              0.9375,
+              0.84375
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_EnemyLight_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "normalizedBounds": [
+            0.125,
+            0.15625,
+            0.9375,
+            0.84375
+          ],
+          "startSeconds": 0.045,
+          "durationExactSeconds": 0.060000002,
+          "aseDurationMs": 60,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/RaiderAssault/VFX_Raider_HeavyMuzzle.png",
+            "guid": "7f6f73d057e736c458cd28ee19d28376",
+            "fileID": "-177355711",
+            "rectBottomLeft": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "normalizedBounds": [
+              0.15625,
+              0.15625,
+              0.9375,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_EnemyLight_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "normalizedBounds": [
+            0.15625,
+            0.15625,
+            0.9375,
+            0.875
+          ],
+          "startSeconds": 0.105000002,
+          "durationExactSeconds": 0.06999999999999999,
+          "aseDurationMs": 70,
+          "blank": false
+        },
+        {
+          "index": 3,
+          "pixel": {
+            "path": "Assets/Art/RaiderAssault/VFX_Raider_HeavyMuzzle.png",
+            "guid": "7f6f73d057e736c458cd28ee19d28376",
+            "fileID": "-262235145",
+            "rectBottomLeft": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_EnemyLight_Smooth_f03.png",
+          "sheetRectBottomLeft": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.175000002,
+          "durationExactSeconds": 0.03500000000000003,
+          "aseDurationMs": 35,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Muzzle_EnemyLight_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": null,
+      "phaseOwner": "Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab",
+      "clipStopSeconds": 0.21000000200000002,
+      "ownerLifetimeSeconds": 0.07,
+      "notes": "Dedicated Basic light-muzzle copy, not a replacement for the shared Raider boss sheet. At 0.07 s release only frames 0 and 1 are sampled. Later frames preserve the serialized array contract; they are not new timing.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 2048
+      }
+    },
+    {
+      "pairID": "PC49_Dash_Normal",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Dash_Normal_Smooth.aseprite",
+      "sourceSha256": "22f612c973d68a578623018d91ef9ceb712a4cf551060dd0c28cc7a414185d27",
+      "dimensions": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.75,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+X",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        32.0,
+        32.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/02_Scripts/Resources/VFX/Approved/Dash.prefab",
+          "fileID": "2893505536078907241",
+          "path": "Dash",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6743481428927527730}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/02_Scripts/Resources/VFX/Approved/Dash.prefab",
+          "fileID": "2893505536078907241",
+          "path": "Dash",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/Dash.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/Dash.png",
+            "guid": "f27c03d8d5e309b4390a533bc3f8444b",
+            "fileID": "-813187937",
+            "rectBottomLeft": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.0625,
+              0.25,
+              0.8125,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Dash_Normal_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.0625,
+            0.25,
+            0.8125,
+            0.75
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.037777778,
+          "aseDurationMs": 38,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/Dash.png",
+            "guid": "f27c03d8d5e309b4390a533bc3f8444b",
+            "fileID": "397958575",
+            "rectBottomLeft": [
+              32,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.0625,
+              0.25,
+              0.6875,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Dash_Normal_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.0625,
+            0.25,
+            0.6875,
+            0.75
+          ],
+          "startSeconds": 0.037777778,
+          "durationExactSeconds": 0.04722222200000001,
+          "aseDurationMs": 47,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/Dash.png",
+            "guid": "f27c03d8d5e309b4390a533bc3f8444b",
+            "fileID": "-1905787501",
+            "rectBottomLeft": [
+              64,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.0625,
+              0.25,
+              0.5,
+              0.75
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Dash_Normal_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.0625,
+            0.25,
+            0.5,
+            0.75
+          ],
+          "startSeconds": 0.085,
+          "durationExactSeconds": 0.05666666999999999,
+          "aseDurationMs": 57,
+          "blank": false
+        },
+        {
+          "index": 3,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/Dash.png",
+            "guid": "f27c03d8d5e309b4390a533bc3f8444b",
+            "fileID": "465289156",
+            "rectBottomLeft": [
+              96,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Dash_Normal_Smooth_f03.png",
+          "sheetRectBottomLeft": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.14166667,
+          "durationExactSeconds": 0.03833333,
+          "aseDurationMs": 38,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Dash_Normal_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": "Assets/Art/CombatReadability/Dash.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.18,
+      "ownerLifetimeSeconds": 0.18,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 1024
+      }
+    },
+    {
+      "pairID": "PC49_Hit_Generic",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/Hit_Generic_Smooth.aseprite",
+      "sourceSha256": "0fba69ee9c6f4cc5960fc550ebf43605f40780fe657e252f42890f1964f38fc2",
+      "dimensions": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "radial",
+      "worldCanvas": [
+        1.0,
+        1.0
+      ],
+      "nativeCanvasPixels": [
+        32.0,
+        32.0
+      ],
+      "ownerScale": [
+        1.0,
+        1.0
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/02_Scripts/Resources/VFX/Approved/GenericHit.prefab",
+          "fileID": "305329621133077541",
+          "path": "GenericHit",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4015065637175285272}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 0}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/02_Scripts/Resources/VFX/Approved/GenericHit.prefab",
+          "fileID": "305329621133077541",
+          "path": "GenericHit",
+          "field": "m_Sprite",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "value",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        },
+        {
+          "asset": "Assets/Art/CombatReadability/GenericHit.anim",
+          "fileID": "7400000",
+          "path": "?",
+          "field": "pptrCurveMapping",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/GenericHit.png",
+            "guid": "80c9d8a2ef373e44b952dc2650d55c60",
+            "fileID": "1424600594",
+            "rectBottomLeft": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.1875,
+              0.1875,
+              0.8125,
+              0.8125
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Hit_Generic_Smooth_f00.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.1875,
+            0.1875,
+            0.8125,
+            0.8125
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": 0.032941174,
+          "aseDurationMs": 33,
+          "blank": false
+        },
+        {
+          "index": 1,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/GenericHit.png",
+            "guid": "80c9d8a2ef373e44b952dc2650d55c60",
+            "fileID": "1425394191",
+            "rectBottomLeft": [
+              32,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.1875,
+              0.1875,
+              0.875,
+              0.875
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Hit_Generic_Smooth_f01.png",
+          "sheetRectBottomLeft": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.1875,
+            0.1875,
+            0.875,
+            0.875
+          ],
+          "startSeconds": 0.032941174,
+          "durationExactSeconds": 0.04235294600000001,
+          "aseDurationMs": 42,
+          "blank": false
+        },
+        {
+          "index": 2,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/GenericHit.png",
+            "guid": "80c9d8a2ef373e44b952dc2650d55c60",
+            "fileID": "-378762975",
+            "rectBottomLeft": [
+              64,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": [
+              0.125,
+              0.1875,
+              0.875,
+              0.8125
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Hit_Generic_Smooth_f02.png",
+          "sheetRectBottomLeft": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": [
+            0.125,
+            0.1875,
+            0.875,
+            0.8125
+          ],
+          "startSeconds": 0.07529412,
+          "durationExactSeconds": 0.05647059,
+          "aseDurationMs": 56,
+          "blank": false
+        },
+        {
+          "index": 3,
+          "pixel": {
+            "path": "Assets/Art/CombatReadability/GenericHit.png",
+            "guid": "80c9d8a2ef373e44b952dc2650d55c60",
+            "fileID": "2031175309",
+            "rectBottomLeft": [
+              96,
+              0,
+              32,
+              32
+            ],
+            "normalizedBounds": null
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Hit_Generic_Smooth_f03.png",
+          "sheetRectBottomLeft": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "normalizedBounds": null,
+          "startSeconds": 0.13176471,
+          "durationExactSeconds": 0.038235290000000005,
+          "aseDurationMs": 38,
+          "blank": true
+        }
+      ],
+      "sheet": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/Hit_Generic_Smooth_sheet.png",
+      "tag": "OneShot",
+      "loop": false,
+      "clip": "Assets/Art/CombatReadability/GenericHit.anim",
+      "phaseOwner": null,
+      "clipStopSeconds": 0.17,
+      "ownerLifetimeSeconds": 0.18,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 1024
+      }
+    },
+    {
+      "pairID": "PC49_DeathPanel_UpperLeft",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/DeathPanel_UpperLeft_Smooth.aseprite",
+      "sourceSha256": "09435e5d1d8761d7bf17ccf0e867332dec40c413161e6b8fd2bd5c843d9b4167",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.25,
+        0.25
+      ],
+      "nativeCanvasPixels": [
+        4.8,
+        4.8
+      ],
+      "ownerScale": [
+        0.6,
+        0.6
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1345951879",
+          "path": "World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "scale": [
+            0.6,
+            0.6
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1345951876}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1345951879",
+          "path": "World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft'",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+            "guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+            "fileID": "-2121484141",
+            "rectBottomLeft": [
+              0,
+              8,
+              8,
+              8
+            ],
+            "normalizedBounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/DeathPanel_UpperLeft_Smooth.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "normalizedBounds": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": null,
+          "aseDurationMs": null,
+          "blank": false
+        }
+      ],
+      "sheet": null,
+      "tag": null,
+      "loop": false,
+      "clip": null,
+      "phaseOwner": null,
+      "clipStopSeconds": null,
+      "ownerLifetimeSeconds": 2.5,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 64
+      }
+    },
+    {
+      "pairID": "PC49_DeathPanel_UpperRight",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/DeathPanel_UpperRight_Smooth.aseprite",
+      "sourceSha256": "44664e881624c4900261139ea1ff1507af3a3d184ee0a94a237e60109cabbe62",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.25,
+        0.25
+      ],
+      "nativeCanvasPixels": [
+        4.8,
+        4.8
+      ],
+      "ownerScale": [
+        0.6,
+        0.6
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "53565300",
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "scale": [
+            0.6,
+            0.6
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 53565297}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: 0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "53565300",
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_UpperRight",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+            "guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+            "fileID": "1283368532",
+            "rectBottomLeft": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "normalizedBounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/DeathPanel_UpperRight_Smooth.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "normalizedBounds": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": null,
+          "aseDurationMs": null,
+          "blank": false
+        }
+      ],
+      "sheet": null,
+      "tag": null,
+      "loop": false,
+      "clip": null,
+      "phaseOwner": null,
+      "clipStopSeconds": null,
+      "ownerLifetimeSeconds": 2.5,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 64
+      }
+    },
+    {
+      "pairID": "PC49_DeathPanel_LowerLeft",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/DeathPanel_LowerLeft_Smooth.aseprite",
+      "sourceSha256": "5a700db0cd2b7308f40a06f8a153e4c10e2a78bbab40ea23c04439c7300edd42",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.25,
+        0.25
+      ],
+      "nativeCanvasPixels": [
+        4.8,
+        4.8
+      ],
+      "ownerScale": [
+        0.6,
+        0.6
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "905215247",
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "scale": [
+            0.6,
+            0.6
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 905215244}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: -0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "905215247",
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerLeft",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+            "guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+            "fileID": "1121910924",
+            "rectBottomLeft": [
+              0,
+              0,
+              8,
+              8
+            ],
+            "normalizedBounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/DeathPanel_LowerLeft_Smooth.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "normalizedBounds": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": null,
+          "aseDurationMs": null,
+          "blank": false
+        }
+      ],
+      "sheet": null,
+      "tag": null,
+      "loop": false,
+      "clip": null,
+      "phaseOwner": null,
+      "clipStopSeconds": null,
+      "ownerLifetimeSeconds": 2.5,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 64
+      }
+    },
+    {
+      "pairID": "PC49_DeathPanel_LowerRight",
+      "classification": "new",
+      "source": "ArtTools/Aseprite/Output/49_PreCurseCombat/Sources/DeathPanel_LowerRight_Smooth.aseprite",
+      "sourceSha256": "043e455857438e81aa4771b048d7a39de5cebd093f95a70d7b883ff8e07c3f32",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": 256.0,
+      "pixelPPU": 32.0,
+      "forwardAxis": "+Y",
+      "worldCanvas": [
+        0.25,
+        0.25
+      ],
+      "nativeCanvasPixels": [
+        4.8,
+        4.8
+      ],
+      "ownerScale": [
+        0.6,
+        0.6
+      ],
+      "rendererBindings": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1277484240",
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "scale": [
+            0.6,
+            0.6
+          ],
+          "transform": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1277484237}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0.25, y: -0.25, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 974255355}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}"
+        }
+      ],
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1277484240",
+          "path": "World/Player/AimVisualRoot/DeathParts/Part_LowerRight",
+          "field": "m_Sprite",
+          "script": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "pixel": {
+            "path": "Assets/Art/ApprovedIntegration/Player/DeathFragments.png",
+            "guid": "46dd9763acd779d43aa5d44bcfd28b1c",
+            "fileID": "1410795175",
+            "rectBottomLeft": [
+              8,
+              0,
+              8,
+              8
+            ],
+            "normalizedBounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "export": "ArtTools/Aseprite/Output/49_PreCurseCombat/Exports/DeathPanel_LowerRight_Smooth.png",
+          "sheetRectBottomLeft": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "normalizedBounds": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "startSeconds": 0.0,
+          "durationExactSeconds": null,
+          "aseDurationMs": null,
+          "blank": false
+        }
+      ],
+      "sheet": null,
+      "tag": null,
+      "loop": false,
+      "clip": null,
+      "phaseOwner": null,
+      "clipStopSeconds": null,
+      "ownerLifetimeSeconds": 2.5,
+      "notes": "Preserve the owner transform, rotation correction, tint, animation phase and expiry. Static document duration is not animation.",
+      "importSettings": {
+        "textureType": "Sprite (2D and UI)",
+        "spriteMode": "Multiple for horizontal sheet; Single for individual frames",
+        "filter": "Bilinear proposed for smooth only; retained pixel remains Point",
+        "mipmaps": false,
+        "compression": "None",
+        "sRGB": true,
+        "alphaIsTransparency": true,
+        "wrap": "Clamp",
+        "mesh": "Full Rect",
+        "trim": false,
+        "atlasRotation": false,
+        "maxTextureSize": 64
+      }
+    }
+  ],
+  "reused": [
+    {
+      "pairID": "PCO_Craft_MachineGun",
+      "classification": "reused",
+      "role": "Craft_MachineGun",
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Craft_MachineGun_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Craft_MachineGun_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.125,
+          0.96875,
+          0.9375
+        ],
+        "sha256": "3378d21ed55efbcca02c8d7bcb1a569404391cb7097ccc81b045b8bf52d1d50e",
+        "layers": [
+          "01 Continuous silhouette",
+          "04 Warm identification panels",
+          "04 Cool identification panels",
+          "03 Material face",
+          "05 Edge and inset light",
+          "07 Cool inset identity",
+          "07 Warm inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "fa66e4bcf989a82a72ef5662940b0925861c0acb0a8dee19bc4f11ed8f6b46a1"
+      },
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Player/MuchineGun.png",
+        "guid": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+        "fileID": "-1300307241",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.125,
+          0.96875,
+          0.9375
+        ],
+        "sha256": "ecee8e94d548373dc505bca7d63e8bfdcb8894fba6040c843ccaf55f7d97a05e"
+      },
+      "runtimeBodyRenderer": {
+        "asset": "Assets/01_Scenes/Tutorial.unity",
+        "fileID": "1059251391"
+      },
+      "effectiveRestScaleInTutorial": 0.75,
+      "postCursePixelReference": {
+        "path": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+        "guid": "d93ae4718d718314e8e3542d556782db",
+        "fileID": "21300000",
+        "dimensions": [
+          16,
+          16
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "nativeCanvasPixelsAt480": [
+          12,
+          12
+        ],
+        "exception": "Approved intentional 32px craft -> 16px square transformation; never scale new ship to erase this difference."
+      },
+      "sourceManifest": "ArtTools/Aseprite/Output/48_PreCurseObjects/pair-manifest.json",
+      "currentIntegratedSmooth": {
+        "path": "Assets/Art/ApprovedIntegration/CursePresentation/Craft_MachineGun_Smooth.png",
+        "sha256": "3378d21ed55efbcca02c8d7bcb1a569404391cb7097ccc81b045b8bf52d1d50e",
+        "sameAsPack48": true,
+        "guid": "544eb82b6c77c4043bcf182d3614496d",
+        "palette": "Assets/02_Scripts/Resources/CursePresentationPalette.asset"
+      }
+    },
+    {
+      "pairID": "PCO_Craft_Shotgun",
+      "classification": "reused",
+      "role": "Craft_Shotgun",
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Craft_Shotgun_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Craft_Shotgun_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.0625,
+          0.96875,
+          0.96875
+        ],
+        "sha256": "6664c83cffee6071ce2f7b846caba416707850c85386c085d005e18fe01dd6ac",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Warm identification panels",
+          "04 Core energy planes",
+          "04 Cool identification panels",
+          "03 Material face",
+          "05 Edge and inset light",
+          "07 Warm inset identity",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "4246f4c0b72efbce8a7bfaaa6a34f854c568a0e80bfed6387071f5f8c9c7933d"
+      },
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Player/Shotgun.png",
+        "guid": "d6e89a8e98ada984186b925f7de7f222",
+        "fileID": "559467322",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.0625,
+          0.96875,
+          0.96875
+        ],
+        "sha256": "b62bd7946776daba26b177b27e59b3f43ef68b97ef4413114e618a04e16d5fa5"
+      },
+      "runtimeBodyRenderer": {
+        "asset": "Assets/01_Scenes/Tutorial.unity",
+        "fileID": "1059251391"
+      },
+      "effectiveRestScaleInTutorial": 0.75,
+      "postCursePixelReference": {
+        "path": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+        "guid": "d93ae4718d718314e8e3542d556782db",
+        "fileID": "21300000",
+        "dimensions": [
+          16,
+          16
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "nativeCanvasPixelsAt480": [
+          12,
+          12
+        ],
+        "exception": "Approved intentional 32px craft -> 16px square transformation; never scale new ship to erase this difference."
+      },
+      "sourceManifest": "ArtTools/Aseprite/Output/48_PreCurseObjects/pair-manifest.json",
+      "currentIntegratedSmooth": {
+        "path": "Assets/Art/ApprovedIntegration/CursePresentation/Craft_Shotgun_Smooth.png",
+        "sha256": "6664c83cffee6071ce2f7b846caba416707850c85386c085d005e18fe01dd6ac",
+        "sameAsPack48": true,
+        "guid": "64538314c20c1e844ad8844be7954da9",
+        "palette": "Assets/02_Scripts/Resources/CursePresentationPalette.asset"
+      }
+    },
+    {
+      "pairID": "PCO_Craft_Sniper",
+      "classification": "reused",
+      "role": "Craft_Sniper",
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/48_PreCurseObjects/Sources/Craft_Sniper_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/48_PreCurseObjects/Exports/Craft_Sniper_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 256.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0625,
+          0.03125,
+          0.9375,
+          1.0
+        ],
+        "sha256": "e55e2b11e669821c1556e7c012232e12f3d7077ec581b50dd8a741754ee1aad9",
+        "layers": [
+          "01 Continuous silhouette",
+          "02 Structural shade",
+          "04 Warm identification panels",
+          "03 Material face",
+          "04 Cool identification panels",
+          "05 Edge and inset light",
+          "07 Warm inset identity",
+          "07 Cool inset identity"
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "spriteAlignment": "Center",
+          "filterMode": "Bilinear (review actual render path)",
+          "wrapMode": "Clamp",
+          "meshType": "FullRect",
+          "mipmaps": false,
+          "compression": "None",
+          "sRGB": true,
+          "alphaIsTransparency": true,
+          "maxTextureSize": 256,
+          "packing": "No trim, atlas rotation, extruded visible borders, or automatic transform resize."
+        },
+        "sourceSha256": "c7abfc2ec4bd79053cfa7b4eef246cdf8a77cfdec8a3623ddc3ee4acd9ffc563"
+      },
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Player/Sniper.png",
+        "guid": "0a01a15354de8284084df96f5005102f",
+        "fileID": "1093536261",
+        "rectBottomLeft": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "source": null,
+        "sourceStatus": "Authoritative production PNG retained; no exact editable master verified. Pack 45 alternatives are not current bindings.",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 32.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0625,
+          0.03125,
+          0.9375,
+          1.0
+        ],
+        "sha256": "eb31b25aba581e8a243fdfc1f11c3e13b899355e85d020701afa877e33541098"
+      },
+      "runtimeBodyRenderer": {
+        "asset": "Assets/01_Scenes/Tutorial.unity",
+        "fileID": "1059251391"
+      },
+      "effectiveRestScaleInTutorial": 0.75,
+      "postCursePixelReference": {
+        "path": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+        "guid": "d93ae4718d718314e8e3542d556782db",
+        "fileID": "21300000",
+        "dimensions": [
+          16,
+          16
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "nativeCanvasPixelsAt480": [
+          12,
+          12
+        ],
+        "exception": "Approved intentional 32px craft -> 16px square transformation; never scale new ship to erase this difference."
+      },
+      "sourceManifest": "ArtTools/Aseprite/Output/48_PreCurseObjects/pair-manifest.json",
+      "currentIntegratedSmooth": {
+        "path": "Assets/Art/ApprovedIntegration/CursePresentation/Craft_Sniper_Smooth.png",
+        "sha256": "e55e2b11e669821c1556e7c012232e12f3d7077ec581b50dd8a741754ee1aad9",
+        "sameAsPack48": true,
+        "guid": "24b7fe1e2f4f27047abacc085a63ad16",
+        "palette": "Assets/02_Scripts/Resources/CursePresentationPalette.asset"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "id": "EXHAUST_PLAYER_AND_BASIC",
+      "classification": "reused",
+      "owner": "PlayerThrusterVFX / EnemyThrusterVFX2D -> PF_FX_MoveExhaust",
+      "reason": "Existing smooth Flare and EM Cloud particle textures. Enabled player/enemy emitter scripts are active; disabled legacy exhaust Animators do not govern this path.",
+      "prefab": "Assets/03_Prefabs/PF_FX_MoveExhaust.prefab",
+      "materials": [
+        "Assets/Space Kit/Particles (Sprites)/Materials/Flare.mat",
+        "Assets/Space Kit/Background Elements/Dust and Nebulae/Materials/EM Cloud 1.mat"
+      ],
+      "textures": [
+        {
+          "path": "Assets/Space Kit/Particles (Sprites)/BigFlare.png",
+          "guid": "5c018e4179a9d5245900ded5edc50e91",
+          "sha256": "94c55d1f364cbcf28fdf5b88a451966c6630a66771e4c778547f2e2084c7a4a0"
+        },
+        {
+          "path": "Assets/Space Kit/Background Elements/Dust and Nebulae/EM Cloud (1).png",
+          "guid": "e7d12235dd5681843b27003b66c95efe",
+          "sha256": "cbcc524c0a6284d9db2e1358317c5c3899cad312588b5f6f699c4acb93065a46"
+        }
+      ],
+      "timing": {
+        "playerMoveInterval": 0.08,
+        "playerDashInterval": 0.035,
+        "enemyMoveInterval": 0.09,
+        "release": 0.25
+      },
+      "renderer": "ParticleSystemRenderer billboard/stretch; retain prefab modules, source materials and native texture imports. Do not switch the whole shared prefab globally."
+    },
+    {
+      "id": "IMPACT_ENEMY_BASIC",
+      "classification": "reused",
+      "owner": "Bullet.Initialize / SpawnImpactEffect -> PF_FX_Hit_Enemy",
+      "reason": "Projectile_Enemy has no impact override. Bullet.Initialize explicitly falls back to prefab impactEffectPrefab; the smooth particle effect remains the actual path.",
+      "prefab": "Assets/03_Prefabs/PF_FX_Hit_Enemy.prefab",
+      "material": "Assets/Space Kit/Particles (Sprites)/Materials/Explosion.mat",
+      "texture": {
+        "path": "Assets/Space Kit/Particles (Sprites)/Explosion.png",
+        "guid": "d30a353fc5e62e445b58e341d953d45e",
+        "sha256": "44220e4187ffad671df67ee4f9d19a4d7ed7bce8bbe223f34f54a75586411577"
+      },
+      "secondRenderer": "Built-in default particle material fileID 10301, no new texture",
+      "releaseSeconds": 0.18,
+      "validation": "PSDestroy also schedules Destroy from ParticleSystem.duration; developer must check pooled reuse and delayed destruction. Existing code unchanged."
+    },
+    {
+      "id": "HIT_WHITE_OVERLAY",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "SpriteHitFlash2D.CopyRendererState / PlayerHealth / EnemyHealth",
+      "reason": "Overlay samples current body sprite alpha. Use the same smooth body alpha; no damaged-body state.",
+      "material": "Assets/02_Scripts/Resources/VFX/M_SpriteWhiteFlash.mat",
+      "shader": "Assets/02_Scripts/Resources/VFX/SpriteWhiteFlash.shader",
+      "defaultDurationSeconds": 0.055,
+      "renderer": "Runtime child SpriteRenderer, sorting offset +1",
+      "validation": "Ensure live style switch and frame updates are copied during a flash; inactive breakup pieces should not flash prematurely."
+    },
+    {
+      "id": "DEATH_BREAK_BURST",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "CombatFeedbackManager.EmitBreak / EnsureParticleSystems",
+      "reason": "EnemyHealth has null deathEffectPrefab and procedural fallback enabled. PlayerHealth also emits the procedural burst; player additionally uses the four ShipDeathBreakup panels.",
+      "renderer": "Runtime Spark ParticleSystemRenderer Stretch plus Flash Billboard",
+      "material": "Runtime material Shader.Find(Sprites/Default), fallback Universal Render Pipeline/Particles/Unlit; no raster texture",
+      "timing": "Keep existing emission and randomized lifetime/speed. Enemy release delay .25 s, player death result delay .8 s, panel destruction 2.5 s. These are different owners.",
+      "notes": "No explosion PNG or invented animated enemy wreck."
+    },
+    {
+      "id": "ARRIVAL_WARNING_LANDING",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "TutorialFlowController.SpawnGuaranteedCombatGroup -> EnemyArrivalSpawnUtility -> EventEnemyArrivalMarker",
+      "reason": "Current default marker/impact prefab refs are null, so continuous runtime line geometry is used.",
+      "renderer": "48-point LineRenderer ring and three arrows; width .045, sorting 80",
+      "material": "Runtime Sprites/Default, fallback URP/Particles/Unlit; no raster",
+      "timing": {
+        "warning": 0.75,
+        "travel": 0.35,
+        "readyDelay": 0.25,
+        "landingBurst": 0.22
+      },
+      "geometry": {
+        "radius": 0.85,
+        "landingRadius": 0.6375
+      },
+      "notes": "Retain red warning color, camera-aware entry path, collider/AI gating and full lead time. Pack15 raster arrival art is not the active consumer."
+    },
+    {
+      "id": "ARRIVAL_AFTERIMAGES",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "EventEnemyArrivalMover.SpawnAfterimage / SpriteAfterimageGhost",
+      "reason": "Copies each active source SpriteRenderer sprite, pose, tint, flips and lossy scale; new enemy body is reused.",
+      "interval": 0.055,
+      "lifetime": 0.22,
+      "notes": "Copies are separate runtime objects. Developer must decide consistent refresh of extant ghost sprites on actual possession changes without resetting lifetime; no new trail artwork."
+    },
+    {
+      "id": "SNIPER_CHARGE_LINE",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "SniperWeapon.UpdateChargeAimLine / EnsureChargeAimLine",
+      "reason": "Two-point continuous tapered LineRenderer; range from effective ProjectileDefinition plus existing modifiers.",
+      "material": "Runtime_SniperChargeAimLine_Material using Sprites/Default, fallback URP/Particles/Unlit",
+      "widthWorld": [
+        0.025,
+        0.085
+      ],
+      "timing": "Stationary base max charge 1.2 s, minimum .15 s; moving rate .6 before actual modifiers. Ready pulse/camera assist remain runtime-owned.",
+      "notes": "No PNG line or invented distance/damage indicator. Keep line endpoint, fade, ready pulse and cancel cleanup."
+    },
+    {
+      "id": "CHARGE_AND_HEAT_UI",
+      "classification": "reused",
+      "owner": "ExpeditionHUD.EnsureWorldChargeGaugePresentation / PlayerChargeGaugeUI / WeaponHeatUI",
+      "reason": "Existing UI bars and text are UI-owned; runtime charge gauge uses untextured Image/Slider geometry. No font, HUD layout or charge threshold change in this pack.",
+      "notes": "Readability still requires native Play Mode; preserving code does not establish contrast acceptance."
+    },
+    {
+      "id": "MUZZLE_PULSE_FALLBACK",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "PlayerVisualStateController.PlayWeaponFireFeedback / PlayMuzzlePulse",
+      "reason": "Authored muzzles are bound on all three current Tutorial weapons, so normal fire suppresses this fallback. Existing untextured ParticleSystem remains for supported fallback/other calls.",
+      "material": "Runtime_WeaponMuzzlePulse_Material Sprites/Default, no texture",
+      "notes": "Do not layer it over the new authored muzzles."
+    },
+    {
+      "id": "SHIELD_CELL_ARMOR",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "rf_shield_cell -> PlayerReinforcementController.ApplyArmor -> PlayerArmor",
+      "reason": "The teaching item grants 8 Armor, effect prefab null. Receiving damage uses PlayerHealth generic hit and sprite flash even when armor absorbs it.",
+      "notes": "No shield-bubble asset, activation animation, protection timer or new mechanic is invented."
+    },
+    {
+      "id": "SHIELD_HIT_NOT_VERIFIED_PRECURSE",
+      "classification": "reused",
+      "owner": "ComponentShieldPassive -> CombatFeedbackManager ShieldHit",
+      "reason": "Shared ShieldHit exists, but there is no bound active component shield in the fresh Tutorial. boss_sector_barrier is Hidden (shopItemType 3), rejected by InitializeDeployment; ship selection alone does not grant it.",
+      "pixel": "Assets/Art/CombatReadability/ShieldHit.png",
+      "notes": "Preserve the existing sheet. Shop/boss paths are outside this verified interval. If developer exposes such a pre-Curse path, audit and produce it separately; do not substitute GenericHit for ShieldHit."
+    },
+    {
+      "id": "SHOTGUN_SHOCKWAVE_NOT_ACTIVE",
+      "classification": "reused",
+      "owner": "PlayerDash.CanUseShotgunShockwave",
+      "reason": "Saved unlock false with requiresUnlock true; Sniper profile explicitly no shockwave. Do not activate the bound unused prefab by supplying art.",
+      "notes": "Developer must re-audit if a legitimate pre-Curse unlock path is added."
+    },
+    {
+      "id": "LEGACY_RENDERERS",
+      "classification": "reused",
+      "owner": "PlayerShipVisualController / PlayerAnimationController / SniperStreak",
+      "reason": "Body Animator disabled by ship owner; legacy player animation disableOnAwake true. SniperStreak GameObject is inactive. Preserve these and do not infer extra animation coverage.",
+      "notes": "Active static bodies come from pack48; active bullet child Animators remain in scope."
+    },
+    {
+      "id": "PREPARED_EQUIPMENT_VARIATIONS",
+      "classification": "procedural/no-new-raster-needed",
+      "owner": "RunContext.Begin -> AppendEffectiveEquipment -> RunRuntimeTraitStore.InitializeDeployment -> PlayerWeaponModifiers / Bullet",
+      "reason": "Saved prepared normal traits may change count, spread, speed, width, tint, pierce and feedback. The delivered per-projectile art is reused under these actual runtime modifiers.",
+      "notes": "Examples: Sniper charged width, Shotgun slug width 1.5 / overpressure tint and scale, MG guidance tint and twin feed. Baseline previews deliberately use no equipment modifiers and do not predict their hits.",
+      "validation": "Developer should validate actual saved loadout combinations. No equipment balance or effect was authored here."
+    },
+    {
+      "id": "PLAYER_DEATH_IDENTITY",
+      "classification": "unresolved",
+      "owner": "Tutorial.unity ShipDeathBreakup 354113167 / DeathParts",
+      "reason": "The current four 8x8 square fragments do not reconstruct the chosen ship silhouette. Smooth counterparts preserve the current state and attachment. Whether to author ship-specific fragments is a separate design/development decision.",
+      "notes": "No new breakup topology, motion, post-Curse fragments or new body design in this pack."
+    },
+    {
+      "id": "ANIMATED_STATE_BINDING",
+      "classification": "unresolved",
+      "owner": "CursePresentation / CursePresentationPalette / current Animator and PhaseCombatVfx owners",
+      "reason": "Existing CurseSpritePresentation is a fixed-sprite binding. It cannot by itself preserve animated frame selection against an Animator.",
+      "notes": "Developer must resolve every frame in its existing owner (or an equivalent frame-aware projection), preserving elapsed time, loop phase, lease lifetime, blank frame and source identity. Do not add only a fixed binding to an animated renderer."
+    }
+  ],
+  "presentationOwner": {
+    "state": "CursePresentation.TryGetState -> loaded PermanentProgress.HasPersistentStoryTrait(PixelCurseProgressionIds.TraitId)",
+    "unknown": "TryGetState=false means unavailable, not absent; preserve existing fallback.",
+    "palette": "Assets/02_Scripts/Resources/CursePresentationPalette.asset",
+    "body": "PlayerVisualStateController already maps the selected uncursed body through CursePresentation.Resolve; keep its intentional Curse square path.",
+    "integration": "No edits made. Append scoped pair mappings in subsequent development. Do not globally replace shared Raider heavy muzzle, generic hit, particle materials or post-Curse sprites."
+  }
+}

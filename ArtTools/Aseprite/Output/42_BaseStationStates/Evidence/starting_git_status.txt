@@ -1,0 +1,146 @@
+ M AGENTS.md
+ M Assets/01_Scenes/Boot.unity
+ M Assets/01_Scenes/Expedition.unity
+ M Assets/01_Scenes/Tutorial.unity
+ M Assets/02_Scripts/Boss/BossHealthBarUI.cs
+ M Assets/02_Scripts/Boss/FrigateTriadBossController.DefenseOverseer.cs
+ M Assets/02_Scripts/Boss/PhaseGatekeeperBossController.PhaseRoutes.cs
+ M Assets/02_Scripts/Boss/RaiderSalvageCarrierBossController.cs
+ M Assets/02_Scripts/Config/Dialogue/VOID_SCRAPPER_DialogueDatabase.asset
+ M Assets/02_Scripts/Config/Localization/LocalizationCatalog.asset
+ M Assets/02_Scripts/Config/Localization/Source/Localization.csv
+ M Assets/02_Scripts/Config/ProjectileDefinition/Projectile_MachineGun.asset
+ M Assets/02_Scripts/Config/ProjectileDefinition/Projectile_Shotgun.asset
+ M Assets/02_Scripts/Config/ProjectileDefinition/Projectile_Sniper.asset
+ M Assets/02_Scripts/Core/Flow/RunContext.cs
+ M Assets/02_Scripts/Core/ReturnChoiceUI.cs
+ M Assets/02_Scripts/Player/PlayerVisualStateController.cs
+ M Assets/02_Scripts/RunRuntime/ExpeditionOperationController.cs
+ M Assets/02_Scripts/RunRuntime/RunLevelTraitSelectionUI.cs
+ M Assets/02_Scripts/Temp/SpaceBackgroundGenerator2D.cs
+ M Assets/02_Scripts/UI/BuildStatusSlotButtonUI.cs
+ M Assets/02_Scripts/UI/Editor/Tests/CommonBossPresentationTests.cs
+ M Assets/02_Scripts/UI/Editor/Tests/PhaseGatekeeperTests.cs
+ M Assets/02_Scripts/UI/Editor/Tests/RaiderSalvageTests.cs
+ M Assets/02_Scripts/UI/ExpeditionHUD.RegionBoss.cs
+ M Assets/02_Scripts/UI/InteractionPromptUI.cs
+ M Assets/02_Scripts/UI/PlayerBuildStatusPanelUI.cs
+ M Assets/02_Scripts/UI/ReinforcementSlotUI.cs
+ M Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab
+ M Assets/03_Prefabs/Bullet/PF_Bullet_Player_Shotgun.prefab
+ M Assets/03_Prefabs/Bullet/PF_Bullet_Player_Sniper.prefab
+ M Assets/03_Prefabs/TestSlotButton.prefab
+ M Assets/03_Prefabs/UI/PF_ExpeditionMapInventoryMenu.prefab
+ M Docs/Design/DESIGN_CHANGELOG.md
+ M Docs/Design/IMPLEMENTATION_STATUS.md
+?? ArtTools/Aseprite/Output/35_FarSpace/
+?? ArtTools/Aseprite/Output/36_MidDistanceSpace/
+?? ArtTools/Aseprite/Output/37_NearDebris/
+?? ArtTools/Aseprite/Output/38_PlayerProjectiles/
+?? ArtTools/Aseprite/Output/39_CurseStatusVFX/
+?? ArtTools/Aseprite/Output/40_PlayerRectTraceStates/
+?? ArtTools/Aseprite/Output/41_EquipmentIcons/
+?? ArtTools/Aseprite/Output/42_BaseStationStates/
+?? ArtTools/Aseprite/Scripts/Generate-CurseStatusVFX.ps1
+?? ArtTools/Aseprite/Scripts/Generate-EquipmentIcons.ps1
+?? ArtTools/Aseprite/Scripts/Generate-FarSpace.ps1
+?? ArtTools/Aseprite/Scripts/Generate-MidDistanceSpace.ps1
+?? ArtTools/Aseprite/Scripts/Generate-NearDebris.ps1
+?? ArtTools/Aseprite/Scripts/Generate-PlayerProjectiles.ps1
+?? ArtTools/Aseprite/Scripts/Generate-PlayerRectTraceStates.ps1
+?? ArtTools/Aseprite/Scripts/audit_base_station_art.py
+?? ArtTools/Aseprite/Scripts/audit_equipment_art.py
+?? ArtTools/Aseprite/Scripts/build_curse_status.lua
+?? ArtTools/Aseprite/Scripts/build_equipment_icons.lua
+?? ArtTools/Aseprite/Scripts/build_far_space.lua
+?? ArtTools/Aseprite/Scripts/build_mid_distance_space.lua
+?? ArtTools/Aseprite/Scripts/build_near_debris.lua
+?? ArtTools/Aseprite/Scripts/build_player_projectiles.lua
+?? ArtTools/Aseprite/Scripts/build_rect_trace_states.lua
+?? ArtTools/Aseprite/Scripts/curse_status_pixel_helpers.lua
+?? ArtTools/Aseprite/Scripts/curse_status_references.json
+?? ArtTools/Aseprite/Scripts/far_space_references.json
+?? ArtTools/Aseprite/Scripts/finalize_equipment_handoff.py
+?? ArtTools/Aseprite/Scripts/mid_distance_space_references.json
+?? ArtTools/Aseprite/Scripts/near_debris_references.json
+?? ArtTools/Aseprite/Scripts/player_projectile_pixel_helpers.lua
+?? ArtTools/Aseprite/Scripts/player_projectile_references.json
+?? ArtTools/Aseprite/Scripts/prepare_equipment_spec.py
+?? ArtTools/Aseprite/Scripts/rect_trace_states_pixel_helpers.lua
+?? ArtTools/Aseprite/Scripts/rect_trace_states_references.json
+?? ArtTools/Aseprite/Scripts/review_equipment_art.py
+?? ArtTools/Aseprite/Scripts/validate_equipment_icons.lua
+?? ArtTools/Aseprite/Temp/curse_status_20261006_080014_448/
+?? ArtTools/Aseprite/Temp/equipment_icons_20261006_170217/
+?? ArtTools/Aseprite/Temp/far_space_20261005_222528_014/
+?? ArtTools/Aseprite/Temp/mid_distance_space_20261005_223221_822/
+?? ArtTools/Aseprite/Temp/near_debris_20261005_224040_127/
+?? ArtTools/Aseprite/Temp/player_projectiles_20261006_014244_182/
+?? ArtTools/Aseprite/Temp/player_projectiles_20261006_014318_861/
+?? ArtTools/Aseprite/Temp/player_projectiles_20261006_014407_055/
+?? ArtTools/Aseprite/Temp/rect_trace_states_20261006_080937_580/
+?? Assets/02_Scripts/Player/PlayerVisualStateController.CurseStatus.cs
+?? Assets/02_Scripts/Player/PlayerVisualStateController.CurseStatus.cs.meta
+?? Assets/02_Scripts/Player/PlayerVisualStateController.RectTrace.cs
+?? Assets/02_Scripts/Player/PlayerVisualStateController.RectTrace.cs.meta
+?? Assets/02_Scripts/RunRuntime/ExpeditionOperationController.Briefing.cs
+?? Assets/02_Scripts/RunRuntime/ExpeditionOperationController.Briefing.cs.meta
+?? Assets/02_Scripts/Temp/Editor/ParallaxBackgroundAuthoring.cs
+?? Assets/02_Scripts/Temp/Editor/ParallaxBackgroundAuthoring.cs.meta
+?? Assets/02_Scripts/Temp/SpaceBackgroundGenerator2D.Regions.cs
+?? Assets/02_Scripts/Temp/SpaceBackgroundGenerator2D.Regions.cs.meta
+?? Assets/02_Scripts/UI/Editor/CurseEquipmentAuthoring.cs
+?? Assets/02_Scripts/UI/Editor/CurseEquipmentAuthoring.cs.meta
+?? Assets/02_Scripts/UI/Editor/CurseEquipmentProbe.cs
+?? Assets/02_Scripts/UI/Editor/CurseEquipmentProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/CurseEquipmentValidation.cs
+?? Assets/02_Scripts/UI/Editor/CurseEquipmentValidation.cs.meta
+?? Assets/02_Scripts/UI/Editor/DefenseOverseerQaProbe.cs
+?? Assets/02_Scripts/UI/Editor/DefenseOverseerQaProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/ParallaxBackgroundProbe.cs
+?? Assets/02_Scripts/UI/Editor/ParallaxBackgroundProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/ParallaxJitterProbe.cs
+?? Assets/02_Scripts/UI/Editor/ParallaxJitterProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/ParallaxJitterValidation.cs
+?? Assets/02_Scripts/UI/Editor/ParallaxJitterValidation.cs.meta
+?? Assets/02_Scripts/UI/Editor/PhaseGatekeeperQaProbe.cs
+?? Assets/02_Scripts/UI/Editor/PhaseGatekeeperQaProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/PlayerReadabilityAuthoring.cs
+?? Assets/02_Scripts/UI/Editor/PlayerReadabilityAuthoring.cs.meta
+?? Assets/02_Scripts/UI/Editor/PlayerReadabilityProbe.cs
+?? Assets/02_Scripts/UI/Editor/PlayerReadabilityProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/PlayerReadabilityValidation.cs
+?? Assets/02_Scripts/UI/Editor/PlayerReadabilityValidation.cs.meta
+?? Assets/02_Scripts/UI/Editor/RegionPresentationAuthoring.cs
+?? Assets/02_Scripts/UI/Editor/RegionPresentationAuthoring.cs.meta
+?? Assets/02_Scripts/UI/Editor/RegionPresentationProbe.cs
+?? Assets/02_Scripts/UI/Editor/RegionPresentationProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/RegionPresentationValidation.cs
+?? Assets/02_Scripts/UI/Editor/RegionPresentationValidation.cs.meta
+?? Assets/02_Scripts/UI/Editor/ReplacementNineSliceProbe.cs
+?? Assets/02_Scripts/UI/Editor/ReplacementNineSliceProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/SalvageCarrierQaProbe.cs
+?? Assets/02_Scripts/UI/Editor/SalvageCarrierQaProbe.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/CurseEquipmentTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/CurseEquipmentTests.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/DefenseOverseerQaTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/DefenseOverseerQaTests.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/ParallaxBackgroundTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/ParallaxBackgroundTests.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/ParallaxJitterTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/ParallaxJitterTests.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/PlayerReadabilityIntegrationTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/PlayerReadabilityIntegrationTests.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/RegionPresentationTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/RegionPresentationTests.cs.meta
+?? Assets/02_Scripts/UI/Editor/Tests/ReplacementNineSliceTests.cs
+?? Assets/02_Scripts/UI/Editor/Tests/ReplacementNineSliceTests.cs.meta
+?? Assets/03_Prefabs/VFX/PlayerReadability.meta
+?? Assets/03_Prefabs/VFX/PlayerReadability/
+?? Assets/Art/ApprovedIntegration/ParallaxBackground.meta
+?? Assets/Art/ApprovedIntegration/ParallaxBackground/
+?? Assets/Art/ApprovedIntegration/PlayerReadability.meta
+?? Assets/Art/ApprovedIntegration/PlayerReadability/
+?? Assets/Art/ApprovedIntegration/RegionPresentation.meta
+?? Assets/Art/ApprovedIntegration/RegionPresentation/
+?? Docs/Design/Reviews/

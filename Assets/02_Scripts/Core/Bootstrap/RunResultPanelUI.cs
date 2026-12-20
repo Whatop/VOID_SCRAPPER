@@ -19,6 +19,7 @@ public class RunResultPanelUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI reasonText;
     [SerializeField] private TextMeshProUGUI summaryText;
     [SerializeField] private TextMeshProUGUI detailText;
+    [SerializeField] private TextMeshProUGUI recoveryMissionResultText;
 
     [Header("Counters")]
     [SerializeField] private ResourceCounterUI committedScrapCounter;
@@ -451,9 +452,17 @@ public class RunResultPanelUI : MonoBehaviour
         if (detailText != null)
         {
             detailText.text = BuildDetailText(resultData);
+            detailText.rectTransform.offsetMin = new Vector2(11f, resultData.recoveryMission != null ? 48f : 8f);
+            detailText.lineSpacing = resultData.recoveryMission != null ? 0f : 5f;
         }
 
         ApplyReasonVisuals(resultData.endReason);
+        if (recoveryMissionResultText != null)
+        {
+            recoveryMissionResultText.gameObject.SetActive(resultData.recoveryMission != null);
+            if (resultData.recoveryMission != null)
+                recoveryMissionResultText.text = RecoveryMissionText.Result(resultData.recoveryMission);
+        }
         RefreshSettlementResourceRows(resultData);
         RefreshPermanentTotals(resultData);
         PlayShowAnimation();
@@ -867,6 +876,7 @@ public class RunResultPanelUI : MonoBehaviour
         AddCounterToPool(totalCoreCounter);
         EnsureAuthoringCounterCapacity(Enum.GetValues(typeof(CurrencyType)).Length * 2);
         if (!BuildAuthoredPresentationForEditor()) throw new InvalidOperationException("Cannot author result presentation.");
+        ImproveSecondaryReadabilityForEditor();
         resourceRows = counterPool.ToArray();
         foreach (ResourceCounterUI row in resourceRows)
         {
@@ -876,6 +886,25 @@ public class RunResultPanelUI : MonoBehaviour
         HideImmediate();
         if (!TryValidateAuthoredPresentation(out string error)) throw new InvalidOperationException(error);
         UnityEditor.EditorUtility.SetDirty(this);
+    }
+
+    public void ImproveSecondaryReadabilityForEditor()
+    {
+        if (Application.isPlaying) throw new InvalidOperationException("Author result typography outside Play Mode.");
+        void Apply(TMP_Text text, float size)
+        {
+            if (text == null) return;
+            text.fontSize = size;
+            text.enableAutoSizing = false;
+            text.fontSizeMin = text.fontSizeMax = size;
+            UnityEditor.EditorUtility.SetDirty(text);
+        }
+        Apply(summaryText, 9f);
+        Apply(detailText, 9f);
+        Apply(committedHeaderText, 8f);
+        Apply(lostHeaderText, 8f);
+        Apply(emptyCommittedText, 8f);
+        Apply(permanentTotalsText, 8f);
     }
 
     private void EnsureAuthoringCounterCapacity(int requiredCount)

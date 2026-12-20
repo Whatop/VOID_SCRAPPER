@@ -1,0 +1,61 @@
+[
+  {
+    "preview": "Inventory_Shared_Mockup_480x270.png",
+    "background_capture": "Logs/CurseEquipmentPresentation/accepted-02/Rendered/inventory-en-current-active.png",
+    "capture_status": "Pre-existing local capture, not rerun for this delivery",
+    "edited_areas": "Four storage icon rectangles, selected icon and explanatory detail text; Current Active retained",
+    "label": "ART MOCKUP"
+  },
+  {
+    "preview": "Inventory_Research_Mockup_480x270.png",
+    "background_capture": "Logs/CurseEquipmentPresentation/accepted-02/Rendered/inventory-en-current-active.png",
+    "capture_status": "Pre-existing local capture, not rerun for this delivery",
+    "edited_areas": "Four storage icon rectangles, selected icon and explanatory detail text; Current Active retained",
+    "label": "ART MOCKUP"
+  },
+  {
+    "preview": "Inventory_Sweeper_Mockup_480x270.png",
+    "background_capture": "Logs/CurseEquipmentPresentation/accepted-02/Rendered/inventory-en-current-active.png",
+    "capture_status": "Pre-existing local capture, not rerun for this delivery",
+    "edited_areas": "Four storage icon rectangles, selected icon and explanatory detail text; Current Active retained",
+    "label": "ART MOCKUP"
+  },
+  {
+    "preview": "Inventory_Breacher_Mockup_480x270.png",
+    "background_capture": "Logs/CurseEquipmentPresentation/accepted-02/Rendered/inventory-en-current-active.png",
+    "capture_status": "Pre-existing local capture, not rerun for this delivery",
+    "edited_areas": "Four storage icon rectangles, selected icon and explanatory detail text; Current Active retained",
+    "label": "ART MOCKUP"
+  },
+  {
+    "preview": "Inventory_Lancer_Mockup_480x270.png",
+    "background_capture": "Logs/CurseEquipmentPresentation/accepted-02/Rendered/inventory-en-current-active.png",
+    "capture_status": "Pre-existing local capture, not rerun for this delivery",
+    "edited_areas": "Four storage icon rectangles, selected icon and explanatory detail text; Current Active retained",
+    "label": "ART MOCKUP"
+  },
+  {
+    "preview": "Settlement_Structural_Mockup_480x270.png",
+    "background_capture": "Logs/DarkUISettlement/Rendered/en-structural.png",
+    "label": "ART MOCKUP",
+    "edited_areas": "Only three card icons, selected detail icon and mockup caption; same corresponding equipment IDs"
+  },
+  {
+    "preview": "Settlement_Research_Mockup_480x270.png",
+    "background_capture": "Logs/DarkUISettlement/Rendered/en-special.png",
+    "label": "ART MOCKUP",
+    "edited_areas": "Only three card icons, selected detail icon and mockup caption; same corresponding equipment IDs"
+  },
+  {
+    "preview": "Cursor_Existing_Dark_480x270.png",
+    "background_capture": "Logs/CurseEquipmentPresentation/accepted-02/Rendered/05-curse-moving-firing.png",
+    "label": "MOCKUP",
+    "cursor_scale": "one PNG pixel per mockup pixel, not proof of OS cursor scale"
+  },
+  {
+    "preview": "Cursor_Existing_BrightBase_480x270.png",
+    "background_capture": "Logs/EnemyRoster/Rendered/12-base-powered-prison.png",
+    "label": "MOCKUP",
+    "cursor_scale": "one PNG pixel per mockup pixel, not proof of OS cursor scale"
+  }
+]

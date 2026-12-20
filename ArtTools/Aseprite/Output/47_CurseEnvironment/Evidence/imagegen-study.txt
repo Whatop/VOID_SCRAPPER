@@ -1,0 +1,8 @@
+Built-in image_gen was used once for a smooth mid32 material study.
+Result: References/Rejected_Mid32_SmoothStudy.png
+Disposition: rejected as a paired runtime asset. Its contour and crater spacing drifted.
+It is NOT in Sources, Exports or the integration manifest.
+Production masters use native Aseprite curve construction and material shading instead.
+
+Prompt:
+Use case: style-transfer with strict physical-object identity preservation. Edit target: the supplied VOID SCRAPPER asteroid mid32.png, 64x64 reference. Produce exactly this SAME top-down asteroid as a smooth non-pixel painted game sprite on true transparency. Keep its asymmetric round silhouette, orientation, exact major crater positions including the large oval crater in its upper-left face and smaller crater on the lower-right, fractured dark bottom and right sides, and subdued gray olive material with light from upper left. Keep the original normalized object bounds (roughly central half of the square canvas), visual center, empty transparent margins, every major notch, and crater layout unchanged. Draw intentional smooth contours and smoothly modeled stone material and recessed crater walls; no pixel clusters, no blocky outline, no simple blur/upscale. No extra rocks, no glow, no stars, no text, no shadow outside silhouette. Orthographic flat sprite, no camera perspective change. This is a paired state counterpart, not a redesigned meteor.

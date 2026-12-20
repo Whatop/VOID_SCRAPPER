@@ -12,10 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 08_rf_overdrive_injector
   m_EditorClassIdentifier: 
-  equipmentId: "rf_overdrive_injector"
-  displayName: "\uacfc\ubd80\ud558 \uc8fc\uc785\uae30"
-  description: "\uc77c\uc815 \uc2dc\uac04 \uacf5\uaca9\ub825\uacfc \uc774\ub3d9\uc18d\ub3c4\ub97c \ub3d9\uc2dc\uc5d0 \uc62c\ub9b0\ub2e4. \ub2e8\uae30 \ub3cc\ud30c\uc6a9 1\ud68c\uc131 \uc7a5\ube44\ub2e4."
-  icon: {fileID: 21300000, guid: dd56843783fd50807f7a2a7dbcfff656, type: 3}
+  equipmentId: rf_overdrive_injector
+  displayName: "\uACFC\uBD80\uD558 \uC8FC\uC785\uAE30"
+  description: "\uC77C\uC815 \uC2DC\uAC04 \uACF5\uACA9\uB825\uACFC \uC774\uB3D9\uC18D\uB3C4\uB97C
+    \uB3D9\uC2DC\uC5D0 \uC62C\uB9B0\uB2E4. \uB2E8\uAE30 \uB3CC\uD30C\uC6A9 1\uD68C\uC131
+    \uC7A5\uBE44\uB2E4."
+  icon: {fileID: 21300000, guid: d40e928cbaaf59e46b85e2ed65cce454, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,17 +35,29 @@ MonoBehaviour:
     value: 25
     radius: 0
     duration: 6
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0
   - effectType: 8
     value: 20
     radius: 0
     duration: 6
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

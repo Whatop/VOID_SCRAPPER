@@ -1,0 +1,50 @@
+[
+  {
+    "shipDefinition": "Assets/02_Scripts/Settlement/01_basic_ship.asset",
+    "shipId": "muchingun_ship",
+    "texture": "Assets/Space Kit/Player/MuchineGun.png",
+    "GUID": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+    "spriteFileID": -1300307241,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "ppu": 32.0,
+    "previewReference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/01_basic_ship_selection.png",
+    "status": "Existing selected-ship artwork; preserved. Only saved Tutorial MachineGun override has replacement art in this pack."
+  },
+  {
+    "shipDefinition": "Assets/02_Scripts/Settlement/02_shotgun_ship.asset",
+    "shipId": "shotgun_ship",
+    "texture": "Assets/Space Kit/Player/Shotgun.png",
+    "GUID": "d6e89a8e98ada984186b925f7de7f222",
+    "spriteFileID": 559467322,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "ppu": 32.0,
+    "previewReference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/02_shotgun_ship_selection.png",
+    "status": "Existing selected-ship artwork; preserved. Only saved Tutorial MachineGun override has replacement art in this pack."
+  },
+  {
+    "shipDefinition": "Assets/02_Scripts/Settlement/03_sniper_ship.asset",
+    "shipId": "sniper_ship",
+    "texture": "Assets/Space Kit/Player/Sniper.png",
+    "GUID": "0a01a15354de8284084df96f5005102f",
+    "spriteFileID": 1093536261,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "ppu": 32.0,
+    "previewReference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/03_sniper_ship_selection.png",
+    "status": "Existing selected-ship artwork; preserved. Only saved Tutorial MachineGun override has replacement art in this pack."
+  }
+]

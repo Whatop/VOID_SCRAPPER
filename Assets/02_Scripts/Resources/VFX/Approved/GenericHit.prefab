@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4444060462580440654}
   - component: {fileID: 305329621133077541}
   - component: {fileID: 7616497660278524498}
+  - component: {fileID: 1220842065875112648}
   m_Layer: 0
   m_Name: GenericHit
   m_TagString: Untagged
@@ -110,3 +111,28 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1220842065875112648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4015065637175285272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d015cd625b26f1d46919685a16df5fef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  frames:
+  - id: PC49_Hit_Generic:0
+    pixel: {fileID: 1424600594, guid: 80c9d8a2ef373e44b952dc2650d55c60, type: 3}
+    smooth: {fileID: 21300000, guid: 7fdd6798171fa054aa5c5c0201f2fb46, type: 3}
+  - id: PC49_Hit_Generic:1
+    pixel: {fileID: 1425394191, guid: 80c9d8a2ef373e44b952dc2650d55c60, type: 3}
+    smooth: {fileID: 21300000, guid: b791c29dfc931784c9e7a559887b6db7, type: 3}
+  - id: PC49_Hit_Generic:2
+    pixel: {fileID: -378762975, guid: 80c9d8a2ef373e44b952dc2650d55c60, type: 3}
+    smooth: {fileID: 21300000, guid: d8707595661be5d4b8d577bd31ab566d, type: 3}
+  - id: PC49_Hit_Generic:3
+    pixel: {fileID: 2031175309, guid: 80c9d8a2ef373e44b952dc2650d55c60, type: 3}
+    smooth: {fileID: 21300000, guid: 74fab1d616ed63f4fbdfb430addbcb1e, type: 3}

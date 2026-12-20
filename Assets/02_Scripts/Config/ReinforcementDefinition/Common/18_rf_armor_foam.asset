@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76550ba17cf27ff4e83cbf20bad23b80, type: 3}
   m_Name: 18_rf_armor_foam
   m_EditorClassIdentifier: 
-  equipmentId: "rf_armor_foam"
-  displayName: "\uc7a5\uac11 \ud3fc \ubd84\uc0ac\uae30"
-  description: "\ucda9\uc804\uc2dd Armor \ubcf4\uac15 \uc7a5\ube44\ub2e4. \uc804\ud22c \uc911 \ubc29\uc5b4 \uc5ec\uc720\ub97c \ub9cc\ub4e0\ub2e4."
-  icon: {fileID: 21300000, guid: f6d06553b62f7eb731829ce56ffb5210, type: 3}
+  equipmentId: rf_armor_foam
+  displayName: "\uC7A5\uAC11 \uD3FC \uBD84\uC0AC\uAE30"
+  description: "\uCDA9\uC804\uC2DD Armor \uBCF4\uAC15 \uC7A5\uBE44\uB2E4. \uC804\uD22C
+    \uC911 \uBC29\uC5B4 \uC5EC\uC720\uB97C \uB9CC\uB4E0\uB2E4."
+  icon: {fileID: 21300000, guid: b94399f400bf2304aa779a67e5bc3bdf, type: 3}
   rarity: 0
   rarityPriceMultiplier: 0
   randomDropWeight: 0
@@ -33,8 +34,14 @@ MonoBehaviour:
     value: 5
     radius: 0
     duration: 0
+    coneAngle: 90
     targetLayer:
       serializedVersion: 2
       m_Bits: 0
     prefab: {fileID: 0}
     prefabLifetime: 1
+    resourceCost: 0
+    spawnedTurretAttackIntervalMultiplier: 1
+    spawnedTurretDamageMultiplier: 1
+    spawnedTurretTauntDuration: 0
+    spawnedTurretMaxTauntTargets: 0

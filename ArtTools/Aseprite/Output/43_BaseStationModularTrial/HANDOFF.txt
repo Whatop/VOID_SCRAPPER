@@ -1,0 +1,252 @@
+VOID SCRAPPER — MINIMAL BASE / STATION MODULAR ART TRIAL
+2026-10-07 | Art production only. Not Unity integration or final layout approval.
+
+DELIVERY
+--------
+11 layered .aseprite sources and matching RGBA PNG modules are ready for review.
+The quiet deck treatment replaces temporary flat blockout material in eight
+offline native previews. All machinery, state art, HUD, player, projectiles and
+pickup pixels remain captured pixels. No approved original was edited.
+
+Output root:
+C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/43_BaseStationModularTrial/
+
+Open REVIEW.html. Detailed inventory is asset_manifest.json; checks are in
+validation.json; geometry_fit.json and preview_manifest.json document assembly
+and capture provenance. The entire output folder is additive and unused before
+this task. The only other new files are the five modular-trial art scripts in
+ArtTools/Aseprite/Scripts/. No Unity file, .meta, binding or import was edited.
+No commit or push was performed.
+
+MINIMAL ASSET INVENTORY
+----------------------
+Every ID below has Sources/<id>.aseprite and Exports/<id>.png.
+All pivots are centered, normalized (0.5,0.5); PPU32.
+
+ID                         Canvas     Pivot px   Visible physical/decorative area
+civilian_deck_fill         64 x 64    (32,32)    Whole tile; native repeat
+civilian_deck_edge         64 x 16    (32, 8)    Whole tile; north-facing rim
+civilian_deck_corner       32 x 32    (16,16)    45-degree clipped corner
+raider_deck_fill           64 x 64    (32,32)    Whole tile; native repeat
+raider_deck_edge           64 x 16    (32, 8)    Whole tile; north-facing rim
+raider_deck_corner         32 x 32    (16,16)    45-degree clipped corner
+civilian_wall_strip        64 x 16    (32, 8)    x[0,64), y[2,14): 12px thick
+civilian_wall_endcap       32 x 32    (16,16)    x[0,32), y[10,22): 12px thick
+raider_wall_strip          64 x 16    (32, 8)    x[0,64), y[0,16): 16px thick
+raider_wall_endcap         32 x 32    (16,16)    x[0,32), y[8,24): 16px thick
+raider_wall_corner         32 x 32    (16,16)    Union: top 16px + left 16px bands
+
+The station has four disconnected straight wall rectangles, so a civilian wall
+corner is not needed. Five Raider L junctions in the current union can use the
+one corner with quarter-turn rotations. This is one kit for existing A/B
+placements, not new faction, regional or encounter variants.
+
+Each source contains four independently editable paint layers:
+1. Structural fill.
+2. Edge metal - inside footprint.
+3. Quiet plate joints.
+4. Faction cladding accents.
+At least three layers contain visible paint in every asset. These are authored
+layered sprites, not flattened PNGs placed in an Aseprite container. One static
+frame, no tags. The 100ms stored frame container does not specify animation.
+
+Five existing-palette colors are used across the kit: 171E25, 303941, 515F67,
+264C52 and 662C32. Civilian cladding uses muted teal; Raider plates use muted red.
+These marks imply no damage, danger, reward, service or interaction state.
+There are no lights, glows, hazard stripes, safe-zone/range lines or new icons.
+
+INSPECTION / REUSE DECISION
+--------------------------
+Read AGENTS.md, ART_PRODUCTION_BRIEF.txt, REPORT.txt, final-geometry.json and
+gallery.html under Logs/BaseStationBlockout, plus the prior concept handoff.
+Inspected both concept overview images and corrected native station, base,
+cargo, service/pickup, warning and prison captures. The blockout geometry is
+the authority for this trial, including its corrected gate separation and NPC
+preparation target. The old concept files remain unchanged.
+
+All 33 existing Assets/Space Kit/Walls/wall*.png and corner/*.png candidates
+were inspected first. Evidence/existing_wall_audit.png shows the inventory.
+Even the relatively plain candidates have bright beveled panel silhouettes
+and widths unsuitable for the current 12px/16px bands without substantial
+reconstruction. Other candidates add machinery, hazard markings, damage or
+protrusions. They remain approved originals; none is repurposed as an implied
+new state or rescaled to fake collider fit. Narrow quiet strips/endcaps were
+therefore the specific missing art, with a Raider L piece for actual junctions.
+
+Reused, unchanged:
+- Pack 12 civilian station hull and palette language.
+- Pack 13 outpost, generator, storage and turret art; active power still means
+  energized and active storage still means unsealed.
+- All Pack 42 state and service presentation, including existing service paint.
+- Existing prison, portal, NPC, defense machinery, guards, gates and power links.
+- Current +25% player presentation, pickups and projectile art.
+- Current captured three-layer background and runtime overlays.
+Reference copies and SHA256 evidence are in References/ and reference_hashes.json.
+No new hulls, fitted machine surrounds, generators, storage, turrets, prisons,
+portal effects, state icons, enemies, audio or boss art were produced.
+
+GEOMETRY FIT / ASSEMBLY RULES
+---------------------------
+The byte-identical References/final-geometry.json copy supplies all placements.
+Keep root scales 0.7 station and 2 base; no module position, camera, player or
+gameplay distance changed. Source motif grid is 2 pixels. Geometry vertices
+remain on the documented 0.125u / 4-source-pixel grid.
+
+Native floor repetition:
+- Repeat the fill without scaling and retain one root-relative pixel phase
+  across chunks. Fill borders have no light grid or per-tile frame.
+- Straight edges repeat along their tangent; quarter-turn rotation/reflection
+  and terminal cropping at native texels are allowed. The standard edge faces
+  north in the image (row zero is the outer edge; interior extends downward).
+- The corner's transparent side is northwest; its filled side is southeast.
+  Rotate/reflect by right angles. Exact current 45-degree cuts use 16,24,32px.
+  To obtain an Npx cut from the 32px source, take crop (32-N,0,32,N) before
+  quarter-turn rotation. Do not rescale the corner to obtain a shorter cut.
+
+Specific non-45 issue identified BEFORE expanding inventory:
+The polygons include reduced absolute run:rise ratios 2:1, 3:2, 2:11, 3:4
+and 1:3, as well as 1:1. A fixed 45-degree corner alone cannot reproduce them.
+No new angle-specific sprites were necessary for this trial: use the existing
+fill clipped to the exact polygon and native 2px patches cropped from the
+straight-edge image along its raster contour. No arbitrary-angle sprite
+rotation, whole-shape stretch or change to the polygon is used.
+
+The supplied offline assembly implements that rule explicitly:
+- Clip fill to the polygon, with a 2px inward motif raster so art does not
+  protrude beyond the polygon raster.
+- Use edge source rows 0..1 for the outer 2px contour, rows 2..3 for the next
+  2px contour; source U follows root X on horizontal runs and root Y on vertical
+  runs. This is repeated native crop sampling, not UV stretching.
+- Keep joins between touching deck polygons internal; do not outline a seam
+  between adjoining plates as a gap or collision boundary.
+- Short 45-degree corners use the actual corner PNG; oblique runs keep the
+  native patch rule. Geometry_Fit.png shows every actual slope at 1:1.
+
+This technique requires polygon clipping/native UV or equivalent masked tile
+assembly in the developer integration. The art trial does not provide or
+install that Unity implementation. If a later pipeline cannot mask native
+tiles, revisit the specific oblique contour need instead of stretching the
+45-degree source or authoring speculative angle packs now.
+
+Walls:
+- Raider band thickness 16px = 0.5u. Station band thickness 12px = 0.375u.
+  Station strip padding is 2 transparent pixels on each side; it is NOT a
+  0.5u solid or additional clearance requirement.
+- Current station lengths: 40 and 56px. Current Raider lengths: 32,40,64,72,
+  80,88,104,120,144,160px. All are supported by native repeat plus terminal crop.
+- Use the first 8px of the endcap for a compact exposed end, mirror for the
+  opposite end, then repeat/crop the strip between. Padding is omitted from
+  the physical-band sample, not stretched into the wall.
+- The L source has a transparent bottom-right 16x16 quadrant. It fits only
+  the corresponding union of wall boxes after right-angle rotation. Never
+  fill that transparent quarter or introduce an external decorative flange.
+- Preserve original canvas/pivot offsets when clipping. A cropped region is
+  not automatically recentered; its placement derives from source pixel
+  coordinates relative to the documented full-canvas center.
+- Full wall alpha union was checked against every current wall rectangle:
+  no gaps and no nontransparent pixels outside the solid union.
+
+IMPORT / SORTING HANDOFF — NOT APPLIED
+------------------------------------
+PPU32; Point sampling; mipmaps off; no lossy texture compression; RGBA with
+alpha transparency; hard edges, no gradients, antialiasing or soft glow.
+Keep fixed canvases and documented centered pivots. Full fill/edge tiles and
+the full-width Raider strip intentionally occupy their whole canvas; adding
+transparent borders to those tiles would create unwanted cracks. Outside
+shaped footprints and station padding, alpha is zero with RGB zero. Alpha is
+strictly 0 or 255, never feathered.
+
+For NEW 32-PPU sprites, compensate only visual-child scale: station 1/0.7,
+base 1/2, when directly parented under unchanged roots. Do not apply these
+factors to approved existing art with different PPU/transform conventions.
+Keep the blockout's current ordering: Default deck -4, hull -2, service paint
+-1, temporary/new wall +2. Retain existing state/VFX/gate/actor sorting owners.
+Validate actual sorting layers and overlaps after import, including pickups
+and projectiles. Decoration has no collider. Preserve the separate wall boxes.
+
+PREVIEWS / EVIDENCE
+-------------------
+Previews/Contact_Sheet.png — 2x inspection plus 1:1 asset cells.
+Previews/Seams_Native.png — fill repeats, edges, cropped corners, wall terminals
+and L-strip connections, all at native pixel scale.
+Previews/Geometry_Fit.png — corrected whole layout material assembly and
+isolated slope samples at 32px/u; review diagram, NOT a runtime background.
+
+Eight native 480x270 OFFLINE ART TRIAL composites:
+Previews/Station_Arrival_480x270.png
+Previews/Station_Service_HUD_Retained_480x270.png
+Previews/Station_Pickup_480x270.png
+Previews/Station_Warning_480x270.png
+Previews/Base_A_Security_HUD_Retained_480x270.png
+Previews/Base_A_Cargo_480x270.png
+Previews/Base_B_Storage_480x270.png
+Previews/Base_B_Prison_480x270.png
+
+The original corrected captures are untouched. Each preview retains the actual
+480x270 camera and actor pixels; no player resizing, camera movement, substitute
+HUD, substitute actor or pasted replacement projectile was used. Geometry is
+registered by integer translation only at 32px/u; match rates are recorded
+(99.91%-100%). Only the temporary flat deck/wall RGB pixels change. All other
+pixels are byte-identical before the explicit bottom review label.
+
+Consequences/limits of that method:
+- Known top-center HUD/mission overlap remains visible. It was not cleared,
+  shifted, relabeled or hidden to improve the art result.
+- Semitransparent HUD/effect pixels already blended in the capture retain
+  their original blend. This is a material-readability check, not an accurate
+  rerender of every light, particle, blend or sorting interaction.
+  In Station_Warning specifically, a broad gray region remains under the
+  captured warning/shield blend. It is unmodified blockout color, NOT a new
+  deck band, safe-zone border or intended final appearance. Use that view as
+  a compositing-limit example; evaluate the deck in the service/pickup views.
+- Up to a 2px inward decorative contour is used for new motifs. Flat pixels
+  between that contour and the captured polygon boundary use the same dark
+  fill color; no background is invented or camera framing altered.
+- Base_B_Storage retains 0 HP and combat pixels from the recorded failed
+  attempt. It is an art/shot visibility stress still, not successful gameplay.
+- A review label occupies x128..479,y259..269. Other annotations are confined
+  to contact/geometry/seam sheets, never exported sprites.
+
+CHECKS ACTUALLY EXECUTED
+-----------------------
+- Read instructions, current dirty-tree state, corrected geometry and evidence.
+- Audited 33 reusable wall candidates and inspected approved reference art.
+- Dry-run of create-only generation; 11 layered sources and 11 exports created.
+- Reopened all 11 Aseprite files with the actual Aseprite batch exporter.
+  Exact source/export RGBA equivalence passed across 17,408 pixels.
+- Verified dimensions, four named layers, at least three painted layers each,
+  one static frame/no tags, centered documented pivots, binary alpha, clean
+  transparent RGB, 2px source motif grid and five-color approved-palette subset.
+- Verified fill repeat edges, strip seams and both Raider L connections.
+- Verified all geometry vertices/lengths on 4px increments, every actual wall
+  length/thickness, and complete wall silhouette union without protrusions.
+- Inspected contact, native seam and geometry sheets and native capture
+  composites; pixel checks retain non-flat HUD/actor/art pixels outside label.
+- All 14,611 protected baseline files remain SHA256-identical, including
+  approved Input/Output/Scripts, current Unity data and unrelated local work.
+  Copied references also match their originals.
+
+Existing PixelLab handle-pose.lua nil-dialog warnings occurred at Aseprite
+startup. Generation/export processes exited 0 and all reopened pixel checks
+passed. The installed extension/configuration was not changed.
+
+REMAINING PROVISIONAL GEOMETRY / INTEGRATION
+------------------------------------------
+This kit deliberately avoids fitted machinery surrounds: security body and
+damage geometry remain wider/off-center relative to the 2x2 art, and storage
+art retains a smaller collider. Deck art does not settle those discrepancies.
+The larger neutral volume / BaseBounds, shared trade UI overflow, top-center
+HUD overlap and rescue input-lock damage remain developer/design issues.
+No safe-zone border, damage outline or turret-range boundary is drawn.
+
+No Unity import/reference checks, Test Runner, new Play Mode capture, movement,
+collision, targeting, cargo, service/portal, full-speed playback or human
+acceptance was executed by this art task. Prior blockout functional evidence
+is described by its own REPORT.txt and is not claimed as validation of this kit.
+
+After developer integration, run relevant Unity asset/reference and regression
+tests, then inspect ACTUAL native 480x270 FULL-SPEED Play Mode for tiled seams,
+terminal/corner fit, masks/UVs, sorting, player/projectile/pickup visibility and
+interaction regressions. Include both A/B guards/turrets, both cargo routes,
+service approach/departure and portal/rescue states. Keep the pending gameplay
+and collider decisions explicit. Stop at this reviewable art handoff.

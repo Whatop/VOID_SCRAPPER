@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Default (static fallback)",
+    "texture": "Assets/Space Kit/Mouse/Pressed_Mouse.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "hotspot_top_left_pixels": [
+      0,
+      0
+    ],
+    "sha256": "9abe62575226fbe031616b93cba1f03ad2998c5f8d818e2e6653f0f6e45de356",
+    "decision": "reuse current texture; new semantic states unresolved"
+  },
+  {
+    "state": "Crosshair (Expedition scene default)",
+    "texture": "Assets/Space Kit/Mouse/Crosshair.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "hotspot_top_left_pixels": [
+      32,
+      32
+    ],
+    "sha256": "fc67ce8d30705995293ef0408afacca2d11ce703b4f9e6cf36b63f7e7dcd586f",
+    "decision": "reuse current texture; new semantic states unresolved"
+  }
+]

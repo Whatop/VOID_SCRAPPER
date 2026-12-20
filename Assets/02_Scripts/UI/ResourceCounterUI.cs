@@ -188,7 +188,9 @@ public class ResourceCounterUI : MonoBehaviour
 
     public void ConfigureResultPresentation(float rowWidth, float rowHeight, Color backgroundColor)
     {
-        ConfigureCompactPresentation(7f, rowHeight);
+        ConfigureCompactPresentation(8f, rowHeight);
+        if (labelText != null) labelText.fontSizeMin = 8f;
+        if (amountText != null) amountText.fontSizeMin = 8f;
 
         if (transform is RectTransform rowRect)
         {
@@ -238,8 +240,8 @@ public class ResourceCounterUI : MonoBehaviour
             labelRect.offsetMin = new Vector2(17f, 1f);
             labelRect.offsetMax = new Vector2(-42f, -1f);
             labelText.alignment = TextAlignmentOptions.MidlineLeft;
-            labelText.fontSize = 6.5f;
-            labelText.fontSizeMax = 6.5f;
+            labelText.fontSize = 8f;
+            labelText.fontSizeMax = 8f;
         }
 
         if (amountText != null)
@@ -251,8 +253,8 @@ public class ResourceCounterUI : MonoBehaviour
             amountRect.anchoredPosition = new Vector2(-5f, 0f);
             amountRect.sizeDelta = new Vector2(35f, Mathf.Max(10f, rowHeight - 2f));
             amountText.alignment = TextAlignmentOptions.MidlineRight;
-            amountText.fontSize = 7f;
-            amountText.fontSizeMax = 7f;
+            amountText.fontSize = 8f;
+            amountText.fontSizeMax = 8f;
         }
     }
 

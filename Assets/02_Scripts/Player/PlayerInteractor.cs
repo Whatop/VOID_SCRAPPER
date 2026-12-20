@@ -152,6 +152,22 @@ public class PlayerInteractor : MonoBehaviour
         SetCurrentTarget(nearest);
     }
 
+    internal bool IsPointerOverCurrentTarget(Vector2 worldPosition)
+    {
+        if (!isActiveAndEnabled || GameplayPauseManager.IsPaused || externalInputLocks.Count > 0 ||
+            (playerHealth != null && playerHealth.IsDead) || !IsTargetEnabled(CurrentTarget) ||
+            !CurrentTarget.CanInteract(gameObject)) return false;
+
+        // Cursor feedback follows the existing F owner; hovering never chooses another interaction.
+        int count = Physics2D.OverlapPointNonAlloc(worldPosition, interactableBuffer, interactableLayer);
+        for (int i = 0; i < count; i++)
+        {
+            if (ReferenceEquals(interactableBuffer[i].GetComponentInParent<IInteractable>(), CurrentTarget))
+                return true;
+        }
+        return false;
+    }
+
     private IInteractable FindNearestInteractable()
     {
         int count = Physics2D.OverlapCircleNonAlloc(
@@ -178,7 +194,7 @@ public class PlayerInteractor : MonoBehaviour
                 continue;
             }
 
-            if (!interactable.CanInteract(gameObject))
+            if (!IsTargetEnabled(interactable) || !interactable.CanInteract(gameObject))
             {
                 continue;
             }
@@ -213,7 +229,7 @@ public class PlayerInteractor : MonoBehaviour
 
     public bool TryInteract()
     {
-        if (GameplayPauseManager.IsPaused)
+        if (GameplayPauseManager.IsPaused || externalInputLocks.Count > 0)
         {
             CancelActiveHold();
             SetCurrentTarget(null);
@@ -225,8 +241,9 @@ public class PlayerInteractor : MonoBehaviour
             return false;
         }
 
-        if (CurrentTarget == null || !CurrentTarget.CanInteract(gameObject))
+        if (!IsTargetEnabled(CurrentTarget) || !CurrentTarget.CanInteract(gameObject))
         {
+            SetCurrentTarget(null);
             return false;
         }
 
@@ -238,6 +255,13 @@ public class PlayerInteractor : MonoBehaviour
 
         ExecuteInteraction(CurrentTarget);
         return true;
+    }
+
+    private static bool IsTargetEnabled(IInteractable target)
+    {
+        if (target == null) return false;
+        if (target is UnityEngine.Object unityObject && unityObject == null) return false;
+        return target is not Behaviour behaviour || behaviour.isActiveAndEnabled;
     }
 
     private void StartHoldInteraction(IHoldInteractable holdTarget)
@@ -267,6 +291,7 @@ public class PlayerInteractor : MonoBehaviour
 
         if (activeHoldInterruptedByDamage ||
             !ReferenceEquals(CurrentTarget, activeHoldTarget) ||
+            !IsTargetEnabled(activeHoldTarget) ||
             !activeHoldTarget.CanInteract(gameObject) ||
             !IsInteractHeld())
         {
@@ -303,7 +328,7 @@ public class PlayerInteractor : MonoBehaviour
 
         HoldProgressChanged?.Invoke(completedTarget, 1f, false);
 
-        if (completedTarget.CanInteract(gameObject))
+        if (IsTargetEnabled(completedTarget) && completedTarget.CanInteract(gameObject))
         {
             completedTarget.Interact(gameObject);
             Interacted?.Invoke(completedTarget);
@@ -323,7 +348,8 @@ public class PlayerInteractor : MonoBehaviour
         activeHoldTimer = 0f;
         activeHoldInterruptedByDamage = false;
 
-        canceledTarget.OnHoldCanceled(gameObject);
+        if (canceledTarget is not UnityEngine.Object unityObject || unityObject != null)
+            canceledTarget.OnHoldCanceled(gameObject);
         HoldProgressChanged?.Invoke(canceledTarget, 0f, false);
     }
 

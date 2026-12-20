@@ -1,0 +1,12 @@
+{
+  "background": "Logs/CurseEquipmentPresentation/BoundaryTopRevision/accepted-final/Rendered/05-curse-moving-firing.png",
+  "backgroundRole": "Existing saved native capture framing; copied and composited offline, never a new Play Mode capture",
+  "nativeSize": [
+    480,
+    270
+  ],
+  "cameraOrthographicSize": 4.21875,
+  "pixelsPerWorldUnit": 32,
+  "method": "Point-sampled current canvas *32/PPU* saved ancestor scales; fractional footprints round to nearest for offline raster previews. Unity pixel phase/rotation require Play review.",
+  "curseMotion": "80 x40ms =3.2s offline loop-stage sample; not an exported sprite animation. Different particle periods need not loop at GIF seam."
+}

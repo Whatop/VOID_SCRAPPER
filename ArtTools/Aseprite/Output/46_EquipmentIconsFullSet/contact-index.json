@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "shared_cargo_bay",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_salvage_magnet",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_engine_tuning",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_dash_capacitor",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      300,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_return_container",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      400,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_radar_amplifier",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      500,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_active_cooler",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      600,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_cutting_ammo",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      700,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_sustained_harvest_fire",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_guidance_control",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_stable_feed",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_salvage_sweep",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      300,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_midrange_pressure",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      400,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_choke_barrel",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      500,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_extra_pellet",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      600,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_breaching_drive",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      700,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_close_harvest_burst",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_taunt_resonator",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_charge_accelerator",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_piercing_amplifier",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      300,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_focus_lens",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      400,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_high_output_core",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      500,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_stealth_scan",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      600,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_semi_auto_laser",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      700,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_close_quarters_overpressure",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_terminal_guidance",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_periodic_reflector",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_dash_missile_salvo",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      300,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_dash_echo_shot",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      400,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_traverse_servo",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      500,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_heat_exchanger",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      600,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_line_penetrator",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      700,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_target_distributor",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "mg_twin_feed",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_cycle_actuator",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_pellet_penetrator",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      300,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_impact_ejector",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      400,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_breach_compensator",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      500,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_slug_coupler",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      600,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sg_breach_sequencer",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      700,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_ballistic_alignment",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_mobile_charge_coupler",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_charge_aperture",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_anchor_optics",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      300,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "sn_reserve_capacitor",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      400,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_lightweight_frame",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      500,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_standard_frame",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      600,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_heavy_frame",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      700,
+      606,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "special_sector_stabilization",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      0,
+      720,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "special_matter_compression",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      100,
+      720,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "special_phase_navigation",
+    "sheet": "Previews/Contact_Board.png",
+    "cell": [
+      200,
+      720,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "boss_sector_barrier",
+    "sheet": "Previews/Contact_HiddenStory.png",
+    "cell": [
+      0,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "boss_matter_reconstructor",
+    "sheet": "Previews/Contact_HiddenStory.png",
+    "cell": [
+      100,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "boss_phase_afterimage",
+    "sheet": "Previews/Contact_HiddenStory.png",
+    "cell": [
+      200,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "pixel_curse",
+    "sheet": "Previews/Contact_HiddenStory.png",
+    "cell": [
+      300,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_salvage_protocol",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      0,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_reinforced_plating",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      100,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_vector_thruster",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      200,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_repair_foam",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      300,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_targeting_bus",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      400,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_accelerator_coil",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      500,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_range_focusing",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      600,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_rapid_feed",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      700,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_combat_gyro",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      0,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_scrap_sorter",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      100,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_bulkhead_cargo_frame",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      200,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_collection_route",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      300,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_longshot_stabilizer",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      400,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_survival_protocol",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      500,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_lightweight_cargo",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      600,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_return_protocol",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      700,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "shared_standard_upgrade",
+    "sheet": "Previews/Contact_Legacy.png",
+    "cell": [
+      0,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_emergency_return_anchor",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      0,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_emergency_repair_kit",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      100,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_large_repair_pack",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      200,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_shield_cell",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      300,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_burst_barrier",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      400,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_emp_bomb",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      500,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_projectile_cleaner",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      600,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_magnetic_burst",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      700,
+      36,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_overdrive_injector",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      0,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_coolant_canister",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      100,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_thruster_ampoule",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      200,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_dash_coolant",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      300,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_decoy_beacon",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      400,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_gravity_mine",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      500,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_auto_turret_pod",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      600,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_repair_drone",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      700,
+      150,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_guard_drone",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      0,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_phase_cloak",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      100,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_armor_foam",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      200,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_core_stabilizer",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      300,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_scanner_pulse",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      400,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_hunter_jammer",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      500,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_warp_flare",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      600,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_scrap_compressor",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      700,
+      264,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_credit_converter",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      0,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_return_marker",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      100,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_mg_cooling_core",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      200,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_mg_guidance_drone",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      300,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_mg_suppression_turret",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      400,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_mg_ammo_capacitor",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      500,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_mg_lockon_array",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      600,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sg_breach_shield",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      700,
+      378,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sg_cone_emp",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      0,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sg_taunt_beacon",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      100,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sg_impact_booster",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      200,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sg_escape_thruster",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      300,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sn_focus_lens",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      400,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sn_rail_overcharge",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      500,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sn_scan_marker",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      600,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sn_stasis_anchor",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      700,
+      492,
+      100,
+      114
+    ]
+  },
+  {
+    "id": "rf_sn_pierce_compressor",
+    "sheet": "Previews/Contact_Reinforcements.png",
+    "cell": [
+      0,
+      606,
+      100,
+      114
+    ]
+  }
+]

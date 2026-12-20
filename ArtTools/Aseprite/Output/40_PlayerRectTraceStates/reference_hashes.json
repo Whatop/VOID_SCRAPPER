@@ -1,0 +1,56 @@
+[
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Input\\01_Player\\Px_Player.png",
+    "Relative": "Input\\01_Player\\Px_Player.png",
+    "Name": "Px_Player.png",
+    "SHA256": "3BFD635CC357A8857CDD4B9C558224D139F067AD7A85A18024AA05D3409FEE1A"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\34_PlayerRectTrace\\VFX_Player_RectTrace_Neutral.aseprite",
+    "Relative": "Output\\34_PlayerRectTrace\\VFX_Player_RectTrace_Neutral.aseprite",
+    "Name": "VFX_Player_RectTrace_Neutral.aseprite",
+    "SHA256": "42BEBE312BBA39D7E483239B8D106E3EACDB04DBA25AA78B361D73EFBCB2CB25"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\34_PlayerRectTrace\\VFX_Player_RectTrace_Final.png",
+    "Relative": "Output\\34_PlayerRectTrace\\VFX_Player_RectTrace_Final.png",
+    "Name": "VFX_Player_RectTrace_Final.png",
+    "SHA256": "401B398E9AC6354756F9312CF346AC0B7F6C84894C4F5DC4D258E554278A23D4"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\35_FarSpace\\BG_FarSpace.png",
+    "Relative": "Output\\35_FarSpace\\BG_FarSpace.png",
+    "Name": "BG_FarSpace.png",
+    "SHA256": "DE3E071ED887C3C68F8D876545C9399842A836C44D122CE202B650BF15BA9213"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\19_WorldPickups\\Pickup_Credit.png",
+    "Relative": "Output\\19_WorldPickups\\Pickup_Credit.png",
+    "Name": "Pickup_Credit.png",
+    "SHA256": "B6CA17D5F212D635B7C0395793BEBFA392E02C9B90B82DBCEC111DDCC329C8C0"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\38_PlayerProjectiles\\Shot_Player_MachineGun_Sprite.png",
+    "Relative": "Output\\38_PlayerProjectiles\\Shot_Player_MachineGun_Sprite.png",
+    "Name": "Shot_Player_MachineGun_Sprite.png",
+    "SHA256": "E17EE76219043A86D939EA9EF0A2F48C7B456B7D6054C891B36B7F86E54B656A"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\38_PlayerProjectiles\\Shot_Player_Shotgun_Sprite.png",
+    "Relative": "Output\\38_PlayerProjectiles\\Shot_Player_Shotgun_Sprite.png",
+    "Name": "Shot_Player_Shotgun_Sprite.png",
+    "SHA256": "5CD6964FA25A8486A9F0B632DDD0FB132F46EC5FF31965CCB4C3D4C104940D46"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\38_PlayerProjectiles\\Shot_Player_Sniper_Sprite.png",
+    "Relative": "Output\\38_PlayerProjectiles\\Shot_Player_Sniper_Sprite.png",
+    "Name": "Shot_Player_Sniper_Sprite.png",
+    "SHA256": "515B705963414F78DF05C348A794F6D0CB51F4A1AEA41601083145A38E71A485"
+  },
+  {
+    "Path": "C:\\Users\\pc\\Desktop\\빠른 8주 개발\\VOID_SCRAPPER\\ArtTools\\Aseprite\\Output\\39_CurseStatusVFX\\VFX_Player_Curse_StatusLoop.png",
+    "Relative": "Output\\39_CurseStatusVFX\\VFX_Player_Curse_StatusLoop.png",
+    "Name": "VFX_Player_Curse_StatusLoop.png",
+    "SHA256": "BA79C80C71ED829063139513E319333E2C7A21D53401F8B0258B0303CE1E21B5"
+  }
+]

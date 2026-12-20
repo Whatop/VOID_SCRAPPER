@@ -181,4 +181,64 @@ public sealed class RaiderSalvageTests
         foreach(var t in g.GetComponentsInChildren<Transform>(true))Assert.That(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject),Is.Zero);
         foreach(var r in g.GetComponentsInChildren<SpriteRenderer>(true))Assert.That(r.sprite,Is.Not.Null,r.name);
     }
+    [TestCase(false)] [TestCase(true)]
+    public void OperationSummaryYieldsToCarrierAndRestoresWithoutChangingRun(bool completed)
+    {
+        var previousRun=RunManager.Instance;
+        var previousCarrier=RaiderSalvageCarrierBossController.ActiveEncounter;
+        try
+        {
+            typeof(RaiderSalvageCarrierBossController).GetProperty("ActiveEncounter").SetValue(null,null);
+            var manager=New("Run").AddComponent<RunManager>();typeof(RunManager).GetProperty("Instance").SetValue(null,manager);
+            var run=new RunContext(WeaponTreeType.MachineGun,ExpeditionDepth.DeepZone1);run.EstablishRecoveryOperation();if(completed)run.CompleteRecoveryOperation();
+            Set(manager,"currentRun",run);string original=JsonUtility.ToJson(run);
+            var operation=New("Operation").AddComponent<ExpeditionOperationController>();
+            var label=New("RunOperationSummary").AddComponent<TMPro.TextMeshProUGUI>();
+            Set(operation,"enableRunBriefing",true);Set(operation,"runOperationLabel",label);
+            Call(operation,"RefreshRunOperationLabel");Assert.That(label.gameObject.activeSelf,Is.True);string text=label.text;
+            var c=Fixture();c.StopCombat();c.BeginCombat();
+            Assert.That(label.gameObject.activeSelf,Is.False,"combat entry releases the HP row");
+            Call(operation,"HandleBriefingLanguageChanged","en");Assert.That(label.gameObject.activeSelf,Is.False);
+            c.StopCombat();Assert.That(label.gameObject.activeSelf,Is.True);Assert.That(label.text,Is.EqualTo(text));
+            Assert.That(JsonUtility.ToJson(run),Is.EqualTo(original),"presentation cannot mutate operation, reward or progression");
+            Set(manager,"currentRun",null);Call(operation,"RefreshRunOperationLabel");Assert.That(label.gameObject.activeSelf,Is.False);
+        }
+        finally
+        {
+            typeof(RunManager).GetProperty("Instance").SetValue(null,previousRun);
+            typeof(RaiderSalvageCarrierBossController).GetProperty("ActiveEncounter").SetValue(null,previousCarrier);
+        }
+    }
+    [TestCase(0,3.2f)] [TestCase(0,-3.2f)] [TestCase(3.2f,0)] [TestCase(-3.2f,0)]
+    public void NearbyHullAndPlayerFitOnEitherSideWithoutChangingZoom(float x,float y)
+    {
+        var c=Fixture();var player=New("Player").AddComponent<PlayerHealth>();player.transform.position=new Vector3(x,y,0);Set(c,"playerHealth",player);
+        Vector2 offset=(Vector2)Call(c,"ResolveBattleCameraOffset");Vector2 center=(Vector2)player.transform.position+offset;
+        Assert.That(Vector2.Dot(offset,-(Vector2)player.transform.position),Is.GreaterThan(0),"framing follows the source, including below the player");
+        Assert.That(offset.magnitude,Is.LessThanOrEqualTo(1.2001f),"retain existing maximum framing displacement");
+        const float halfHeight=4.21875f,halfWidth=7.5f,hullRadius=1.2f;
+        Assert.That(Mathf.Abs(center.y)+hullRadius,Is.LessThan(halfHeight));
+        Assert.That(Mathf.Abs(center.x)+hullRadius,Is.LessThan(halfWidth));
+        Assert.That(Mathf.Abs(offset.y)+.25f,Is.LessThan(halfHeight));
+    }
+    [Test] public void CollectionDoesNotMoveOrConsumeARealResourcePickupOrChangeWallet()
+    {
+        var previousRun=RunManager.Instance;
+        try
+        {
+            var manager=New("Run").AddComponent<RunManager>();typeof(RunManager).GetProperty("Instance").SetValue(null,manager);
+            var run=new RunContext(WeaponTreeType.MachineGun,ExpeditionDepth.DeepZone1);Set(manager,"currentRun",run);
+            run.Wallet.Add(CurrencyType.ScrapParts,7);run.Wallet.Add(CurrencyType.CoreShards,1);string wallet=JsonUtility.ToJson(run.Wallet);
+            var c=Fixture();Call(c,"SpawnSalvage");Call(c,"Enter",RaiderSalvageCarrierBossController.CarrierStage.Collection,3.8f);
+            var root=Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/03_Prefabs/Object/RewardPickup.prefab"));objects.Add(root);
+            var pickup=root.GetComponent<RewardPickup>();root.transform.position=Vector3.down*2;pickup.InitializeCurrency(CurrencyType.ScrapParts,9,Vector2.zero);
+            Vector3 position=root.transform.position;
+            Assert.That(RaiderSalvageCarrierBossController.CalculatePull(Vector2.zero,Vector2.down,position,6,1.1f,1.3f).magnitude,Is.GreaterThan(0),"witness is inside active pull geometry");
+            for(int i=0;i<20;i++)Call(c,"FixedUpdate");
+            Assert.That(pickup.Amount,Is.EqualTo(9));Assert.That(pickup.IsAvailable,Is.True);Assert.That(root.transform.position,Is.EqualTo(position));
+            Assert.That(JsonUtility.ToJson(run.Wallet),Is.EqualTo(wallet));
+            c.StopCombat();Assert.That(pickup.IsAvailable,Is.True,"Carrier cleanup cannot retire real resources");
+        }
+        finally{typeof(RunManager).GetProperty("Instance").SetValue(null,previousRun);}
+    }
 }

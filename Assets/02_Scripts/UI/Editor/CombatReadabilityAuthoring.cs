@@ -58,7 +58,7 @@ public static class CombatReadabilityAuthoring
                 foreach (var w in root.GetComponentsInChildren<PlayerWeaponBase>(true))
                 {
                     string role = w is MachineGunWeapon ? "MachineGunMuzzle" : w is ShotgunWeapon ? "ShotgunMuzzle" : "SniperMuzzle";
-                    Ref(w, "muzzleEffectPrefab", effects[role]); Float(w, "muzzleEffectRotationOffset", 0);
+                    BindMuzzle(w, effects[role]);
                 }
                 foreach (var d in root.GetComponentsInChildren<PlayerDashAfterimage>(true))
                 { Ref(d, "normalDashPrefab", effects["Dash"]); Ref(d, "curseDashPrefab", effects["CurseDash"]); }
@@ -78,6 +78,18 @@ public static class CombatReadabilityAuthoring
             authored.Add("Saved existing " + name + " scene bindings");
         }
         AssetDatabase.SaveAssets(); File.WriteAllLines(Dir + "authored.txt", authored);
+    }
+
+    internal static void BindMuzzle(PlayerWeaponBase weapon, GameObject legacyPrefab)
+    {
+        var current = PlayerReadabilityAuthoring.Get<GameObject>(weapon, "muzzleEffectPrefab");
+        if (AssetDatabase.GetAssetPath(current).StartsWith(PlayerReadabilityAuthoring.Vfx, StringComparison.Ordinal))
+        {
+            // Preserve the later compact artwork and its own forward-axis convention.
+            PlayerReadabilityAuthoring.BindMuzzle(weapon, current);
+            return;
+        }
+        Ref(weapon, "muzzleEffectPrefab", legacyPrefab); Float(weapon, "muzzleEffectRotationOffset", 0);
     }
 
     static Sprite[] ImportSheet(string source, string name, out Sheet data)

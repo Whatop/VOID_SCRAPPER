@@ -1,0 +1,369 @@
+VOID SCRAPPER — TRADING STATION / RAIDER BASE COMPOSITION CONCEPTS
+2026-10-07 | PROPOSED LAYOUTS — REVIEW ONLY
+
+Recommendation
+==============
+Use a compact Civilian Service Hub for the Trading Station and a stepped
+Salvage Redoubt for the Raider Base. Keep the approved functional modules,
+replace continuous bright paving with separated dark deck plates, and make
+the useful targets larger in the composition through placement and selective
+visual sizing. Do not change the camera, player size or whole-prefab scale.
+
+This delivery stops at reviewable concepts and a production brief. It creates
+no final Aseprite modules, runtime exports, Unity bindings, scenes, prefabs,
+gameplay code or gameplay values. No commit or push was performed.
+
+Open REVIEW.html for the complete visual review. Paths below are relative to
+this folder unless they start with Assets, ArtTools or Logs (project-relative).
+
+DELIVERY
+--------
+- layout_proposals.json: editable, separated scene graph; every module, deck
+  polygon, wall rectangle, gate segment, route, opening and camera has its own
+  record. These coordinates are proposals, not approved runtime authoring.
+- render_concepts.py: reproducible offline layout renderer, local outputs only.
+- Previews/: nine labeled 480x270 arrival/interaction/state mockups.
+- Overviews/: composition and functional diagrams for each structure, four
+  960x720 images at the SAME 32 pixels/world unit as gameplay. Larger paper,
+  not a zoomed-out camera. Review IDs are not baked production labels.
+- References/: four byte-identical copies of existing BaseStationPass captures.
+- preview_manifest.json: camera centers, player positions, background/actor
+  provenance, proposed deck coverage, and limitations for every view.
+- Evidence/current_saved_layout.json: saved renderer/collider/state inventory.
+- Evidence/integrated_art_check.json: current pack-42 import/binding evidence.
+- Evidence/validation.json: executed checks and explicit unexecuted checks.
+- Evidence/SourceChecks/: read-only Aseprite first-frame roundtrips and logs.
+  These PNGs are inspection evidence, not new runtime artwork.
+- Evidence/starting_hashes.json and starting_git_status.txt: preservation baseline.
+
+WHAT THE CURRENT TREE SHOWS
+--------------------------
+The current saved Expedition camera is orthographic 4.21875. At 480x270 that
+is 15 x 8.4375 world units and 32 screen pixels/unit. Existing maximum aim
+offset is 0.75 unit. Preview camera offsets are 0 or 0.75; none zoom out.
+The current +25% player visual has net scale 0.45: its 32px source canvas
+occupies 14.4 screen pixels, rasterized to 14px in these still mockups.
+
+The saved station root scale is 0.7. Its 128px main hull currently occupies
+71.232 screen pixels. FrontServiceArea is already integrated at 3 x 2 world
+units, centered at root-relative (0.032, -2.682004), together with the portal
+arrival point. The saved neutral safe-zone rectangle is about 18.652 x 17.682
+units. This is a gameplay volume, not a measurement of every visible floor tile.
+
+The saved base root scale is 2. BaseBounds is about 21.463 x 21.465 units.
+The security owner at (4.59,-7.158) displays about 61.44px, while its energized
+child is offset about 1.474 units and displays 81.92px. This double/offset
+assembly weakens the impression of one security target. Storage at
+(-6.77,-6.72) displays only 32px despite its detailed 96px source. Prison is
+98.304px at (-0.758,6.774); command is 81.92px near (-0.754,-0.12).
+Prison has NO bound gate. Portal prefab canvas is 32px; route badges are 16px.
+
+All eight BaseStationStates exports match their current integrated PNGs.
+The service boundary, intact-hostile station, power, prison and route states
+are already present. This pass does not treat the historical service-layout
+blocker or old incomplete portal implementation as the current state.
+
+Individual art versus assembly:
+- Approved civilian hull, Raider machinery, state symbols and palettes remain
+  suitable. No complete hull redraw is justified by the observed problems.
+- The native captures show bright repeated floor tiles occupying most of the
+  screen, repetitive walls competing with targets, and small/dispersed useful
+  modules. These are mostly coverage, spacing, scale and assembly problems.
+- Storage's three-container detail is compressed at 32px. First test a larger
+  display footprint; do not invent a new reward container or redraw it first.
+- The prison's circular form is close to portal imagery. Separate its pad,
+  protection badge and the later portal location; retain the approved machine.
+- The existing station defense machinery has a different visual origin from
+  the civilian hull. Spatial separation is the first remedy. Do not silently
+  replace those approved defense targets as part of a composition pass.
+
+Inspected actual prior evidence:
+Logs/BaseStationPass/CorrectedApproach/Rendered/01-station-approach.png
+Logs/BaseStationPass/CorrectedApproach/Rendered/FieldBase_00-power-online.png
+Logs/BaseStationPass/CorrectedApproach/Rendered/FieldBase_01-pre-rescue-available.png
+Logs/BaseStationPass/EdgesFinal/Rendered/cargo-FieldBase_01-CargoRouteRight-deposit.png
+Additional native floor/overlap and arrival frames were also inspected.
+Some base-arrival-named frames visibly still contain the station during
+fixture/camera transitions. They are not reliable whole-base layout evidence.
+Logs/BaseStationPass/REPORT.txt records prior integration and assisted tests;
+it also leaves human/full-speed perceptual acceptance open. This concept
+pass did not rerun that report's tests or acquire new Play Mode captures.
+
+PROPOSAL 1 — CIVILIAN SERVICE HUB
+--------------------------------
+Visible envelope: 13 x 10 units, x[-6.5,6.5], y[-4.5,5.5].
+Dark central deck and two detached defense shoulders. Proposed deck coverage
+is 44.29% of this envelope. The open spaces are flyable; no new fall/hazard or
+ground-only navigation rule is implied. The hull's open front faces south.
+
+Anchor     World center     Display canvas         Purpose
+S          (0,0.5)          3 x 3u / 96 x 96px      Main civilian station
+F          (0,-2)           3 x 2u / 96 x 64px      ONE service/arrival area
+PA         (-5.75,3.75)     1.344u / 43.008px       Existing power group A
+PB         (5.75,3.75)      1.344u / 43.008px       Existing power group B
+A0/A1/A2   (-5.25,0), (-5.25,2), (-3.75,4)          Existing A turret slots
+B0/B1/B2   (5.25,0), (5.25,2), (3.75,4)             Existing B turret slots
+
+The station hull alone grows from 71.232px to 96px. Service remains exactly
+3x2 units, with player-center bounds x[-1.5,1.5], y[-3,-1]. Trade, repair and
+maintenance remain one interaction location. No docking angle, precision
+parking, new service radius or separate shop counter is introduced.
+
+The south opening is 4 units wide. Lateral bypass space is at least 1.75 units
+between central and outboard deck envelopes; decks themselves do not block
+flight. Do not turn their edges into colliders. Defenses are visually outboard
+and north of the service approach, but actual firing arcs/ranges can still
+reach it. No safe corridor during hostility is promised.
+
+Keep six candidate turret anchors and the existing two power groups. Existing
+runtime counts remain 4/5/6/6 where the current generator supplies a station;
+these diagrams do not authorize additional regional shops or B/C content.
+Four existing station barrier slots are represented outboard in the proposal.
+Their activation/collision ownership must be traced before migration; the
+art diagram is not permission to delete or deactivate them.
+
+Keep PortalArrivalPoint at F. The current arrival-clearance search/requirement
+must be retested against the enlarged hull, defense islands and traffic.
+Moving F closer to the hull changes interaction/arrival distances; do not
+change the service rectangle or authority rules to hide a placement problem.
+
+Retain the current 28x28 map reservation during blockout. The neutral zone is
+larger than the visible proposal; keep it unchanged initially and explicitly
+review the resulting invisible boundary. A smaller visual compound does not
+approve changing neutral-zone, map density, hostility or drone-arrival rules.
+Existing drone arrival radius/markers and summon behavior need overlap review
+at the new target positions; no replacement enemy pattern is proposed.
+
+PROPOSAL 2 — SALVAGE REDOUBT
+---------------------------
+Visible envelope: 16 x 13 units, x[-8,8], y[-6.5,6.5].
+Stepped western armor shoulder, deeper eastern rescue wing, separated salvage
+plates, front bastions and a permanently open central mouth. Approved Raider
+red is limited to small cladding bands. Proposed deck coverage is 41.79%.
+The full base exceeds a gameplay screen; use the separate same-scale overview.
+
+Anchor     World center      Display canvas         Purpose
+SEC        (0,-3)            2 x 2u / 64px          Security objective
+CMD        (-0.5,4.25)       2.56u / 81.92px        Existing outpost identity
+STO        (-3.5,2.5)        2.5u / 80px            Optional storage, same owner
+DEP        (-3.5,-0.5)       3 x 1.5u apron         Shared cargo deposit vicinity
+PRI        (3.5,3)           3.072u / 98.304px      Existing prison machine
+NPC        (3.5,1.5)         Existing interaction   Rescue/NPC anchor proposal
+POR        (3.5,0)           1u / 32px              Conditional portal spawn
+TW / TE    (-6.5,3.75) / (6.5,3.75)                 Existing north turret slots
+TSW / TSE  (-5.75,-4.5) / (5.75,-4.5)               South slots; TSE is B only
+
+Security is visible from the south mouth. After shutdown, storage branches
+west, rescue branches east, and the entry remains a departure route. Security
+shutdown alone remains base completion. Storage/rescue are optional, with no
+new reward, completion dependency, guaranteed destination or guard removal.
+
+Align the security body and energized visual at SEC as alternative/coincident
+visual states; the concept uses the approved upright source orientation.
+Do not retain the old offset second generator or move a gameplay owner solely
+to align a visual child. Body, badge and state visibility need one coherent
+visual anchor, with damage owner/collider authored separately by the developer.
+Storage increases from 32px to 80px because it must read as an optional target.
+That is visual sizing of the SAME storage owner, not extra chests or loot.
+
+Prison keeps its current approximate display size and existing protection
+overlay. The pre-rescue route badge stays at offset (+1.875,+0.875), 16px.
+There is no prison gate in this layout. POR is a separate existing portal-gate
+area south of PRI. In the portal-ready mockup, the destroyed prison body is
+omitted rather than shown as operational. NPC travel/portal timing is not
+designed by these still frames; the pending rescue-input-lock decision remains
+unresolved and untouched.
+
+Preserve A/B composition requirements:
+  A: G0 Basic, G1 Shotgun, G2 Basic, G3 Shotgun; TW, TE, TSW turrets.
+  B: G0 Basic, G1 Shotgun, G2 Basic; TW, TE, TSW, TSE turrets.
+Proposed guard anchors are G0(-2.25,-2.25), G1(-4.75,1), G2(1.25,2),
+G3(5,1.75). These are spatial proposals only. No new leash radius, territory
+size, AI pattern or weapon behavior is specified. B's existing different
+serialized turret endpoint references must be mapped by identity, not replaced
+by copying A's arrays. The B-only bastion remains an empty deck in A.
+
+Gate and opening accommodation:
+  South mouth: 3.5u, permanently open at x[-1.75,1.75].
+  West/east cargo entries: 2.5u, permanently open at y[-3.75,-1.25].
+  Keep existing storage 4, portal-corner 4 and perimeter 6 gate slots/groups.
+  The six perimeter gates occupy secondary shortcuts, not the only security
+  access or cargo access. Four gate edges surround the storage target; the
+  deposit apron remains outside and south of those gates. No prison gate.
+Exact segment endpoints and solid wall rectangles are in layout_proposals.json.
+
+Both existing cargo routes keep four ordered waypoints:
+  CargoRoute_Left: (-9,-2.5) -> (-7.5,-2.5) -> (-5.5,-2.5) -> (-3.5,-0.5).
+  CargoRouteRight: (9,-2.5) -> (7.5,-2.5) -> (4.75,-1.375) -> (-3.5,-0.5).
+Each returns by the same route in reverse. Keep both component identities and
+their existing routeId (both currently use CargoRoute), their waypoint order,
+0.55 arrival distance, deposit trigger owner and 0.8 fallback distance. The
+apron is proposed visual/circulation space, not a new deposit trigger size.
+The right route passes north of security and south of the portal gate; the
+left route enters directly into the western deposit approach. Their shared
+last area requires two-way traffic and congestion validation. No queue,
+reservation, traffic AI or guaranteed collision clearance is invented.
+
+BaseBounds currently controls exterior turret eligibility with an inset of
+0.75u. Moving/shrinking that volume to match this visual envelope can change
+who can be shot. Keep the saved 21.463x21.465 volume during initial visual
+blockout, expose it in gizmos, and explicitly decide/validate any later bounds
+adjustment. Do not uniformly shrink the prefab or silently redefine protected
+interior territory. Relocating turrets/guards can also change their relation
+to that still-large volume; an unchanged bounds value alone is not safety proof.
+Keep the 28x28 map reservation; cargo exterior anchors at +/-9 fit inside it,
+but neighboring content, spawn clearance and return paths still require tests.
+
+REUSE / NEW-ART INVENTORY
+------------------------
+REUSE — approved editable sources remain the art authority:
+ArtTools/Aseprite/Output/12_SalvageTradingStation/
+  salvage_trading_station_states.aseprite and the three individual .aseprite
+  files; matching neutral, shield_active and hostile_shield_broken PNGs.
+  Do not use broken machinery to represent remote hostility with intact shield.
+ArtTools/Aseprite/Output/13_RaiderBase/
+  raider_outpost.aseprite, raider_power_node.aseprite,
+  raider_storage.aseprite, raider_turret.aseprite; normal/active/damaged PNGs.
+  Active power = energized. Active storage = unsealed. These meanings differ.
+ArtTools/Aseprite/Output/42_BaseStationStates/Sources/ and Exports/
+  station_front_service_floor, station_hostile_shield_intact,
+  base_power_energized_overlay, base_power_offline_overlay,
+  base_prison_protected_overlay, base_prison_vulnerable_overlay,
+  portal_route_available, portal_route_unavailable.
+  The integrated Assets/Art/ApprovedIntegration/BaseStation copies and GUIDs
+  are preserved. No additional state symbols are required for this concept.
+Assets/Space Kit/Walls/DIx2.png, Muchin.png and Assets/Space Kit/UI/portal.png:
+  reuse the actual current prison, station defense machinery and portal.
+  No missing editable source is fabricated for these existing legacy assets.
+ArtTools/Aseprite/Output/35_FarSpace, 36_MidDistanceSpace, 37_NearDebris:
+  existing exported layers reused in mockups only, at 1:1 source pixels. This
+  representative static composite does not reproduce runtime tint/parallax.
+Current player and MG projectile are reused at current native scale. Guard
+art is a Basic-guard silhouette stand-in for anchor readability, not a visual
+redesign of Shotgun guards. Cargo probe is an existing 16px storage silhouette,
+not a newly authored pickup or a claim about all cargo item bounds.
+
+NEW ART PROPOSED FOR THE FOLLOWING PRODUCTION PASS, NOT CREATED NOW:
+1. Quiet civilian deck kit: dark fills, clipped corner, sparse teal edge plates.
+   Initial source canvases: center 64x64 (anchor32,32), edge64x16 (32,8),
+   corner32x32 (16,16). Repeated use must not become a bright visible grid.
+2. Raider salvage deck kit: same modular canvas family; stepped/chipped corners,
+   restrained exposed braces and small red faction patches. Separate plates,
+   not a single compound background or decorative reward container.
+3. Salvage armor segment/endcap kit: 64x16 (32,8) and 32x32 (16,16), hard-edge
+   2px construction. Proposed 0.5u wall thickness at PPU32 corresponds to 16px.
+   A small civilian cladding variation may reuse the segment geometry/palette
+   treatment where useful; first audit the existing wall source at that stage.
+
+The deck/wall shapes shown now are layout placeholders using existing metal,
+teal and Raider red colors. They are not final modules or runtime exports.
+No new hull, prison, portal VFX, service icon, turret, audio, boss art or regional
+shop pack is required. Static source pose durations are inspection metadata;
+this pass creates no animation, timing spec or looping tags.
+
+UNITY SETUP BRIEF — SUBSEQUENT DEVELOPMENT PASS
+----------------------------------------------
+All proposed XY values are root-relative WORLD offsets, +Y north, centered
+sprite pivots. Keep station root 0.7 and base root 2. For an unrotated direct
+root child, local position = proposed world offset / root scale. For an
+existing nested transform, convert through its actual parent instead.
+Per visual axis: child scale = desired world canvas * existing sprite PPU /
+source canvas pixels / parent world scale. This is a conversion rule, not an
+instruction to change global sprite PPU or gameplay-root scale.
+
+Example direct-root station hull: position(0,0.714286), visual scale1.347709
+with existing PPU40.25157 and 128px source gives a 3u/96px canvas. Service at
+(0,-2.857143), scale1.428571, PPU32 gives the unchanged 3x2u region. Match the
+arrival and service owners to their proposed world center without introducing
+a facing/docking check. Reconfirm the enlarged hull's actual collider shape.
+
+Existing reused sprites retain .meta/GUID/import references. Their varied
+PPU values are intentional current bindings; do not normalize all imports.
+For future new modular deck/wall assets: PPU32, centered documented pivots,
+Point filter, no mipmaps, no lossy texture compression, alpha transparency,
+hard edges and a 2px SOURCE construction grid. Do not trim fixed canvases.
+Actual runtime subpixel sizes (player14.4px, prison98.304px, hull source scaled
+to96px) are approximated with nearest-neighbor rounding in these stills. Pixel
+Perfect camera motion and source-grid sampling require native Play Mode review.
+
+Keep deck below service paint, actors, projectiles, pickups and localized UI.
+Current service ordering was corrected to deck -2 / paint -1 / pickups 0 /
+projectiles 15; confirm sorting layers as well as order values. Future deck
+kits must not cover the paint or hide cargo. Do not bake review IDs, English
+captions, arrows, input labels or localized text into production textures.
+Wall artwork is not a collision authority: author/check collider geometry
+independently and preserve gate owners/layer masks. Decorative deck gaps are
+traversable. Do not flatten modules, damage states or gate logic into one image.
+
+Bind existing state meanings independently:
+- ShopStructure availability/shared hostility remains authoritative. Warning
+  state follows current service rules. Intact-hostile art retains its shield;
+  damaged/broken shield presentation follows shield/health state separately.
+- Security state switches energized/offline presentation; linked shutdown
+  behavior remains existing behavior. Mobile guards are not marked safe.
+- Storage unseals independently from the word active on a power node.
+- Prison protected/vulnerable is separate from destination availability.
+- Pre-rescue and portal-use badges project the exact living, active,
+  non-hostile destination owner. Revalidate at use; no valid destination means
+  no ready-travel promise. Detailed reasons stay in localized UI.
+
+EXECUTED CHECKS AND LIMITS
+-------------------------
+Executed: current instructions/status/source-manifest inspection; saved
+prefab/collider/state and camera reads; visual review of actual prior native
+captures; 15 read-only Aseprite first-frame roundtrips with pixel-exact PNG
+agreement; editable layer/frame metadata and binary transparency inspection;
+8/8 integrated pack-42 pixel matches; nine 480x270 mockups and four 960x720
+same-scale overviews; camera lead <=0.75u and unchanged player footprint;
+reference-copy hashes; route centerline sampling against proposed solid walls;
+preserved 4/4/6 base gate slots, four shop barrier slots and A/B roster counts.
+
+Route samples intersect no proposed wall rectangles. This is NOT a swept-body
+collision or navigation proof: it omits collider extents, gate volumes, guards,
+steering, crowding and runtime spawn offsets. Source roundtrips check first
+poses for multi-pose masters; they do not claim animation acceptance.
+The installed PixelLab Aseprite extension emitted its existing handle-pose.lua
+nil-dialog warning during batch export. Every export returned exit code 0 and
+passed pixel comparison; the extension/configuration was left unchanged.
+
+Preservation check: all 14,262 baseline tracked/untracked, non-ignored files
+remain byte-identical at final validation, including approved originals,
+integrated state assets, Unity .meta files and unrelated work. All created
+files are within this additive concept directory. Player/projectile visuals,
+the +25% player presentation, boss art/VFX and three-layer background system
+were preserved. No production asset import or wiring was performed.
+
+Native mockups are static. They omit live HUD/TMP layout, animated warnings,
+power-link effects, motion, region parallax/tint and actual collision. Review
+caption strips occupy 41 vertical pixels; localized prompts are placeholders.
+State symbol separation remains visible, but these views cannot establish
+full-speed combat readability or confirm live interaction ranges. Guards in
+the offline examples explicitly remain present. Prison/portal and service/
+defense are separated spatially, with detailed reachability still unproven.
+
+REQUIRED VALIDATION BEFORE FINAL MODULE PRODUCTION / INTEGRATION ACCEPTANCE
+-------------------------------------------------------------------------
+1. Review/select these spatial proposals, then block out separate modules in
+   a developer-owned preview/prefab copy. No production rewire is approved by
+   this handoff. Resolve collider footprints, service/hull distance and portal
+   arrival clearance before final decorative dimensions are locked.
+2. Audit each station barrier and all base gate groups, new wall corners,
+   open passages, damage owner shapes, and the BaseBounds exterior-turret rule.
+   Test firing lanes and defender territories for A and B with surviving guards.
+3. Run BOTH cargo routes through approach, deposit, turnaround and reverse
+   departure, before/after shutdown and with concurrent traffic. Preserve
+   arrival distances and deposit authority; fix spatial conflicts explicitly.
+4. Verify service entry/exit without precision parking; actual trade/repair/
+   maintenance, authoritative rechecks, shared hostility and shield damage
+   combinations. Validate defensive spawns and arrival warnings at full speed.
+5. Verify destination alive/non-hostile eligibility before rescue and at portal
+   use, invalidation after preparation, actual NPC path/portal arrival and UI
+   reason. Do not settle the pending rescue-input-lock decision through art.
+6. Preserve rewards, prices, progression, generation suppression, save IDs,
+   regional counts and map reservation. Test map-placement clearance rather
+   than assuming a smaller visual envelope allows denser placement.
+7. Run relevant Unity import/reference validation and existing EditMode/
+   PlayMode tests; perform actual movement, collision, targeting, cargo,
+   service and portal checks. Capture native 480x270 FULL-SPEED sequences with
+   current HUD, warnings, pickups, shots and power links, and inspect them.
+   None of these future Unity checks is claimed from this concept package.

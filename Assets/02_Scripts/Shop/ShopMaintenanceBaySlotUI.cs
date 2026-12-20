@@ -31,6 +31,21 @@ public class ShopMaintenanceBaySlotUI : MonoBehaviour, IPointerClickHandler, IBe
     public int SlotIndex => slotIndex;
     public RectTransform RectTransform => transform as RectTransform;
 
+    private void OnDisable()
+    {
+        // A station can invalidate the page while a drag is in progress.
+        // The drag icon lives on the root Canvas, outside this disabled page.
+        if (draggingSlot == this) draggingSlot = null;
+        isDragging = false;
+        dropHandled = false;
+        if (canvasGroup != null)
+        {
+            canvasGroup.blocksRaycasts = true;
+            canvasGroup.alpha = 1f;
+        }
+        DestroyDragIcon();
+    }
+
     public void Bind(
         ShopMaintenanceBayUI ownerUI,
         ShopMaintenanceBaySlotKind kind,

@@ -1,0 +1,659 @@
+[
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab",
+    "renderers": [
+      {
+        "fileID": "3881396596618056788",
+        "path": "PF_Bullet_Enemy_Basic",
+        "sprite": "Assets/Space Kit/EnemyBullet.png",
+        "sprite_guid": "bd88a430be5aadb459c36e304bcf413e",
+        "sprite_fileID": 21300000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "ppu": 32.0,
+        "scale_chain": [
+          {
+            "path_part": "PF_Bullet_Enemy_Basic",
+            "fileID": "4365855804678051678",
+            "scale": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "position": [
+              -0.012,
+              0.921,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "world_scale": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "native_canvas": [
+          16.0,
+          16.0
+        ],
+        "alpha_bounds": [
+          4,
+          4,
+          28,
+          28
+        ],
+        "native_solid_size": [
+          12.0,
+          12.0
+        ],
+        "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_Bullet_Enemy_Basic_3881396596618056788.png",
+        "enabled": "1",
+        "color": "{r: 1, g: 1, b: 1, a: 1}",
+        "flipX": "0",
+        "flipY": "0",
+        "sortingLayer": "0",
+        "sortingOrder": "2"
+      }
+    ],
+    "owners": [
+      {
+        "fileID": "212338926142561793",
+        "path": "PF_Bullet_Enemy_Basic",
+        "script": "Assets/02_Scripts/Player/Bullet.cs",
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: c94f0668064f18d45b784bc7129230ad, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  fallbackSpeed: 8\n  fallbackLifeTime: 2\n  fallbackRange: 8\n  fallbackDamage: 1\n  fallbackPierceCount: 0\n  enemyTargetLayer:\n    serializedVersion: 2\n    m_Bits: 64\n  playerTargetLayer:\n    serializedVersion: 2\n    m_Bits: 8\n  rotationOffset: -90\n  blockOnUnhandledSolidCollider: 1\n  assignProjectileLayerByOwner: 1\n  playerProjectileLayerName: PlayerProjectile\n  enemyProjectileLayerName: EnemyProjectile\n  shopDefenseProjectileLayerName: PlayerProjectile\n  applyOwnerLayerToColliderChildren: 1\n  impactEffectPrefab: {fileID: 8200224275209536821, guid: 2a32310c19eec6149a88819e2dc064ae, type: 3}\n  impactEffectLifeTime: 0.18\n  rotateImpactEffectToBullet: 1\n"
+      }
+    ],
+    "colliders": [
+      {
+        "fileID": "6680330364725810212",
+        "path": "PF_Bullet_Enemy_Basic",
+        "type": "58",
+        "world_scale": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: -0.000000049670536, y: 0}\n  m_Radius: 0.2"
+      }
+    ],
+    "anchors": [],
+    "nested_prefab_modifications": []
+  },
+  {
+    "asset": "Assets/03_Prefabs/Bullet/PF_Bullet_Player_MachineGun.prefab",
+    "renderers": [
+      {
+        "fileID": "2893223673590186749",
+        "path": "PF_Bullet_Player_MachineGun/ApprovedProjectileVisual",
+        "sprite": "Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Player_MachineGun_Flying.png",
+        "sprite_guid": "2973abf20faf0934384f03b8e5fbbcf6",
+        "sprite_fileID": -1461676572,
+        "rect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 16.0,
+          "height": 16.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "ppu": 32.0,
+        "scale_chain": [
+          {
+            "path_part": "PF_Bullet_Player_MachineGun",
+            "fileID": "4365855804678051678",
+            "scale": [
+              0.2,
+              0.2,
+              1.0
+            ],
+            "position": [
+              -0.012,
+              0.983,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path_part": "ApprovedProjectileVisual",
+            "fileID": "7019121461111739089",
+            "scale": [
+              5.0,
+              5.0,
+              1.0
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "native_canvas": [
+          16.0,
+          16.0
+        ],
+        "alpha_bounds": [
+          7,
+          5,
+          10,
+          11
+        ],
+        "native_solid_size": [
+          3.0,
+          6.0
+        ],
+        "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_Bullet_Player_MachineGun_2893223673590186749.png",
+        "enabled": "1",
+        "color": "{r: 1, g: 1, b: 1, a: 1}",
+        "flipX": "0",
+        "flipY": "0",
+        "sortingLayer": "0",
+        "sortingOrder": "15"
+      }
+    ],
+    "owners": [
+      {
+        "fileID": "212338926142561793",
+        "path": "PF_Bullet_Player_MachineGun",
+        "script": "Assets/02_Scripts/Player/Bullet.cs",
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: c94f0668064f18d45b784bc7129230ad, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  fallbackSpeed: 12\n  fallbackLifeTime: 2\n  fallbackRange: 8\n  fallbackDamage: 1\n  fallbackPierceCount: 0\n  enemyTargetLayer:\n    serializedVersion: 2\n    m_Bits: 64\n  playerTargetLayer:\n    serializedVersion: 2\n    m_Bits: 8\n  homingTargetRefreshInterval: 0.08\n  terminalGuidanceProjectileColor: {r: 0.55, g: 1, b: 0.4, a: 1}\n  projectileVisualRoot: {fileID: 7019121461111739089}\n  overpressureProjectileColor: {r: 1, g: 0.82, b: 0.28, a: 1}\n  overpressureMaximumVisualScale: 1.4\n  overpressureImpactScale: 1.4\n  pointBlankImpactScale: 1.7\n  rotationOffset: -90\n  blockOnUnhandledSolidCollider: 1\n  assignProjectileLayerByOwner: 1\n  playerProjectileLayerName: PlayerProjectile\n  enemyProjectileLayerName: EnemyProjectile\n  shopDefenseProjectileLayerName: PlayerProjectile\n  applyOwnerLayerToColliderChildren: 1\n  impactEffectPrefab: {fileID: 5875311663615923899, guid: 732330a3427d23542a34b464c4fba6e1, type: 3}\n  impactEffectLifeTime: 0.16\n  rotateImpactEffectToBullet: 1\n"
+      }
+    ],
+    "colliders": [
+      {
+        "fileID": "6680330364725810212",
+        "path": "PF_Bullet_Player_MachineGun",
+        "type": "58",
+        "world_scale": [
+          0.2,
+          0.2,
+          1.0
+        ],
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4939712952834317954}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 0.5"
+      }
+    ],
+    "anchors": [],
+    "nested_prefab_modifications": []
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup.prefab",
+    "renderers": [
+      {
+        "fileID": "2254988350893917215",
+        "path": "RewardPickup/bubble",
+        "sprite": "Assets/Space Kit/UI/bubble.png",
+        "sprite_guid": "e66b9e873268f7e44b28b59d920545a0",
+        "sprite_fileID": 21300000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "ppu": 100.0,
+        "scale_chain": [
+          {
+            "path_part": "RewardPickup",
+            "fileID": "8542456354909322465",
+            "scale": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "position": [
+              -7.1400003,
+              -2.29,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path_part": "bubble",
+            "fileID": "1433819073360524642",
+            "scale": [
+              2.0,
+              2.0,
+              1.0
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              -0.0,
+              -0.0,
+              -0.0,
+              1.0
+            ]
+          }
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "native_canvas": [
+          20.48,
+          20.48
+        ],
+        "alpha_bounds": [
+          3,
+          3,
+          61,
+          60
+        ],
+        "native_solid_size": [
+          18.56,
+          18.24
+        ],
+        "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/RewardPickup_2254988350893917215.png",
+        "enabled": "1",
+        "color": "{r: 1, g: 1, b: 1, a: 1}",
+        "flipX": "0",
+        "flipY": "0",
+        "sortingLayer": "0",
+        "sortingOrder": "0"
+      },
+      {
+        "fileID": "4039176787043260158",
+        "path": "RewardPickup/VisualRoot",
+        "sprite": "Assets/Art/ApprovedIntegration/World/Pickup_Credit.png",
+        "sprite_guid": "fb26cae911f4c1a4c94dac394543a3ee",
+        "sprite_fileID": 21300000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "ppu": 16.0,
+        "scale_chain": [
+          {
+            "path_part": "RewardPickup",
+            "fileID": "8542456354909322465",
+            "scale": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "position": [
+              -7.1400003,
+              -2.29,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path_part": "VisualRoot",
+            "fileID": "4988858253263396575",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "world_scale": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "native_canvas": [
+          16.0,
+          16.0
+        ],
+        "alpha_bounds": [
+          2,
+          2,
+          14,
+          14
+        ],
+        "native_solid_size": [
+          12.0,
+          12.0
+        ],
+        "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/RewardPickup_4039176787043260158.png",
+        "enabled": "1",
+        "color": "{r: 1, g: 1, b: 1, a: 1}",
+        "flipX": "0",
+        "flipY": "0",
+        "sortingLayer": "0",
+        "sortingOrder": "0"
+      }
+    ],
+    "owners": [],
+    "colliders": [
+      {
+        "fileID": "3038494340243015120",
+        "path": "RewardPickup",
+        "type": "58",
+        "world_scale": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2036679911429542958}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 2.56"
+      }
+    ],
+    "anchors": [],
+    "nested_prefab_modifications": []
+  },
+  {
+    "asset": "Assets/03_Prefabs/Object/RewardPickup_Scrab.prefab",
+    "renderers": [
+      {
+        "fileID": "4039176787043260158",
+        "path": "RewardPickup_Scrab/VisualRoot",
+        "sprite": "Assets/Space Kit/UI/uis (21).png",
+        "sprite_guid": "7e4f267d914b71d488c9052ee94aa4f2",
+        "sprite_fileID": 21300000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "ppu": 64.0,
+        "scale_chain": [
+          {
+            "path_part": "RewardPickup_Scrab",
+            "fileID": "8542456354909322465",
+            "scale": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "position": [
+              -7.1400003,
+              -2.29,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path_part": "VisualRoot",
+            "fileID": "4988858253263396575",
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "world_scale": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "native_canvas": [
+          8.0,
+          8.0
+        ],
+        "alpha_bounds": [
+          1,
+          1,
+          31,
+          30
+        ],
+        "native_solid_size": [
+          7.5,
+          7.25
+        ],
+        "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/RewardPickup_Scrab_4039176787043260158.png",
+        "enabled": "1",
+        "color": "{r: 1, g: 1, b: 1, a: 1}",
+        "flipX": "0",
+        "flipY": "0",
+        "sortingLayer": "0",
+        "sortingOrder": "0"
+      }
+    ],
+    "owners": [],
+    "colliders": [
+      {
+        "fileID": "3038494340243015120",
+        "path": "RewardPickup_Scrab",
+        "type": "58",
+        "world_scale": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2036679911429542958}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_Radius: 2.56"
+      }
+    ],
+    "anchors": [],
+    "nested_prefab_modifications": []
+  },
+  {
+    "asset": "Assets/03_Prefabs/Enemy/PF_Enemy_DefenderBasic.prefab",
+    "renderers": [
+      {
+        "fileID": "743191785346090253",
+        "path": "PF_Enemy_DefenderBasic",
+        "sprite": "Assets/Art/ApprovedIntegration/World/PF_Enemy_DefenderBasic.png",
+        "sprite_guid": "8a8c7905b95b3da4da20e5749809b973",
+        "sprite_fileID": 21300000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "ppu": 64.0,
+        "scale_chain": [
+          {
+            "path_part": "PF_Enemy_DefenderBasic",
+            "fileID": "807216512557240236",
+            "scale": [
+              0.7,
+              0.7,
+              1.0
+            ],
+            "position": [
+              3.778,
+              2.608,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "world_scale": [
+          0.7,
+          0.7,
+          1.0
+        ],
+        "native_canvas": [
+          22.4,
+          22.4
+        ],
+        "alpha_bounds": [
+          10,
+          6,
+          60,
+          58
+        ],
+        "native_solid_size": [
+          17.5,
+          18.2
+        ],
+        "extracted_reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_Enemy_DefenderBasic_743191785346090253.png",
+        "enabled": "1",
+        "color": "{r: 1, g: 1, b: 1, a: 1}",
+        "flipX": "0",
+        "flipY": "0",
+        "sortingLayer": "0",
+        "sortingOrder": "0"
+      }
+    ],
+    "owners": [
+      {
+        "fileID": "3353652879400759374",
+        "path": "PF_Enemy_DefenderBasic",
+        "script": "Assets/02_Scripts/VFX/EnemyThrusterVFX2D.cs",
+        "serialized": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: b257f1a28c9747f7b7e4729b7ee3e982, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  enemyAI: {fileID: 7656713806787065888}\n  enemyHealth: {fileID: 1306671448937924775}\n  body: {fileID: 8656573508738637437}\n  movementReference: {fileID: 807216512557240236}\n  exhaustPoints:\n  - {fileID: 4067529883599593599}\n  - {fileID: 3077860321395333832}\n  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}\n  moveSpawnInterval: 0.09\n  effectLifeTime: 0.25\n  minimumMoveSpeed: 0.05\n  useRigidbodyVelocity: 1\n  useAiDesiredVelocity: 1\n  useMeasuredTransformMovement: 1\n  teleportIgnoreDistance: 1.5\n  spawnAllExhaustPoints: 1\n  useExhaustPointRotation: 1\n  rotateAgainstMoveDirection: 0\n  rotationOffset: -90\n  positionJitter: 0.015\n  drawExhaustPointGizmos: 1"
+      }
+    ],
+    "colliders": [
+      {
+        "fileID": "8184418974121784003",
+        "path": "PF_Enemy_DefenderBasic/WorldCollider2D",
+        "type": "58",
+        "world_scale": [
+          0.7,
+          0.7,
+          1.0
+        ],
+        "serialized": "CircleCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 4112139414170692036}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 0\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: -0.00000019868214, y: 0}\n  m_Radius: 0.28"
+      },
+      {
+        "fileID": "657372121908520886",
+        "path": "PF_Enemy_DefenderBasic",
+        "type": "60",
+        "world_scale": [
+          0.7,
+          0.7,
+          1.0
+        ],
+        "serialized": "PolygonCollider2D:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 6983035740697639387}\n  m_Enabled: 1\n  serializedVersion: 3\n  m_Density: 1\n  m_Material: {fileID: 0}\n  m_IncludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_ExcludeLayers:\n    serializedVersion: 2\n    m_Bits: 0\n  m_LayerOverridePriority: 0\n  m_ForceSendLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ForceReceiveLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_ContactCaptureLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_CallbackLayers:\n    serializedVersion: 2\n    m_Bits: 4294967295\n  m_IsTrigger: 1\n  m_UsedByEffector: 0\n  m_CompositeOperation: 0\n  m_CompositeOrder: 0\n  m_Offset: {x: 0, y: 0}\n  m_SpriteTilingProperty:\n    border: {x: 0, y: 0, z: 0, w: 0}\n    pivot: {x: 0.5, y: 0.5}\n    oldSize: {x: 1, y: 1}\n    newSize: {x: 1, y: 1}\n    adaptiveTilingThreshold: 0.5\n    drawMode: 0\n    adaptiveTiling: 0\n  m_AutoTiling: 0\n  m_Points:\n    m_Paths:\n    - - {x: -0.2, y: -0.32}\n      - {x: 0.2, y: -0.32}\n      - {x: 0.29, y: -0.08}\n      - {x: 0.24, y: 0.2}\n      - {x: 0.11, y: 0.34}\n      - {x: -0.11, y: 0.34}\n      - {x: -0.24, y: 0.2}\n      - {x: -0.29, y: -0.08}\n  m_UseDelaunayMesh: 0"
+      }
+    ],
+    "anchors": [
+      {
+        "fileID": "274234201926276759",
+        "path": "PF_Enemy_DefenderBasic/firepoint",
+        "position": [
+          0.0,
+          0.39,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale_chain": [
+          {
+            "name": "PF_Enemy_DefenderBasic",
+            "position": [
+              3.778,
+              2.608,
+              0.0
+            ],
+            "scale": [
+              0.7,
+              0.7,
+              1.0
+            ]
+          },
+          {
+            "name": "firepoint",
+            "position": [
+              0.0,
+              0.39,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "nested_prefab_modifications": []
+  }
+]

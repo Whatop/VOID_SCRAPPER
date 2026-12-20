@@ -1,0 +1,211 @@
+{
+  "new_art": [
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/00_Default.png",
+      "bounds": [
+        0,
+        0,
+        40,
+        52
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "C4CCCB",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/01_Hover.png",
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "C4CCCB",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/02_Pressed.png",
+      "bounds": [
+        0,
+        0,
+        64,
+        60
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/03_Disabled.png",
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "C4CCCB",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/04_Upgrade.png",
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "C4CCCB",
+        "F9E36B",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/05_Select.png",
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "C4CCCB",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/06_Launch.png",
+      "bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "colors": [
+        "070919",
+        "657481",
+        "C4CCCB",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Exports/07_Crosshair.png",
+      "bounds": [
+        4,
+        4,
+        60,
+        60
+      ],
+      "colors": [
+        "070919",
+        "4BA4BC",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Proposals/Exports/EnemyCandidate.png",
+      "bounds": [
+        8,
+        8,
+        56,
+        56
+      ],
+      "colors": [
+        "070919",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "ArtTools/Aseprite/Output/44_CursorEquipmentUI/Proposals/Exports/InteractionEligible.png",
+      "bounds": [
+        12,
+        20,
+        52,
+        44
+      ],
+      "colors": [
+        "070919",
+        "F9FCFC"
+      ],
+      "binary_alpha": true,
+      "dimensions": [
+        64,
+        64
+      ]
+    }
+  ],
+  "equipment_native_duplicate_check": [
+    {
+      "size": 10,
+      "identical_pairs": [],
+      "caution": "No identical pixels is not proof of perceptual discrimination."
+    },
+    {
+      "size": 18,
+      "identical_pairs": [],
+      "caution": "No identical pixels is not proof of perceptual discrimination."
+    }
+  ]
+}

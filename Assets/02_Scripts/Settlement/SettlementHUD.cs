@@ -91,8 +91,6 @@ public class SettlementHUD : MonoBehaviour
     [SerializeField] private TextMeshProUGUI selectedWeaponText;
 
     [Header("Main Panel - Curse Preview")]
-    [SerializeField] private TraitDefinition pixelCurseTrait;
-    [SerializeField] private Sprite cursedPreviewSprite;
     [SerializeField] private Color machineGunAccentColor = new Color(0.25f, 1f, 0.42f, 0.52f);
     [SerializeField] private Color shotgunAccentColor = new Color(1f, 0.48f, 0.12f, 0.52f);
     [SerializeField] private Color sniperAccentColor = new Color(0.25f, 0.68f, 1f, 0.52f);
@@ -557,8 +555,6 @@ public class SettlementHUD : MonoBehaviour
         HangarRole(errors, "shipActionButtonLabelText", shipActionButtonLabelText, transform);
         HangarRole(errors, "messageText", messageText, transform);
         HangarRole(errors, "launchButtonLabelText", launchButtonLabelText, transform);
-        if (pixelCurseTrait != null && cursedPreviewSprite == null)
-            errors.Add(SettlementSectorTechnologyPanelUI.BindingDiagnostic("SettlementHUD.cursedPreviewSprite", null, preview, gameObject.scene, "Missing curse preview content sprite"));
         var roles = new HashSet<Image>();
         Image[] layers = { curseGhostImage, curseEdgeImage, curseBaseImage, curseAccentImage };
         string[] fields = { "curseGhostImage", "curseEdgeImage", "curseBaseImage", "curseAccentImage" };
@@ -607,15 +603,14 @@ public class SettlementHUD : MonoBehaviour
     {
         if (!HangarPresentationReady()) return;
         CapturePreviewBaselines();
-        bool isCursed = PermanentProgress.Instance != null &&
-                        pixelCurseTrait != null &&
-                        PermanentProgress.Instance.HasPersistentStoryTrait(pixelCurseTrait);
+        if (!CursePresentation.TryGetState(out bool isCursed)) return;
+        Sprite resolved = CursePresentation.ResolveBody(normalSprite);
 
-        if (!isCursed || cursedPreviewSprite == null || curseBaseImage == null)
+        if (!isCursed || curseBaseImage == null)
         {
             previewedCurseShip = null;
             SetCursePreviewActive(false);
-            SetShipPreview(normalSprite);
+            SetShipPreview(resolved);
             return;
         }
 
@@ -630,10 +625,10 @@ public class SettlementHUD : MonoBehaviour
 
         shipPreviewImage.sprite = null;
         shipPreviewImage.enabled = false;
-        SetCurseLayerSprite(curseGhostImage);
-        SetCurseLayerSprite(curseEdgeImage);
-        SetCurseLayerSprite(curseBaseImage);
-        SetCurseLayerSprite(curseAccentImage);
+        SetCurseLayerSprite(curseGhostImage, resolved);
+        SetCurseLayerSprite(curseEdgeImage, resolved);
+        SetCurseLayerSprite(curseBaseImage, resolved);
+        SetCurseLayerSprite(curseAccentImage, resolved);
 
         WeaponTreeType weaponTree = previewShip != null
             ? previewShip.DefaultWeaponTree
@@ -648,11 +643,11 @@ public class SettlementHUD : MonoBehaviour
         StartCursePreviewTween();
     }
 
-    private void SetCurseLayerSprite(Image target)
+    private void SetCurseLayerSprite(Image target, Sprite resolved)
     {
         if (target != null)
         {
-            target.sprite = cursedPreviewSprite;
+            target.sprite = resolved;
         }
     }
 

@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "Tutorial_Craft_Normal",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Tutorial_Craft_Normal.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Tutorial_Craft_Normal.png",
+    "dimensions": [
+      32,
+      32
+    ],
+    "layers": [
+      {
+        "name": "Hull silhouette",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Tutorial_Craft_Normal/0_Hull_silhouette.png"
+      },
+      {
+        "name": "Civilian panels",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Tutorial_Craft_Normal/1_Civilian_panels.png"
+      },
+      {
+        "name": "Cockpit and existing fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Tutorial_Craft_Normal/2_Cockpit_and_existing_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "asset": "Assets/01_Scenes/Tutorial.unity",
+      "rendererFileID": "1059251391",
+      "rendererPath": "World/Player/AimVisualRoot/VisualRoot/Body_StaticSprite",
+      "oldTexture": "Assets/Space Kit/Player/MuchineGun.png",
+      "oldGUID": "2da69cc1c7dfd1642ae26cc7f68a2c85",
+      "oldSpriteFileID": -1300307241,
+      "oldRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 32.0,
+        "height": 32.0
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.75,
+        0.75,
+        1.0
+      ],
+      "nativeCanvas": [
+        24.0,
+        24.0
+      ],
+      "nativeSolid": [
+        22.5,
+        19.5
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/Tutorial_1059251391.png"
+    },
+    "alphaBounds": [
+      1,
+      4,
+      31,
+      30
+    ],
+    "notes": "Tutorial-only normalMachineGunSprite plus initial body sprite. Do not replace the shared ShipDefinition or cursedBaseSprite. Runtime tint, recoil and break-up remain owned by existing components."
+  },
+  {
+    "id": "Wreck_02",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Wreck_02.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Wreck_02.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_02/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_02/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_02/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/HighValueWreck 1.prefab",
+      "rendererFileID": "8775469340773344928",
+      "rendererPath": "HighValueWreck 1",
+      "oldTexture": "Assets/Space Kit/high_value_debris1.png",
+      "oldGUID": "69ee6f6c53b3f064d9a86b0fe8f6ecb7",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        20.48,
+        20.48
+      ],
+      "nativeSolid": [
+        17.6,
+        17.28
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/HighValueWreck 1_8775469340773344928.png"
+    },
+    "alphaBounds": [
+      5,
+      5,
+      60,
+      59
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Wreck_03",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Wreck_03.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Wreck_03.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_03/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_03/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_03/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/HighValueWreck 2.prefab",
+      "rendererFileID": "8775469340773344928",
+      "rendererPath": "HighValueWreck 2",
+      "oldTexture": "Assets/Space Kit/high_value_debris6.png",
+      "oldGUID": "a95f124eceb3fde4eb66050854a6355a",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        20.48,
+        20.48
+      ],
+      "nativeSolid": [
+        17.28,
+        16.64
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/HighValueWreck 2_8775469340773344928.png"
+    },
+    "alphaBounds": [
+      5,
+      6,
+      59,
+      58
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Wreck_04",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Wreck_04.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Wreck_04.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_04/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_04/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_04/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/HighValueWreck 3.prefab",
+      "rendererFileID": "8775469340773344928",
+      "rendererPath": "HighValueWreck 3",
+      "oldTexture": "Assets/Space Kit/high_value_debris4.png",
+      "oldGUID": "59aaa6411096a524d8a4aac87ac0e2c2",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        20.48,
+        20.48
+      ],
+      "nativeSolid": [
+        16.96,
+        16.96
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/HighValueWreck 3_8775469340773344928.png"
+    },
+    "alphaBounds": [
+      5,
+      6,
+      58,
+      59
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Wreck_01",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Wreck_01.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Wreck_01.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_01/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_01/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Wreck_01/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/HighValueWreck.prefab",
+      "rendererFileID": "8775469340773344928",
+      "rendererPath": "HighValueWreck",
+      "oldTexture": "Assets/Space Kit/high_value_debris3.png",
+      "oldGUID": "687aa196c28c63e4d856e4092678eb9e",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        20.48,
+        20.48
+      ],
+      "nativeSolid": [
+        17.28,
+        16.96
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/HighValueWreck_8775469340773344928.png"
+    },
+    "alphaBounds": [
+      6,
+      5,
+      60,
+      58
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Hull_02",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Hull_02.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Hull_02.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_02/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_02/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_02/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_DestroyedHull 1.prefab",
+      "rendererFileID": "5766433100214747940",
+      "rendererPath": "PF_DestroyedHull 1/VisualRoot",
+      "oldTexture": "Assets/Space Kit/DestroyedHull2.png",
+      "oldGUID": "8ed3317d2b455ca4db6d79c839c90e5a",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 128,
+        "height": 128
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        81.92,
+        81.92
+      ],
+      "nativeSolid": [
+        65.28,
+        37.76
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_DestroyedHull 1_5766433100214747940.png"
+    },
+    "alphaBounds": [
+      13,
+      34,
+      115,
+      93
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Hull_03",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Hull_03.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Hull_03.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_03/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_03/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_03/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_DestroyedHull 2.prefab",
+      "rendererFileID": "5766433100214747940",
+      "rendererPath": "PF_DestroyedHull 2/VisualRoot",
+      "oldTexture": "Assets/Space Kit/DestroyedHull3.png",
+      "oldGUID": "5b61a3885d7aad6469b1bb426e8efcf9",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 128,
+        "height": 128
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        81.92,
+        81.92
+      ],
+      "nativeSolid": [
+        69.76,
+        35.2
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_DestroyedHull 2_5766433100214747940.png"
+    },
+    "alphaBounds": [
+      10,
+      38,
+      119,
+      93
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Hull_04",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Hull_04.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Hull_04.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_04/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_04/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_04/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_DestroyedHull 3.prefab",
+      "rendererFileID": "5766433100214747940",
+      "rendererPath": "PF_DestroyedHull 3/VisualRoot",
+      "oldTexture": "Assets/Space Kit/DestroyedHull4.png",
+      "oldGUID": "766dd8fe62e310443ac32cdcc9bdad60",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 128,
+        "height": 128
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        81.92,
+        81.92
+      ],
+      "nativeSolid": [
+        62.08,
+        40.96
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_DestroyedHull 3_5766433100214747940.png"
+    },
+    "alphaBounds": [
+      16,
+      32,
+      113,
+      96
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Hull_01",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Hull_01.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Hull_01.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_01/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_01/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Hull_01/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_DestroyedHull.prefab",
+      "rendererFileID": "5766433100214747940",
+      "rendererPath": "PF_DestroyedHull/VisualRoot",
+      "oldTexture": "Assets/Space Kit/DestroyedHull1.png",
+      "oldGUID": "a52c785be7ef860429861f4924ec13d9",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 128,
+        "height": 128
+      },
+      "ppu": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "nativeCanvas": [
+        81.92,
+        81.92
+      ],
+      "nativeSolid": [
+        71.04,
+        33.92
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_DestroyedHull_5766433100214747940.png"
+    },
+    "alphaBounds": [
+      8,
+      38,
+      119,
+      91
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Supply_02",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Supply_02.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Supply_02.png",
+    "dimensions": [
+      64,
+      32
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_02/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_02/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_02/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer 1.prefab",
+      "rendererFileID": "7660012157684558576",
+      "rendererPath": "PF_SupplyContainer 1/VisualRoot",
+      "oldTexture": "Assets/Space Kit/container7.png",
+      "oldGUID": "b3447e04b5c5a3c47a075e6bc3f9fc74",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 32
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "nativeCanvas": [
+        32.0,
+        16.0
+      ],
+      "nativeSolid": [
+        22.0,
+        14.5
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_SupplyContainer 1_7660012157684558576.png"
+    },
+    "alphaBounds": [
+      10,
+      1,
+      54,
+      30
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Supply_03",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Supply_03.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Supply_03.png",
+    "dimensions": [
+      64,
+      32
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_03/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_03/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_03/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer 2.prefab",
+      "rendererFileID": "7660012157684558576",
+      "rendererPath": "PF_SupplyContainer 2/VisualRoot",
+      "oldTexture": "Assets/Space Kit/container4.png",
+      "oldGUID": "da55df08aae78ae44b5862569ec01f82",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 32
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "nativeCanvas": [
+        32.0,
+        16.0
+      ],
+      "nativeSolid": [
+        21.0,
+        13.0
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_SupplyContainer 2_7660012157684558576.png"
+    },
+    "alphaBounds": [
+      11,
+      2,
+      53,
+      28
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "Supply_01",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/Supply_01.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/Supply_01.png",
+    "dimensions": [
+      64,
+      32
+    ],
+    "layers": [
+      {
+        "name": "Original contour and clustered material",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_01/0_Original_contour_and_clustered_material.png"
+      },
+      {
+        "name": "Broad intact and exposed masses",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_01/1_Broad_intact_and_exposed_masses.png"
+      },
+      {
+        "name": "Seams and fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Supply_01/2_Seams_and_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "preserve authored orientation; no new facing rule",
+    "production": {
+      "asset": "Assets/03_Prefabs/Object/PF_SupplyContainer.prefab",
+      "rendererFileID": "7660012157684558576",
+      "rendererPath": "PF_SupplyContainer/VisualRoot",
+      "oldTexture": "Assets/Space Kit/container1.png",
+      "oldGUID": "1990fc04cb42b94459f4e79d33922f67",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 32
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "nativeCanvas": [
+        32.0,
+        16.0
+      ],
+      "nativeSolid": [
+        21.0,
+        13.0
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/PF_SupplyContainer_7660012157684558576.png"
+    },
+    "alphaBounds": [
+      11,
+      2,
+      53,
+      28
+    ],
+    "notes": "Single intact-in-game harvestable pose. Existing hit, death, reward, collider and pooling behavior unchanged; no new damaged state. Original occupancy mask retained exactly."
+  },
+  {
+    "id": "NPC_Technician",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/NPC_Technician.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/NPC_Technician.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Hull silhouette and chassis",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_Technician/0_Hull_silhouette_and_chassis.png"
+      },
+      {
+        "name": "Role equipment and broad panels",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_Technician/1_Role_equipment_and_broad_panels.png"
+      },
+      {
+        "name": "Cockpit and fixed fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_Technician/2_Cockpit_and_fixed_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "asset": "Assets/03_Prefabs/NPC/FieldNPC_Base.prefab",
+      "rendererFileID": "8700074888315482203",
+      "rendererPath": "FieldNPC_Base/ShipRotationRoot/VisualRoot/NPCSprite",
+      "oldTexture": "Assets/Space Kit/Npc/NPC_0.png",
+      "oldGUID": "6e48d0067065c354b933ad0eeb77efe2",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.7,
+        0.7,
+        1.0
+      ],
+      "nativeCanvas": [
+        44.8,
+        44.8
+      ],
+      "nativeSolid": [
+        42.0,
+        42.699999999999996
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/FieldNPC_Base_8700074888315482203.png"
+    },
+    "alphaBounds": [
+      2,
+      1,
+      62,
+      62
+    ],
+    "notes": "One persistent body for WaitingForRescue, RescueCombat, Available, Exhausted and RewardPending. PromptAnchor, InteractionEffect, PLAT, thrusters and rescue/portal visuals remain separate. No baked availability markers."
+  },
+  {
+    "id": "NPC_Converter",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/NPC_Converter.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/NPC_Converter.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Hull silhouette and chassis",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_Converter/0_Hull_silhouette_and_chassis.png"
+      },
+      {
+        "name": "Role equipment and broad panels",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_Converter/1_Role_equipment_and_broad_panels.png"
+      },
+      {
+        "name": "Cockpit and fixed fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_Converter/2_Cockpit_and_fixed_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "asset": "Assets/03_Prefabs/NPC/NPC_Converter.prefab",
+      "rendererFileID": "5712349137771634810",
+      "rendererPath": "NPC_Converter/VisualRoot/NPCSprite",
+      "oldTexture": "Assets/Space Kit/Npc/NPC_Converter.png",
+      "oldGUID": "3ab79bbbd2da53a44a8c3d21de0cd02b",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.7,
+        0.7,
+        1.0
+      ],
+      "nativeCanvas": [
+        44.8,
+        44.8
+      ],
+      "nativeSolid": [
+        43.4,
+        36.4
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/NPC_Converter_5712349137771634810.png"
+    },
+    "alphaBounds": [
+      1,
+      6,
+      63,
+      58
+    ],
+    "notes": "One persistent body for WaitingForRescue, RescueCombat, Available, Exhausted and RewardPending. PromptAnchor, InteractionEffect, PLAT, thrusters and rescue/portal visuals remain separate. No baked availability markers."
+  },
+  {
+    "id": "NPC_BlackMarket",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/NPC_BlackMarket.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/NPC_BlackMarket.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Hull silhouette and chassis",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_BlackMarket/0_Hull_silhouette_and_chassis.png"
+      },
+      {
+        "name": "Role equipment and broad panels",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_BlackMarket/1_Role_equipment_and_broad_panels.png"
+      },
+      {
+        "name": "Cockpit and fixed fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_BlackMarket/2_Cockpit_and_fixed_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "asset": "Assets/03_Prefabs/NPC/NPC_BlackMarket.prefab",
+      "rendererFileID": "8748073421724885479",
+      "rendererPath": "NPC_BlackMarket/VisualRoot/NPCSprite",
+      "oldTexture": "Assets/Space Kit/Npc/NPC_BlackMarket.png",
+      "oldGUID": "f3cc6b6c39a9b644e955910f047f0115",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.7,
+        0.7,
+        1.0
+      ],
+      "nativeCanvas": [
+        44.8,
+        44.8
+      ],
+      "nativeSolid": [
+        32.199999999999996,
+        42.0
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/NPC_BlackMarket_8748073421724885479.png"
+    },
+    "alphaBounds": [
+      9,
+      2,
+      55,
+      62
+    ],
+    "notes": "One persistent body for WaitingForRescue, RescueCombat, Available, Exhausted and RewardPending. PromptAnchor, InteractionEffect, PLAT, thrusters and rescue/portal visuals remain separate. No baked availability markers."
+  },
+  {
+    "id": "NPC_RescueContact",
+    "status": "authorized production replacement",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Sources/NPC_RescueContact.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Production/Exports/NPC_RescueContact.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "layers": [
+      {
+        "name": "Hull silhouette and chassis",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_RescueContact/0_Hull_silhouette_and_chassis.png"
+      },
+      {
+        "name": "Role equipment and broad panels",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_RescueContact/1_Role_equipment_and_broad_panels.png"
+      },
+      {
+        "name": "Cockpit and fixed fittings",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/NPC_RescueContact/2_Cockpit_and_fixed_fittings.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "asset": "Assets/03_Prefabs/NPC/NPC_RescueContact.prefab",
+      "rendererFileID": "5696127480302722188",
+      "rendererPath": "NPC_RescueContact/VisualRoot/NPCSprite",
+      "oldTexture": "Assets/Space Kit/Npc/NPC_RescueContact.png",
+      "oldGUID": "87837b05f68a22e48b2149fcf3b3f953",
+      "oldSpriteFileID": 21300000,
+      "oldRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64
+      },
+      "ppu": 32.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "worldScale": [
+        0.7,
+        0.7,
+        1.0
+      ],
+      "nativeCanvas": [
+        44.8,
+        44.8
+      ],
+      "nativeSolid": [
+        25.9,
+        42.0
+      ],
+      "reference": "ArtTools/Aseprite/Output/45_PlayerWorldArt/References/NPC_RescueContact_5696127480302722188.png"
+    },
+    "alphaBounds": [
+      13,
+      2,
+      50,
+      62
+    ],
+    "notes": "One persistent body for WaitingForRescue, RescueCombat, Available, Exhausted and RewardPending. PromptAnchor, InteractionEffect, PLAT, thrusters and rescue/portal visuals remain separate. No baked availability markers."
+  },
+  {
+    "id": "Player_Square_Conservative",
+    "status": "unapproved comparison concept",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Concepts/Sources/Player_Square_Conservative.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Concepts/Exports/Player_Square_Conservative.png",
+    "dimensions": [
+      16,
+      16
+    ],
+    "layers": [
+      {
+        "name": "Square silhouette",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Player_Square_Conservative/0_Square_silhouette.png"
+      },
+      {
+        "name": "Body plane",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Player_Square_Conservative/1_Body_plane.png"
+      },
+      {
+        "name": "Facing inset",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Player_Square_Conservative/2_Facing_inset.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "oldTexture": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+      "ppu": 32,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "nativeCanvasTutorial": [
+        12,
+        12
+      ],
+      "nativeCanvasExpedition": [
+        7.2,
+        7.2
+      ]
+    },
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "notes": "Unapproved comparison only; unchanged full square alpha mask. Compare at 7.2px Expedition and 12px Tutorial, not at 16px assumed native size. Weapon tint and effects remain runtime owned."
+  },
+  {
+    "id": "Player_Square_Alternative",
+    "status": "unapproved comparison concept",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Concepts/Sources/Player_Square_Alternative.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Concepts/Exports/Player_Square_Alternative.png",
+    "dimensions": [
+      16,
+      16
+    ],
+    "layers": [
+      {
+        "name": "Square silhouette",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Player_Square_Alternative/0_Square_silhouette.png"
+      },
+      {
+        "name": "Body plane",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Player_Square_Alternative/1_Body_plane.png"
+      },
+      {
+        "name": "Facing inset",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Player_Square_Alternative/2_Facing_inset.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "oldTexture": "Assets/Art/ApprovedIntegration/Player/CurseBase.png",
+      "ppu": 32,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "nativeCanvasTutorial": [
+        12,
+        12
+      ],
+      "nativeCanvasExpedition": [
+        7.2,
+        7.2
+      ]
+    },
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "notes": "Unapproved comparison only; unchanged full square alpha mask. Compare at 7.2px Expedition and 12px Tutorial, not at 16px assumed native size. Weapon tint and effects remain runtime owned."
+  },
+  {
+    "id": "Curse_Fragment_Mask",
+    "status": "unapproved comparison concept",
+    "source": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Concepts/Sources/Curse_Fragment_Mask.aseprite",
+    "export": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Concepts/Exports/Curse_Fragment_Mask.png",
+    "dimensions": [
+      3,
+      3
+    ],
+    "layers": [
+      {
+        "name": "Fragment core",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Curse_Fragment_Mask/0_Fragment_core.png"
+      },
+      {
+        "name": "Offset corner",
+        "path": "C:/Users/pc/Desktop/빠른 8주 개발/VOID_SCRAPPER/ArtTools/Aseprite/Output/45_PlayerWorldArt/Evidence/LayerPixels/Curse_Fragment_Mask/1_Offset_corner.png"
+      }
+    ],
+    "frameCount": 1,
+    "animation": false,
+    "tags": [],
+    "ppu": 32,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "sourceForward": "+Y / image top",
+    "production": {
+      "ppu": 32,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "alphaBounds": [
+      0,
+      0,
+      3,
+      3
+    ],
+    "notes": "Unapproved static mask for existing five procedural particles. White mask avoids double-purple tint. 1px and 2px footprints remain square; notch appears only at 3px. Material/texture sampling decision required. No animation tags or new timing."
+  }
+]

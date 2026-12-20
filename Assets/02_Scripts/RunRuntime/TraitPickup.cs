@@ -52,6 +52,8 @@ public class TraitPickup : MonoBehaviour, IInteractable
     private Collider2D pickupCollider;
     private GameObject currentInteractor;
     private bool nonRefundableDeploymentGrant;
+    private Vector3 authoredIconScale;
+    private bool hasAuthoredIconScale;
 
     public int DismantleRewardAmount => nonRefundableDeploymentGrant ? 0 : Mathf.Max(1, dismantleScrapReward);
     public bool IsNonRefundableDeploymentGrant => nonRefundableDeploymentGrant;
@@ -515,6 +517,16 @@ public class TraitPickup : MonoBehaviour, IInteractable
 
         if (iconRenderer != null)
         {
+            if (!hasAuthoredIconScale)
+            {
+                authoredIconScale = iconRenderer.transform.localScale;
+                hasAuthoredIconScale = true;
+            }
+            // Development/research icons share the existing 100-PPU pickup canvas.
+            // Restore from the authored child scale on every pooled initialization.
+            float scale = traitDefinition != null && traitDefinition.IsManufacturableBlueprint && sprite != null
+                ? sprite.pixelsPerUnit / 100f : 1f;
+            iconRenderer.transform.localScale = authoredIconScale * scale;
             iconRenderer.sprite = sprite;
             iconRenderer.enabled = sprite != null && (traitDefinition != null || !releaseWhenNoItem);
         }

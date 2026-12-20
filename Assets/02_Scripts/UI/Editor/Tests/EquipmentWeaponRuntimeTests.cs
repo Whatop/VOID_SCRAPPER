@@ -153,6 +153,89 @@ public sealed class EquipmentWeaponRuntimeTests
         Assert.That(reused.EquipmentWidthMultiplier, Is.EqualTo(1)); Assert.That(reused.EquipmentFirstHitDisplacement, Is.Zero);
     }
 
+    [TestCase(0, 1f, 1f, 6)] [TestCase(3, .7f, 1.5f, 6)]
+    [TestCase(0, 1f, 1f, 1)] [TestCase(3, 1f, 1f, 2)]
+    public void ShotgunPreviewContainsActualInitialTrajectoriesWithoutConsumingRandom(int slug, float spread, float range, int count)
+    {
+        modifiers.MultiplySpread(spread); modifiers.MultiplyRange(range);
+        if (slug > 0) modifiers.TryApplyDevelopmentEffect(TraitEffectType.ShotgunSlugCoupler, slug);
+        var weapon = Weapon<ShotgunWeapon>(); Set(weapon, "fallbackProjectileCount", count);
+        var priorRandom = UnityEngine.Random.state;
+        try
+        {
+            for (int seed = 0; seed < 12; seed++)
+            {
+                UnityEngine.Random.InitState(seed);
+                string before = JsonUtility.ToJson(UnityEngine.Random.state);
+                Assert.That(weapon.TryGetSpreadAtDistance(2f, out float low, out float high), Is.True);
+                Assert.That(JsonUtility.ToJson(UnityEngine.Random.state), Is.EqualTo(before), "Preview must not reroll the volley");
+                Set(weapon, "nextFireTime", 0f); weapon.TickWeapon(Fire, .01f);
+                foreach (var bullet in Shots())
+                {
+                    float atAimPlane = 2f * -bullet.MoveDirection.x / bullet.MoveDirection.y;
+                    Assert.That(atAimPlane, Is.InRange(low - .0001f, high + .0001f));
+                }
+                ReleaseShots();
+            }
+        }
+        finally { UnityEngine.Random.state = priorRandom; }
+    }
+
+    [Test]
+    public void ShotgunPreviewTracksDistanceRangeAndExtendedCentralSlug()
+    {
+        var weapon = Weapon<ShotgunWeapon>();
+        Assert.That(weapon.TryGetSpreadAtDistance(1f, out float nearLow, out float nearHigh), Is.True);
+        Assert.That(weapon.TryGetSpreadAtDistance(3f, out float farLow, out float farHigh), Is.True);
+        Assert.That(farHigh - farLow, Is.EqualTo((nearHigh - nearLow) * 3f).Within(.0001f));
+        Assert.That(weapon.TryGetSpreadAtDistance(7f, out _, out _), Is.False);
+        modifiers.TryApplyDevelopmentEffect(TraitEffectType.ShotgunSlugCoupler, 3);
+        Assert.That(weapon.TryGetSpreadAtDistance(7f, out float slugLow, out float slugHigh), Is.True);
+        Assert.That(slugLow, Is.Zero); Assert.That(slugHigh, Is.Zero);
+        modifiers.ResetModifiers(); modifiers.MultiplyRange(2f);
+        Assert.That(weapon.TryGetSpreadAtDistance(7f, out _, out _), Is.True);
+        Assert.That(weapon.TryGetSpreadAtDistance(14f, out _, out _), Is.False);
+    }
+
+    [TestCase("ForceCancel")] [TestCase("OnUnequip")] [TestCase("OnDisable")]
+    public void ShotgunPreviewHidesOnExistingCancellationWithoutRecreatingRenderers(string method)
+    {
+        var weapon = Weapon<ShotgunWeapon>(); Invoke(weapon, "EnsureAimPreview");
+        var lines = root.GetComponentsInChildren<LineRenderer>();
+        Assert.That(lines.Length, Is.EqualTo(2));
+        Invoke(weapon, method); Assert.That(lines.All(l => !l.enabled), Is.True);
+        Invoke(weapon, "EnsureAimPreview"); CollectionAssert.AreEqual(lines, root.GetComponentsInChildren<LineRenderer>());
+    }
+
+    [Test]
+    public void ShotgunPreviewNarrowsAtLiveHostileColliderAndRestoresWhenItLeaves()
+    {
+        var camera = Own("Aim preview camera").AddComponent<Camera>();
+        camera.orthographic = true; camera.orthographicSize = 5f; camera.transform.position = Origin + Vector3.back * 10f;
+        var controller = root.AddComponent<PlayerController2D>(); Set(controller, "temporaryAimCamera", camera);
+        var weapon = Weapon<ShotgunWeapon>(); weapon.SetRuntimeReferences(null, root.transform, controller, null, modifiers);
+        var previousMouse = UnityEngine.InputSystem.Mouse.current;
+        var mouse = UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Mouse>();
+        try
+        {
+            mouse.MakeCurrent();
+            UnityEngine.InputSystem.InputSystem.QueueDeltaStateEvent(mouse.position, (Vector2)camera.WorldToScreenPoint(Origin + Vector3.up * 3f));
+            UnityEngine.InputSystem.InputSystem.Update();
+            weapon.TryGetSpreadAtDistance(3f, out float low, out float high);
+            var target = Enemy(new Vector2(0, 3), 0); Physics2D.SyncTransforms();
+            weapon.TryGetSpreadAtDistance(3f, out float chokedLow, out float chokedHigh);
+            Assert.That(chokedHigh - chokedLow, Is.LessThan(high - low));
+            target.gameObject.SetActive(false); Physics2D.SyncTransforms();
+            weapon.TryGetSpreadAtDistance(3f, out float restoredLow, out float restoredHigh);
+            Assert.That(restoredHigh - restoredLow, Is.EqualTo(high - low).Within(.0001f));
+        }
+        finally
+        {
+            UnityEngine.InputSystem.InputSystem.RemoveDevice(mouse);
+            if (previousMouse != null && previousMouse.added) previousMouse.MakeCurrent();
+        }
+    }
+
     [TestCase(1f, .8f)] [TestCase(0f, 0f)]
     public void ImpactUsesReceiverResistanceOnceAndNeverAddsForce(float resistance, float expected)
     {

@@ -295,7 +295,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: 21300000, guid: f3cc6b6c39a9b644e955910f047f0115, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8ca4b72764fd02e47ab4fa3024c221fb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -488,7 +488,7 @@ MonoBehaviour:
   requiresRescue: 1
   oneUseService: 0
   useDialogueBeforeService: 1
-  serviceConversationOverride:
+  serviceConversationOverride: 
   useBaseRescueFlow: 0
   baseRescueBlockedText: "\uBCF4\uC548\uC2DC\uC124\uC744 \uBA3C\uC800 \uBE44\uD65C\uC131\uD654\uD574\uB77C."
   baseReleasedWarning: "NPC\uB97C \uAD6C\uC870\uD588\uB2E4. \uB300\uD654\uD558\uAC70\uB098

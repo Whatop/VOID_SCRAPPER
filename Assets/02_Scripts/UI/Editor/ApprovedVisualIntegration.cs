@@ -4,7 +4,6 @@ using System.Linq;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEditor.SceneManagement;
-using UnityEditor.U2D.Sprites;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -125,7 +124,7 @@ public static class ApprovedVisualIntegration
     {
         Guard(); changes.Clear(); imports.Clear(); changedAssets.Clear();
         Directory.CreateDirectory(LogRoot);
-        // This already-approved square is the surviving original player silhouette, not new art.
+        // Retained square used by unrelated Beacon/DashEcho effects; spacecraft are owned by pack 50.
         player = Import("ArtTools/Aseprite/Input/01_Player/Px_Player.png", "Player/CurseBase", new Vector2(.5f, .5f));
         ring = Existing("Assets/Dark UI/Free/CIRCLE2PXLAR.png");
         credit = Art("19_WorldPickups/Pickup_Credit", "UI/Credit", Vector2.one);
@@ -142,44 +141,21 @@ public static class ApprovedVisualIntegration
     }
     private static void AuthorTraits()
     {
-        var map = new Dictionary<string, string> {
-            {"shared_periodic_reflector","Reinforcement/Common/04_rf_burst_barrier"},
-            {"mg_terminal_guidance","Trait/MachineGun/27_mg_guidance_control"},
-            {"mg_dash_missile_salvo","Reinforcement/MachineGun/27_rf_mg_guidance_drone"},
-            {"mg_traverse_servo","Trait/Common/13_shared_combat_gyro"},
-            {"mg_heat_exchanger","Reinforcement/MachineGun/26_rf_mg_cooling_core"},
-            {"mg_line_penetrator","Trait/Sniper/37_sn_piercing_amplifier"},
-            {"mg_target_distributor","Reinforcement/MachineGun/30_rf_mg_lockon_array"},
-            {"mg_twin_feed","Trait/MachineGun/28_mg_stable_feed"},
-            {"sg_close_quarters_overpressure","Reinforcement/Shotgun/34_rf_sg_impact_booster"},
-            {"sg_cycle_actuator","Trait/Common/12_shared_rapid_feed"},
-            {"sg_pellet_penetrator","Trait/Sniper/37_sn_piercing_amplifier"},
-            {"sg_impact_ejector","Trait/Shotgun/33_sg_breaching_drive"},
-            {"sg_breach_compensator","Trait/Common/13_shared_combat_gyro"},
-            {"sg_slug_coupler","Trait/Shotgun/31_sg_choke_barrel"},
-            {"sg_breach_sequencer","Reinforcement/Shotgun/32_rf_sg_cone_emp"},
-            {"sn_dash_echo_shot","Trait/Common/06_shared_dash_capacitor"},
-            {"sn_ballistic_alignment","Trait/Common/09_shared_targeting_bus"},
-            {"sn_mobile_charge_coupler","Trait/Common/07_shared_vector_thruster"},
-            {"sn_charge_aperture","Trait/Sniper/36_sn_charge_accelerator"},
-            {"sn_anchor_optics","Reinforcement/Sniper/39_rf_sn_stasis_anchor"},
-            {"sn_reserve_capacitor","Reinforcement/MachineGun/29_rf_mg_ammo_capacitor"},
-            {"boss_sector_barrier","Trait/Common/04_shared_reinforced_plating"},
-            {"boss_matter_reconstructor","Trait/Common/01_shared_cargo_bay"},
-            {"boss_phase_afterimage","Trait/Sniper/40_sn_stealth_scan"}
-        };
-        foreach (string path in Directory.GetFiles("Assets/02_Scripts/Config/TraitDefinition", "*.asset", SearchOption.AllDirectories))
-        {
-            var trait = AssetDatabase.LoadAssetAtPath<TraitDefinition>(path.Replace('\\','/'));
-            if (trait != null && map.TryGetValue(trait.TraitId, out string icon))
-            { Set(trait, "icon", Existing("Assets/02_Scripts/Config/Icons/" + icon + ".png")); changedAssets.Add(path.Replace('\\','/')); }
-        }
+        AuthorBossTraitIcons();
         foreach (string region in new[] {"1", "2", "3"})
         {
             string path = "Assets/02_Scripts/Resources/Campaign/BossDefinitions/BossCampaign_Region" + region + ".asset";
             var def = AssetDatabase.LoadAssetAtPath<BossCampaignDefinition>(path);
             string family = region == "1" ? "green" : region == "2" ? "orange" : "blue";
             Set(def, "storyPartSprite", CoreIcon(family)); changedAssets.Add(path);
+        }
+    }
+    internal static void AuthorBossTraitIcons()
+    {
+        foreach (var entry in EquipmentNpcArtAuthoring.ReadEntries().Where(e => e.id == "boss_sector_barrier" || e.id == "boss_matter_reconstructor" || e.id == "boss_phase_afterimage"))
+        {
+            var trait = AssetDatabase.LoadAssetAtPath<TraitDefinition>(entry.definition);
+            Set(trait, "icon", EquipmentNpcArtAuthoring.IconForTrait(entry.id)); changedAssets.Add(entry.definition);
         }
     }
     private static Sprite CoreIcon(string family) => Art("02_Core/" + family + "/core_" + family + "_icon", "UI/Core_" + family, Vector2.one);
@@ -195,7 +171,7 @@ public static class ApprovedVisualIntegration
     private static void AuthorEnemies()
     {
         var map = new Dictionary<string,string> {
-            {"Enemy_Basic","basic"}, {"Enemy_Shotgun","shotgun"}, {"Enemy_Charge","sniper_charging"},
+            {"Enemy_Shotgun","shotgun"}, {"Enemy_Charge","sniper_charging"},
             {"PF_Enemy_MeleeCharger_Common","basic"}, {"PF_Enemy_DefenderBasic","basic"},
             {"PF_Enemy_DefenderShotgun","shotgun"}, {"PF_Enemy_RivalHarvester","basic"}, {"PF_Enemy_Scavenger","basic"},
             {"Enemy_Elite","elite"}, {"Enemy_Elite 1","elite"}, {"Enemy_Elite 2","elite"}
@@ -265,35 +241,6 @@ public static class ApprovedVisualIntegration
                 if (i.name=="Icon" && i.sprite==null) Set(i,"m_Sprite",Existing("Assets/02_Scripts/Config/Icons/Trait/Common/01_shared_cargo_bay.png"));
         });
     }
-    private static readonly Dictionary<string, Sprite> fragments = new Dictionary<string, Sprite>();
-    private static Sprite Fragment(string name)
-    {
-        if (fragments.Count == 0)
-        {
-            string path = ArtRoot + "Player/DeathFragments.png";
-            if (!File.Exists(path)) File.Copy("ArtTools/Aseprite/Input/01_Player/Px_Player.png",path);
-            AssetDatabase.ImportAsset(path,ImportAssetOptions.ForceSynchronousImport);
-            var importer = (TextureImporter)AssetImporter.GetAtPath(path);
-            importer.textureType=TextureImporterType.Sprite; importer.spriteImportMode=SpriteImportMode.Multiple;
-            importer.filterMode=FilterMode.Point; importer.mipmapEnabled=false;
-            importer.textureCompression=TextureImporterCompression.Uncompressed; importer.spritePixelsPerUnit=32;
-            // Slicing the surviving approved texture changes no source pixels or animation paths.
-            var factories=new SpriteDataProviderFactories(); factories.Init();
-            var provider=factories.GetSpriteEditorDataProviderFromObject(importer);provider.InitSpriteEditorDataProvider();
-            var existing=provider.GetSpriteRects();
-            string[] names={"UpperLeft","UpperRight","LowerLeft","LowerRight"};
-            var rects=names.Select((n,i)=>new SpriteRect {name=n,rect=new Rect(i%2*8,i<2?8:0,8,8),
-                alignment=SpriteAlignment.Center,pivot=new Vector2(.5f,.5f),
-                spriteID=existing.FirstOrDefault(r=>r.name==n)?.spriteID??GUID.Generate()}).ToArray();
-            provider.SetSpriteRects(rects);
-            provider.GetDataProvider<ISpriteNameFileIdDataProvider>().SetNameFileIdPairs(rects.Select(r=>new SpriteNameFileIdPair(r.name,r.spriteID)));
-            provider.Apply();
-            importer.SaveAndReimport();
-            foreach (var s in AssetDatabase.LoadAllAssetsAtPath(path).OfType<Sprite>()) fragments.Add(s.name,s);
-            changes.Add("IMPORT\t"+path+"\tArtTools/Aseprite/Input/01_Player/Px_Player.png\t4 existing texture quadrants");
-        }
-        return fragments[name.Trim().Replace("Part_","")];
-    }
     private static void AuthorScenes()
     {
         foreach (string name in new[] {"Boot","Tutorial","Settlement","Expedition"})
@@ -304,13 +251,14 @@ public static class ApprovedVisualIntegration
             foreach (var root in roots)
             {
                 AuthorUI(root);
-                foreach (var state in root.GetComponentsInChildren<PlayerVisualStateController>(true)) Set(state,"cursedBaseSprite",player);
                 foreach (var r in root.GetComponentsInChildren<SpriteRenderer>(true))
                 {
                     string p=PathOf(r.transform);
-                    if (r.sprite==null && p.Contains("/DeathParts/")) Set(r,"m_Sprite",Fragment(r.name));
+                    if (r.sprite==null && p.Contains("/DeathParts/"))
+                        Set(r,"m_Sprite",CursePresentation.Palette.ResolveFragment(Existing("Assets/Space Kit/Player/MuchineGun.png"),true,
+                            Array.IndexOf(PairedSpacecraftAuthoring.Slots,r.name.Trim().Replace("Part_",""))));
                     else if (r.sprite==null && (r.name=="Body_StaticSprite" || r.name=="WeaponAccent") && p.Contains("Player/"))
-                        Set(r,"m_Sprite",r.name=="Body_StaticSprite" ? Existing("Assets/Space Kit/Player/MuchineGun.png") : player);
+                        Set(r,"m_Sprite",Existing("Assets/Space Kit/Player/MuchineGun.png"));
                     if (p.Contains("/ComponentStations/") && r.name=="Socket")
                     {
                         string family=p.Contains("SectorStabilizer")?"green_control":p.Contains("MatterCompressor")?"orange_defense":"blue_navigation";
@@ -327,7 +275,7 @@ public static class ApprovedVisualIntegration
         var basic=AssetDatabase.LoadAssetAtPath<ShipDefinition>("Assets/02_Scripts/Settlement/01_basic_ship.asset").PreviewSprite;
         foreach(var hud in root.GetComponentsInChildren<SettlementHUD>(true))
         {
-            Set(hud,"cursedPreviewSprite",player); Set(hud,"repairScrapCostIconSprite",scrap); Set(hud,"repairCoreShardCostIconSprite",shard);
+            Set(hud,"repairScrapCostIconSprite",scrap); Set(hud,"repairCoreShardCostIconSprite",shard);
         }
         foreach(var panel in root.GetComponentsInChildren<PlayerBuildStatusPanelUI>(true)) Set(panel,"fallbackShipIcon",basic);
         foreach(var tree in root.GetComponentsInChildren<ShipTraitTreePanel>(true))
@@ -377,7 +325,7 @@ public static class ApprovedVisualIntegration
             foreach(var root in scene.GetRootGameObjects())
             {
                 foreach(var state in root.GetComponentsInChildren<PlayerVisualStateController>(true))
-                    if(Ref<Sprite>(state,"cursedBaseSprite")==null) errors.Add(name+" missing Curse sprite");
+                    if(CursePresentation.Palette.ResolveBody(Ref<Sprite>(state,"normalMachineGunSprite"),true)==null) errors.Add(name+" missing paired craft sprite");
                 foreach(var hud in root.GetComponentsInChildren<SettlementHUD>(true)) hud.ValidateHangarPresentation(errors);
                 foreach(var i in root.GetComponentsInChildren<Image>(true))
                     if(PathOf(i.transform).Contains("HPGauge") && (i.name=="Fill"||i.name=="ArmorFill") && i.sprite==null) errors.Add(name+" missing gauge fill");

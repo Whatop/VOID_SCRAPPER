@@ -1,0 +1,2278 @@
+{
+  "version": 1,
+  "status": "art deliverables; Unity integration and acceptance pending",
+  "contract": {
+    "curseAbsent": "nonPixel",
+    "cursePresent": "pixel",
+    "stateAuthority": "PermanentProgress.HasPersistentStoryTrait(bound pixel_curse definition). Existing gameplay presentation adapter: PlayerVisualStateController.IsCursed / CurseStateChanged. Menu must query saved possession via developer-owned lifecycle.",
+    "noSceneOrTimerInference": true
+  },
+  "pairCount": 15,
+  "newSources": 14,
+  "newExports": 14,
+  "pairs": [
+    {
+      "pairID": "MET_menu_mid32",
+      "role": "moving menu UI asteroid",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Mid/mid32.png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "4d19d038afdafd741ae1705f155b8c3a",
+        "fileID": "21300000",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.234375,
+          0.234375,
+          0.765625,
+          0.765625
+        ],
+        "sha256": "b332eb10a7641b22aa35a34a40e88369f340b23b1eca41dfa3d5b87bd7b4d9cf"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_menu_mid32_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_menu_mid32_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.234375,
+          0.234375,
+          0.765625,
+          0.765625
+        ],
+        "sha256": "aa4baa0ca474a76517c10dd31c4ec7d716376fca505798826ff1bed641727e03",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 512
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "394642881",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_03",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 394642879}\n  m_LocalRotation: {x: 0, y: 0, z: 0.83867055, w: 0.54463905}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 273, y: -110}\n  m_SizeDelta: {x: 26.810623, y: 26.810623}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.39787394,
+            0.590118,
+            0.7672949,
+            0.45537972
+          ],
+          "rectLogicalPixels": [
+            26.810623,
+            26.810623
+          ],
+          "savedPositionLogicalPixels": [
+            273.0,
+            -110.0
+          ],
+          "preserveAspect": true
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "561418455",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_01",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 561418453}\n  m_LocalRotation: {x: 0, y: 0, z: 0.5150381, w: 0.8571673}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -16, y: 165}\n  m_SizeDelta: {x: 27.989927, y: 27.989927}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.60935783,
+            0.5405606,
+            0.67721874,
+            0.39465344
+          ],
+          "rectLogicalPixels": [
+            27.989927,
+            27.989927
+          ],
+          "savedPositionLogicalPixels": [
+            -16.0,
+            165.0
+          ],
+          "preserveAspect": true
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1343477983",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_02",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1343477981}\n  m_LocalRotation: {x: 0, y: 0, z: 0.99939084, w: 0.034899496}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -269, y: -10}\n  m_SizeDelta: {x: 13.528398, y: 13.528398}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.5889686,
+            0.4309039,
+            0.6510597,
+            0.53911823
+          ],
+          "rectLogicalPixels": [
+            13.528398,
+            13.528398
+          ],
+          "savedPositionLogicalPixels": [
+            -269.0,
+            -10.0
+          ],
+          "preserveAspect": true
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.64,
+        0.64
+      ],
+      "sizingRule": "Keep explicit UI RectTransform size; do not SetNativeSize.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay."
+    },
+    {
+      "pairID": "MET_menu_small12",
+      "role": "moving menu UI asteroid",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Small/small (12).png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "458f0bcd30a877744a06942e9c20dc6c",
+        "fileID": "21300000",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.03125,
+          1.0,
+          0.96875
+        ],
+        "sha256": "8933ab1f5a6cbd282f28438a8a59f5b96a04d9a21ef9023b9e92ea408662e1b4"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_menu_small12_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_menu_small12_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.03125,
+          1.0,
+          0.96875
+        ],
+        "sha256": "8fa7ff83465cd494ace2102e9da5298a72640837c0c2300ef95b7197c81b1287",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 256
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1587752542",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_06",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1587752540}\n  m_LocalRotation: {x: 0, y: 0, z: 0.5075384, w: -0.8616292}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 7, y: 159}\n  m_SizeDelta: {x: 12.107212, y: 12.107212}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.5619175,
+            0.67554575,
+            0.70363957,
+            0.44867358
+          ],
+          "rectLogicalPixels": [
+            12.107212,
+            12.107212
+          ],
+          "savedPositionLogicalPixels": [
+            7.0,
+            159.0
+          ],
+          "preserveAspect": true
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "2022563842",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_00",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2022563840}\n  m_LocalRotation: {x: 0, y: 0, z: 0.1736482, w: 0.9848078}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -135, y: 162}\n  m_SizeDelta: {x: 21.296713, y: 21.296713}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.51347095,
+            0.58182126,
+            0.72338694,
+            0.36851802
+          ],
+          "rectLogicalPixels": [
+            21.296713,
+            21.296713
+          ],
+          "savedPositionLogicalPixels": [
+            -135.0,
+            162.0
+          ],
+          "preserveAspect": true
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.32,
+        0.32
+      ],
+      "sizingRule": "Keep explicit UI RectTransform size; do not SetNativeSize.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay."
+    },
+    {
+      "pairID": "MET_menu_mid1",
+      "role": "moving menu UI asteroid",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Mid/mid1.png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "4f417af06ad83164a902e08c9218de65",
+        "fileID": "21300000",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.15625,
+          0.125,
+          0.828125,
+          0.875
+        ],
+        "sha256": "0bfccc913abd8463a760462b61edfaf20e22d5f0e3aa481b9c3d79fd6c2fe29d"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_menu_mid1_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_menu_mid1_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.15625,
+          0.125,
+          0.828125,
+          0.875
+        ],
+        "sha256": "8b775318bf244838bf5dfa1fd6151d1c58b4d41f61fb415884f882abedba8e54",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 512
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1612855006",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_05",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1612855004}\n  m_LocalRotation: {x: 0, y: 0, z: 0.017452406, w: 0.9998477}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: 271, y: 43}\n  m_SizeDelta: {x: 21.835312, y: 21.835312}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.39527088,
+            0.6509382,
+            0.75756896,
+            0.43578944
+          ],
+          "rectLogicalPixels": [
+            21.835312,
+            21.835312
+          ],
+          "savedPositionLogicalPixels": [
+            271.0,
+            43.0
+          ],
+          "preserveAspect": true
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.64,
+        0.64
+      ],
+      "sizingRule": "Keep explicit UI RectTransform size; do not SetNativeSize.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay."
+    },
+    {
+      "pairID": "MET_menu_mid17",
+      "role": "moving menu UI asteroid",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Mid/mid17.png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "1c47953dec518824d8314e185c5f92e0",
+        "fileID": "21300000",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.234375,
+          0.234375,
+          0.765625,
+          0.765625
+        ],
+        "sha256": "a16fc79ab4889fcd3493acffae4c1bde8b25d9bf7c8d1854e9afd22827d76de2"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_menu_mid17_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_menu_mid17_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.234375,
+          0.234375,
+          0.765625,
+          0.765625
+        ],
+        "sha256": "c09fa1c6ce6a129c8e0407c6b6208a1e2b1faf3b2a2518876bac084cbeac4908",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 512
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1683467967",
+          "path": "BootMainMenuUI/Background/MenuAsteroid_04",
+          "rendererType": "MonoBehaviour",
+          "transformSerialized": "RectTransform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1683467965}\n  m_LocalRotation: {x: 0, y: 0, z: 0.94832367, w: 0.3173047}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 224558129}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n  m_AnchorMin: {x: 0.5, y: 0.5}\n  m_AnchorMax: {x: 0.5, y: 0.5}\n  m_AnchoredPosition: {x: -271, y: 115}\n  m_SizeDelta: {x: 19.882687, y: 19.882687}\n  m_Pivot: {x: 0.5, y: 0.5}",
+          "tint": [
+            0.5098803,
+            0.5993731,
+            0.5393962,
+            0.36897478
+          ],
+          "rectLogicalPixels": [
+            19.882687,
+            19.882687
+          ],
+          "savedPositionLogicalPixels": [
+            -271.0,
+            115.0
+          ],
+          "preserveAspect": true
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.64,
+        0.64
+      ],
+      "sizingRule": "Keep explicit UI RectTransform size; do not SetNativeSize.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay."
+    },
+    {
+      "pairID": "MET_tutorial_large1",
+      "role": "Tutorial MeteorObstacle visual",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Big/Asteroid (2).png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "81892c231af26974aa5ab8d741df689e",
+        "fileID": "21300000",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0390625,
+          0.140625,
+          0.9609375,
+          0.8671875
+        ],
+        "sha256": "0a458e5d640c194f374a7370ccebc65ca66c5d9d21536463daf7b471d842d662"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_tutorial_large1_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_tutorial_large1_Smooth.png",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0390625,
+          0.140625,
+          0.9609375,
+          0.8671875
+        ],
+        "sha256": "b7b2160474590dc94189c34139f6c0852f786a10073ece18afe61dfbe8eafb1a",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 1024
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_Meteor_Large_1.prefab",
+          "fileID": "3525678277131728043",
+          "path": "PF_Meteor_Large_1/VisualRoot",
+          "rendererType": "SpriteRenderer",
+          "transformSerialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2692781704961302198}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8022731468659551582}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}",
+          "tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        1.28,
+        1.28
+      ],
+      "sizingRule": "Canvas / PPU unchanged: new dimensions are 8x and PPU 100 -> 800. Keep all root/visual transforms, colliders, runtime scale and rotation.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay.",
+      "tutorialSpawn": {
+        "index": 2,
+        "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Large_1.prefab",
+        "prefabGUID": "34b3a74f73e45734e84c9c02043259f1",
+        "pairID": "MET_tutorial_large1",
+        "position": [
+          -2,
+          -15
+        ],
+        "rotationDegrees": 123,
+        "runtimeScaleMultiplier": 0.94,
+        "rootAndVisualLocalScale": [
+          1,
+          1,
+          1
+        ],
+        "canvasPixelsAt480": 38.5024,
+        "motionModeSerialized": "1",
+        "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+        "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+        "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+      }
+    },
+    {
+      "pairID": "MET_tutorial_large2",
+      "role": "Tutorial MeteorObstacle visual",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Big/Asteroid (1).png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "a0f91be596804f944b1f4dcb30252739",
+        "fileID": "21300000",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.046875,
+          0.046875,
+          0.9453125,
+          0.9453125
+        ],
+        "sha256": "331f9877041b87b71d0c678d932a248fc1313f47b926b32c6bdd30787153ddb6"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_tutorial_large2_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_tutorial_large2_Smooth.png",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.046875,
+          0.046875,
+          0.9453125,
+          0.9453125
+        ],
+        "sha256": "dfaec5254ac2dc1f9c59be765c7203a53e501e13e244a3f5a06257477da6bf1c",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 1024
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_Meteor_Large_2.prefab",
+          "fileID": "3525678277131728043",
+          "path": "PF_Meteor_Large_2/VisualRoot",
+          "rendererType": "SpriteRenderer",
+          "transformSerialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 2692781704961302198}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8022731468659551582}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}",
+          "tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        1.28,
+        1.28
+      ],
+      "sizingRule": "Canvas / PPU unchanged: new dimensions are 8x and PPU 100 -> 800. Keep all root/visual transforms, colliders, runtime scale and rotation.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay.",
+      "tutorialSpawn": {
+        "index": 4,
+        "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Large_2.prefab",
+        "prefabGUID": "6ba51ad937c4379419cb16a59c9d239e",
+        "pairID": "MET_tutorial_large2",
+        "position": [
+          15,
+          -6
+        ],
+        "rotationDegrees": 229,
+        "runtimeScaleMultiplier": 0.72,
+        "rootAndVisualLocalScale": [
+          1,
+          1,
+          1
+        ],
+        "canvasPixelsAt480": 29.4912,
+        "motionModeSerialized": "1",
+        "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+        "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+        "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+      }
+    },
+    {
+      "pairID": "MET_tutorial_small1",
+      "role": "Tutorial MeteorObstacle visual",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Small/small (3).png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "6920a6485377d5946a6f2d163625caa0",
+        "fileID": "21300000",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.03125,
+          0.96875,
+          0.96875
+        ],
+        "sha256": "f6d3001c9a6a724f5834ac4fd013dccde6c2fdde15af8b531166e8c425bd9796"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_tutorial_small1_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_tutorial_small1_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.03125,
+          0.96875,
+          0.96875
+        ],
+        "sha256": "8a25dc39e432a54307aef3e97b0aa39fc7ca34e7966e061fa12b4694c81a19fa",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 256
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_Meteor_Small_1.prefab",
+          "fileID": "6009008903004655402",
+          "path": "PF_Meteor_Small_1/'VisualRoot '",
+          "rendererType": "SpriteRenderer",
+          "transformSerialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1535581072165111498}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8022731468659551582}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}",
+          "tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.32,
+        0.32
+      ],
+      "sizingRule": "Canvas / PPU unchanged: new dimensions are 8x and PPU 100 -> 800. Keep all root/visual transforms, colliders, runtime scale and rotation.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay.",
+      "tutorialSpawn": {
+        "index": 0,
+        "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_1.prefab",
+        "prefabGUID": "0d7199d8be733fe4fb26b8aed23559d8",
+        "pairID": "MET_tutorial_small1",
+        "position": [
+          -14,
+          5
+        ],
+        "rotationDegrees": 17,
+        "runtimeScaleMultiplier": 0.72,
+        "rootAndVisualLocalScale": [
+          1,
+          1,
+          1
+        ],
+        "canvasPixelsAt480": 7.3728,
+        "motionModeSerialized": "2",
+        "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+        "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+        "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+      }
+    },
+    {
+      "pairID": "MET_tutorial_small2",
+      "role": "Tutorial MeteorObstacle visual",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Small/small (9).png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "1bafdb4be926bda4e891a509bad5478f",
+        "fileID": "21300000",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.03125,
+          0.96875,
+          1.0
+        ],
+        "sha256": "bb77692578ac9fcff92939db663bc4a1b454a1697e065f89427be91625e3bca4"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_tutorial_small2_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_tutorial_small2_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.03125,
+          0.96875,
+          1.0
+        ],
+        "sha256": "49f5ee3356cbf3b44ebb82afd0d3f45581145c1757710c18658bd3c502e1d66e",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 256
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_Meteor_Small_2.prefab",
+          "fileID": "6009008903004655402",
+          "path": "PF_Meteor_Small_2/'VisualRoot '",
+          "rendererType": "SpriteRenderer",
+          "transformSerialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1535581072165111498}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8022731468659551582}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}",
+          "tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.32,
+        0.32
+      ],
+      "sizingRule": "Canvas / PPU unchanged: new dimensions are 8x and PPU 100 -> 800. Keep all root/visual transforms, colliders, runtime scale and rotation.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay.",
+      "tutorialSpawn": {
+        "index": 1,
+        "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_2.prefab",
+        "prefabGUID": "588184644c6b7d34ba9a5a58036e6159",
+        "pairID": "MET_tutorial_small2",
+        "position": [
+          -8,
+          14
+        ],
+        "rotationDegrees": 70,
+        "runtimeScaleMultiplier": 0.83,
+        "rootAndVisualLocalScale": [
+          1,
+          1,
+          1
+        ],
+        "canvasPixelsAt480": 8.4992,
+        "motionModeSerialized": "2",
+        "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+        "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+        "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+      }
+    },
+    {
+      "pairID": "MET_tutorial_small3b",
+      "role": "Tutorial MeteorObstacle visual",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Small/small (13).png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "80c49be8ebfc4b04faa2b95fda4c6e49",
+        "fileID": "21300000",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.0,
+          0.96875,
+          1.0
+        ],
+        "sha256": "5420107006f65458c3b5622a49b389c41d94dd22dd8580d7d0a491e19f8ec4c5"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_tutorial_small3b_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_tutorial_small3b_Smooth.png",
+        "dimensions": [
+          256,
+          256
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.03125,
+          0.0,
+          0.96875,
+          1.0
+        ],
+        "sha256": "54ee2e0cc88c3450345aedd09a4ffba85b60d58bd78d60557b3d4d5cb03d6653",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 256
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_Meteor_Small_3 1.prefab",
+          "fileID": "6009008903004655402",
+          "path": "PF_Meteor_Small_3 1/'VisualRoot '",
+          "rendererType": "SpriteRenderer",
+          "transformSerialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1535581072165111498}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8022731468659551582}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}",
+          "tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.32,
+        0.32
+      ],
+      "sizingRule": "Canvas / PPU unchanged: new dimensions are 8x and PPU 100 -> 800. Keep all root/visual transforms, colliders, runtime scale and rotation.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay.",
+      "tutorialSpawn": {
+        "index": 5,
+        "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_3 1.prefab",
+        "prefabGUID": "642c7c887087f3847a3fe2dea8c6415e",
+        "pairID": "MET_tutorial_small3b",
+        "position": [
+          3,
+          7
+        ],
+        "rotationDegrees": 282,
+        "runtimeScaleMultiplier": 0.83,
+        "rootAndVisualLocalScale": [
+          1,
+          1,
+          1
+        ],
+        "canvasPixelsAt480": 8.4992,
+        "motionModeSerialized": "2",
+        "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+        "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+        "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+      }
+    },
+    {
+      "pairID": "MET_tutorial_small3",
+      "role": "Tutorial MeteorObstacle visual",
+      "pixel": {
+        "retainedReference": "Assets/Space Kit/Asteroids/Mid/mid5.png",
+        "source": null,
+        "sourceNote": "Existing Space Kit PNG is the original master available locally; no editable source found for this asset. Retained unchanged.",
+        "guid": "9725843823649bf4fa54e1b886b9e2ba",
+        "fileID": "21300000",
+        "dimensions": [
+          64,
+          64
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100.0,
+        "normalizedVisibleBoundsTopLeft": [
+          0.1875,
+          0.171875,
+          0.8125,
+          0.828125
+        ],
+        "sha256": "3e95094ab05ad044e9197269dd6b5736d148a183445e88a9d4b5beb0bb593450"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/MET_tutorial_small3_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/MET_tutorial_small3_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 800,
+        "normalizedVisibleBoundsTopLeft": [
+          0.1875,
+          0.171875,
+          0.8125,
+          0.828125
+        ],
+        "sha256": "362bce3e9a47c7dd2217e8e131e39d0b1a985f9016978fa7d8b37e65335778d4",
+        "layers": 6,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 512
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/03_Prefabs/Object/PF_Meteor_Small_3.prefab",
+          "fileID": "6009008903004655402",
+          "path": "PF_Meteor_Small_3/'VisualRoot '",
+          "rendererType": "SpriteRenderer",
+          "transformSerialized": "Transform:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1535581072165111498}\n  serializedVersion: 2\n  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n  m_LocalPosition: {x: 0, y: 0, z: 0}\n  m_LocalScale: {x: 1, y: 1, z: 1}\n  m_ConstrainProportionsScale: 0\n  m_Children: []\n  m_Father: {fileID: 8022731468659551582}\n  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}",
+          "tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "worldCanvasSizeUnscaled": [
+        0.64,
+        0.64
+      ],
+      "sizingRule": "Canvas / PPU unchanged: new dimensions are 8x and PPU 100 -> 800. Keep all root/visual transforms, colliders, runtime scale and rotation.",
+      "persistsAcrossCurse": "Yes while object is alive; no replacement/reinstantiation is needed for art selection.",
+      "damageVariants": "None required by current MeteorObstacle; hit/break VFX remain owned by gameplay.",
+      "tutorialSpawn": {
+        "index": 3,
+        "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_3.prefab",
+        "prefabGUID": "2db623c7f4ac1534991b5e93fee58850",
+        "pairID": "MET_tutorial_small3",
+        "position": [
+          7,
+          14
+        ],
+        "rotationDegrees": 176,
+        "runtimeScaleMultiplier": 1.05,
+        "rootAndVisualLocalScale": [
+          1,
+          1,
+          1
+        ],
+        "canvasPixelsAt480": 21.504,
+        "motionModeSerialized": "2",
+        "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+        "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+        "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+      }
+    },
+    {
+      "pairID": "BG_FarSpace",
+      "role": "opaque far space / four authoring layers",
+      "pixel": {
+        "source": "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.aseprite",
+        "retainedReference": "Assets/Art/ApprovedIntegration/ParallaxBackground/BG_FarSpace.png",
+        "packExport": "ArtTools/Aseprite/Output/35_FarSpace/BG_FarSpace.png",
+        "guid": "143ccb8d783090f4c8f59da746f78427",
+        "fileID": "21300000",
+        "dimensions": [
+          512,
+          512
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "sha256": "de3e071ed887c3c68f8d876545c9399842a836c44d122ce202b650bf15ba9213"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/BG_FarSpace_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/BG_FarSpace_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "sha256": "5dd39d76b8960217c0fa16b25489ad4dc9977f799c1c084fdc940fe8e07de293",
+        "layers": 4,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": false,
+          "wrap": "Repeat",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 512
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1311494684",
+          "path": "TutorialBackgroundPresentation/RegionParallax/FarSpace",
+          "rendererType": "SpriteRenderer",
+          "savedRendererSerialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1311494682}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -120\n  m_Sprite: {fileID: 21300000, guid: 143ccb8d783090f4c8f59da746f78427, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 2\n  m_Size: {x: 32, y: 32}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+        }
+      ],
+      "tileWorldSize": [
+        16.0,
+        16.0
+      ],
+      "phaseFactorUnchanged": 0.08,
+      "tutorialTintUnchanged": [
+        0.7,
+        0.9,
+        1,
+        1
+      ],
+      "sizingRule": "Preserve SpriteRenderer Tiled Continuous and the current camera coverage algorithm; no trim, padding or atlas rotation. Same canvas and PPU also retain phase quantization.",
+      "persistsAcrossCurse": "Same live RegionParallax renderer before and after acquisition."
+    },
+    {
+      "pairID": "BG_MidDistanceSpace",
+      "role": "transparent middle plane / four authoring layers",
+      "pixel": {
+        "source": "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.aseprite",
+        "retainedReference": "Assets/Art/ApprovedIntegration/ParallaxBackground/BG_MidDistanceSpace.png",
+        "packExport": "ArtTools/Aseprite/Output/36_MidDistanceSpace/BG_MidDistanceSpace.png",
+        "guid": "fbc6c1c64473b2d4ebe8f0a41b536133",
+        "fileID": "21300000",
+        "dimensions": [
+          512,
+          512
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "sha256": "ad401da76c026f1289df70e67fbacb3c7e138a04f18b3f8487c0f753b505c405"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/BG_MidDistanceSpace_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/BG_MidDistanceSpace_Smooth.png",
+        "dimensions": [
+          512,
+          512
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "sha256": "391aa6ae17e2e96ac232160167ea469221ab39a5810b6c9d9d7d43901242f007",
+        "layers": 4,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Repeat",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 512
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "1528254395",
+          "path": "TutorialBackgroundPresentation/RegionParallax/MidStars",
+          "rendererType": "SpriteRenderer",
+          "savedRendererSerialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1528254393}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -119\n  m_Sprite: {fileID: 21300000, guid: fbc6c1c64473b2d4ebe8f0a41b536133, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 2\n  m_Size: {x: 32, y: 32}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+        }
+      ],
+      "tileWorldSize": [
+        16.0,
+        16.0
+      ],
+      "phaseFactorUnchanged": 0.28,
+      "tutorialTintUnchanged": [
+        0.7,
+        0.9,
+        1,
+        1
+      ],
+      "sizingRule": "Preserve SpriteRenderer Tiled Continuous and the current camera coverage algorithm; no trim, padding or atlas rotation. Same canvas and PPU also retain phase quantization.",
+      "persistsAcrossCurse": "Same live RegionParallax renderer before and after acquisition."
+    },
+    {
+      "pairID": "BG_NearDebris",
+      "role": "transparent near salvage / four authoring layers",
+      "pixel": {
+        "source": "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.aseprite",
+        "retainedReference": "Assets/Art/ApprovedIntegration/ParallaxBackground/BG_NearDebris.png",
+        "packExport": "ArtTools/Aseprite/Output/37_NearDebris/BG_NearDebris.png",
+        "guid": "9c009c3e45039d144b025a089abf3274",
+        "fileID": "21300000",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "sha256": "bc9d0cbcdad026cb49c3daaab40befa9aab02bb9e8a9dadc9321495aeebebee6"
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/BG_NearDebris_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/BG_NearDebris_Smooth.png",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "ppu": 32,
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "sha256": "32aad9d132ee1646e4029d75fba09a580c260b357f4c209893b0411994b95e2f",
+        "layers": 4,
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Repeat",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 1024
+        }
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Tutorial.unity",
+          "fileID": "683212591",
+          "path": "TutorialBackgroundPresentation/RegionParallax/NearDebris",
+          "rendererType": "SpriteRenderer",
+          "savedRendererSerialized": "SpriteRenderer:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 683212590}\n  m_Enabled: 1\n  m_CastShadows: 0\n  m_ReceiveShadows: 0\n  m_DynamicOccludee: 1\n  m_StaticShadowCaster: 0\n  m_MotionVectors: 1\n  m_LightProbeUsage: 1\n  m_ReflectionProbeUsage: 1\n  m_RayTracingMode: 0\n  m_RayTraceProcedural: 0\n  m_RayTracingAccelStructBuildFlagsOverride: 0\n  m_RayTracingAccelStructBuildFlags: 1\n  m_SmallMeshCulling: 1\n  m_RenderingLayerMask: 1\n  m_RendererPriority: 0\n  m_Materials:\n  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}\n  m_StaticBatchInfo:\n    firstSubMesh: 0\n    subMeshCount: 0\n  m_StaticBatchRoot: {fileID: 0}\n  m_ProbeAnchor: {fileID: 0}\n  m_LightProbeVolumeOverride: {fileID: 0}\n  m_ScaleInLightmap: 1\n  m_ReceiveGI: 1\n  m_PreserveUVs: 0\n  m_IgnoreNormalsForChartDetection: 0\n  m_ImportantGI: 0\n  m_StitchLightmapSeams: 1\n  m_SelectedEditorRenderState: 0\n  m_MinimumChartSize: 4\n  m_AutoUVMaxDistance: 0.5\n  m_AutoUVMaxAngle: 89\n  m_LightmapParameters: {fileID: 0}\n  m_SortingLayerID: 0\n  m_SortingLayer: 0\n  m_SortingOrder: -118\n  m_Sprite: {fileID: 21300000, guid: 9c009c3e45039d144b025a089abf3274, type: 3}\n  m_Color: {r: 1, g: 1, b: 1, a: 1}\n  m_FlipX: 0\n  m_FlipY: 0\n  m_DrawMode: 2\n  m_Size: {x: 64, y: 64}\n  m_AdaptiveModeThreshold: 0.5\n  m_SpriteTileMode: 0\n  m_WasSpriteAssigned: 1\n  m_MaskInteraction: 0\n  m_SpriteSortPoint: 0"
+        }
+      ],
+      "tileWorldSize": [
+        32.0,
+        32.0
+      ],
+      "phaseFactorUnchanged": 0.6,
+      "tutorialTintUnchanged": [
+        0.7,
+        0.9,
+        1,
+        1
+      ],
+      "sizingRule": "Preserve SpriteRenderer Tiled Continuous and the current camera coverage algorithm; no trim, padding or atlas rotation. Same canvas and PPU also retain phase quantization.",
+      "persistsAcrossCurse": "Same live RegionParallax renderer before and after acquisition."
+    },
+    {
+      "pairID": "UI_MenuStar",
+      "role": "30 independently tinted stationary menu UI stars",
+      "pixel": {
+        "retainedReference": "Unity UI Image null sprite, built-in white quad",
+        "source": null,
+        "dimensions": "per-instance RectTransform, typically 1 or 2 logical pixels",
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "normalizedVisibleBoundsTopLeft": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "ppu": 100,
+        "textureFileID": 0,
+        "guid": null
+      },
+      "nonPixel": {
+        "source": "ArtTools/Aseprite/Output/47_CurseEnvironment/Sources/UI_MenuStar_Smooth.aseprite",
+        "export": "ArtTools/Aseprite/Output/47_CurseEnvironment/Exports/UI_MenuStar_Smooth.png",
+        "dimensions": [
+          32,
+          32
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "ppu": 100,
+        "normalizedVisibleBoundsTopLeft": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "import": {
+          "spriteMode": "Single",
+          "meshType": "Full Rect",
+          "sRGB": true,
+          "mipmaps": false,
+          "compression": "None",
+          "alphaIsTransparency": true,
+          "wrap": "Clamp",
+          "filter": "Bilinear",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "preserveOriginalGUID": true,
+          "integrationStatus": "not integrated",
+          "maxSize": 32
+        },
+        "sha256": "547b89da83cda84313a0ab0c47413708a2fb8478240c490b8f79a77bf0794c56",
+        "layers": 1
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1137998265",
+          "path": "BootMainMenuUI/Background/StaticStar_00",
+          "rectFileID": "1137998264",
+          "position": [
+            -164.0,
+            94.0
+          ],
+          "size": [
+            2.0,
+            2.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.19745776
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1988658156",
+          "path": "BootMainMenuUI/Background/StaticStar_01",
+          "rectFileID": "1988658155",
+          "position": [
+            172.0,
+            -105.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.19590275
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "276660579",
+          "path": "BootMainMenuUI/Background/StaticStar_02",
+          "rectFileID": "276660578",
+          "position": [
+            8.0,
+            64.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.2230053
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1217449223",
+          "path": "BootMainMenuUI/Background/StaticStar_03",
+          "rectFileID": "1217449222",
+          "position": [
+            -63.0,
+            62.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.20407596
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "960595203",
+          "path": "BootMainMenuUI/Background/StaticStar_04",
+          "rectFileID": "960595202",
+          "position": [
+            132.0,
+            89.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.19081661
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "458206105",
+          "path": "BootMainMenuUI/Background/StaticStar_05",
+          "rectFileID": "458206104",
+          "position": [
+            -140.0,
+            87.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.31526408
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1991626776",
+          "path": "BootMainMenuUI/Background/StaticStar_06",
+          "rectFileID": "1991626775",
+          "position": [
+            -195.0,
+            -41.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.2402846
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "580548421",
+          "path": "BootMainMenuUI/Background/StaticStar_07",
+          "rectFileID": "580548420",
+          "position": [
+            -155.0,
+            -14.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.18051611
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "497541488",
+          "path": "BootMainMenuUI/Background/StaticStar_08",
+          "rectFileID": "497541487",
+          "position": [
+            154.0,
+            110.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.31734952
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1531365943",
+          "path": "BootMainMenuUI/Background/StaticStar_09",
+          "rectFileID": "1531365942",
+          "position": [
+            -218.0,
+            -97.0
+          ],
+          "size": [
+            2.0,
+            2.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.14292623
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1027418336",
+          "path": "BootMainMenuUI/Background/StaticStar_10",
+          "rectFileID": "1027418335",
+          "position": [
+            12.0,
+            75.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.31387702
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1212086176",
+          "path": "BootMainMenuUI/Background/StaticStar_11",
+          "rectFileID": "1212086175",
+          "position": [
+            -165.0,
+            -2.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.25671226
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "320518054",
+          "path": "BootMainMenuUI/Background/StaticStar_12",
+          "rectFileID": "320518053",
+          "position": [
+            -196.0,
+            82.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.13295436
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "542689446",
+          "path": "BootMainMenuUI/Background/StaticStar_13",
+          "rectFileID": "542689445",
+          "position": [
+            228.0,
+            11.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.19489098
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1563760745",
+          "path": "BootMainMenuUI/Background/StaticStar_14",
+          "rectFileID": "1563760744",
+          "position": [
+            -65.0,
+            -114.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.16345134
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1536167414",
+          "path": "BootMainMenuUI/Background/StaticStar_15",
+          "rectFileID": "1536167413",
+          "position": [
+            -113.0,
+            43.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.2061138
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1071747603",
+          "path": "BootMainMenuUI/Background/StaticStar_16",
+          "rectFileID": "1071747602",
+          "position": [
+            221.0,
+            -36.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.20855947
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "877214512",
+          "path": "BootMainMenuUI/Background/StaticStar_17",
+          "rectFileID": "877214511",
+          "position": [
+            97.0,
+            60.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.33648723
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1279876446",
+          "path": "BootMainMenuUI/Background/StaticStar_18",
+          "rectFileID": "1279876445",
+          "position": [
+            -196.0,
+            122.0
+          ],
+          "size": [
+            2.0,
+            2.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.13760431
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "762916246",
+          "path": "BootMainMenuUI/Background/StaticStar_19",
+          "rectFileID": "762916245",
+          "position": [
+            -24.0,
+            -117.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.2137695
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "490916908",
+          "path": "BootMainMenuUI/Background/StaticStar_20",
+          "rectFileID": "490916907",
+          "position": [
+            -63.0,
+            -3.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.15383726
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1732507502",
+          "path": "BootMainMenuUI/Background/StaticStar_21",
+          "rectFileID": "1732507501",
+          "position": [
+            0.0,
+            86.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.25990167
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1488399573",
+          "path": "BootMainMenuUI/Background/StaticStar_22",
+          "rectFileID": "1488399572",
+          "position": [
+            93.0,
+            36.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.3288665
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "335839729",
+          "path": "BootMainMenuUI/Background/StaticStar_23",
+          "rectFileID": "335839728",
+          "position": [
+            153.0,
+            -97.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.19864886
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "471649524",
+          "path": "BootMainMenuUI/Background/StaticStar_24",
+          "rectFileID": "471649523",
+          "position": [
+            -136.0,
+            -105.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.124560624
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "789711668",
+          "path": "BootMainMenuUI/Background/StaticStar_25",
+          "rectFileID": "789711667",
+          "position": [
+            -196.0,
+            78.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.294436
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "225980654",
+          "path": "BootMainMenuUI/Background/StaticStar_26",
+          "rectFileID": "225980653",
+          "position": [
+            3.0,
+            19.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.20684074
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "451038802",
+          "path": "BootMainMenuUI/Background/StaticStar_27",
+          "rectFileID": "451038801",
+          "position": [
+            94.0,
+            -113.0
+          ],
+          "size": [
+            2.0,
+            2.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.17769289
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "252155743",
+          "path": "BootMainMenuUI/Background/StaticStar_28",
+          "rectFileID": "252155742",
+          "position": [
+            184.0,
+            81.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.28717098
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        },
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "1092385429",
+          "path": "BootMainMenuUI/Background/StaticStar_29",
+          "rectFileID": "1092385428",
+          "position": [
+            19.0,
+            -110.0
+          ],
+          "size": [
+            1.0,
+            1.0
+          ],
+          "tint": [
+            0.55,
+            0.68,
+            0.78,
+            0.13240762
+          ],
+          "pixelReference": "Unity UI Image null sprite / built-in white quad"
+        }
+      ],
+      "sizingRule": "Keep each existing RectTransform and Image.color/alpha. Do not set native size; no parallax or drift added.",
+      "persistsAcrossCurse": "Same authored star Images; only sprite selection differs."
+    },
+    {
+      "pairID": "UI_MenuVoid",
+      "role": "untextured menu void base, shared by both treatments",
+      "pixel": {
+        "retainedReference": "Boot.unity Image 224558127, null sprite; color [0.025,0.035,0.055,1]",
+        "source": null
+      },
+      "nonPixel": {
+        "retainedReference": "Same untextured solid-color UI fill; smooth already, no new bitmap needed."
+      },
+      "uses": [
+        {
+          "asset": "Assets/01_Scenes/Boot.unity",
+          "fileID": "224558127",
+          "path": "BootMainMenuUI/Background"
+        }
+      ],
+      "dimensions": "stretch to parent 480x270 logical Canvas",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "ppu": "not applicable, UI fill",
+      "normalizedVisibleBoundsTopLeft": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "sizingRule": "Preserve anchors (0,0)..(1,1), sizeDelta zero, tint and hierarchy."
+    }
+  ],
+  "tutorialDecorations": [
+    {
+      "index": 0,
+      "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_1.prefab",
+      "prefabGUID": "0d7199d8be733fe4fb26b8aed23559d8",
+      "pairID": "MET_tutorial_small1",
+      "position": [
+        -14,
+        5
+      ],
+      "rotationDegrees": 17,
+      "runtimeScaleMultiplier": 0.72,
+      "rootAndVisualLocalScale": [
+        1,
+        1,
+        1
+      ],
+      "canvasPixelsAt480": 7.3728,
+      "motionModeSerialized": "2",
+      "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+      "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+      "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+    },
+    {
+      "index": 1,
+      "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_2.prefab",
+      "prefabGUID": "588184644c6b7d34ba9a5a58036e6159",
+      "pairID": "MET_tutorial_small2",
+      "position": [
+        -8,
+        14
+      ],
+      "rotationDegrees": 70,
+      "runtimeScaleMultiplier": 0.83,
+      "rootAndVisualLocalScale": [
+        1,
+        1,
+        1
+      ],
+      "canvasPixelsAt480": 8.4992,
+      "motionModeSerialized": "2",
+      "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+      "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+      "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+    },
+    {
+      "index": 2,
+      "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Large_1.prefab",
+      "prefabGUID": "34b3a74f73e45734e84c9c02043259f1",
+      "pairID": "MET_tutorial_large1",
+      "position": [
+        -2,
+        -15
+      ],
+      "rotationDegrees": 123,
+      "runtimeScaleMultiplier": 0.94,
+      "rootAndVisualLocalScale": [
+        1,
+        1,
+        1
+      ],
+      "canvasPixelsAt480": 38.5024,
+      "motionModeSerialized": "1",
+      "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+      "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+      "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+    },
+    {
+      "index": 3,
+      "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_3.prefab",
+      "prefabGUID": "2db623c7f4ac1534991b5e93fee58850",
+      "pairID": "MET_tutorial_small3",
+      "position": [
+        7,
+        14
+      ],
+      "rotationDegrees": 176,
+      "runtimeScaleMultiplier": 1.05,
+      "rootAndVisualLocalScale": [
+        1,
+        1,
+        1
+      ],
+      "canvasPixelsAt480": 21.504,
+      "motionModeSerialized": "2",
+      "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+      "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+      "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+    },
+    {
+      "index": 4,
+      "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Large_2.prefab",
+      "prefabGUID": "6ba51ad937c4379419cb16a59c9d239e",
+      "pairID": "MET_tutorial_large2",
+      "position": [
+        15,
+        -6
+      ],
+      "rotationDegrees": 229,
+      "runtimeScaleMultiplier": 0.72,
+      "rootAndVisualLocalScale": [
+        1,
+        1,
+        1
+      ],
+      "canvasPixelsAt480": 29.4912,
+      "motionModeSerialized": "1",
+      "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+      "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+      "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+    },
+    {
+      "index": 5,
+      "prefab": "Assets/03_Prefabs/Object/PF_Meteor_Small_3 1.prefab",
+      "prefabGUID": "642c7c887087f3847a3fe2dea8c6415e",
+      "pairID": "MET_tutorial_small3b",
+      "position": [
+        3,
+        7
+      ],
+      "rotationDegrees": 282,
+      "runtimeScaleMultiplier": 0.83,
+      "rootAndVisualLocalScale": [
+        1,
+        1,
+        1
+      ],
+      "canvasPixelsAt480": 8.4992,
+      "motionModeSerialized": "2",
+      "spawnOwner": "TutorialFlowController.CreateAuthoredDecorations",
+      "lifetime": "Created at Start; retained across steps/Curse until destroyed by gameplay or OnDestroy.",
+      "movingRule": "Existing movingSmallMeteorCount=1; only first RigidbodyDrift decoration is enabled to move. No art-owned motion."
+    }
+  ],
+  "excluded": [
+    {
+      "asset": "31_RegionBackground/BG_Tutorial",
+      "reason": "Inactive RegionPlateVisual metadata in active three-layer Tutorial parallax path; not a main menu plate."
+    },
+    {
+      "asset": "Tutorial __Generated_SpaceBackground / AuthoredStarfield, planet and old debris",
+      "reason": "Legacy root deactivated by BeginRegionPresentation."
+    },
+    {
+      "asset": "PF_DynamicSpaceBackgroundLite",
+      "reason": "Tutorial dynamicLitePrefab binding is null; not a live background consumer here."
+    },
+    {
+      "asset": "Menu CursedPasser",
+      "reason": "Existing timed Curse character/VFX, not an environment meteor or an authoritative Curse possession indicator. Preserved, no new treatment assigned."
+    },
+    {
+      "asset": "Other region backgrounds, gameplay rewards, damage VFX",
+      "reason": "Outside scope."
+    }
+  ],
+  "renderingEvidence": {
+    "nativeReview": [
+      480,
+      270
+    ],
+    "tutorialOrthoSize": 4.21875,
+    "worldPixelsPerUnitAtNative": 32,
+    "menuCanvas": "Screen Space Overlay / 480x270 reference / not PixelPerfect",
+    "tutorialCameraTargetTexture": null,
+    "tutorialPixelPerfectCameraComponentFound": false,
+    "configuredStandaloneResolution": [
+      1920,
+      1080
+    ],
+    "liveWindowResolution": "Not measured in this art-only pass; display settings and OS can override project defaults.",
+    "note": "No rendering-resolution change is proposed. Smooth artwork can still appear pixelated when sampled/rendered at 480x270 and enlarged. Verify the actual runtime render path; saved Tutorial camera has no target RT or PixelPerfectCamera component."
+  }
+}

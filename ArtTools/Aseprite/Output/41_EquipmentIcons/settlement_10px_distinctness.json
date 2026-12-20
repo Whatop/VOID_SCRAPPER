@@ -1,0 +1,66 @@
+{
+  "count": 378,
+  "closest_pairs": [
+    {
+      "a": "mg_target_distributor",
+      "b": "special_matter_compression",
+      "different_pixels_at_10px": 24
+    },
+    {
+      "a": "mg_terminal_guidance",
+      "b": "special_phase_navigation",
+      "different_pixels_at_10px": 26
+    },
+    {
+      "a": "mg_dash_missile_salvo",
+      "b": "sg_pellet_penetrator",
+      "different_pixels_at_10px": 28
+    },
+    {
+      "a": "mg_traverse_servo",
+      "b": "special_matter_compression",
+      "different_pixels_at_10px": 28
+    },
+    {
+      "a": "sg_impact_ejector",
+      "b": "shared_standard_frame",
+      "different_pixels_at_10px": 29
+    },
+    {
+      "a": "mg_traverse_servo",
+      "b": "mg_line_penetrator",
+      "different_pixels_at_10px": 30
+    },
+    {
+      "a": "mg_terminal_guidance",
+      "b": "shared_heavy_frame",
+      "different_pixels_at_10px": 31
+    },
+    {
+      "a": "shared_periodic_reflector",
+      "b": "shared_standard_frame",
+      "different_pixels_at_10px": 31
+    },
+    {
+      "a": "mg_line_penetrator",
+      "b": "shared_standard_frame",
+      "different_pixels_at_10px": 31
+    },
+    {
+      "a": "mg_line_penetrator",
+      "b": "special_matter_compression",
+      "different_pixels_at_10px": 31
+    },
+    {
+      "a": "sn_mobile_charge_coupler",
+      "b": "shared_lightweight_frame",
+      "different_pixels_at_10px": 31
+    },
+    {
+      "a": "sn_mobile_charge_coupler",
+      "b": "special_matter_compression",
+      "different_pixels_at_10px": 31
+    }
+  ],
+  "note": "No identical raster pair; item text is still required for recognition at 10px."
+}

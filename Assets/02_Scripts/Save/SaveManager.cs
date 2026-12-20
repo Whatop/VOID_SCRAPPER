@@ -544,6 +544,7 @@ public class SaveManager : MonoBehaviour
         saveData.sectorTechnologyLevels = NormalizeSectorTechnologyLevels(saveData.sectorTechnologyLevels);
         saveData.disabledPermanentTraitIds = NormalizeUniqueStrings(saveData.disabledPermanentTraitIds);
         saveData.unlockFlags = NormalizeUniqueStrings(saveData.unlockFlags);
+        saveData.recoveryMissionReceipts = NormalizeUniqueStrings(saveData.recoveryMissionReceipts);
         saveData.defeatedCampaignBosses = NormalizeBossIds(saveData.defeatedCampaignBosses);
         saveData.acquiredBossStoryParts = NormalizeStoryParts(saveData.acquiredBossStoryParts);
 

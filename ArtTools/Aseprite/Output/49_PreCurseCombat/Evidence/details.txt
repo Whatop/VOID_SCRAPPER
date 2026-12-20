@@ -1,0 +1,114 @@
+{'path': 'Assets/Art/ApprovedIntegration/PlayerReadability/MachineGunImpact.anim', 'frames': [{'time': 0.0, 'key': 'fe97da4629a543e48810e0c318405fc5_13506053'}, {'time': 0.03, 'key': 'fe97da4629a543e48810e0c318405fc5_386854607'}, {'time': 0.075, 'key': 'fe97da4629a543e48810e0c318405fc5_-1139670134'}, {'time': 0.13, 'key': 'fe97da4629a543e48810e0c318405fc5_24350963'}, {'time': 0.16, 'key': 'fe97da4629a543e48810e0c318405fc5_24350963'}], 'stop': 0.16499999, 'loop': 0}
+{'path': 'Assets/Art/ApprovedIntegration/PlayerReadability/Shot_MachineGun.anim', 'frames': [{'time': 0.0, 'key': '2973abf20faf0934384f03b8e5fbbcf6_-1461676572'}, {'time': 0.08, 'key': '2973abf20faf0934384f03b8e5fbbcf6_-2030459222'}, {'time': 0.16, 'key': '2973abf20faf0934384f03b8e5fbbcf6_-1461676572'}], 'stop': 0.16499999, 'loop': 1}
+{'path': 'Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Shotgun.anim', 'frames': [{'time': 0.0, 'key': 'f695b8efffd87ba45bcb67ca5f569475_-950921555'}, {'time': 0.1, 'key': 'f695b8efffd87ba45bcb67ca5f569475_-542019619'}, {'time': 0.2, 'key': 'f695b8efffd87ba45bcb67ca5f569475_-950921555'}], 'stop': 0.205, 'loop': 1}
+{'path': 'Assets/Art/ApprovedIntegration/PlayerReadability/Shot_Sniper.anim', 'frames': [{'time': 0.0, 'key': '0ff7b45cfefd2a147a4d30f6b9755d0a_-890724903'}, {'time': 0.06, 'key': '0ff7b45cfefd2a147a4d30f6b9755d0a_-2081482829'}, {'time': 0.12, 'key': '0ff7b45cfefd2a147a4d30f6b9755d0a_-890724903'}], 'stop': 0.125, 'loop': 1}
+{'path': 'Assets/Art/ApprovedIntegration/PlayerReadability/ShotgunImpact.anim', 'frames': [{'time': 0.0, 'key': 'b3f46e4ca0d121b429c7d1fdb1247b21_1218805780'}, {'time': 0.035, 'key': 'b3f46e4ca0d121b429c7d1fdb1247b21_-1667069127'}, {'time': 0.09, 'key': 'b3f46e4ca0d121b429c7d1fdb1247b21_1910895390'}, {'time': 0.16, 'key': 'b3f46e4ca0d121b429c7d1fdb1247b21_2128783621'}, {'time': 0.19999999, 'key': 'b3f46e4ca0d121b429c7d1fdb1247b21_2128783621'}], 'stop': 0.20499998, 'loop': 0}
+{'path': 'Assets/Art/ApprovedIntegration/PlayerReadability/SniperImpact.anim', 'frames': [{'time': 0.0, 'key': 'e3fb4f0597ded3a4b8c99a94a18e645e_1159522149'}, {'time': 0.03, 'key': 'e3fb4f0597ded3a4b8c99a94a18e645e_-738860482'}, {'time': 0.08, 'key': 'e3fb4f0597ded3a4b8c99a94a18e645e_-264989938'}, {'time': 0.14, 'key': 'e3fb4f0597ded3a4b8c99a94a18e645e_22327057'}, {'time': 0.18, 'key': 'e3fb4f0597ded3a4b8c99a94a18e645e_22327057'}], 'stop': 0.185, 'loop': 0}
+{'path': 'Assets/Art/CombatReadability/Dash.anim', 'frames': [{'time': 0.0, 'key': 'f27c03d8d5e309b4390a533bc3f8444b_-813187937'}, {'time': 0.037777778, 'key': 'f27c03d8d5e309b4390a533bc3f8444b_397958575'}, {'time': 0.085, 'key': 'f27c03d8d5e309b4390a533bc3f8444b_-1905787501'}, {'time': 0.14166667, 'key': 'f27c03d8d5e309b4390a533bc3f8444b_465289156'}, {'time': 0.17, 'key': 'f27c03d8d5e309b4390a533bc3f8444b_465289156'}], 'stop': 0.18, 'loop': 0}
+{'path': 'Assets/Art/CombatReadability/GenericHit.anim', 'frames': [{'time': 0.0, 'key': '80c9d8a2ef373e44b952dc2650d55c60_1424600594'}, {'time': 0.032941174, 'key': '80c9d8a2ef373e44b952dc2650d55c60_1425394191'}, {'time': 0.07529412, 'key': '80c9d8a2ef373e44b952dc2650d55c60_-378762975'}, {'time': 0.13176471, 'key': '80c9d8a2ef373e44b952dc2650d55c60_2031175309'}, {'time': 0.16, 'key': '80c9d8a2ef373e44b952dc2650d55c60_2031175309'}], 'stop': 0.17, 'loop': 0}
+{'path': 'Assets/Art/CombatReadability/ShieldHit.anim', 'frames': [{'time': 0.0, 'key': 'b723a90515b01624da0a646f1ed19769_198981966'}, {'time': 0.03809524, 'key': 'b723a90515b01624da0a646f1ed19769_-1931567823'}, {'time': 0.095238104, 'key': 'b723a90515b01624da0a646f1ed19769_1595201223'}, {'time': 0.16666667, 'key': 'b723a90515b01624da0a646f1ed19769_-251615067'}, {'time': 0.2, 'key': 'b723a90515b01624da0a646f1ed19769_-251615067'}], 'stop': 0.21000001, 'loop': 0}
+Assets/01_Scenes/Tutorial.unity World/Player/AimVisualRoot/DeathParts/Part_UpperRight 53565300 46dd9763acd779d43aa5d44bcfd28b1c_1283368532 cell [8, 8] PPU 32.0 pivot [0.5, 0.5] scale [0.6, 0.6] posChain ['{x: 0.25, y: 0.25, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}']
+Assets/01_Scenes/Tutorial.unity World/Player/AimVisualRoot/DeathParts/Part_LowerLeft 905215247 46dd9763acd779d43aa5d44bcfd28b1c_1121910924 cell [8, 8] PPU 32.0 pivot [0.5, 0.5] scale [0.6, 0.6] posChain ['{x: -0.25, y: -0.25, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}']
+Assets/01_Scenes/Tutorial.unity World/Player/AimVisualRoot/DeathParts/Part_LowerRight 1277484240 46dd9763acd779d43aa5d44bcfd28b1c_1410795175 cell [8, 8] PPU 32.0 pivot [0.5, 0.5] scale [0.6, 0.6] posChain ['{x: 0.25, y: -0.25, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}']
+Assets/01_Scenes/Tutorial.unity World/Player/AimVisualRoot/DeathParts/' Part_UpperLeft' 1345951879 46dd9763acd779d43aa5d44bcfd28b1c_-2121484141 cell [8, 8] PPU 32.0 pivot [0.5, 0.5] scale [0.6, 0.6] posChain ['{x: -0.25, y: 0.25, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}', '{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab Enemy_Basic 743191785346090253 b547449570c4fc047b26e72fbe0a305a_21300000 cell [64, 64] PPU 64.0 pivot [0.5, 0.5] scale [0.6, 0.6] posChain ['{x: 3.778, y: 2.608, z: 0}']
+Assets/02_Scripts/Resources/VFX/Approved/Dash.prefab Dash 2893505536078907241 f27c03d8d5e309b4390a533bc3f8444b_-813187937 cell [32, 32] PPU 32.0 pivot [0.75, 0.5] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/02_Scripts/Resources/VFX/Approved/GenericHit.prefab GenericHit 305329621133077541 80c9d8a2ef373e44b952dc2650d55c60_1424600594 cell [32, 32] PPU 32.0 pivot [0.5, 0.5] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/02_Scripts/Resources/VFX/Approved/ShieldHit.prefab ShieldHit 3739673169700882224 b723a90515b01624da0a646f1ed19769_198981966 cell [64, 64] PPU 32.0 pivot [0.75, 0.5] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/PlayerReadability/MachineGunMuzzle.prefab MachineGunMuzzle 8737682676330266686 dbeb682afae8b484ab97d95a2d3ea808_986007689 cell [16, 16] PPU 32.0 pivot [0.5, 0.1875] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/PlayerReadability/SniperMuzzle.prefab SniperMuzzle 4820236070967368671 ce81a271c81bb8a45ab143dfc66b0b25_465070950 cell [16, 16] PPU 32.0 pivot [0.5, 0.1875] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/PlayerReadability/ShotgunMuzzle.prefab ShotgunMuzzle 3437600764737537117 e91122ad776eb384da103628d22df9db_-770709991 cell [16, 16] PPU 32.0 pivot [0.5, 0.1875] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/EnemyLightMuzzle.prefab EnemyLightMuzzle 1614200067975212505 7f6f73d057e736c458cd28ee19d28376_1821361018 cell [64, 64] PPU 32.0 pivot [0.125, 0.5] scale [0.18, 0.18] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/PlayerReadability/MachineGunImpact.prefab MachineGunImpact 6796733771890192549 fe97da4629a543e48810e0c318405fc5_13506053 cell [32, 32] PPU 32.0 pivot [0.5, 0.5] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/PlayerReadability/ShotgunImpact.prefab ShotgunImpact 859500095442702764 b3f46e4ca0d121b429c7d1fdb1247b21_1218805780 cell [32, 32] PPU 32.0 pivot [0.5, 0.5] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/VFX/PlayerReadability/SniperImpact.prefab SniperImpact 7105711942129291862 e3fb4f0597ded3a4b8c99a94a18e645e_1159522149 cell [32, 32] PPU 32.0 pivot [0.5, 0.5] scale [1.0, 1.0] posChain ['{x: 0, y: 0, z: 0}']
+Assets/03_Prefabs/Bullet/PF_Bullet_Enemy_Basic.prefab PF_Bullet_Enemy_Basic 3881396596618056788 bd88a430be5aadb459c36e304bcf413e_21300000 cell [32, 32] PPU 32.0 pivot [0.5, 0.5] scale [0.5, 0.5] posChain ['{x: -0.012, y: 0.921, z: 0}']
+Assets/01_Scenes/Tutorial.unity 354113151 Assets/02_Scripts/UI/PlayerArmor.cs MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354113140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbe6f9365c7ce2d4189d69b783d39f12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxArmor: 0
+  currentArmor: 0
+Assets/01_Scenes/Tutorial.unity 354113157 Assets/02_Scripts/VFX/PlayerThrusterVFX.cs MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354113140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b17d27e83ff259442a7c3c724e491305, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerController: {fileID: 354113153}
+  playerDash: {fileID: 354113142}
+  playerHealth: {fileID: 354113148}
+  exhaustPoints:
+  - {fileID: 914989907}
+  - {fileID: 1999836391}
+  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}
+  dashExhaustPrefab: {fileID: 0}
+  moveSpawnInterval: 0.08
+  dashSpawnInterval: 0.035
+  effectLifeTime: 0.25
+  spawnWhileMoving: 1
+  spawnWhileDashing: 1
+  spawnAllExhaustPoints: 1
+  useExhaustPointRotation: 1
+  rotateAgainstMoveDirection: 0
+  rotationOffset: -90
+  positionJitter: 0.02
+Assets/01_Scenes/Tutorial.unity 354113164 Assets/02_Scripts/Core/Flow/PlayerDeathSequenceController.cs MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354113140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ee6fd639b6c9af408dc51a0f82fee4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerHealth: {fileID: 354113148}
+  deathBreakup: {fileID: 354113167}
+  delayBeforeResult: 0.8
+  deathReason: 3
+Assets/03_Prefabs/Enemy/Enemy_Basic.prefab 3353652879400759374 Assets/02_Scripts/VFX/EnemyThrusterVFX2D.cs MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6983035740697639387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b257f1a28c9747f7b7e4729b7ee3e982, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyAI: {fileID: 7656713806787065888}
+  enemyHealth: {fileID: 1306671448937924775}
+  body: {fileID: 8656573508738637437}
+  movementReference: {fileID: 807216512557240236}
+  exhaustPoints:
+  - {fileID: 4067529883599593599}
+  - {fileID: 3077860321395333832}
+  moveExhaustPrefab: {fileID: 100002, guid: 51204a85372c92a4385d2605a8204d7d, type: 3}
+  moveSpawnInterval: 0.09
+  effectLifeTime: 0.25
+  minimumMoveSpeed: 0.05
+  useRigidbodyVelocity: 1
+  useAiDesiredVelocity: 1
+  useMeasuredTransformMovement: 1
+  teleportIgnoreDistance: 1.5
+  spawnAllExhaustPoints: 1
+  useExhaustPointRotation: 1
+  rotateAgainstMoveDirection: 0
+  rotationOffset: -90
+  positionJitter: 0.015
+  drawExhaustPointGizmos: 1

@@ -157,6 +157,7 @@ public class ShopStockController : MonoBehaviour
 
     public bool TryBuyTrait(IShopTradeSession shop, TraitDefinition trait, GameObject playerObject)
     {
+        if (!CanUseFullStationStock(shop, playerObject)) return false;
         if (shop != null && !shop.CanTrade)
         {
             return false;
@@ -222,6 +223,14 @@ public class ShopStockController : MonoBehaviour
         );
     }
 
+    private bool CanUseFullStationStock(IShopTradeSession session, GameObject playerObject)
+    {
+        // MiniTrader keeps its own session rules. A full station cannot be bypassed
+        // by passing null (or a different session) directly to its stock owner.
+        ShopStructure owner = GetComponent<ShopStructure>();
+        return owner == null || (ReferenceEquals(owner, session) && owner.CanUseService(playerObject));
+    }
+
     public bool CanBuyReinforcement(ReinforcementDefinition reinforcement)
     {
         return CanBuyReinforcement(reinforcement, null, null);
@@ -232,6 +241,7 @@ public class ShopStockController : MonoBehaviour
         IShopTradeSession shop,
         GameObject playerObject)
     {
+        if (!CanUseFullStationStock(shop, playerObject)) return false;
         if (ReinforcementSoldOut)
         {
             return false;
@@ -260,6 +270,7 @@ public class ShopStockController : MonoBehaviour
         ReinforcementDefinition reinforcement,
         GameObject playerObject)
     {
+        if (!CanUseFullStationStock(shop, playerObject)) return false;
         if (shop != null && !shop.CanTrade)
         {
             return false;

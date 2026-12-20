@@ -1,0 +1,80 @@
+[
+  {
+    "role": "Trading station",
+    "source": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.aseprite",
+    "approved_export": "ArtTools/Aseprite/Output/12_SalvageTradingStation/salvage_trading_station_neutral.png",
+    "runtime_png": "Assets/Art/ApprovedIntegration/World/NeutralShop.png",
+    "runtime_guid": "ca9be708a4502524f8eed70b607bc4df",
+    "prefab": "Assets/03_Prefabs/Enemy/PF_ShopStructure.prefab",
+    "renderer_path": "Visual",
+    "prefab_contains_guid": true,
+    "export_runtime_bytes_equal": true,
+    "source_exists": true,
+    "decision": "reuse, preserve existing binding and footprint"
+  },
+  {
+    "role": "Raider outpost",
+    "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost.aseprite",
+    "approved_export": "ArtTools/Aseprite/Output/13_RaiderBase/raider_outpost_normal.png",
+    "runtime_png": "Assets/Art/ApprovedIntegration/World/RaiderOutpost.png",
+    "runtime_guid": "7f6e4c07452bdba419dd14da03289166",
+    "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+    "renderer_path": "Visual/Walls_Trigger/Center",
+    "prefab_contains_guid": true,
+    "export_runtime_bytes_equal": true,
+    "source_exists": true,
+    "decision": "reuse, preserve existing binding and footprint"
+  },
+  {
+    "role": "Raider turret",
+    "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret.aseprite",
+    "approved_export": "ArtTools/Aseprite/Output/13_RaiderBase/raider_turret_normal.png",
+    "runtime_png": "Assets/Art/ApprovedIntegration/World/RaiderTurret.png",
+    "runtime_guid": "08de9a49239ae2541b576babcceccd28",
+    "prefab": "Assets/03_Prefabs/Turret.prefab",
+    "renderer_path": "HeadPivot",
+    "prefab_contains_guid": true,
+    "export_runtime_bytes_equal": true,
+    "source_exists": true,
+    "decision": "reuse, preserve existing binding and footprint"
+  },
+  {
+    "role": "Raider power node",
+    "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node.aseprite",
+    "approved_export": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_normal.png",
+    "runtime_png": "Assets/Art/ApprovedIntegration/World/RaiderPowerNode.png",
+    "runtime_guid": "712315889aa7dfd458ec68778816e7b6",
+    "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+    "renderer_path": "Visual/Object/FIXED_MUCHINE",
+    "prefab_contains_guid": true,
+    "export_runtime_bytes_equal": true,
+    "source_exists": true,
+    "decision": "reuse, preserve existing binding and footprint"
+  },
+  {
+    "role": "Raider power node active",
+    "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node.aseprite",
+    "approved_export": "ArtTools/Aseprite/Output/13_RaiderBase/raider_power_node_active.png",
+    "runtime_png": "Assets/Art/ApprovedIntegration/World/RaiderPowerNodeActive.png",
+    "runtime_guid": "515daf674cf4fba4dac663114cc52083",
+    "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+    "renderer_path": "Visual/Object/FIXED_MUCHINE/VisualRoot",
+    "prefab_contains_guid": true,
+    "export_runtime_bytes_equal": true,
+    "source_exists": true,
+    "decision": "reuse, preserve existing binding and footprint"
+  },
+  {
+    "role": "Raider storage",
+    "source": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage.aseprite",
+    "approved_export": "ArtTools/Aseprite/Output/13_RaiderBase/raider_storage_normal.png",
+    "runtime_png": "Assets/Art/ApprovedIntegration/World/RaiderStorage.png",
+    "runtime_guid": "c4459c8fb6d72dd47aeaca09c5cd4ade",
+    "prefab": "Assets/03_Prefabs/Enemy/PF_FactionBase_A.prefab",
+    "renderer_path": "Visual/Object/CoinBox",
+    "prefab_contains_guid": true,
+    "export_runtime_bytes_equal": true,
+    "source_exists": true,
+    "decision": "reuse, preserve existing binding and footprint"
+  }
+]

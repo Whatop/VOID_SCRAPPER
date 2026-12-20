@@ -1,0 +1,122 @@
+[
+  {
+    "asset": "base_power_energized_overlay",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_energized_overlay.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_power_energized_overlay.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "pixelEqual": true,
+    "guid": "553186b542a392a4990345c0cb13f361",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "base_power_offline_overlay",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_power_offline_overlay.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_power_offline_overlay.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "pixelEqual": true,
+    "guid": "121df908bfd40584abbb6459a3bf6c0d",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "base_prison_protected_overlay",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_protected_overlay.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_prison_protected_overlay.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "pixelEqual": true,
+    "guid": "3dea537d05d0cee43b363559efee4a6a",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "base_prison_vulnerable_overlay",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/base_prison_vulnerable_overlay.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/base_prison_vulnerable_overlay.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "pixelEqual": true,
+    "guid": "7fd8837b5b20388479c37780c073c232",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "portal_route_available",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_available.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/portal_route_available.png",
+    "dimensions": [
+      32,
+      32
+    ],
+    "pixelEqual": true,
+    "guid": "128bcafc4dd798a47af1b6bdaecf276a",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "portal_route_unavailable",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/portal_route_unavailable.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/portal_route_unavailable.png",
+    "dimensions": [
+      32,
+      32
+    ],
+    "pixelEqual": true,
+    "guid": "ff136f1338a6eb64eaf895596b10533f",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "station_front_service_floor",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_front_service_floor.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/station_front_service_floor.png",
+    "dimensions": [
+      96,
+      64
+    ],
+    "pixelEqual": true,
+    "guid": "bdce49314f025124d9b2c1bd2c42f0a5",
+    "ppu": "32",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  },
+  {
+    "asset": "station_hostile_shield_intact",
+    "source": "ArtTools/Aseprite/Output/42_BaseStationStates/Exports/station_hostile_shield_intact.png",
+    "runtime": "Assets/Art/ApprovedIntegration/BaseStation/station_hostile_shield_intact.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "pixelEqual": true,
+    "guid": "b51162ba1568ba34780d208a27d053bd",
+    "ppu": "40.25157",
+    "filter": "0",
+    "mipmaps": "0",
+    "pivot": "{x: 0.5, y: 0.5}"
+  }
+]

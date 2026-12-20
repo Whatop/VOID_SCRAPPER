@@ -19,7 +19,7 @@ public enum NormalSpaceBackgroundSource
 [ExecuteAlways]
 [DefaultExecutionOrder(10000)]
 [DisallowMultipleComponent]
-public class SpaceBackgroundGenerator2D : MonoBehaviour
+public partial class SpaceBackgroundGenerator2D : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private Camera targetCamera;
@@ -403,6 +403,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
     private void OnEnable()
     {
         RegisterCameraCallbacks();
+        if (Application.isPlaying && regionPresentationActive) BeginRegionPresentation();
         ResolvePlayerVisualState();
         SubscribeCurseState();
 
@@ -415,10 +416,12 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void OnDisable()
     {
+        UnbindRegionPresentation();
         UnregisterCameraCallbacks();
         UnsubscribeCurseState();
         ResetCurseTransition();
         ResetTemporaryBossBackgroundPresentation();
+        if (regionPresentationActive) SetRegionPresentationVisible(false);
     }
 
     private void OnDestroy()
@@ -455,6 +458,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void Start()
     {
+        if (Application.isPlaying && BeginRegionPresentation()) return;
         if (!Application.isPlaying)
         {
             return;
@@ -483,6 +487,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void LateUpdate()
     {
+        if (regionPresentationActive) { if (!syncBeforeCameraRender) FitRegionPlate(); return; }
         if (generatedRoot == null || !generatedRoot.gameObject.activeSelf)
         {
             return;
@@ -514,6 +519,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
     [ContextMenu("Generate Background")]
     public void GenerateBackground()
     {
+        if (Application.isPlaying && BeginRegionPresentation()) return;
         ResolveTargetCamera();
 
         if (clearBeforeGenerate)
@@ -856,6 +862,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private bool TryPrepareDynamicLitePresentation()
     {
+        if (regionPresentationActive && UsesRegionParallax) return dynamicLiteBaseColorsCaptured;
         if (normalBackgroundSource != NormalSpaceBackgroundSource.DynamicSpaceBackgroundLite ||
             isCurseBackgroundActive)
         {
@@ -1103,6 +1110,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void ApplyBackgroundVisibility(bool curseActive)
     {
+        if (regionPresentationActive) return; // Region presentation already owns visibility and encounter fades.
         CacheBackgroundRendererLists();
 
         SetRootRenderersAlpha(
@@ -1198,6 +1206,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void ApplyCurseBackgroundState(bool cursed, bool immediate)
     {
+        if (regionPresentationActive) return; // Region identity is independent of player Curse.
         CacheBackgroundRendererLists();
 
         if (generatedRoot == null || minimalBackgroundRoot == null ||
@@ -1699,6 +1708,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void CacheGeneratedLayersIfNeeded()
     {
+        if (regionPresentationActive) return;
         if (generatedRoot == null)
         {
             generatedRoot = transform.Find(GeneratedRootName);
@@ -2902,6 +2912,7 @@ public class SpaceBackgroundGenerator2D : MonoBehaviour
 
     private void SyncForCameraRender(Camera camera)
     {
+        if (regionPresentationActive) { if (camera == targetCamera) FitRegionPlate(); return; }
         if (!syncBeforeCameraRender || !moveWithFollowTarget || camera == null)
         {
             return;

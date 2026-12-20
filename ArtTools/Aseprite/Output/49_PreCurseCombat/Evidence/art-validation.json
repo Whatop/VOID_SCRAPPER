@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "Enemy_Basic",
+    "frame": 0,
+    "dimensions": [
+      512,
+      512
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.15625,
+      0.09375,
+      0.9375,
+      0.90625
+    ],
+    "normalizedBoundsSmooth": [
+      0.15625,
+      0.09375,
+      0.9375,
+      0.90625
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 156575,
+    "partialAlphaPixels": 331,
+    "opaquePixels": 105238,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "aseDurationMs": null,
+    "durationExactSeconds": null,
+    "durationQuantizationMs": null,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_EnemyBasic",
+    "frame": 0,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.125,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.125,
+      0.125,
+      0.875,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 36276,
+    "partialAlphaPixels": 684,
+    "opaquePixels": 28576,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": null,
+    "durationExactSeconds": null,
+    "durationQuantizationMs": null,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_MachineGun",
+    "frame": 0,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.4375,
+      0.3125,
+      0.625,
+      0.6875
+    ],
+    "normalizedBoundsSmooth": [
+      0.4375,
+      0.3125,
+      0.625,
+      0.6875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 15272,
+    "partialAlphaPixels": 60,
+    "opaquePixels": 1052,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 80,
+    "durationExactSeconds": 0.08,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_MachineGun",
+    "frame": 1,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.4375,
+      0.3125,
+      0.625,
+      0.6875
+    ],
+    "normalizedBoundsSmooth": [
+      0.4375,
+      0.3125,
+      0.625,
+      0.6875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 15272,
+    "partialAlphaPixels": 60,
+    "opaquePixels": 1052,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      128,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 80,
+    "durationExactSeconds": 0.08,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_MachineGun",
+    "frame": 2,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.4375,
+      0.3125,
+      0.625,
+      0.6875
+    ],
+    "normalizedBoundsSmooth": [
+      0.4375,
+      0.3125,
+      0.625,
+      0.6875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 15272,
+    "partialAlphaPixels": 60,
+    "opaquePixels": 1052,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 5,
+    "durationExactSeconds": 0.00499999000000001,
+    "durationQuantizationMs": 9.999999990739639e-06,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_MachineGun",
+    "frame": 0,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.40625,
+      0.40625,
+      0.625,
+      0.625
+    ],
+    "normalizedBoundsSmooth": [
+      0.40625,
+      0.40625,
+      0.625,
+      0.625
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 64228,
+    "partialAlphaPixels": 140,
+    "opaquePixels": 1168,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 30,
+    "durationExactSeconds": 0.03,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_MachineGun",
+    "frame": 1,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.375,
+      0.65625,
+      0.65625
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.375,
+      0.65625,
+      0.65625
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 64948,
+    "partialAlphaPixels": 144,
+    "opaquePixels": 444,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 45,
+    "durationExactSeconds": 0.045,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_MachineGun",
+    "frame": 2,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.34375,
+      0.34375,
+      0.6875,
+      0.6875
+    ],
+    "normalizedBoundsSmooth": [
+      0.34375,
+      0.34375,
+      0.6875,
+      0.6875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 65356,
+    "partialAlphaPixels": 48,
+    "opaquePixels": 132,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      512,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 55,
+    "durationExactSeconds": 0.05500000000000001,
+    "durationQuantizationMs": -7.105427357601002e-15,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_MachineGun",
+    "frame": 3,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 65536,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      768,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 35,
+    "durationExactSeconds": 0.03499999000000001,
+    "durationQuantizationMs": 9.999999988963282e-06,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_MachineGun",
+    "frame": 0,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.4375,
+      0.6875,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.4375,
+      0.6875,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14891,
+    "partialAlphaPixels": 151,
+    "opaquePixels": 1342,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 30,
+    "durationExactSeconds": 0.03,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_MachineGun",
+    "frame": 1,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.5,
+      0.6875,
+      0.8125
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.5,
+      0.6875,
+      0.8125
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 16076,
+    "partialAlphaPixels": 48,
+    "opaquePixels": 260,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      128,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 40,
+    "durationExactSeconds": 0.04000000000000001,
+    "durationQuantizationMs": -7.105427357601002e-15,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_MachineGun",
+    "frame": 2,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 16384,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 30,
+    "durationExactSeconds": 0.03,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_Shotgun",
+    "frame": 0,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14526,
+    "partialAlphaPixels": 165,
+    "opaquePixels": 1693,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 100,
+    "durationExactSeconds": 0.1,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_Shotgun",
+    "frame": 1,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14526,
+    "partialAlphaPixels": 165,
+    "opaquePixels": 1693,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      128,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 100,
+    "durationExactSeconds": 0.1,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_Shotgun",
+    "frame": 2,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14526,
+    "partialAlphaPixels": 165,
+    "opaquePixels": 1693,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 5,
+    "durationExactSeconds": 0.004999999999999977,
+    "durationQuantizationMs": 2.3092638912203256e-14,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Shotgun",
+    "frame": 0,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.3125,
+      0.3125,
+      0.71875,
+      0.65625
+    ],
+    "normalizedBoundsSmooth": [
+      0.3125,
+      0.3125,
+      0.71875,
+      0.65625
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 62350,
+    "partialAlphaPixels": 219,
+    "opaquePixels": 2967,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 35,
+    "durationExactSeconds": 0.035,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Shotgun",
+    "frame": 1,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.25,
+      0.25,
+      0.78125,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.25,
+      0.25,
+      0.78125,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 63387,
+    "partialAlphaPixels": 546,
+    "opaquePixels": 1603,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 55,
+    "durationExactSeconds": 0.05499999999999999,
+    "durationQuantizationMs": 7.105427357601002e-15,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Shotgun",
+    "frame": 2,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.21875,
+      0.21875,
+      0.8125,
+      0.8125
+    ],
+    "normalizedBoundsSmooth": [
+      0.21875,
+      0.21875,
+      0.8125,
+      0.8125
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 65152,
+    "partialAlphaPixels": 96,
+    "opaquePixels": 288,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      512,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 70,
+    "durationExactSeconds": 0.07,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Shotgun",
+    "frame": 3,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 65536,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      768,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 45,
+    "durationExactSeconds": 0.044999979999999995,
+    "durationQuantizationMs": 2.0000000006348273e-05,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_Shotgun",
+    "frame": 0,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.25,
+      0.375,
+      0.8125,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.25,
+      0.375,
+      0.8125,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 13431,
+    "partialAlphaPixels": 233,
+    "opaquePixels": 2720,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 35,
+    "durationExactSeconds": 0.035,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_Shotgun",
+    "frame": 1,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.25,
+      0.3125,
+      0.8125,
+      0.8125
+    ],
+    "normalizedBoundsSmooth": [
+      0.25,
+      0.3125,
+      0.8125,
+      0.8125
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 15708,
+    "partialAlphaPixels": 148,
+    "opaquePixels": 528,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      128,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 55,
+    "durationExactSeconds": 0.05499999999999999,
+    "durationQuantizationMs": 7.105427357601002e-15,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_Shotgun",
+    "frame": 2,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 16384,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 30,
+    "durationExactSeconds": 0.03,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_Sniper",
+    "frame": 0,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.125,
+      0.6875,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.125,
+      0.6875,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14215,
+    "partialAlphaPixels": 128,
+    "opaquePixels": 2041,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 60,
+    "durationExactSeconds": 0.06,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_Sniper",
+    "frame": 1,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.125,
+      0.6875,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.125,
+      0.6875,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14215,
+    "partialAlphaPixels": 128,
+    "opaquePixels": 2041,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      128,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 60,
+    "durationExactSeconds": 0.06,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Projectile_Sniper",
+    "frame": 2,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.125,
+      0.6875,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.125,
+      0.6875,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14215,
+    "partialAlphaPixels": 128,
+    "opaquePixels": 2041,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 5,
+    "durationExactSeconds": 0.0050000000000000044,
+    "durationQuantizationMs": -4.440892098500626e-15,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Sniper",
+    "frame": 0,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.3125,
+      0.25,
+      0.71875,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.3125,
+      0.25,
+      0.71875,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 62960,
+    "partialAlphaPixels": 346,
+    "opaquePixels": 2230,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 30,
+    "durationExactSeconds": 0.03,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Sniper",
+    "frame": 1,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.21875,
+      0.1875,
+      0.8125,
+      0.8125
+    ],
+    "normalizedBoundsSmooth": [
+      0.21875,
+      0.1875,
+      0.8125,
+      0.8125
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 64356,
+    "partialAlphaPixels": 196,
+    "opaquePixels": 984,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 50,
+    "durationExactSeconds": 0.05,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Sniper",
+    "frame": 2,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.1875,
+      0.15625,
+      0.84375,
+      0.84375
+    ],
+    "normalizedBoundsSmooth": [
+      0.1875,
+      0.15625,
+      0.84375,
+      0.84375
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 65232,
+    "partialAlphaPixels": 64,
+    "opaquePixels": 240,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      512,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 60,
+    "durationExactSeconds": 0.06000000000000001,
+    "durationQuantizationMs": -1.4210854715202004e-14,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Impact_Sniper",
+    "frame": 3,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 65536,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      768,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 45,
+    "durationExactSeconds": 0.044999999999999984,
+    "durationQuantizationMs": 1.4210854715202004e-14,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_Sniper",
+    "frame": 0,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.3125,
+      0.1875,
+      0.75,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.3125,
+      0.1875,
+      0.75,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 14650,
+    "partialAlphaPixels": 218,
+    "opaquePixels": 1516,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 30,
+    "durationExactSeconds": 0.03,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_Sniper",
+    "frame": 1,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.6875
+    ],
+    "normalizedBoundsSmooth": [
+      0.375,
+      0.3125,
+      0.6875,
+      0.6875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 15884,
+    "partialAlphaPixels": 58,
+    "opaquePixels": 442,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      128,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 50,
+    "durationExactSeconds": 0.05,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_Sniper",
+    "frame": 2,
+    "dimensions": [
+      128,
+      128
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 16384,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      128,
+      128
+    ],
+    "aseDurationMs": 40,
+    "durationExactSeconds": 0.039999999999999994,
+    "durationQuantizationMs": 7.105427357601002e-15,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_EnemyLight",
+    "frame": 0,
+    "dimensions": [
+      512,
+      512
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.125,
+      0.125,
+      0.9375,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.125,
+      0.125,
+      0.9375,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 189603,
+    "partialAlphaPixels": 1183,
+    "opaquePixels": 71358,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "aseDurationMs": 45,
+    "durationExactSeconds": 0.045,
+    "durationQuantizationMs": 0.0,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_EnemyLight",
+    "frame": 1,
+    "dimensions": [
+      512,
+      512
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.125,
+      0.15625,
+      0.9375,
+      0.84375
+    ],
+    "normalizedBoundsSmooth": [
+      0.125,
+      0.15625,
+      0.9375,
+      0.84375
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 223902,
+    "partialAlphaPixels": 986,
+    "opaquePixels": 37256,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      512,
+      0,
+      512,
+      512
+    ],
+    "aseDurationMs": 60,
+    "durationExactSeconds": 0.060000002,
+    "durationQuantizationMs": -1.9999999949504854e-06,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_EnemyLight",
+    "frame": 2,
+    "dimensions": [
+      512,
+      512
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.15625,
+      0.15625,
+      0.9375,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.15625,
+      0.15625,
+      0.9375,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 258640,
+    "partialAlphaPixels": 352,
+    "opaquePixels": 3152,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      1024,
+      0,
+      512,
+      512
+    ],
+    "aseDurationMs": 70,
+    "durationExactSeconds": 0.06999999999999999,
+    "durationQuantizationMs": 1.4210854715202004e-14,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Muzzle_EnemyLight",
+    "frame": 3,
+    "dimensions": [
+      512,
+      512
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 262144,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      1536,
+      0,
+      512,
+      512
+    ],
+    "aseDurationMs": 35,
+    "durationExactSeconds": 0.03500000000000003,
+    "durationQuantizationMs": -2.842170943040401e-14,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Dash_Normal",
+    "frame": 0,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0625,
+      0.25,
+      0.8125,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.0625,
+      0.25,
+      0.8125,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 56082,
+    "partialAlphaPixels": 180,
+    "opaquePixels": 9274,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 38,
+    "durationExactSeconds": 0.037777778,
+    "durationQuantizationMs": 0.22222200000000214,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Dash_Normal",
+    "frame": 1,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0625,
+      0.25,
+      0.6875,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.0625,
+      0.25,
+      0.6875,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 60197,
+    "partialAlphaPixels": 441,
+    "opaquePixels": 4898,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 47,
+    "durationExactSeconds": 0.04722222200000001,
+    "durationQuantizationMs": -0.22222200000000925,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Dash_Normal",
+    "frame": 2,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0625,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "normalizedBoundsSmooth": [
+      0.0625,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 63892,
+    "partialAlphaPixels": 152,
+    "opaquePixels": 1492,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      512,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 57,
+    "durationExactSeconds": 0.05666666999999999,
+    "durationQuantizationMs": 0.3333300000000108,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Dash_Normal",
+    "frame": 3,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 65536,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      768,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 38,
+    "durationExactSeconds": 0.03833333,
+    "durationQuantizationMs": -0.3333299999999966,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Hit_Generic",
+    "frame": 0,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.1875,
+      0.1875,
+      0.8125,
+      0.8125
+    ],
+    "normalizedBoundsSmooth": [
+      0.1875,
+      0.1875,
+      0.8125,
+      0.8125
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 57468,
+    "partialAlphaPixels": 344,
+    "opaquePixels": 7724,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 33,
+    "durationExactSeconds": 0.032941174,
+    "durationQuantizationMs": 0.058826000000003376,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Hit_Generic",
+    "frame": 1,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.1875,
+      0.1875,
+      0.875,
+      0.875
+    ],
+    "normalizedBoundsSmooth": [
+      0.1875,
+      0.1875,
+      0.875,
+      0.875
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 61136,
+    "partialAlphaPixels": 488,
+    "opaquePixels": 3912,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      256,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 42,
+    "durationExactSeconds": 0.04235294600000001,
+    "durationQuantizationMs": -0.35294600000001,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Hit_Generic",
+    "frame": 2,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.125,
+      0.1875,
+      0.875,
+      0.8125
+    ],
+    "normalizedBoundsSmooth": [
+      0.125,
+      0.1875,
+      0.875,
+      0.8125
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 64320,
+    "partialAlphaPixels": 104,
+    "opaquePixels": 1112,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      512,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 56,
+    "durationExactSeconds": 0.05647059,
+    "durationQuantizationMs": -0.4705900000000014,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "Hit_Generic",
+    "frame": 3,
+    "dimensions": [
+      256,
+      256
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": null,
+    "normalizedBoundsSmooth": null,
+    "envelopeDifferenceOriginalPixels": 0,
+    "transparentPixels": 65536,
+    "partialAlphaPixels": 0,
+    "opaquePixels": 0,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      768,
+      0,
+      256,
+      256
+    ],
+    "aseDurationMs": 38,
+    "durationExactSeconds": 0.038235290000000005,
+    "durationQuantizationMs": -0.23529000000000622,
+    "edgeContactInherited": false
+  },
+  {
+    "id": "DeathPanel_UpperLeft",
+    "frame": 0,
+    "dimensions": [
+      64,
+      64
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "normalizedBoundsSmooth": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 0,
+    "partialAlphaPixels": 10,
+    "opaquePixels": 4086,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "aseDurationMs": null,
+    "durationExactSeconds": null,
+    "durationQuantizationMs": null,
+    "edgeContactInherited": true
+  },
+  {
+    "id": "DeathPanel_UpperRight",
+    "frame": 0,
+    "dimensions": [
+      64,
+      64
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "normalizedBoundsSmooth": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 0,
+    "partialAlphaPixels": 10,
+    "opaquePixels": 4086,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "aseDurationMs": null,
+    "durationExactSeconds": null,
+    "durationQuantizationMs": null,
+    "edgeContactInherited": true
+  },
+  {
+    "id": "DeathPanel_LowerLeft",
+    "frame": 0,
+    "dimensions": [
+      64,
+      64
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "normalizedBoundsSmooth": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 0,
+    "partialAlphaPixels": 10,
+    "opaquePixels": 4086,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "aseDurationMs": null,
+    "durationExactSeconds": null,
+    "durationQuantizationMs": null,
+    "edgeContactInherited": true
+  },
+  {
+    "id": "DeathPanel_LowerRight",
+    "frame": 0,
+    "dimensions": [
+      64,
+      64
+    ],
+    "sourceExportPixelMismatches": 0,
+    "normalizedBoundsPixel": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "normalizedBoundsSmooth": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "envelopeDifferenceOriginalPixels": 0.0,
+    "transparentPixels": 0,
+    "partialAlphaPixels": 10,
+    "opaquePixels": 4086,
+    "sameBlankState": true,
+    "worldSizeEqual": true,
+    "sheetCell": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "aseDurationMs": null,
+    "durationExactSeconds": null,
+    "durationQuantizationMs": null,
+    "edgeContactInherited": true
+  }
+]

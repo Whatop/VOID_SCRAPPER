@@ -1,0 +1,16 @@
+{
+  "nativePreviewCount": 14,
+  "all480x270": true,
+  "allLabeledMockup": true,
+  "manualReview": "All 14 inspected at native output size, including grayscale, bright floor, state cross combinations and foreground overlap.",
+  "playerSample": "Current scene body transform 1.25 x 0.6 x 0.6 = 0.45, 32px sprite -> 14px nearest-neighbor sample. Original +25% transform preserved.",
+  "projectileSample": "Existing 16px MG sprite, existing prefab net scale 5 x 0.2 = 1; no edits.",
+  "cargoSample": "16px conservative storage-art silhouette probe, not a new or validated runtime cargo sprite.",
+  "limitations": [
+    "No new Unity run",
+    "No full-speed motion, hover, sorting, hit-flash or UI validation",
+    "Earlier bright background capture does not prove current state transitions",
+    "Renderer reconstruction omits generated floor, line renderers, particles and live UI",
+    "Current noninteger fitted scales may shimmer; static nearest samples cannot prove camera-motion stability"
+  ]
+}

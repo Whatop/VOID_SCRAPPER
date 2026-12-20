@@ -1,0 +1,301 @@
+{
+  "layouts": [
+    {
+      "layout": "station",
+      "deck45CornerUses": [
+        {
+          "deck": "central",
+          "position": [
+            64,
+            -80
+          ],
+          "cutPixels": 24
+        },
+        {
+          "deck": "central",
+          "position": [
+            56,
+            80
+          ],
+          "cutPixels": 32
+        },
+        {
+          "deck": "central",
+          "position": [
+            -88,
+            80
+          ],
+          "cutPixels": 32
+        },
+        {
+          "deck": "central",
+          "position": [
+            -88,
+            -80
+          ],
+          "cutPixels": 24
+        }
+      ],
+      "wallSegments": [
+        {
+          "index": 0,
+          "pixelSize": [
+            56,
+            12
+          ],
+          "nativeRun": 56,
+          "terminalRemainder": 56,
+          "stretched": false
+        },
+        {
+          "index": 1,
+          "pixelSize": [
+            56,
+            12
+          ],
+          "nativeRun": 56,
+          "terminalRemainder": 56,
+          "stretched": false
+        },
+        {
+          "index": 2,
+          "pixelSize": [
+            12,
+            40
+          ],
+          "nativeRun": 40,
+          "terminalRemainder": 40,
+          "stretched": false
+        },
+        {
+          "index": 3,
+          "pixelSize": [
+            12,
+            40
+          ],
+          "nativeRun": 40,
+          "terminalRemainder": 40,
+          "stretched": false
+        }
+      ],
+      "wallCornerUses": [],
+      "wallAlphaEqualsRectangleUnion": true,
+      "obliqueMethod": "2px native edge patches clipped to inward polygon mask. No angle-specific sprite expansion; UV/masking integration required."
+    },
+    {
+      "layout": "base",
+      "deck45CornerUses": [
+        {
+          "deck": "rescue",
+          "position": [
+            152,
+            168
+          ],
+          "cutPixels": 24
+        },
+        {
+          "deck": "west_bastion",
+          "position": [
+            -248,
+            168
+          ],
+          "cutPixels": 16
+        }
+      ],
+      "wallSegments": [
+        {
+          "index": 0,
+          "pixelSize": [
+            40,
+            16
+          ],
+          "nativeRun": 40,
+          "terminalRemainder": 40,
+          "stretched": false
+        },
+        {
+          "index": 1,
+          "pixelSize": [
+            104,
+            16
+          ],
+          "nativeRun": 104,
+          "terminalRemainder": 40,
+          "stretched": false
+        },
+        {
+          "index": 2,
+          "pixelSize": [
+            104,
+            16
+          ],
+          "nativeRun": 104,
+          "terminalRemainder": 40,
+          "stretched": false
+        },
+        {
+          "index": 3,
+          "pixelSize": [
+            40,
+            16
+          ],
+          "nativeRun": 40,
+          "terminalRemainder": 40,
+          "stretched": false
+        },
+        {
+          "index": 4,
+          "pixelSize": [
+            16,
+            64
+          ],
+          "nativeRun": 64,
+          "terminalRemainder": 0,
+          "stretched": false
+        },
+        {
+          "index": 5,
+          "pixelSize": [
+            16,
+            72
+          ],
+          "nativeRun": 72,
+          "terminalRemainder": 8,
+          "stretched": false
+        },
+        {
+          "index": 6,
+          "pixelSize": [
+            16,
+            88
+          ],
+          "nativeRun": 88,
+          "terminalRemainder": 24,
+          "stretched": false
+        },
+        {
+          "index": 7,
+          "pixelSize": [
+            16,
+            64
+          ],
+          "nativeRun": 64,
+          "terminalRemainder": 0,
+          "stretched": false
+        },
+        {
+          "index": 8,
+          "pixelSize": [
+            16,
+            72
+          ],
+          "nativeRun": 72,
+          "terminalRemainder": 8,
+          "stretched": false
+        },
+        {
+          "index": 9,
+          "pixelSize": [
+            16,
+            120
+          ],
+          "nativeRun": 120,
+          "terminalRemainder": 56,
+          "stretched": false
+        },
+        {
+          "index": 10,
+          "pixelSize": [
+            80,
+            16
+          ],
+          "nativeRun": 80,
+          "terminalRemainder": 16,
+          "stretched": false
+        },
+        {
+          "index": 11,
+          "pixelSize": [
+            16,
+            32
+          ],
+          "nativeRun": 32,
+          "terminalRemainder": 32,
+          "stretched": false
+        },
+        {
+          "index": 12,
+          "pixelSize": [
+            32,
+            16
+          ],
+          "nativeRun": 32,
+          "terminalRemainder": 32,
+          "stretched": false
+        },
+        {
+          "index": 13,
+          "pixelSize": [
+            144,
+            16
+          ],
+          "nativeRun": 144,
+          "terminalRemainder": 16,
+          "stretched": false
+        },
+        {
+          "index": 14,
+          "pixelSize": [
+            160,
+            16
+          ],
+          "nativeRun": 160,
+          "terminalRemainder": 32,
+          "stretched": false
+        }
+      ],
+      "wallCornerUses": [
+        {
+          "positionPixels": [
+            -256,
+            184
+          ],
+          "rotationDegrees": 0
+        },
+        {
+          "positionPixels": [
+            -256,
+            -168
+          ],
+          "rotationDegrees": 90
+        },
+        {
+          "positionPixels": [
+            -192,
+            200
+          ],
+          "rotationDegrees": 180
+        },
+        {
+          "positionPixels": [
+            224,
+            200
+          ],
+          "rotationDegrees": 270
+        },
+        {
+          "positionPixels": [
+            224,
+            -168
+          ],
+          "rotationDegrees": 180
+        }
+      ],
+      "wallAlphaEqualsRectangleUnion": true,
+      "obliqueMethod": "2px native edge patches clipped to inward polygon mask. No angle-specific sprite expansion; UV/masking integration required."
+    }
+  ],
+  "authority": "References/final-geometry.json",
+  "newAngleAssets": 0,
+  "remaining": "Developer needs native UV repetition/polygon masking for non-cardinal deck outlines; do not stretch 45-degree corner or alter tested polygon."
+}

@@ -1,0 +1,368 @@
+{
+  "newLayeredAsepriteMasters": 18,
+  "sourceFrames": 48,
+  "sourceExportPixelMismatches": 0,
+  "normalizedBoundsEqualAll": true,
+  "worldCanvasEqualAll": true,
+  "exactSheetCellsVerified": 12,
+  "loopClosureVerified": [
+    "PC49_Projectile_MachineGun",
+    "PC49_Projectile_Shotgun",
+    "PC49_Projectile_Sniper"
+  ],
+  "transparentOneShotFinalFramesVerified": [
+    "PC49_Impact_MachineGun",
+    "PC49_Muzzle_MachineGun",
+    "PC49_Impact_Shotgun",
+    "PC49_Muzzle_Shotgun",
+    "PC49_Impact_Sniper",
+    "PC49_Muzzle_Sniper",
+    "PC49_Muzzle_EnemyLight",
+    "PC49_Dash_Normal",
+    "PC49_Hit_Generic"
+  ],
+  "maximumAseDurationRoundingMs": 0.4705900000000014,
+  "partialAlphaInEveryNonblankFrame": true,
+  "zeroAlphaRGB": [
+    {
+      "pairID": "PC49_Enemy_Basic",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_EnemyBasic",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_MachineGun",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_MachineGun",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_MachineGun",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_MachineGun",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_MachineGun",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_MachineGun",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_MachineGun",
+      "frame": 3,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_MachineGun",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_MachineGun",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_MachineGun",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_Shotgun",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_Shotgun",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_Shotgun",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Shotgun",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Shotgun",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Shotgun",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Shotgun",
+      "frame": 3,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_Shotgun",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_Shotgun",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_Shotgun",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_Sniper",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_Sniper",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Projectile_Sniper",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Sniper",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Sniper",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Sniper",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Impact_Sniper",
+      "frame": 3,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_Sniper",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_Sniper",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_Sniper",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_EnemyLight",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_EnemyLight",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_EnemyLight",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Muzzle_EnemyLight",
+      "frame": 3,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Dash_Normal",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Dash_Normal",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Dash_Normal",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Dash_Normal",
+      "frame": 3,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Hit_Generic",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Hit_Generic",
+      "frame": 1,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Hit_Generic",
+      "frame": 2,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_Hit_Generic",
+      "frame": 3,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_DeathPanel_UpperLeft",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_DeathPanel_UpperRight",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_DeathPanel_LowerLeft",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    },
+    {
+      "pairID": "PC49_DeathPanel_LowerRight",
+      "frame": 0,
+      "nonzeroRGBUnderZeroAlpha": 0
+    }
+  ],
+  "staticNoAnimationTags": [
+    "PC49_Enemy_Basic",
+    "PC49_Projectile_EnemyBasic",
+    "PC49_DeathPanel_UpperLeft",
+    "PC49_DeathPanel_UpperRight",
+    "PC49_DeathPanel_LowerLeft",
+    "PC49_DeathPanel_LowerRight"
+  ],
+  "videos": [
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Arrival_480x270.mp4",
+      "codec_type": "video",
+      "width": 480,
+      "height": 270,
+      "avg_frame_rate": "60/1",
+      "duration": "2.000000",
+      "nb_frames": "120"
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Dash_Death_480x270.mp4",
+      "codec_type": "video",
+      "width": 480,
+      "height": 270,
+      "avg_frame_rate": "60/1",
+      "duration": "2.000000",
+      "nb_frames": "120"
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/MachineGun_Fire_480x270.mp4",
+      "codec_type": "video",
+      "width": 480,
+      "height": 270,
+      "avg_frame_rate": "60/1",
+      "duration": "2.000000",
+      "nb_frames": "120"
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Shotgun_Fire_480x270.mp4",
+      "codec_type": "video",
+      "width": 480,
+      "height": 270,
+      "avg_frame_rate": "60/1",
+      "duration": "2.000000",
+      "nb_frames": "120"
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Sniper_Fire_480x270.mp4",
+      "codec_type": "video",
+      "width": 480,
+      "height": 270,
+      "avg_frame_rate": "60/1",
+      "duration": "2.000000",
+      "nb_frames": "120"
+    }
+  ],
+  "losslessMotionWebp": [
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Arrival_480x270.webp",
+      "storedFrames": 76,
+      "totalMs": 2000,
+      "note": "Encoder combines identical adjacent frames without losing their duration."
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Dash_Death_480x270.webp",
+      "storedFrames": 76,
+      "totalMs": 2000,
+      "note": "Encoder combines identical adjacent frames without losing their duration."
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/MachineGun_Fire_480x270.webp",
+      "storedFrames": 120,
+      "totalMs": 2000,
+      "note": "Encoder combines identical adjacent frames without losing their duration."
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Shotgun_Fire_480x270.webp",
+      "storedFrames": 120,
+      "totalMs": 2000,
+      "note": "Encoder combines identical adjacent frames without losing their duration."
+    },
+    {
+      "path": "ArtTools/Aseprite/Output/49_PreCurseCombat/Previews/Sniper_Fire_480x270.webp",
+      "storedFrames": 120,
+      "totalMs": 2000,
+      "note": "Encoder combines identical adjacent frames without losing their duration."
+    }
+  ],
+  "preservation": {
+    "baselineFiles": 17425,
+    "changed": 0,
+    "missing": 0,
+    "addedOutsidePack": 0,
+    "gitStatusOutsidePackUnchanged": true
+  },
+  "unityImport": "NOT RUN",
+  "testRunner": "NOT RUN",
+  "newPlayMode": "NOT RUN",
+  "humanFullSpeedAcceptance": "NOT CLAIMED",
+  "sourceInspection": "Actual Aseprite sources reopened; existing editable sources read without saving.",
+  "priorRuntimeEvidence": "Existing CursePresentationIntegrationQA native and 1920 captures inspected; their test results are not counted as this pass."
+}
